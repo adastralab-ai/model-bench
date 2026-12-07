@@ -2,6 +2,8 @@
 
 用公开评测集给 proj-o 的候选模型跑分。模型都走 OpenRouter。
 
+结论和各评测的报告见 [results/README.md](results/README.md)。
+
 仓库是私有的：`results/` 里的跑分结果带着评测集的标准答案和部分原文，还有 proj-o 真实用户聊天（已脱敏）生成的报告和盲评清单。原始评测数据（`data/`）不入库。
 
 ## 准备
