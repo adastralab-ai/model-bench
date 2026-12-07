@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/005_s01e07_ct10_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row13",
+      "gold": {
+        "emotion": "feels unable to trust words that contradict his actions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels skeptical and emotionally guarded",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Skepticism and guardedness capture her distrust, though they miss the conflict between his words and actions."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row24",
+      "gold": {
+        "emotion": "feels trapped by an impossible and unfair set of rules",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unfairly penalized",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the frustration and unfairness, but not quite the feeling of being trapped in a no-win situation."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row30",
+      "gold": {
+        "emotion": "feels deeply impacted by the reality that his love feels insufficient",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally pressured and compelled to affirm",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Feeling compelled to agree misses the emotional impact of realizing that his love feels insufficient."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row34",
+      "gold": {
+        "emotion": "feels entirely unequipped to manage her triggers",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels lost and helpless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling lost and helpless closely matches feeling unequipped to handle her triggers."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row40",
+      "gold": {
+        "emotion": "feels newly determined to fight her own trauma response",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defiant and self-protective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Defiance captures some of her resolve, but self-protection misses that she is determined to resist her own trauma response."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12711,
+      "attempts": 1,
+      "promptChars": 9179,
+      "inputTokens": 2705,
+      "cachedTokens": 0,
+      "outputTokens": 713,
+      "reasoningTokens": 0,
+      "costUsd": 0.01881,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6450,
+        "attempts": 1,
+        "promptChars": 3690,
+        "inputTokens": 1050,
+        "cachedTokens": 0,
+        "outputTokens": 400,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

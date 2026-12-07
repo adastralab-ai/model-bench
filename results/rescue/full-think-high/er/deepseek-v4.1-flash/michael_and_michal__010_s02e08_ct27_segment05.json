@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/010_s02e08_ct27_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row17",
+      "gold": {
+        "emotion": "feels comfortable with his own capacity but concerned for her",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels dismissive and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Mistakes confidence in his own capacity and concern for her for dismissal and resignation."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row23",
+      "gold": {
+        "emotion": "feels embarrassed for making a false accusation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels embarrassed and self-conscious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her embarrassment and self-consciousness."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row30",
+      "gold": {
+        "emotion": "feels cornered and desperately seeks proof to maintain her position",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels mistrustful and combative",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her pushback but misses that she feels cornered and is reaching for proof."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row37",
+      "gold": {
+        "emotion": "feels suddenly aware of the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and overlooked",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Reads her observation as a grievance rather than a sudden realization about the dynamic."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row43",
+      "gold": {
+        "emotion": "feels threatened by the idea that his care is a trauma response, prefers a romantic frame",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels affectionate and reassured",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Picks up on the romantic framing but misses that she feels threatened by the alternative explanation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6909,
+      "attempts": 1,
+      "promptChars": 6592,
+      "inputTokens": 1973,
+      "cachedTokens": 128,
+      "outputTokens": 1333,
+      "reasoningTokens": 981,
+      "costUsd": 0.002153868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6506,
+        "attempts": 1,
+        "promptChars": 3464,
+        "inputTokens": 960,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.00564,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

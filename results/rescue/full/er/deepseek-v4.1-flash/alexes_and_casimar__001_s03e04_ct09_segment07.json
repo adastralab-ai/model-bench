@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row12",
+      "gold": {
+        "emotion": "feels deeply entrenched in his belief and slightly amused by the therapist's attempt to change it",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and determined to assert his story",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his firm attachment to the story, but substitutes defensiveness for slight amusement."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row17",
+      "gold": {
+        "emotion": "feels determined to prove he is right",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels challenged and defensive, wanting to justify his view",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Wanting to justify his view is close to wanting to prove he's right, though the prediction emphasizes feeling challenged."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row19",
+      "gold": {
+        "emotion": "feels a need to justify his perspective through past events",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels pressured and scrambling to cite evidence",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the urge to support his view with evidence, though 'scrambling' adds urgency."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": {
+        "emotion": "feels vindicated by the pattern but deeply hurt by what it proves",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels calculating and justified in provoking a reaction",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Touches on vindication, but frames it as justification for provoking a reaction and misses the underlying hurt."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row27",
+      "gold": {
+        "emotion": "feels exhausted and deeply saddened by the repeated dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels validated and somewhat triumphant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Triumph contrasts with the exhaustion and sadness he feels about the repeated pattern."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2639,
+      "attempts": 1,
+      "promptChars": 6894,
+      "inputTokens": 2035,
+      "cachedTokens": 128,
+      "outputTokens": 388,
+      "reasoningTokens": 0,
+      "costUsd": 0.001038468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7595,
+        "attempts": 1,
+        "promptChars": 3437,
+        "inputTokens": 955,
+        "cachedTokens": 0,
+        "outputTokens": 388,
+        "reasoningTokens": 0,
+        "costUsd": 0.00579,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

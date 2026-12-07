@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "boris_and_jessica/001_s04e10_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "001_s04e10_ct21_segment01__row14",
+      "gold": "repair_softening",
+      "prediction": [
+        "constructive_alignment",
+        "withdraw_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1582,
+      "attempts": 1,
+      "promptChars": 7375,
+      "inputTokens": 1967,
+      "cachedTokens": 768,
+      "outputTokens": 114,
+      "reasoningTokens": 0,
+      "costUsd": 0.000501108,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

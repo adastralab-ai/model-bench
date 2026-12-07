@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/005_s03e14_ct18_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row9",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she does not prioritize him",
+          "attitude": "feels hurt and sidelined"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she does not make him a priority in their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Sean's belief that Erica does not prioritize him."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row10",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes his feeling of not being a priority is a misunderstanding of her deeply ingrained self-reliance",
+          "attitude": "defensive but analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he perceives himself as not being a priority to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Erica's recognition of Sean's perception but omits that she sees it as a misreading of her long-standing self-reliance."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row49",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "sees her as guarded and withholding of her vulnerability",
+          "attitude": "wants greater intimacy and openness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she does not voluntarily confide in him or show vulnerability; he supports her when she breaks down"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Her reluctance to confide or show vulnerability directly captures Sean's view that she is guarded."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row51",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "values her vulnerability highly",
+          "attitude": "encouraging and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "he has a much better understanding of what she is going through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the benefit Sean gets from Erica's vulnerability but leaves implicit how much he values it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5813,
+      "attempts": 1,
+      "promptChars": 5887,
+      "inputTokens": 1786,
+      "cachedTokens": 128,
+      "outputTokens": 1044,
+      "reasoningTokens": 711,
+      "costUsd": 0.001750968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7587,
+        "attempts": 1,
+        "promptChars": 3586,
+        "inputTokens": 992,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.005964,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

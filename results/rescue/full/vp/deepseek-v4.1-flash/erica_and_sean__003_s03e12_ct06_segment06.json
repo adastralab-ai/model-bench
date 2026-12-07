@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/003_s03e12_ct06_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row4",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "She is fixated on punishing him rather than moving forward",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she cares more about punishing me for past hurts than about anything else"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's belief that Erica prioritizes punishing him over moving forward."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row5",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "He does not grasp the depth of the damage he caused",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he does not understand how deeply he has damaged their relationship and her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's view that Sean does not grasp the depth of the harm he caused."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row6",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "He is deceitful and deeply disrespectful",
+          "attitude": "blaming and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he lied to her face and betrayed her, treating her in a way she did not deserve"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The lying, betrayal, and undeserved treatment capture both deceit and disrespect."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row30",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "Her past words indirectly permitted his actions",
+          "attitude": "blame-shifting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she gave him leeway by things she said in prior conversations about what is and isn't okay"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's view that Erica's earlier comments gave him perceived leeway."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row39",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "She should not expect or demand full transparency",
+          "attitude": "rigid and distancing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she should keep any infidelity to herself because he does not want to hear about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Sean's rejection of transparency about infidelity, but focuses on what Erica should disclose rather than what she should expect."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3008,
+      "attempts": 1,
+      "promptChars": 8481,
+      "inputTokens": 2445,
+      "cachedTokens": 128,
+      "outputTokens": 435,
+      "reasoningTokens": 0,
+      "costUsd": 0.001217868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6493,
+        "attempts": 1,
+        "promptChars": 4771,
+        "inputTokens": 1304,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

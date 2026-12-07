@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row5",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have been highly effective",
+          "attitude": "appreciative and crediting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapist's work in sessions helped him connect past experiences to his substance use behaviors and was genuinely valuable to his progress"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly credits therapy as effective and explains how it helped Matthew."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row12",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his partner's stability directly improves his own mental state",
+          "attitude": "interdependent and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the therapist's process has contributed to a positive week and improvement in Gianni's anxiety and overall wellbeing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Gianni feeling better but credits therapy rather than Matthew's stability."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he loves his partner more deeply now that past anger is resolved",
+          "attitude": "deeply devoted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the therapy process has been worth it and has helped Gianni reach a calmer, more loving emotional state free of past anger and anxiety"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures reduced anger and stronger feelings of love, but frames the view as being about therapy rather than Matthew."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row22",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he lacks experience in long-term serious relationships",
+          "attitude": "doubtful of his partner's staying power"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapist should understand that Gianni's inexperience in serious relationships (this being his first significant one) explains Matthew's concern about Gianni's resilience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures Gianni's lack of serious relationship experience, but labels the therapist as the target."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row24",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he has already proven his commitment by staying through the worst times",
+          "attitude": "frustrated by the lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's fear of Gianni leaving is unfounded because Gianni already proved his commitment by staying through a very difficult period last year"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Gianni's point to Matthew that staying through a difficult period already proved his commitment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13979,
+      "attempts": 1,
+      "promptChars": 9105,
+      "inputTokens": 2634,
+      "cachedTokens": null,
+      "outputTokens": 828,
+      "reasoningTokens": 0,
+      "costUsd": 0.020322,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8946,
+        "attempts": 1,
+        "promptChars": 4973,
+        "inputTokens": 1312,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

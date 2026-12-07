@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/004_s03e06_ct09_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row1",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she makes her opinion known when upset",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she makes her opinion known when she is upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Dale's view that India voices her opinion when upset."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row9",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he unfairly holds the past against her",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he never lets me live it down and always throws it in my face, casting me as an angry person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures India's view that Dale unfairly keeps bringing up the past."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row11",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she misinterprets his concern for the environment as not being on her side",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she always finds reasons to claim I was not on her side and was disruptive at the event"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the lack-of-support complaint but misattributes the concern about disruption to India."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row12",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he uses harsh labels to shut her down",
+          "attitude": "angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he labels me as emotionally immature"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the specific harsh label but leaves out its silencing effect."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4695,
+      "attempts": 1,
+      "promptChars": 6822,
+      "inputTokens": 1977,
+      "cachedTokens": 128,
+      "outputTokens": 835,
+      "reasoningTokens": 483,
+      "costUsd": 0.001557468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10976,
+        "attempts": 1,
+        "promptChars": 3779,
+        "inputTokens": 1045,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.006311,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

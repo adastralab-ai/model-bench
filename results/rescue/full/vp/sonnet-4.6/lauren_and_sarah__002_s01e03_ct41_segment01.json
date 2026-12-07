@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "lauren_and_sarah/002_s01e03_ct41_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row4",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren is painting an unfair picture",
+          "attitude": "defensive correction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Therapist",
+          "viewpoint": "the therapist should know that she and Lauren do share nightly physical closeness (snuggling every night), offering a positive counter-point to Lauren's account"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Recognizes the correction to Lauren's account but treats the therapist as the target and leaves the unfairness implicit."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row13",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah minimizes how harshly she speaks",
+          "attitude": "distrustful of her partner's narrative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah will downplay her tone, but her 'scoot over' was not said in a normal tone — it felt dismissive or harsh"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lauren's expectation that Sarah will downplay her harsh tone."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row31",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren needlessly escalates conflicts and won't let things go",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren chose to escalate a minor incident into an all-day fight by getting super angry, digging in, and bringing up past grievances"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the needless escalation and Lauren's refusal to let the conflict go."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row40",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren leveraged her financial power to turn Sarah into a subordinate",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren is the breadwinner and in the early relationship treated Sarah like an assistant, which reflects an underlying sense of entitlement that has been a core problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the financial imbalance and subordinate role, but frames the dynamic as entitlement rather than explicit leverage."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row62",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren holds hypocritical expectations about domestic labor",
+          "attitude": "hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren uses being the breadwinner as an excuse to avoid equal responsibility for household tasks, which is unfair when both work the same hours"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the double standard about chores given equal work hours, but adds a breadwinner excuse not stated in this turn."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14856,
+      "attempts": 1,
+      "promptChars": 7566,
+      "inputTokens": 2231,
+      "cachedTokens": 0,
+      "outputTokens": 831,
+      "reasoningTokens": 0,
+      "costUsd": 0.019158,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7143,
+        "attempts": 1,
+        "promptChars": 4574,
+        "inputTokens": 1220,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

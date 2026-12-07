@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row10",
+      "gold": {
+        "emotion": "feels pained remembering the breach",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels detached and matter-of-fact while recounting a painful memory",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the memory is painful but mistakes his matter-of-fact delivery for internal detachment."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row13",
+      "gold": {
+        "emotion": "feels empowered and autonomous despite guilt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted pride mixed with guilt and defiance",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Pride and defiance come close to empowerment, and guilt is captured, but the sense of control is less clear."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row16",
+      "gold": {
+        "emotion": "feels exhausted but compliant",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels cautiously relieved and emotionally subdued",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "The subdued quality fits, but relief misses his exhaustion and acquiescence."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row25",
+      "gold": {
+        "emotion": "feels oddly grateful for the rupture and deeply convicted about its meaning",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and emotionally moved, seeking to reframe pain as meaningful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the sense that the rupture meant something, but misses her unexpected gratitude and firm conviction."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row28",
+      "gold": {
+        "emotion": "feels paradoxically proud of having forced the system to change despite the damage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels quietly defiant and self-affirming despite guilt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Self-affirmation despite guilt is close to paradoxical pride, but misses that she is proud of forcing change."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12423,
+      "attempts": 1,
+      "promptChars": 7657,
+      "inputTokens": 2283,
+      "cachedTokens": 0,
+      "outputTokens": 699,
+      "reasoningTokens": 0,
+      "costUsd": 0.017334,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7623,
+        "attempts": 1,
+        "promptChars": 3663,
+        "inputTokens": 1017,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.005984,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

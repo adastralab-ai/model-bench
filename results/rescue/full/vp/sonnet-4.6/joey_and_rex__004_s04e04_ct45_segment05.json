@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/004_s04e04_ct45_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row1",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he avoids giving a clear opinion",
+          "attitude": "mildly frustrated and confused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "Rex is evasive and unwilling to share his genuine opinion when asked"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Rex's lack of a clear answer but implies deliberate withholding."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row9",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I want a child with you under the right circumstances",
+          "attitude": "affectionate and desiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he genuinely wants to have a child with her, but only under ideal scheduling conditions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rex's desire for a child with Joey if the schedule is right."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row12",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "my mother opposes me having children with him",
+          "attitude": "conflicted and sorrowful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Joey's mom",
+          "viewpoint": "her mother is a negative, discouraging influence who actively warned her against having children with Rex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the mother's opposition but targets the mother rather than Rex."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row37",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I deeply desire her physically",
+          "attitude": "longing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he fully desires and accepts Joey as she is, including her body"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Rex's physical desire for Joey, with added emphasis on acceptance."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row43",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I have sacrificed a lot to stay with her despite the lack of sex",
+          "attitude": "martyred"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "staying with Joey despite years without sex was a significant personal sacrifice he made for the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rex's view that staying despite years without sex was a major sacrifice."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11422,
+      "attempts": 1,
+      "promptChars": 6563,
+      "inputTokens": 1964,
+      "cachedTokens": 0,
+      "outputTokens": 716,
+      "reasoningTokens": 0,
+      "costUsd": 0.016632,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7891,
+        "attempts": 1,
+        "promptChars": 4042,
+        "inputTokens": 1165,
+        "cachedTokens": 0,
+        "outputTokens": 467,
+        "reasoningTokens": 0,
+        "costUsd": 0.007581,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

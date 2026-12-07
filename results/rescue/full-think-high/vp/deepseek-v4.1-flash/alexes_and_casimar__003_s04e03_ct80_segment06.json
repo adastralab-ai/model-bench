@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/003_s04e03_ct80_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row1",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is a highly skilled writer",
+          "attitude": "admiring and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is highly skilled, especially at writing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's view that writing is one of Casimar's strongest skills."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row6",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "views Alexes as having been entirely out of control and unfiltered",
+          "attitude": "cautious and slightly overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he lacks emotional control and speaks without a filter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lack of emotional control and unfiltered speech, but frames them as general traits rather than behavior in that episode."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row19",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "worries that Alexes's trauma responses are crossing into outright abuse",
+          "attitude": "grappling and alarmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "his behavior may cross the line from trauma response into abuse"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Casimar's concern that a trauma response may cross into abuse."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row28",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "understands that Alexes's younger part is highly reactive to perceived opposition",
+          "attitude": "understanding but cautious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is very vocal and will speak up at any perceived opposition"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the vocal reaction to perceived opposition but omits that Casimar is describing Alexes's younger part."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row40",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar would be safer if he just left the relationship entirely",
+          "attitude": "protective but deeply avoidant and ashamed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he would be safer if I left the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Alexes's belief that Casimar would be safer if Alexes left."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 20421,
+      "attempts": 1,
+      "promptChars": 8386,
+      "inputTokens": 2488,
+      "cachedTokens": 128,
+      "outputTokens": 4073,
+      "reasoningTokens": 3669,
+      "costUsd": 0.005596368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13746,
+        "attempts": 1,
+        "promptChars": 4420,
+        "inputTokens": 1217,
+        "cachedTokens": 0,
+        "outputTokens": 494,
+        "reasoningTokens": 0,
+        "costUsd": 0.007981,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

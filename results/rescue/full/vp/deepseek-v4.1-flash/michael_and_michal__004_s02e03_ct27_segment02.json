@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/004_s02e03_ct27_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row5",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is a source of severe frustration despite being physically present",
+          "attitude": "highly resentful and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is wasting time at home and not helping, making her feel taken advantage of"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures resentment about him being home, but adds unsupported claims about wasting time and being taken advantage of."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row8",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is completely ignorant of his actual responsibilities and constraints",
+          "attitude": "defensive and frustrated by her lack of understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she doesn't understand what he does or what he is capable of"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her lack of understanding of his work and what he can do while working."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row11",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his professional and personal existence holds no value",
+          "attitude": "deeply degrading and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he does nothing, is lazy, and his existence is worthless"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the dismissal of his work and the claim that his existence has no value."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row17",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his constant defensiveness prevents any real change",
+          "attitude": "dismissive and hopeless about his capacity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he just keeps repeating that he disagrees and that she doesn't see him, which won't change things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies his repeated defensiveness as what she believes will keep things from changing."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row23",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she overestimates her contribution and underestimates his",
+          "attitude": "competitive and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "he probably does more for the family than she does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his comparison of their contributions, but leaves implicit his view that she overvalues hers and undervalues his."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3208,
+      "attempts": 1,
+      "promptChars": 8469,
+      "inputTokens": 2441,
+      "cachedTokens": 128,
+      "outputTokens": 423,
+      "reasoningTokens": 0,
+      "costUsd": 0.001202268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8305,
+        "attempts": 1,
+        "promptChars": 4594,
+        "inputTokens": 1240,
+        "cachedTokens": 0,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/010_s02e07_ct91_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row16",
+      "gold": {
+        "emotion": "feels frustrated by the sudden shift in tone",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and caught off guard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures being caught off guard by the shift, but misses the frustration."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row20",
+      "gold": {
+        "emotion": "feels vindicated by the therapist noticing the pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness is weakly related to insisting on a point, but misses feeling vindicated."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row30",
+      "gold": {
+        "emotion": "feels anxious about bringing up a sensitive vulnerability",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncomfortable and eager to shift topics",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Discomfort overlaps with anxiety, but the prediction misses the vulnerability of raising the topic."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row37",
+      "gold": {
+        "emotion": "feels put on the spot regarding the sexual dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and slightly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Self-consciousness closely matches feeling put on the spot."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row44",
+      "gold": {
+        "emotion": "feels playfully overwhelmed by being given more homework",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and singled out",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling singled out captures some of the pressure, but misses the playful tone."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8064,
+      "attempts": 1,
+      "promptChars": 6639,
+      "inputTokens": 2020,
+      "cachedTokens": 128,
+      "outputTokens": 1550,
+      "reasoningTokens": 1191,
+      "costUsd": 0.002428368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10048,
+        "attempts": 1,
+        "promptChars": 3141,
+        "inputTokens": 884,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005508,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

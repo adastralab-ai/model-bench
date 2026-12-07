@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/005_s03e04_ct75_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row7",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he ignores her clear requests about cleanliness",
+          "attitude": "critical and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he repeatedly fails to meet her clear household standard and his promise to 'take care of it' is insufficient — she wants the problem not to occur at all"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's failure to heed her clear requests, but adds a promise not mentioned in this turn."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "her anger is unjustified given his long history of doing the chore",
+          "attitude": "defensive and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is unfairly critical and fails to acknowledge his long track record of doing the dishes, making her complaints feel unwarranted and exhausting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's view that her criticism is unfair given his long history of doing the dishes."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row24",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his non-verbal communication is cowardly",
+          "attitude": "critical and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is cowardly for communicating displeasure through inaction rather than saying it directly to her face"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's judgment that expressing displeasure indirectly rather than speaking up is cowardly."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row33",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is secretly angry and hurt, which causes him to neglect her",
+          "attitude": "understanding but pained"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is deeply angry and hurt by her, and he expresses that by emotionally neglecting her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the underlying anger and hurt that Molly sees as causing his neglect."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row38",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he uses withholding as a weapon because he cannot express anger directly",
+          "attitude": "resigned but perceptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he deliberately withholds what she needs as a passive-aggressive way to express his anger toward her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures withholding what she needs as an indirect way of expressing anger."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15449,
+      "attempts": 1,
+      "promptChars": 9253,
+      "inputTokens": 2811,
+      "cachedTokens": 0,
+      "outputTokens": 850,
+      "reasoningTokens": 0,
+      "costUsd": 0.021183,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7906,
+        "attempts": 1,
+        "promptChars": 4685,
+        "inputTokens": 1293,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.007981,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

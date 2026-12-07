@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/005_s03e15_ct32_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine overreacted to finding an item",
+          "attitude": "dismissive and minimizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is suspicious and thought she saw something in my bag"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Christine's suspicion about the bag, but misses Nadine's view that Christine overreacted."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row20",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine minimizes the pain of the situation",
+          "attitude": "critical and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she keeps downplaying everything and expects me to stay while she comes and goes with another person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's minimization and the situation Christine finds painful."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row25",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine gets upset unpredictably",
+          "attitude": "bewildered and slightly blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "I am okay with her staying, but she gets really upset and I don't know what set her off"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Nadine's bewilderment at Christine's reaction, framed as one incident rather than a pattern."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row28",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "loves her deeply and feels closer with distance",
+          "attitude": "affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "I love her and my feelings are growing stronger, not diminishing, with the space"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's love and how it has grown with distance."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row46",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's intense focus feels suffocating and critical",
+          "attitude": "fearful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is all over me and makes me feel that no matter what I do it will be a problem; her look makes me nervous"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the suffocating attention, expectation of criticism, and nervousness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12337,
+      "attempts": 1,
+      "promptChars": 8861,
+      "inputTokens": 2618,
+      "cachedTokens": 128,
+      "outputTokens": 2690,
+      "reasoningTokens": 2232,
+      "costUsd": 0.003975768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7911,
+        "attempts": 1,
+        "promptChars": 4891,
+        "inputTokens": 1309,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.008021,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

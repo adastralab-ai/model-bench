@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/006_s02e06_ct13_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row13",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demands total control",
+          "attitude": "feels it is easier to just sit back and let her handle it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demanding, insisting things be done exactly her way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her domineering insistence that things be done her way."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row28",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is inherently lazy and avoids taking adult action",
+          "attitude": "feels burdened and annoyed by having to manage him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has a lazy tendency to avoid action and ask for unnecessary help"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his tendency to avoid responsibility and ask for help he does not need."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row30",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she creates unnecessary hoops and then takes over",
+          "attitude": "feels resentful of her intrusive controlling behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she dictates the dentist choice and takes over when he objects"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her control and takeover, though it leaves the unnecessary hoops implicit."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row39",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is a child she is forced to parent",
+          "attitude": "deeply resents his incompetence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is not acting like an adult and expects her to teach him basic adult tasks"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his perceived childishness and the parenting role she feels pushed into."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7321,
+      "attempts": 1,
+      "promptChars": 7840,
+      "inputTokens": 2203,
+      "cachedTokens": 128,
+      "outputTokens": 1358,
+      "reasoningTokens": 1002,
+      "costUsd": 0.002252868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9790,
+        "attempts": 1,
+        "promptChars": 4351,
+        "inputTokens": 1160,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

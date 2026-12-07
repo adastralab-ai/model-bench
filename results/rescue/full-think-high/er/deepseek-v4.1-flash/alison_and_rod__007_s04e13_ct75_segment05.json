@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/007_s04e13_ct75_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row15",
+      "gold": {
+        "emotion": "feels validated that the therapist sees her reactivity",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels vindicated and resentful, blaming Alison",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Vindication closely matches feeling validated; resentment adds an emotion not in the gold."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by his counter-attack",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and angry, invalidated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the anger, though it is less specific about his counterattack."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row28",
+      "gold": {
+        "emotion": "feels profound grief and pain over years of suppression",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels weary and hurt, resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt but shifts the emphasis from grief to weariness and resignation."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row33",
+      "gold": {
+        "emotion": "feels intense guilt, shame, and self-directed anger",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry at herself and regretful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-directed anger matches, and regret overlaps with guilt, but shame is missing."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row41",
+      "gold": {
+        "emotion": "feels completely depleted and wants to collapse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exhausted and defeated, self-deprecating",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Exhaustion captures the depletion; self-deprecation is not part of the gold emotion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5833,
+      "attempts": 1,
+      "promptChars": 7261,
+      "inputTokens": 2189,
+      "cachedTokens": 128,
+      "outputTokens": 1060,
+      "reasoningTokens": 680,
+      "costUsd": 0.001891068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11944,
+        "attempts": 1,
+        "promptChars": 3569,
+        "inputTokens": 1004,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005698,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/009_s04e09_ct34_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row6",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "views Lorena as a permanent part of their lives",
+          "attitude": "reassuring and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "she will never be excluded or overruled by Aryn; Aryn commits to never vetoing Lorena"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Aryn's commitment not to veto Lorena, but does not quite convey that Aryn sees her as a permanent part of their lives."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row13",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "acknowledges Aryn's position is difficult",
+          "attitude": "empathetic and grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she is in a genuinely difficult and destabilizing position — balancing a long-term relationship while Josh and Lorena develop their own significant relationship — and Lorena deeply appreciates and empathizes with that challenge"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Lorena's recognition of Aryn's difficult position, along with her empathy and gratitude."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8355,
+      "attempts": 1,
+      "promptChars": 4587,
+      "inputTokens": 1392,
+      "cachedTokens": 0,
+      "outputTokens": 415,
+      "reasoningTokens": 0,
+      "costUsd": 0.010401,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3804,
+        "attempts": 1,
+        "promptChars": 2557,
+        "inputTokens": 688,
+        "cachedTokens": 0,
+        "outputTokens": 236,
+        "reasoningTokens": 0,
+        "costUsd": 0.003736,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

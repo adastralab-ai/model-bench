@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row14",
+      "gold": {
+        "emotion": "feels put on the spot and reluctant to engage directly",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and put on the spot",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "“Put on the spot” matches exactly; uncertainty captures hesitation but not necessarily reluctance."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row18",
+      "gold": {
+        "emotion": "feels frustrated by the recurring conflict and wants to shut it down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and insistent",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "His insistence fits his wish to stop the pattern, but defensiveness is distinct from frustration that it keeps recurring."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row28",
+      "gold": {
+        "emotion": "feels instantly overwhelmed and panicked by her confrontational response",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels caught off guard and backtracking",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Being caught off guard captures his immediate reaction, but backtracking describes what he does rather than the panic he feels."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row31",
+      "gold": {
+        "emotion": "feels deeply unimportant to him and insecure in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resigned and hurt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Hurt fits feeling unimportant to him, but resignation does not capture her insecurity about the relationship."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": {
+        "emotion": "feels afraid that the relationship is essentially dead and they are just roommates",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels disconnected and disheartened",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Disconnection captures the sense of being just roommates, but discouragement differs from fear that the relationship is over."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3796,
+      "attempts": 1,
+      "promptChars": 6773,
+      "inputTokens": 2038,
+      "outputTokens": 364,
+      "reasoningTokens": 0,
+      "costUsd": 0.00026205,
+      "isCostKnown": true,
+      "provider": "Cloudflare",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7157,
+        "attempts": 1,
+        "promptChars": 3284,
+        "inputTokens": 919,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.023272,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

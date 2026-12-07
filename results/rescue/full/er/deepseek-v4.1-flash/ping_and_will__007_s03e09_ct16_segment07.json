@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/007_s03e09_ct16_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row10",
+      "gold": {
+        "emotion": "feels deep disappointment and sorrow",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels desperate and heartbroken",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Heartbreak captures the sorrow, though desperation differs from disappointment."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row18",
+      "gold": {
+        "emotion": "feels a deep desire for peace over conflict",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exhausted and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Exhaustion fits being done with the conflict, but resignation misses her active desire for peace."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row24",
+      "gold": {
+        "emotion": "feels fundamentally changed from her past self",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels inadequate and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Inadequacy relates to unmet expectations but misses her sense of having changed."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row25",
+      "gold": {
+        "emotion": "feels grief over accepting her own limitations",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels doubtful and regretful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Regret captures some of the sadness, but doubt misses the grief of accepting her limits."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row27",
+      "gold": {
+        "emotion": "feels a clear longing for genuine connection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unfulfilled and resolved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unfulfilled points to an unmet need, but misses the specific longing to be seen."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3398,
+      "attempts": 1,
+      "promptChars": 6652,
+      "inputTokens": 1995,
+      "cachedTokens": 128,
+      "outputTokens": 368,
+      "reasoningTokens": 0,
+      "costUsd": 0.001002468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6632,
+        "attempts": 1,
+        "promptChars": 3383,
+        "inputTokens": 941,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.005532,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

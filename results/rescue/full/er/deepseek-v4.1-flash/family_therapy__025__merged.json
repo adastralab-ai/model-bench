@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/025/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/025/merged__row25",
+      "gold": {
+        "emotion": "feels confused and slightly guilty about her own actions",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels confused and self-doubting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures confusion; self-doubt is close but misses the guilt about her actions."
+    },
+    {
+      "id": "family_therapy/025/merged__row35",
+      "gold": {
+        "emotion": "feels protective and anxious to ensure her daughter does not take blame for the marriage",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and reassuring",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Reassurance reflects her protectiveness, but defensiveness misses her worry that Anna will blame herself."
+    },
+    {
+      "id": "family_therapy/025/merged__row47",
+      "gold": {
+        "emotion": "feels guilty for causing tension for her father",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and worried for her dad",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her guilt and concern for her father."
+    },
+    {
+      "id": "family_therapy/025/merged__row64",
+      "gold": {
+        "emotion": "feels warmly nostalgic and encouraged by the positive connection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels warm and nostalgic",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the warm nostalgia but omits feeling encouraged by the connection."
+    },
+    {
+      "id": "family_therapy/025/merged__row78",
+      "gold": {
+        "emotion": "feels motivated and agreeable",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels agreeable and forward-looking",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures his agreement and readiness to move forward."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2047,
+      "attempts": 1,
+      "promptChars": 8817,
+      "inputTokens": 2387,
+      "cachedTokens": 128,
+      "outputTokens": 314,
+      "reasoningTokens": 0,
+      "costUsd": 0.001055268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5864,
+        "attempts": 1,
+        "promptChars": 3509,
+        "inputTokens": 913,
+        "cachedTokens": 0,
+        "outputTokens": 282,
+        "reasoningTokens": 0,
+        "costUsd": 0.004646,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

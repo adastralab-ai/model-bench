@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/007_s01e08_ct15_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row4",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "appreciates the length of their engagement",
+          "attitude": "respectful and engaged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "this therapist has been a significant and unusually long commitment — they have seen this therapist nearly four times more than any previous therapist"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the significance of the unusually long engagement, though appreciation is implicit."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row20",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "believes his stated desire for connection is false because he acts uncomfortable around her",
+          "attitude": "critical and disbelieving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he says he wants shared life experiences but is actually uncomfortable and withdrawn when they are together, making his stated desires confusing and contradictory"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her skepticism about his stated desire, though it frames it as confusion rather than outright disbelief."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row28",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "considers him a poor companion for the life she actually wants",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is not a good companion for the activities she wants to do, making more time with him undesirable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches her view that he is a poor companion for the things she wants to do."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row39",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "believes she constructs narratives to make him the villain in order to avoid deeper issues",
+          "attitude": "patronizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she has long needed to cast him as the bad guy to justify leaving, and now that he is not the bad guy, she is latching onto incompatibility as her justification instead"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his belief that she casts him as the villain, but substitutes justifying a departure for avoiding deeper issues."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row50",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "loves him but fundamentally rejects how he engages with her",
+          "attitude": "boundaried"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "she does not like how he treats her, even though she does not think he is a bad person or bad husband"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her rejection of how he treats her, but not the gold's distinction that she still loves him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15383,
+      "attempts": 1,
+      "promptChars": 8046,
+      "inputTokens": 2503,
+      "cachedTokens": 0,
+      "outputTokens": 861,
+      "reasoningTokens": 0,
+      "costUsd": 0.020424,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6392,
+        "attempts": 1,
+        "promptChars": 4647,
+        "inputTokens": 1268,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

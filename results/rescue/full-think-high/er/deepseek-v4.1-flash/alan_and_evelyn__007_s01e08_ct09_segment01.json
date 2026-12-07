@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/007_s01e08_ct09_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row9",
+      "gold": {
+        "emotion": "desperately wants acknowledgment for his caretaking",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unappreciated and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unappreciated closely tracks wanting acknowledgment for his care."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row13",
+      "gold": {
+        "emotion": "feels taken aback by the depth of his unspoken hurt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels surprised and doubtful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Surprise fits, but doubt is less apt than shock at the depth of his hurt."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row15",
+      "gold": {
+        "emotion": "feels genuinely unaware of his long-held resentment",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels blindsided and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling blindsided captures her prior unawareness, but defensiveness is not central."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row18",
+      "gold": {
+        "emotion": "feels aware of his own toxic cycle of resentment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and self-aware",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both the resentment and his awareness of it."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row23",
+      "gold": {
+        "emotion": "feels a sense of clarity about his own punitive detachment",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels accused and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resignation loosely suggests disengagement, but the prediction misses his insight into his own punitive detachment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7354,
+      "attempts": 1,
+      "promptChars": 6380,
+      "inputTokens": 1956,
+      "cachedTokens": 128,
+      "outputTokens": 1393,
+      "reasoningTokens": 1009,
+      "costUsd": 0.002220768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10263,
+        "attempts": 1,
+        "promptChars": 3229,
+        "inputTokens": 920,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.00552,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

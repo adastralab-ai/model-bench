@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row4",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he gave her a wonderful surprise",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is thoughtful and surprises me with generous gifts"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures appreciation for the surprise, though it generalizes a single gift."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row8",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he wants her to know the depth of his devotion",
+          "attitude": "deeply committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is someone I would go to the end of the Earth for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his deep devotion but omits his hope that she recognizes it."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row14",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his specific acknowledgment of her hard year was deeply meaningful",
+          "attitude": "profoundly appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is thoughtful and generous in doing something meaningful for me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the meaningful gesture but misses how much his acknowledgment of her hard year mattered."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row28",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he always trusted her fundamentally, but not with his vulnerability",
+          "attitude": "trusting but previously guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is trustworthy and I never doubted her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his basic trust but misses the contrast with his past reluctance to be vulnerable."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row33",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "they are strong enough to continue their progress on their own",
+          "attitude": "encouraging and faithful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "we can get through this together and be okay"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures confidence in them as a couple but leaves out continuing their progress on their own."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7830,
+      "attempts": 1,
+      "promptChars": 8238,
+      "inputTokens": 2583,
+      "cachedTokens": 128,
+      "outputTokens": 1441,
+      "reasoningTokens": 1033,
+      "costUsd": 0.002466468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12598,
+        "attempts": 1,
+        "promptChars": 4008,
+        "inputTokens": 1171,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.007696,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

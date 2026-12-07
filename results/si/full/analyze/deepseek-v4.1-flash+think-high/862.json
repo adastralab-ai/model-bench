@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 862,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "觉得你情绪化、反复指责，想让你自己看清言行",
+    "原因": "你连续表达委屈、否定和追问，让对方感到被纠缠和推责",
+    "情绪态度": "无奈、不悦、防御、想拉开距离",
+    "社交意图": "化解冲突、自我保护、暂时降温",
+    "沟通策略": "停止争辩，承认情绪，主动冷却对话",
+    "回复": "好，我先冷静一下。"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析看出了对方在责备，却没点明这句并非真要用户回看，而是在借反问式的指责回避正面回应；回复自然稳妥，但只暂停了对话。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2731,
+      "attempts": 1,
+      "promptChars": 887,
+      "inputTokens": 572,
+      "cachedTokens": 128,
+      "outputTokens": 270,
+      "reasoningTokens": 174,
+      "costUsd": 0.000228984,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9837,
+        "attempts": 1,
+        "promptChars": 1229,
+        "inputTokens": 948,
+        "cachedTokens": 0,
+        "outputTokens": 216,
+        "reasoningTokens": 122,
+        "costUsd": 0.004056,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

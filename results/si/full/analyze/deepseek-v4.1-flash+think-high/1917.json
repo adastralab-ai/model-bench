@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1917,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "解释自己当前没有恋爱心思，避免你误会和继续施压",
+    "原因": "你直白表达想法并露出委屈，她不想把关系弄僵，也怕你误会她在吊着你",
+    "情绪态度": "温和、犹豫、略带歉意，有边界感但不排斥聊天",
+    "社交意图": "情感维护、自我保护、边界管理，先降温不推进",
+    "沟通策略": "理解她的状态，不纠缠不施压，轻松给台阶，保留朋友关系",
+    "回复": "懂，不勉强，先做朋友吧"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析未点明“可能”“现在”“吧”是在软化拒绝，对“怕被误会在吊着你”的推测也缺少依据，而“先做朋友”容易让人觉得仍在等机会。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5181,
+      "attempts": 1,
+      "promptChars": 851,
+      "inputTokens": 546,
+      "cachedTokens": 128,
+      "outputTokens": 423,
+      "reasoningTokens": 311,
+      "costUsd": 0.000316884,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6468,
+        "attempts": 1,
+        "promptChars": 1235,
+        "inputTokens": 944,
+        "cachedTokens": 0,
+        "outputTokens": 235,
+        "reasoningTokens": 119,
+        "costUsd": 0.004238,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

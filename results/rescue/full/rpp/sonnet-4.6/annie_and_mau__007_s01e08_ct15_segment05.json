@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "annie_and_mau/007_s01e08_ct15_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "007_s01e08_ct15_segment05__row51",
+      "gold": "repair_softening",
+      "prediction": [
+        "mixed_transition",
+        "repair_softening",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5947,
+      "attempts": 1,
+      "promptChars": 18425,
+      "inputTokens": 5434,
+      "cachedTokens": 0,
+      "outputTokens": 191,
+      "reasoningTokens": 0,
+      "costUsd": 0.023169,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

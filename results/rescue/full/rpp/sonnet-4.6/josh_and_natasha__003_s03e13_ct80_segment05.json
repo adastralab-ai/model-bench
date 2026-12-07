@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "003_s03e13_ct80_segment05__row19",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6295,
+      "attempts": 1,
+      "promptChars": 8483,
+      "inputTokens": 2374,
+      "cachedTokens": 0,
+      "outputTokens": 205,
+      "reasoningTokens": 0,
+      "costUsd": 0.011904,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

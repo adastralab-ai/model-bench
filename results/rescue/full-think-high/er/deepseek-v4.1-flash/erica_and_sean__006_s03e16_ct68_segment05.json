@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/006_s03e16_ct68_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row9",
+      "gold": {
+        "emotion": "feels deep regret, shame, and fear about what he almost lost",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels remorseful and pained, quietly ashamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures regret and shame but misses fear about nearly losing his family."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row11",
+      "gold": {
+        "emotion": "feels misunderstood and unfairly blamed",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and incredulous, frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness and disbelief fit feeling blamed, but feeling misunderstood is missing."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row14",
+      "gold": {
+        "emotion": "feels perpetually inadequate and punished",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wounded and resentful, accused",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling wounded and accused partly captures feeling punished, but misses inadequacy."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row18",
+      "gold": {
+        "emotion": "feels heavy shame and self-disgust",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and inadequate, sinking",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the sinking shame; inadequacy is close but not quite self-disgust."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row23",
+      "gold": {
+        "emotion": "feels slightly awkward but open",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guarded and uncomfortable, reluctant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Discomfort fits the awkwardness, but guarded reluctance conflicts with openness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5045,
+      "attempts": 1,
+      "promptChars": 6605,
+      "inputTokens": 1988,
+      "cachedTokens": 128,
+      "outputTokens": 985,
+      "reasoningTokens": 615,
+      "costUsd": 0.001740768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6467,
+        "attempts": 1,
+        "promptChars": 3247,
+        "inputTokens": 913,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.005466,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

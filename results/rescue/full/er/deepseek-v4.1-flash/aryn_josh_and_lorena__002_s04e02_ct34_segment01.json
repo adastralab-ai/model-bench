@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/002_s04e02_ct34_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row19",
+      "gold": {
+        "emotion": "feels desperate to establish the logical sequence of events",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and mildly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Defensiveness is loosely related, but resignation misses his drive to establish the sequence of events."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row27",
+      "gold": {
+        "emotion": "feels uncertain and insecure about her structural place in the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels uncertain and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures uncertainty and vulnerability but leaves out that she is unsure of her place in the relationship."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row34",
+      "gold": {
+        "emotion": "feels discarded and disrespected",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and let down",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling let down captures some of the hurt but misses feeling discarded and disrespected."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row39",
+      "gold": {
+        "emotion": "feels he is missing the deeper structural wound",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels urgent and seeking validation",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Seeking validation overlaps with wanting to be understood, but misses her sense that he is overlooking the deeper relationship hurt."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row45",
+      "gold": {
+        "emotion": "feels a need to correct the record and assert ideological clarity",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels corrective and slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the urge to correct the record but not the specific need to clarify how he understands the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2940,
+      "attempts": 1,
+      "promptChars": 7398,
+      "inputTokens": 2169,
+      "cachedTokens": 128,
+      "outputTokens": 379,
+      "reasoningTokens": 0,
+      "costUsd": 0.001067868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6836,
+        "attempts": 1,
+        "promptChars": 3780,
+        "inputTokens": 1028,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

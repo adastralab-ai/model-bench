@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/003_s04e10_ct47_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row9",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he articulated their core reason for coming well",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he did a really good job preparing that"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Alison's praise but shifts it from how well Rod explained their reason for coming to how well he prepared."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row35",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is the loud and escalating one",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is more vocal than he is"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that Rod sees Alison as more vocal, but misses his criticism that she escalates."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row39",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has fundamentally changed for the worse",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has shown a different side in recent years that she never saw before"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that Alison sees a different side of Rod, but not that she sees it as a fundamental change for the worse."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row83",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she constantly threatens to leave",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she has repeatedly threatened divorce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Repeated threats of divorce closely match repeated threats to leave."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row90",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is unable to provide the emotional connection she needs",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he does not give her what she looks to him for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Rod doesn't give Alison what she needs, but leaves the need for emotional connection unspecified."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6682,
+      "attempts": 1,
+      "promptChars": 7002,
+      "inputTokens": 2178,
+      "cachedTokens": 128,
+      "outputTokens": 1254,
+      "reasoningTokens": 869,
+      "costUsd": 0.002120568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12309,
+        "attempts": 1,
+        "promptChars": 3702,
+        "inputTokens": 1071,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.007536,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

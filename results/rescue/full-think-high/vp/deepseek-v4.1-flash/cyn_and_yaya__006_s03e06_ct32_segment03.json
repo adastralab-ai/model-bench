@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/006_s03e06_ct32_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row3",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "believes Yaya places unrealistic and overly romanticized expectations on sex",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she puts excessive weight on sex and treats it as all-or-nothing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the excessive, all-or-nothing expectations about sex, but leaves the romanticized ideal implicit."
+    },
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row9",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "thinks Cyn needs to stop avoiding and just take action",
+          "attitude": "impatient and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she should stop hesitating and just do it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Yaya urging Cyn to stop holding back and act."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2972,
+      "attempts": 1,
+      "promptChars": 3327,
+      "inputTokens": 1014,
+      "cachedTokens": 128,
+      "outputTokens": 446,
+      "reasoningTokens": 246,
+      "costUsd": 0.000801768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4518,
+        "attempts": 1,
+        "promptChars": 2094,
+        "inputTokens": 601,
+        "cachedTokens": 0,
+        "outputTokens": 214,
+        "reasoningTokens": 0,
+        "costUsd": 0.003342,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

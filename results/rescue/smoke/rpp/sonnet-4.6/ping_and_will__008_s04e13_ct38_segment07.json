@@ -1,0 +1,42 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "008_s04e13_ct38_segment07__row27",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9722,
+      "attempts": 1,
+      "promptChars": 11290,
+      "inputTokens": 3134,
+      "outputTokens": 213,
+      "reasoningTokens": 0,
+      "costUsd": 0.012597,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

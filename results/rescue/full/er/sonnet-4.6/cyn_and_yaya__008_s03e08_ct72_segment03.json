@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/008_s03e08_ct72_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row12",
+      "gold": {
+        "emotion": "feels suddenly blindsided, betrayed, and intensely hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry and dismissive of Cyn's concern",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Anger is related, but dismissiveness misses the shock, betrayal, and hurt."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row13",
+      "gold": {
+        "emotion": "feels highly exposed, vulnerable, and destabilized",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally overwhelmed and exposed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling overwhelmed and exposed closely captures vulnerability and destabilization."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row14",
+      "gold": {
+        "emotion": "feels a severe injustice that her vulnerability was met with a threat",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt, emotionally raw, and frustrated by Cyn's priorities",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures hurt and vulnerability but misses the sense of being wronged when that vulnerability was met with a threat."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row17",
+      "gold": {
+        "emotion": "feels misunderstood and unfairly penalized for trying to do the right thing",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and earnest, wanting to be understood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood and trying to be sincere, but not the sense of being unfairly penalized."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row21",
+      "gold": {
+        "emotion": "feels guilty for the impact but desperate to separate her intent from the outcome",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and remorseful for unintentionally hurting Yaya",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt over unintended harm but not the urgency to distinguish intent from impact."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10392,
+      "attempts": 1,
+      "promptChars": 6034,
+      "inputTokens": 1911,
+      "cachedTokens": 0,
+      "outputTokens": 649,
+      "reasoningTokens": 0,
+      "costUsd": 0.015468,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7643,
+        "attempts": 1,
+        "promptChars": 3430,
+        "inputTokens": 964,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.005688,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

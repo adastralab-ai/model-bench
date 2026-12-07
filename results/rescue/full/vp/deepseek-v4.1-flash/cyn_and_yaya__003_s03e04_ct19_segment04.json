@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/003_s03e04_ct19_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row1",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "believes Cyn's anger about the laundry was unjustified given the circumstances",
+          "attitude": "annoyed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she overreacted about the laundry and complained unreasonably"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Overreacting and complaining unreasonably captures Yaya's view that Cyn's anger was unjustified."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row3",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "views Cyn's defense as illogical and entirely false",
+          "attitude": "confrontational"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she was out all day Saturday so she had no excuse for not doing laundry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies why Yaya rejects Cyn's defense, but shifts the criticism toward Cyn not doing the laundry."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row5",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "believes Cyn is avoiding accountability for what she clearly saw",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she ignored the visible piles of sorted laundry that needed doing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that the laundry was plainly visible, but ignoring it differs from avoiding accountability for having seen it."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row13",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "feels that Cyn expects her to behave like an employee rather than an equal partner",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she expects Yaya to be a housekeeper who cleans, washes clothes, and cares for the kids"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The housekeeper framing captures Yaya's sense that Cyn treats her like an employee rather than an equal partner."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row17",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "views Cyn's behavior as immature and completely unreasonable",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she threw a tantrum over the laundry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling the reaction a tantrum conveys that Yaya saw it as immature and unreasonable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2530,
+      "attempts": 1,
+      "promptChars": 6362,
+      "inputTokens": 1970,
+      "cachedTokens": 128,
+      "outputTokens": 404,
+      "reasoningTokens": 0,
+      "costUsd": 0.001038168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8600,
+        "attempts": 1,
+        "promptChars": 4044,
+        "inputTokens": 1176,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

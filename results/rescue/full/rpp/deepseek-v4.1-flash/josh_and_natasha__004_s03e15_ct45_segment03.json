@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "004_s03e15_ct45_segment03__row17",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "mixed_transition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1912,
+      "attempts": 1,
+      "promptChars": 9513,
+      "inputTokens": 2457,
+      "cachedTokens": 768,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000646908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

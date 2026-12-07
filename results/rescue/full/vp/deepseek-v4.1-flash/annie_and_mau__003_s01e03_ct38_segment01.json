@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/003_s01e03_ct38_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row1",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is unwilling to respect her perspective without an outside authority",
+          "attitude": "frustrated and invalidated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he would not take her opinion with as much respect or weight as his own without help"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her belief that he won't give her perspective equal weight without outside help."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he routinely dismisses the things she cares about",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is dismissive of things she brings to him that mean a lot to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his pattern of dismissing things that matter to her."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row6",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she only sees a biased, one-sided fraction of the truth",
+          "attitude": "dismissive and intellectually superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she sees only one side of the situation rather than the whole picture"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that she takes one side for the whole picture."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row10",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her arguments are logically unsound and fail to make a coherent point",
+          "attitude": "patronizing and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she gave a terrible example"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his rejection of the example but not the broader judgment that her reasoning is unsound."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row16",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her approach and delivery are the exclusive cause of their negative interactions",
+          "attitude": "blaming and accusatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "the constant problem is the way she approaches situations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his blame of her approach but does not explicitly make it the sole cause."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2538,
+      "attempts": 1,
+      "promptChars": 6541,
+      "inputTokens": 1982,
+      "cachedTokens": 128,
+      "outputTokens": 420,
+      "reasoningTokens": 0,
+      "costUsd": 0.001060968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7397,
+        "attempts": 1,
+        "promptChars": 4098,
+        "inputTokens": 1151,
+        "cachedTokens": 0,
+        "outputTokens": 461,
+        "reasoningTokens": 0,
+        "costUsd": 0.007486,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

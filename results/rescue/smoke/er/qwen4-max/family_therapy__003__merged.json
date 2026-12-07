@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row37",
+      "gold": {
+        "emotion": "feels lonely and singled out by the pressure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels isolated and defensively dismissive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Isolation captures Joel’s loneliness, but defensiveness does not quite convey feeling singled out by pressure."
+    },
+    {
+      "id": "family_therapy/003/merged__row52",
+      "gold": {
+        "emotion": "feels lingering resentment about favoritism shown to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels overlooked and quietly resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling overlooked and resentful captures Maria’s response to her brother receiving the praise."
+    },
+    {
+      "id": "family_therapy/003/merged__row67",
+      "gold": {
+        "emotion": "feels empathetic toward Nick's limitations but frustrated by the resulting difficulty",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels empathetic but burdened and weary",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Empathy matches directly; feeling burdened conveys the strain but differs from frustration."
+    },
+    {
+      "id": "family_therapy/003/merged__row82",
+      "gold": {
+        "emotion": "feels deeply conflicted and anxious about how a split would damage her daughter",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels torn and anxious about consequences",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Torn and anxious matches both emotions, though the prediction leaves the concern for her daughter implicit."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": {
+        "emotion": "feels hopeful and relieved about her son's prospects",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and cautiously hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Relief and hope match Maria’s feelings about her son’s prospects."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6813,
+      "attempts": 1,
+      "promptChars": 7738,
+      "inputTokens": 2342,
+      "outputTokens": 516,
+      "reasoningTokens": 0,
+      "costUsd": 0.00242421,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6891,
+        "attempts": 1,
+        "promptChars": 3912,
+        "inputTokens": 992,
+        "outputTokens": 324,
+        "reasoningTokens": 0,
+        "costUsd": 0.020896,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

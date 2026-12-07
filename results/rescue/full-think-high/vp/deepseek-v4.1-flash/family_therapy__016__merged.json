@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/016/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/016/merged__row6",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Bill",
+          "viewpoint": "notices and appreciates his effort to get up earlier",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Bill",
+          "viewpoint": "he has been getting up early every morning, at least 30 minutes before I leave for work"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Jane noticing that Bill gets up earlier but misses her appreciation of his effort."
+    },
+    {
+      "id": "family_therapy/016/merged__row67",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "believes he has always been caring",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he has always cared about causes and people"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Jane's view that Joe has always been caring."
+    },
+    {
+      "id": "family_therapy/016/merged__row101",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "sees his father as fighting the problem",
+          "attitude": "encouraged and allied"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "he is fighting hopelessness by getting up before me in the morning"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joe's view that Bill is fighting hopelessness and identifies what Joe sees as evidence."
+    },
+    {
+      "id": "family_therapy/016/merged__row120",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "wants to see sustained behavioral change",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "he would be at a 6 if he gets up to go to school every day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Bill's benchmark of getting up for school every day but leaves his desire for sustained change implicit."
+    },
+    {
+      "id": "family_therapy/016/merged__row150",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "values the open communication they are building",
+          "attitude": "appreciation"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint predicted; misses that Bill values the open communication he and Jane are building."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12701,
+      "attempts": 1,
+      "promptChars": 8230,
+      "inputTokens": 2445,
+      "cachedTokens": 128,
+      "outputTokens": 2424,
+      "reasoningTokens": 2094,
+      "costUsd": 0.003604668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7566,
+        "attempts": 1,
+        "promptChars": 3605,
+        "inputTokens": 1009,
+        "cachedTokens": 0,
+        "outputTokens": 426,
+        "reasoningTokens": 0,
+        "costUsd": 0.006278,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

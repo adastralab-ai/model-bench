@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/003_s04e03_ct80_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row1",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is a highly skilled writer",
+          "attitude": "admiring and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is highly skilled at writing and should collaborate on a book about trauma in relationships"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Casimar's writing skill and adds the supported book proposal."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row6",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "views Alexes as having been entirely out of control and unfiltered",
+          "attitude": "cautious and slightly overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he was emotionally dysregulated and spoke without any filter during the conflict"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's lack of emotional control and unfiltered speech."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row19",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "worries that Alexes's trauma responses are crossing into outright abuse",
+          "attitude": "grappling and alarmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "his behavior has crossed from trauma-survivor reactions into abusive conduct"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the concern about abuse but states it as a conclusion rather than a question."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row28",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "understands that Alexes's younger part is highly reactive to perceived opposition",
+          "attitude": "understanding but cautious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is very vocal and will speak up aggressively whenever he perceives any opposition"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures reactivity to perceived opposition but omits the younger-part distinction and adds aggression."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row40",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar would be safer if he just left the relationship entirely",
+          "attitude": "protective but deeply avoidant and ashamed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "the relationship feels dangerous to him and he fears hurting Casimar, so his instinct is to flee to protect Casimar"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Alexes's belief that leaving would protect Casimar."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13117,
+      "attempts": 1,
+      "promptChars": 8386,
+      "inputTokens": 2551,
+      "cachedTokens": 0,
+      "outputTokens": 794,
+      "reasoningTokens": 0,
+      "costUsd": 0.019563,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9640,
+        "attempts": 1,
+        "promptChars": 4603,
+        "inputTokens": 1248,
+        "cachedTokens": 0,
+        "outputTokens": 474,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

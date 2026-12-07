@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row13",
+      "gold": {
+        "emotion": "feels a profound sense of novelty and value in being cared for",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally moved and vulnerable, touched by an unexpected gesture",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures being touched by an unfamiliar gesture of care, though feeling valued is less explicit."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row18",
+      "gold": {
+        "emotion": "feels hesitant and aware of her own internal barriers to receiving love",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and self-doubting about her inability to accept happiness",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes her difficulty accepting happiness, though it emphasizes confusion over hesitation."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row22",
+      "gold": {
+        "emotion": "feels fond and playful",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels playfully reassured and lighthearted",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the playfulness, but reassurance is not quite the same as fondness."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row29",
+      "gold": {
+        "emotion": "feels a shared sense of accomplishment in overcoming their pride",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and gently relieved at shared acknowledgment of past struggles",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures reflection on a shared struggle, but relief is distinct from feeling accomplished together."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row33",
+      "gold": {
+        "emotion": "feels confident in their ability to maintain their progress independently",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and warmly encouraging toward her partner",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Hopeful encouragement is close, but it leaves out confidence that they can sustain progress on their own."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12869,
+      "attempts": 1,
+      "promptChars": 7370,
+      "inputTokens": 2286,
+      "cachedTokens": 0,
+      "outputTokens": 721,
+      "reasoningTokens": 0,
+      "costUsd": 0.017673,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7242,
+        "attempts": 1,
+        "promptChars": 3684,
+        "inputTokens": 1008,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005816,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

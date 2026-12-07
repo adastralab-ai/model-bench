@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/006_s03e08_ct19_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row6",
+      "gold": {
+        "emotion": "feels validated but still upset",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unheard and disconnected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the ongoing distress about disconnection but misses that she also feels validated."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row8",
+      "gold": {
+        "emotion": "feels misunderstood, thinks he was being playful",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels relaxed and slightly playful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes his playful intent but substitutes relaxation for feeling misunderstood."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row11",
+      "gold": {
+        "emotion": "feels vulnerable, letting go of past hurt temporarily",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reflective and hopeful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Notices her reflection but misses the vulnerability of briefly letting go of old hurt."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row12",
+      "gold": {
+        "emotion": "feels disappointed that her vulnerable effort wasn't matched",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels earnest and disappointed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Gets the disappointment but does not specify that her vulnerable effort went unreciprocated."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row14",
+      "gold": {
+        "emotion": "feels defensive, rejecting the reframe out of frustration",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels irritated and dismissed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Irritation closely matches her frustration, though the prediction misses her defensive rejection of the reframe."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2709,
+      "attempts": 1,
+      "promptChars": 7895,
+      "inputTokens": 2307,
+      "cachedTokens": 128,
+      "outputTokens": 371,
+      "reasoningTokens": 0,
+      "costUsd": 0.001099668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6976,
+        "attempts": 1,
+        "promptChars": 3572,
+        "inputTokens": 969,
+        "cachedTokens": 0,
+        "outputTokens": 367,
+        "reasoningTokens": 0,
+        "costUsd": 0.005608,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1957,
+  "scenario": "测试挑战-价值测试",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "打探你的婚恋状态，评估关系可能性",
+    "原因": "年龄话题自然延续到婚姻，对方主动追问私人情况",
+    "情绪态度": "好奇、轻松、略带直接和调侃",
+    "社交意图": "维护对话、试探边界、了解你的情感状态",
+    "沟通策略": "轻松化解压力，用反问把话题抛回对方",
+    "回复": "缘分没到，你呢？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了婚恋试探，却没结合两人年龄相近、对方在得知用户未婚后继续追问这两点，识别对方可能在试探用户的婚恋观；回复自然，但只是用套话带过后回问。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4631,
+      "attempts": 1,
+      "promptChars": 676,
+      "inputTokens": 450,
+      "cachedTokens": 256,
+      "outputTokens": 395,
+      "reasoningTokens": 315,
+      "costUsd": 0.000266868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12190,
+        "attempts": 1,
+        "promptChars": 1023,
+        "inputTokens": 769,
+        "cachedTokens": 0,
+        "outputTokens": 280,
+        "reasoningTokens": 152,
+        "costUsd": 0.004338,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

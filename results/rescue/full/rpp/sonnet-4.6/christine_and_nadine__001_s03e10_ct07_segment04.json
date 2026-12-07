@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "001_s03e10_ct07_segment04__row5",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "constructive_alignment"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4391,
+      "attempts": 1,
+      "promptChars": 4881,
+      "inputTokens": 1248,
+      "cachedTokens": 0,
+      "outputTokens": 164,
+      "reasoningTokens": 0,
+      "costUsd": 0.0070665,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

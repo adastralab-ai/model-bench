@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1957,
+  "scenario": "测试挑战-价值测试",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "了解用户单身状态，试探是否有发展可能",
+    "原因": "得知年龄相近且未婚，出于好奇和潜在兴趣追问",
+    "情绪态度": "好奇、略带试探、轻松",
+    "社交意图": "情感维护、试探边界",
+    "沟通策略": "轻松化解、反问引导话题",
+    "回复": "没遇到合适的，你呢？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 10
+  },
+  "note": "分析抓住了好奇和试探发展可能，但没指出对方可能在借未婚原因了解用户的择偶观和婚恋态度，社交意图也写得较笼统。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1790,
+      "attempts": 1,
+      "promptChars": 676,
+      "inputTokens": 426,
+      "cachedTokens": 256,
+      "outputTokens": 77,
+      "reasoningTokens": 0,
+      "costUsd": 0.000072468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8667,
+        "attempts": 1,
+        "promptChars": 1008,
+        "inputTokens": 759,
+        "cachedTokens": 0,
+        "outputTokens": 213,
+        "reasoningTokens": 108,
+        "costUsd": 0.003648,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

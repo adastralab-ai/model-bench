@@ -1,0 +1,174 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/005_s04e04_ct34_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row1",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes they are trapped together in a negative cycle",
+          "attitude": "resigned but united"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "she and Josh are stuck in a deep, bad hole and losing hope"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Lorena sees herself and Josh as stuck together in a worsening situation."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row15",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he is operating on unspoken hierarchical rules",
+          "attitude": "critical"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "believes she is benefiting from unspoken hierarchy",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh and Aryn",
+          "viewpoint": "they also have expectations, but none of them are fully aligned on what is happening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies both targets but misses the distinction between Josh operating by unspoken rules and Aryn benefiting from them."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row18",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "feels he stripped her of all negotiation rights after her mistake",
+          "attitude": "disempowered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "she had no ability or right in Josh's mind to advocate for the relationship she wanted"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Aryn's sense that Josh denied her a say, but omits the link to her earlier mistake."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row28",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "believes Aryn lost the right to control due to her betrayal",
+          "attitude": "distrustful and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "after she cheated on him, he wants to give her less control"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that the betrayal made Josh want to give Aryn less control, without framing it as a lost right."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row33",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "sees Aryn as holding the ultimate decision-making power in her own relationship with Josh",
+          "attitude": "frustrated and secondary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "Aryn is a main decision-maker in their relationship, so Lorena must ask her permission to see Josh"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Aryn's decision-making power over Lorena's relationship with Josh through the need to ask permission."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 20727,
+      "attempts": 1,
+      "promptChars": 7354,
+      "inputTokens": 2249,
+      "cachedTokens": 128,
+      "outputTokens": 4242,
+      "reasoningTokens": 3789,
+      "costUsd": 0.005727468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8873,
+        "attempts": 1,
+        "promptChars": 4555,
+        "inputTokens": 1283,
+        "cachedTokens": 0,
+        "outputTokens": 508,
+        "reasoningTokens": 0,
+        "costUsd": 0.008286,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

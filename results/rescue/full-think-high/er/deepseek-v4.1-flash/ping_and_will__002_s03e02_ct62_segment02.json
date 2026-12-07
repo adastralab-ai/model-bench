@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/002_s03e02_ct62_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row10",
+      "gold": {
+        "emotion": "feels intensely pressured and unfairly burdened with fixing the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and impatient",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling burdened, but impatience is not the same as feeling pressured to fix things alone."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row12",
+      "gold": {
+        "emotion": "feels betrayed by his lack of communication",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and accusingly resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and resentment are close to betrayal, though the sense of broken trust is less explicit."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row20",
+      "gold": {
+        "emotion": "feels mildly amused and relieved by the metaphor",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and slightly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Self-consciousness and defensiveness miss the amusement and relief."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row24",
+      "gold": {
+        "emotion": "feels deep empathy for her underlying vulnerability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels understanding and tender",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Understanding and tenderness capture his empathy for her vulnerability."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row26",
+      "gold": {
+        "emotion": "feels sadness and grief over how infrequent their genuine connection is",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels disappointed and wistful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Wistfulness captures the sadness and longing, though disappointment is less specific to loss."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5501,
+      "attempts": 1,
+      "promptChars": 6265,
+      "inputTokens": 1901,
+      "cachedTokens": 128,
+      "outputTokens": 988,
+      "reasoningTokens": 634,
+      "costUsd": 0.001718268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9986,
+        "attempts": 1,
+        "promptChars": 3189,
+        "inputTokens": 883,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.005376,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

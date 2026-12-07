@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/004_s01e07_ct78_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row12",
+      "gold": {
+        "emotion": "feels a brief sense of regained control through intellectualization",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels thoughtful and self-protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures reflective self-protection but misses the brief sense of regaining control."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row17",
+      "gold": {
+        "emotion": "feels profoundly trapped by biological and financial limits",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels relieved and devastated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures distress but misses the central feeling of being trapped by limited options."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row22",
+      "gold": {
+        "emotion": "feels disconnected and overwhelmed by practical demands",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels strained and sad",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Strain overlaps with overwhelm, but sadness does not capture the disconnection."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row26",
+      "gold": {
+        "emotion": "feels resistant to giving up her meaning-making structure",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels skeptical and dismissive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her resistance but not what she is reluctant to give up."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row32",
+      "gold": {
+        "emotion": "feels attacked, translating observation into harsh self-blame",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-punishing",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures harsh self-blame but misses the initial feeling of being attacked."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2290,
+      "attempts": 1,
+      "promptChars": 6923,
+      "inputTokens": 2006,
+      "cachedTokens": 128,
+      "outputTokens": 352,
+      "reasoningTokens": 0,
+      "costUsd": 0.000986568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6867,
+        "attempts": 1,
+        "promptChars": 3446,
+        "inputTokens": 932,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005524,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

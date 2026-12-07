@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/007_s03e18_ct23_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row10",
+      "gold": {
+        "emotion": "feels vulnerable but comforted by the shared connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious but warmly connected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Anxiety and warmth are close, though the comfort of feeling connected is less explicit."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row13",
+      "gold": {
+        "emotion": "feels a sense of shared humanity and sorrow",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and compassionately sad",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Compassionate sadness captures the sorrow and empathy, but shared humanity is less explicit."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row17",
+      "gold": {
+        "emotion": "feels reflective, accepting, and slightly melancholic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels bittersweet and accepting",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Bittersweet acceptance closely captures the reflective melancholy and acceptance."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row19",
+      "gold": {
+        "emotion": "feels playful and warmly connected to the therapist",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels curious and gently playful",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Playfulness matches, but curiosity does not capture the warm connection to the therapist."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row24",
+      "gold": {
+        "emotion": "feels overwhelming gratitude and reverence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply grateful and moved",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Gratitude is right on target, though being moved does not quite convey reverence."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2752,
+      "attempts": 1,
+      "promptChars": 9223,
+      "inputTokens": 2616,
+      "cachedTokens": 128,
+      "outputTokens": 378,
+      "reasoningTokens": 0,
+      "costUsd": 0.001200768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7070,
+        "attempts": 1,
+        "promptChars": 4070,
+        "inputTokens": 1078,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

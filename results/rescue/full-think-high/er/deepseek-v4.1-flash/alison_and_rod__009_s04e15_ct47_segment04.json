@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/009_s04e15_ct47_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row22",
+      "gold": {
+        "emotion": "feels slightly bristled at the concept of being fixed",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness captures his bristling at the idea of being fixed."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row33",
+      "gold": {
+        "emotion": "feels contemplative about his upbringing",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels reflective and subdued",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Reflective closely matches his contemplation about his upbringing."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row43",
+      "gold": {
+        "emotion": "feels protective fear of passing on trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels protective and worried",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Protectiveness and worry capture his fear of passing on trauma."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row59",
+      "gold": {
+        "emotion": "feels misunderstood and doubles down on the pattern she sees",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and corrective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "The corrective stance captures her insistence, but misses that she feels misunderstood."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row69",
+      "gold": {
+        "emotion": "feels relief and renewed fondness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warm and relieved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Warmth and relief closely match her renewed fondness and relief."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5830,
+      "attempts": 1,
+      "promptChars": 7934,
+      "inputTokens": 2442,
+      "cachedTokens": 128,
+      "outputTokens": 1012,
+      "reasoningTokens": 644,
+      "costUsd": 0.001909368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9040,
+        "attempts": 1,
+        "promptChars": 3282,
+        "inputTokens": 926,
+        "cachedTokens": 0,
+        "outputTokens": 353,
+        "reasoningTokens": 0,
+        "costUsd": 0.005382,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

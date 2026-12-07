@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row13",
+      "gold": {
+        "emotion": "feels relieved and validated by his recent changes",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and appreciative",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures relief; appreciation is close but misses feeling validated."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row19",
+      "gold": {
+        "emotion": "feels guilty about the unbalanced narrative and desires to be fair to him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and fair-minded",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her wish to be fair, though self-criticism is less specific than guilt about the one-sided account."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row20",
+      "gold": {
+        "emotion": "feels ready to accept her share of the blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels humble and open to feedback",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Openness to feedback closely matches her readiness to take responsibility."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row21",
+      "gold": {
+        "emotion": "feels highly amused and warmly surprised by her self-awareness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels surprised and wryly amused",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both surprise and amusement; 'wryly' is a minor tonal difference."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row26",
+      "gold": {
+        "emotion": "feels confronted and tries to quickly resolve it with a simple action plan",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and compliant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Compliance hints at accepting a next step, but resignation misses feeling confronted and seeking a quick fix."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3047,
+      "attempts": 1,
+      "promptChars": 10533,
+      "inputTokens": 2888,
+      "cachedTokens": 128,
+      "outputTokens": 377,
+      "reasoningTokens": 0,
+      "costUsd": 0.001281168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7304,
+        "attempts": 1,
+        "promptChars": 4319,
+        "inputTokens": 1137,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.006641,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

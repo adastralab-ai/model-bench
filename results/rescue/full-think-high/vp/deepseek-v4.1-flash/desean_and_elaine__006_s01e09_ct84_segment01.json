@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/006_s01e09_ct84_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row1",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was highly attractive and caught her attention early on",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was regarded as cute by people at their workplace"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures the attraction theme but reports a coworker's opinion rather than Elaine's own early interest."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row3",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he elicited a powerful, undeniable visceral response in her immediately",
+          "attitude": "deeply drawn to"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he triggered an immediate strong physical and emotional reaction in her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the immediate, powerful visceral response."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row5",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was so impressive that she couldn't help but talk about him openly",
+          "attitude": "captivated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was great and fantastic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Elaine's enthusiastic admiration but misses that she couldn't help talking openly about him."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row6",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she was acting purely on instinct without realizing the relational implications",
+          "attitude": "understanding and tender"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she was unaware of what she was saying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her lack of awareness but leaves out the instinctive reaction and its implications for her relationship."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is an essential emotional anchor and she wants to keep him close always",
+          "attitude": "devoted"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint predicted; Elaine sees Desean as an emotional anchor she wants to keep close."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10128,
+      "attempts": 1,
+      "promptChars": 6520,
+      "inputTokens": 2026,
+      "cachedTokens": 128,
+      "outputTokens": 1823,
+      "reasoningTokens": 1442,
+      "costUsd": 0.002757768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12830,
+        "attempts": 1,
+        "promptChars": 3857,
+        "inputTokens": 1112,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

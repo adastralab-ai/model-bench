@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row13",
+      "gold": {
+        "emotion": "feels unappreciated despite his willingness to adapt and accommodate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-conscious but defiant, trying to normalize past sexual flexibility",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes his willingness to adapt but misses feeling unappreciated for it."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row20",
+      "gold": {
+        "emotion": "feels heavy guilt and remorse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and exposed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Shame is related to guilt, but feeling exposed does not capture remorse."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row25",
+      "gold": {
+        "emotion": "feels deeply distressed by the loss of control and the prolonged physical distance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and trapped in a cycle of self-justification",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling trapped captures some loss of control, but the prediction misses distress over the physical distance."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row29",
+      "gold": {
+        "emotion": "feels a strong, persisting desire and love for his partner despite the trauma barrier",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels longing and heartbroken over lost intimacy",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Longing captures desire, but heartbreak over a lost connection misses his sense that love and attraction persist."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row36",
+      "gold": {
+        "emotion": "feels exhausted and overwhelmed by the complexity of their shared issues",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels weary and helplessly overwhelmed by accumulated pain",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Weariness and overwhelm from accumulated pain closely match exhaustion and overwhelm from their shared problems."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15709,
+      "attempts": 1,
+      "promptChars": 7000,
+      "inputTokens": 2123,
+      "cachedTokens": 0,
+      "outputTokens": 791,
+      "reasoningTokens": 0,
+      "costUsd": 0.018234,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7493,
+        "attempts": 1,
+        "promptChars": 3732,
+        "inputTokens": 1009,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.005828,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

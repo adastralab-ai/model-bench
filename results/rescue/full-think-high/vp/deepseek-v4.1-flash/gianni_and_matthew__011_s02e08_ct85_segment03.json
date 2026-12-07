@@ -1,0 +1,150 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/011_s02e08_ct85_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row1",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has seen all my flaws over three years",
+          "attitude": "apprehensive about how he is perceived"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he knows a lot about me and has seen a lot of me, which makes me feel vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's vulnerability about how much Gianni has seen, but leaves the specific concern about his flaws implicit."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row2",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "my deeper self is unappealing to him",
+          "attitude": "fearful of rejection"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Matthew's fear that Gianni finds his deeper self less attractive."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row9",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his dad's attempts at contact are pathetic and insufficient",
+          "attitude": "protective and critical of the father"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Gianni's view that Matthew's father's sporadic contact is insufficient."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row22",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is incredibly resilient for continuing to try despite his past",
+          "attitude": "deeply admiring and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he has been through a lot and it is amazing that he is still trying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's admiration for Matthew's persistence despite what he has been through."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row28",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he brings me moments of safety and hope",
+          "attitude": "deeply appreciative and loving"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Matthew's view that Gianni brings him moments of safety and hope."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 22883,
+      "attempts": 1,
+      "promptChars": 6766,
+      "inputTokens": 2015,
+      "cachedTokens": 128,
+      "outputTokens": 4588,
+      "reasoningTokens": 4220,
+      "costUsd": 0.006072468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11884,
+        "attempts": 1,
+        "promptChars": 3802,
+        "inputTokens": 1076,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

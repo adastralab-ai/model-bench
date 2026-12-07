@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/002_s02e02_ct01_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row20",
+      "gold": {
+        "emotion": "feels intimidated, anxious, and deeply afraid of doing the wrong thing",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncomfortable, fearing her anger",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his anxiety and fear of upsetting her."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row24",
+      "gold": {
+        "emotion": "feels consistently discouraged and shut down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels dismissed and discouraged",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Dismissed and discouraged closely matches feeling shut down."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row33",
+      "gold": {
+        "emotion": "feels hopeful that a small shift could change the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels wistful and emotionally starved, hoping for warmth",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Catches his hope for warmth but emphasizes deprivation over optimism about a small change."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row39",
+      "gold": {
+        "emotion": "feels desperate for him to share the mental load",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels ignored and frustrated, wanting him to engage",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her frustration and wish for him to engage, but misses the focus on sharing the mental load."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row46",
+      "gold": {
+        "emotion": "feels connected, hopeful, and amused",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels amused and playfully resigned",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures amusement, but resignation misses the hope and connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5897,
+      "attempts": 1,
+      "promptChars": 7496,
+      "inputTokens": 2205,
+      "cachedTokens": 128,
+      "outputTokens": 1025,
+      "reasoningTokens": 637,
+      "costUsd": 0.001853868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6472,
+        "attempts": 1,
+        "promptChars": 3516,
+        "inputTokens": 975,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.0056,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/002_s04e11_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row16",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She was highly unstable and lost after leaving her husband",
+          "attitude": "protective but judgmental of her fragility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she was profoundly misaligned with her circumstances and looking for something to hold onto"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how lost he thought she was, but omits that this followed her leaving her husband."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row20",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She leaves all the anticipation and labor to him",
+          "attitude": "deeply resentful and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she does not anticipate problems, so he ends up doing everything and feels rage at how much he has to do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that she leaves the planning and work to him, and his anger about it."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row26",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He rewrites her history to make her seem incompetent",
+          "attitude": "indignant and deeply hurt by his view of her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his narrative of her competence and ability is very unfair"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her objection to his account of her competence, but not that she sees him as recasting her past to make her seem incompetent."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row30",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He uses rigid, impossible standards to block her participation and then complains he does everything",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he does not like her grocery shopping because it is not efficient or economical to his standards, so he insists on doing it himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how his standards lead him to take over the shopping, but omits that he then complains about doing everything."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row36",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He views her fundamentally as broken, unreliable, and untrustworthy",
+          "attitude": "deeply pained and resentful of his assessment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he finds her forgetful, unreliable, flighty, unable to concentrate, and not trustworthy, so he must do all things himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her sense that he sees her as broadly unreliable and cannot trust her to follow through."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2597,
+      "attempts": 1,
+      "promptChars": 8273,
+      "inputTokens": 2352,
+      "cachedTokens": 128,
+      "outputTokens": 435,
+      "reasoningTokens": 0,
+      "costUsd": 0.001189968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6866,
+        "attempts": 1,
+        "promptChars": 4935,
+        "inputTokens": 1308,
+        "cachedTokens": 0,
+        "outputTokens": 505,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

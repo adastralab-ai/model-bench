@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "the relationship moved faster than expected",
+          "attitude": "resigned to the chaos of their beginning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Therapist",
+          "viewpoint": "the relationship has been turbulent and unstable from the very beginning and continues to be so"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Mistakes the listener for the target and captures turbulence rather than how quickly the relationship moved."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row8",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his urgency overrode her need for caution",
+          "attitude": "frustrated by his sense of entitlement to be present"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his insistence on being present/moving in together was misplaced and less important than the couple taking time to build their relationship first"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between Dru's urgency and Tashira's wish to take things slowly."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row22",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her withdrawal creates a cold environment",
+          "attitude": "disappointed in the lack of affection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her habit of separating herself (retreating to her room) is harmful to the family and drains the love from the household"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's view that Tashira's withdrawal makes the home feel less loving."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row36",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his focus is heavily on physical affection rather than emotional attunement",
+          "attitude": "frustrated by his definition of connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he lacks empathy and understanding and is too focused on physical affection rather than truly listening to her emotional needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between physical affection and the empathy and listening she wants."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row48",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is just as guilty of blocking communication",
+          "attitude": "defensive and blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is equally responsible for the emotional disconnect in the relationship; the problem is mutual, not one-sided"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures shared responsibility, though emotional disconnect is broader than blocking communication."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15136,
+      "attempts": 1,
+      "promptChars": 7087,
+      "inputTokens": 2232,
+      "cachedTokens": 0,
+      "outputTokens": 882,
+      "reasoningTokens": 0,
+      "costUsd": 0.019926,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6302,
+        "attempts": 1,
+        "promptChars": 4633,
+        "inputTokens": 1274,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

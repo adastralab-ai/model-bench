@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/007_s03e16_ct72_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row14",
+      "gold": {
+        "emotion": "feels a deep empathic restraint preventing him from inflicting pain",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and emotionally exposed, confessing genuine care mixed with fear",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his care but emphasizes vulnerability rather than how concern about hurting her holds him back."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row18",
+      "gold": {
+        "emotion": "feels a profound, almost transgressive sense of self-possession and radical autonomy",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-affirming, reclaiming personal agency around the affair",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the sense of owning her choices, though defensiveness is not central."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row22",
+      "gold": {
+        "emotion": "feels perpetually punished and trapped by her past actions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels trapped and resentful, exhausted by ongoing blame",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling trapped by ongoing blame closely matches feeling punished indefinitely."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row30",
+      "gold": {
+        "emotion": "feels humiliated by past rejections of his needs compared to her unilateral rule-breaking",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels powerless and resentful, highlighting the imbalance in the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the power imbalance but misses the humiliation of having his needs rejected."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row34",
+      "gold": {
+        "emotion": "feels desperate, constrained by his own morality, and panicked that his 'difference' is actually a prison",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels desperate and cornered, resisting the idea that he can simply move on",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Desperation and feeling cornered fit, but the prediction misses his fear that his own morals keep him trapped."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14008,
+      "attempts": 1,
+      "promptChars": 6860,
+      "inputTokens": 2095,
+      "cachedTokens": 0,
+      "outputTokens": 771,
+      "reasoningTokens": 0,
+      "costUsd": 0.01785,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5907,
+        "attempts": 1,
+        "promptChars": 3903,
+        "inputTokens": 1078,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

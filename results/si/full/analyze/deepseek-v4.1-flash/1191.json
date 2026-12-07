@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1191,
+  "scenario": "测试挑战-价值测试",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用玩笑回应你的邀请，试探你说的'拎包看着'是不是认真的，同时保持轻松氛围",
+    "原因": "你连续用假哭和哭笑调侃工作难找，又提出跟你干空调，对方顺着玩笑接话，半真半假地问是不是当老板",
+    "情绪态度": "轻松、带点好奇和调侃，没有明显抵触",
+    "社交意图": "推进关系，试探对方对一起工作的真实态度",
+    "沟通策略": "延续玩笑语气，用自嘲化解'老板'的抬举，留出继续聊的空间",
+    "回复": "哈哈，给你打工还差不多"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了玩笑里对邀约是否认真的试探，却没细辨对方可能既好奇又有所保留；回复接住了梗，但没澄清邀约，也没探问对方是否真有兴趣。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2040,
+      "attempts": 1,
+      "promptChars": 769,
+      "inputTokens": 476,
+      "cachedTokens": 256,
+      "outputTokens": 133,
+      "reasoningTokens": 0,
+      "costUsd": 0.000113568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5897,
+        "attempts": 1,
+        "promptChars": 1181,
+        "inputTokens": 894,
+        "cachedTokens": 0,
+        "outputTokens": 189,
+        "reasoningTokens": 89,
+        "costUsd": 0.003678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

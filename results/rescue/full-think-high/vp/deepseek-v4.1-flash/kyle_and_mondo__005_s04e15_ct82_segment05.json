@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/005_s04e15_ct82_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row9",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "believes Kyle replicates the painful conditional love of his parents",
+          "attitude": "resentful and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "his love is conditional, the way Mondo only knows love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle repeating a familiar pattern of conditional love, but leaves its parental origin implicit."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row13",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "sees Kyle's narrative as completely false or self-serving",
+          "attitude": "dismissive and opposed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "his account is completely wrong and I disagree with everything he is saying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Mondo's outright rejection of Kyle's account as false."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row15",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "believes Kyle is blinded by his racial privilege and male validation",
+          "attitude": "critical and unseen"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he overlooks the racial dynamics of their biracial relationship because he is absorbed in being validated by another man"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how male validation blinds Kyle to the racial dynamics, but leaves his racial privilege implicit."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row18",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "experiences Kyle's lack of intervention as active rejection",
+          "attitude": "betrayed and abandoned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he rejects and fails to acknowledge me when he gets attention from another man"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Mondo experiences Kyle's failure to acknowledge him as rejection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8643,
+      "attempts": 1,
+      "promptChars": 9374,
+      "inputTokens": 2723,
+      "cachedTokens": 128,
+      "outputTokens": 1550,
+      "reasoningTokens": 1204,
+      "costUsd": 0.002639268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5536,
+        "attempts": 1,
+        "promptChars": 4339,
+        "inputTokens": 1153,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.006711,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

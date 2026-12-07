@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 753,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "用模糊回应结束当前邀约，避免直接冲突",
+    "原因": "用户连续追问见面并施压，对方已明确说不见、太晚",
+    "情绪态度": "偏冷淡、敷衍，保持距离",
+    "社交意图": "自我保护，降低压力，维护关系余地",
+    "沟通策略": "顺势退让，不纠缠，保留后续可能",
+    "回复": "好，等你有空再约"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析看出了对方在婉拒，却没点明对方既想结束邀约、又不愿把话说死的微妙态度；社交意图未明确站在用户视角，回复虽自然退让，但“再约”仍带有后续邀约的预期。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2741,
+      "attempts": 1,
+      "promptChars": 884,
+      "inputTokens": 585,
+      "cachedTokens": 256,
+      "outputTokens": 242,
+      "reasoningTokens": 160,
+      "costUsd": 0.000195318,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6500,
+        "attempts": 1,
+        "promptChars": 1235,
+        "inputTokens": 939,
+        "cachedTokens": 0,
+        "outputTokens": 208,
+        "reasoningTokens": 95,
+        "costUsd": 0.003958,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/002_s02e01_ct38_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row16",
+      "gold": {
+        "emotion": "feels resigned and frustrated by perceived inequity in household tasks",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and defeated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Resentment and defeat closely capture her frustration and resignation."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row32",
+      "gold": {
+        "emotion": "feels somewhat self-aware but resigned to the reactive pattern",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-aware",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures self-awareness, but defensiveness misses her resignation to the pattern."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row40",
+      "gold": {
+        "emotion": "feels overwhelmed, angry, and trapped by heavy household responsibilities",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and burdened",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anger and burden, but misses the sense of being trapped."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row43",
+      "gold": {
+        "emotion": "feels weighed down by expectations and a life path she didn't fully choose",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Overwhelm captures feeling weighed down; resentment only partly conveys the lack of choice."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row45",
+      "gold": {
+        "emotion": "feels deeply ambivalent and vulnerable about her core life choices",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels doubtful and worn down",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Doubt captures some ambivalence, but feeling worn down does not capture vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2540,
+      "attempts": 1,
+      "promptChars": 7511,
+      "inputTokens": 2237,
+      "cachedTokens": 128,
+      "outputTokens": 369,
+      "reasoningTokens": 0,
+      "costUsd": 0.001076268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5736,
+        "attempts": 1,
+        "promptChars": 3930,
+        "inputTokens": 1096,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

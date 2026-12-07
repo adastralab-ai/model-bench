@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/003_s02e02_ct32_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is entirely passive and refuses to take the first step in intimacy",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he never initiates affection and will never take the first step"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Michal's view that Michael never initiates affection or takes the first step."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row9",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is a potential source of anger and criticism, making engagement feel risky",
+          "attitude": "fearful and avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is often angry at him and he fears upsetting her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his fear of upsetting her, but turns possible anger into frequent anger and leaves the risk of engaging implicit."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row14",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she frequently shoots down his attempts to converse",
+          "attitude": "discouraged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she shoots down most topics of conversation he brings up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches his view that she usually shuts down the topics he brings up."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row27",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she constantly unloads negativity on him the moment he arrives",
+          "attitude": "overwhelmed and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she tells him about something terrible that happened every day when he comes home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the daily pattern of hearing something negative as soon as he gets home."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2416,
+      "attempts": 1,
+      "promptChars": 6019,
+      "inputTokens": 1760,
+      "cachedTokens": 128,
+      "outputTokens": 339,
+      "reasoningTokens": 0,
+      "costUsd": 0.000897168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5435,
+        "attempts": 1,
+        "promptChars": 4038,
+        "inputTokens": 1092,
+        "cachedTokens": 0,
+        "outputTokens": 396,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

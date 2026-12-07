@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/003_s01e03_ct38_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row10",
+      "gold": {
+        "emotion": "feels unbothered by her emotional intensity and focused on logical flaws",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Dismissiveness partly fits, but defensiveness misses his unbothered focus on logical flaws."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row12",
+      "gold": {
+        "emotion": "feels annoyed at having to repeat his disclaimer",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and exasperated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation closely matches annoyance, though the prediction misses that repeating himself is the trigger."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row15",
+      "gold": {
+        "emotion": "feels completely blameless and absolved of responsibility for her feelings",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resistant and cornered",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resistance hints at rejecting responsibility, but feeling cornered misses his conviction that he is blameless."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row20",
+      "gold": {
+        "emotion": "feels misunderstood and genuinely believes he is already doing what is asked",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood but misses his sincere belief that he is already doing what was asked."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row29",
+      "gold": {
+        "emotion": "feels extremely defiant, threatened, and entirely shut down to the intervention",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels defiant and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Defiance is on target, but resentment misses his sense of threat and complete shutdown."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5889,
+      "attempts": 1,
+      "promptChars": 6932,
+      "inputTokens": 2142,
+      "cachedTokens": 128,
+      "outputTokens": 1030,
+      "reasoningTokens": 664,
+      "costUsd": 0.001840968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10707,
+        "attempts": 1,
+        "promptChars": 3224,
+        "inputTokens": 906,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.005572,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

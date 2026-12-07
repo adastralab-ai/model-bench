@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/006_s03e07_ct41_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row12",
+      "gold": {
+        "emotion": "feels slightly defensive about the word jealousy",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels defensive and uncertain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defensiveness about jealousy; uncertainty is not explicit in the gold."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row17",
+      "gold": {
+        "emotion": "feels vulnerable and wishes to avoid deeper pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reluctant and guarded",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Reluctance and guardedness capture the wish to avoid going deeper, but leave vulnerability implicit."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row22",
+      "gold": {
+        "emotion": "feels the exhausting necessity of code-switching",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures careful self-monitoring but misses how exhausting it feels to have to code-switch."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row26",
+      "gold": {
+        "emotion": "feels determined to survive through practical action",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and determined",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures determination to push through; defensiveness is not part of the gold."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row36",
+      "gold": {
+        "emotion": "feels a deep longing for closer emotional contact with her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and longing",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Longing captures the core feeling of wanting greater emotional closeness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7388,
+      "attempts": 1,
+      "promptChars": 7647,
+      "inputTokens": 2230,
+      "cachedTokens": 128,
+      "outputTokens": 1327,
+      "reasoningTokens": 979,
+      "costUsd": 0.002223768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10151,
+        "attempts": 1,
+        "promptChars": 3325,
+        "inputTokens": 917,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.005474,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

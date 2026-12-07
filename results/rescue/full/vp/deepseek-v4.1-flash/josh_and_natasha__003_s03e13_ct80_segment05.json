@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "wants deeper emotional intimacy and sharing",
+          "attitude": "longing for connection"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Josh's wish to share his feelings with Natasha in private."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row3",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she is closed off to emotional processing",
+          "attitude": "frustrated and slightly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is not open to that kind of intimate conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Josh's view that Natasha is not open to intimate emotional conversations."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row6",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes she avoids deep conversations with him at home",
+          "attitude": "guarded"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Natasha's recognition that she avoids deep conversations with Josh at home."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row16",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "projects catastrophic outcomes onto normal conflicts with him",
+          "attitude": "overly guarded and fearful"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses that Natasha treats ordinary conflicts with Josh as catastrophic."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row22",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "feels uncertain about the security of their engagement",
+          "attitude": "anxious about the future"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Natasha's uncertainty about whether she and Josh will marry."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2180,
+      "attempts": 1,
+      "promptChars": 6983,
+      "inputTokens": 2070,
+      "cachedTokens": 128,
+      "outputTokens": 310,
+      "reasoningTokens": 0,
+      "costUsd": 0.000955368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6288,
+        "attempts": 1,
+        "promptChars": 3650,
+        "inputTokens": 1020,
+        "cachedTokens": 0,
+        "outputTokens": 466,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

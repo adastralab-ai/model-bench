@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "desean_and_elaine/005_s01e07_ct10_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "005_s01e07_ct10_segment04__row9",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2549,
+      "attempts": 1,
+      "promptChars": 6587,
+      "inputTokens": 1707,
+      "cachedTokens": 768,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.000425508,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

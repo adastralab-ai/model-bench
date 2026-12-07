@@ -1,0 +1,114 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/002_s02e01_ct49_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row10",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "recalls how endangered Matthew's life was and steps in to support the story",
+          "attitude": "protective and concerned"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction was made for Gianni's account of how much danger Matthew was in."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row21",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "sees Matthew as fully present and capable of a real partnership now that he is sober",
+          "attitude": "deeply loving, grateful, and connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is now reachable and able to share life together since rehab"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's sense that Matthew is now present and able to share a life with him after rehab."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row22",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "always believed Matthew's true self was still there underneath the addiction",
+          "attitude": "unwaveringly steadfast and fiercely supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was struggling so much he couldn't get through a day, but he was still there and worth not giving up on"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's belief that Matthew was still there beneath his struggles and his resolve not to give up."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1921,
+      "attempts": 1,
+      "promptChars": 5293,
+      "inputTokens": 1531,
+      "cachedTokens": 128,
+      "outputTokens": 262,
+      "reasoningTokens": 0,
+      "costUsd": 0.000736068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6330,
+        "attempts": 1,
+        "promptChars": 3057,
+        "inputTokens": 830,
+        "cachedTokens": 0,
+        "outputTokens": 313,
+        "reasoningTokens": 0,
+        "costUsd": 0.00479,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/006_s02e05_ct13_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/006_s02e05_ct13_segment03__row11",
+      "gold": {
+        "emotion": "feels highly vulnerable and choked up disclosing the attempt",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels raw and vulnerable disclosing suicide",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the raw vulnerability of disclosing the attempt."
+    },
+    {
+      "id": "gianni_and_matthew/006_s02e05_ct13_segment03__row19",
+      "gold": {
+        "emotion": "feels resolute but deeply wounded by the permanent rupture",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels worthless and bitterly rejected",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt of rejection but misses his resolve and treats his father's judgment as his own."
+    },
+    {
+      "id": "gianni_and_matthew/006_s02e05_ct13_segment03__row22",
+      "gold": {
+        "emotion": "feels a flash of guilt over his self-protective callousness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and slightly ashamed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness and shame are close to guilt about sounding callous."
+    },
+    {
+      "id": "gianni_and_matthew/006_s02e05_ct13_segment03__row24",
+      "gold": {
+        "emotion": "feels a need to minimize the lingering impact and demonstrate resilience",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels avoidant and resigned",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Avoidance captures the downplaying, but resignation misses his desire to show resilience."
+    },
+    {
+      "id": "gianni_and_matthew/006_s02e05_ct13_segment03__row31",
+      "gold": {
+        "emotion": "feels warmed and bonded through shared humor",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels wry and lightly overwhelmed",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Wryness picks up on the humor, but feeling overwhelmed misses the warmth and connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2285,
+      "attempts": 1,
+      "promptChars": 6298,
+      "inputTokens": 1920,
+      "cachedTokens": 128,
+      "outputTokens": 376,
+      "reasoningTokens": 0,
+      "costUsd": 0.000989568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6698,
+        "attempts": 1,
+        "promptChars": 3425,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005662,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

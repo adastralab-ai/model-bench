@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/002_s04e01_ct75_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row13",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Believes Alexes reaches a breaking point during fights where he completely checks out",
+          "attitude": "understanding but concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes reaches a point of such emotional overwhelm that his conscious self shuts down and he blacks out the rest of the night"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes reaching a breaking point and checking out."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row21",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Thinks Casimar unjustly defends his hurtful family and fails to see the toxicity",
+          "attitude": "frustrated and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar still defends his family even when they are hurtful to him, and this difference in family perspective is the main catalyst of their relationship issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Casimar defending his family despite their hurtful behavior, but leaves his failure to recognize the toxicity implicit."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row24",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Feels Casimar doesn't see the true danger or burden in their family situations",
+          "attitude": "defensive and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar sees their relationship situation calmly (just the logo), while Alexes sees himself as the one straining to hold everything together at great personal cost"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between what Casimar sees and the burden Alexes feels, but frames it as a general relationship issue rather than a family one."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row30",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Values Alexes deeply as a best friend but cannot handle the anger and fighting",
+          "attitude": "loving but desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes is Casimar's best friend whom he loves, but the fights involving yelling, drinking, and name-calling feel helpless and frightening to Casimar"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both how much Casimar values Alexes and how frightened and helpless the fights make him feel."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12438,
+      "attempts": 1,
+      "promptChars": 6982,
+      "inputTokens": 2091,
+      "cachedTokens": 0,
+      "outputTokens": 749,
+      "reasoningTokens": 0,
+      "costUsd": 0.017508,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8733,
+        "attempts": 1,
+        "promptChars": 4454,
+        "inputTokens": 1181,
+        "cachedTokens": 0,
+        "outputTokens": 409,
+        "reasoningTokens": 0,
+        "costUsd": 0.007041,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

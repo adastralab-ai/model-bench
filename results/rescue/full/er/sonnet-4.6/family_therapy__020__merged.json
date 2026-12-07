@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/020/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/020/merged__row7",
+      "gold": {
+        "emotion": "feels a mix of paternal protectiveness and regret over past shortcomings",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels tender and quietly regretful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Tenderness and regret fit, though the paternal protectiveness is less explicit."
+    },
+    {
+      "id": "family_therapy/020/merged__row9",
+      "gold": {
+        "emotion": "feels comforted and validated by his words",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels touched and cautiously hopeful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling touched overlaps with feeling comforted, but hopefulness misses the sense of validation."
+    },
+    {
+      "id": "family_therapy/020/merged__row15",
+      "gold": {
+        "emotion": "feels humiliated and stripped of his independence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels humiliated and deeply ashamed of his dependency",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Humiliation about being dependent closely captures the emotional impact of losing independence."
+    },
+    {
+      "id": "family_therapy/020/merged__row17",
+      "gold": {
+        "emotion": "feels deeply disoriented and is grieving his past role as a helper",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lost, confused, and grieving his former identity",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling lost and confused and grieving his former identity closely matches disorientation and grief over losing his role as a helper."
+    },
+    {
+      "id": "family_therapy/020/merged__row18",
+      "gold": {
+        "emotion": "feels empty and fearful of the unknown future",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels existential emptiness and quiet despair",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Emptiness matches, but despair is distinct from fear of an unknown future."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10985,
+      "attempts": 1,
+      "promptChars": 7635,
+      "inputTokens": 2185,
+      "cachedTokens": 0,
+      "outputTokens": 584,
+      "reasoningTokens": 0,
+      "costUsd": 0.015315,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6246,
+        "attempts": 1,
+        "promptChars": 3489,
+        "inputTokens": 919,
+        "cachedTokens": 0,
+        "outputTokens": 325,
+        "reasoningTokens": 0,
+        "costUsd": 0.005088,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 365,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想保持距离，拒绝进一步接触",
+    "原因": "用户连续追问位置并主动提出过去陪伴，让对方感到被冒犯和压力",
+    "情绪态度": "警惕、抗拒、略带不悦",
+    "社交意图": "自我保护、边界管理",
+    "沟通策略": "化解冲突、尊重边界、退一步缓和气氛",
+    "回复": "好，那我不打扰了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方拒绝见面的意思，但把受压推断为被冒犯，未识别擦汗和玩笑式措辞可能是在缓和尴尬，也把对方守边界的目标当成了我方的社交意图；回复得体，但只是收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1773,
+      "attempts": 1,
+      "promptChars": 656,
+      "inputTokens": 409,
+      "cachedTokens": 256,
+      "outputTokens": 85,
+      "reasoningTokens": 0,
+      "costUsd": 0.000074718,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11450,
+        "attempts": 1,
+        "promptChars": 992,
+        "inputTokens": 754,
+        "cachedTokens": 0,
+        "outputTokens": 282,
+        "reasoningTokens": 168,
+        "costUsd": 0.004328,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

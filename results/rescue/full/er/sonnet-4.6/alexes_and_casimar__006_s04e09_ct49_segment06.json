@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/006_s04e09_ct49_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row15",
+      "gold": {
+        "emotion": "feels sudden emotional overwhelm and vulnerability",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels caught off guard and self-reproachful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Being caught off guard captures the suddenness, but self-reproach misses the vulnerability."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row20",
+      "gold": {
+        "emotion": "feels afraid but self-aware of his communication barriers",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxious and ashamed of his own silence",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Anxiety and awareness of his silence fit; shame adds a feeling not in the gold."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row23",
+      "gold": {
+        "emotion": "feels deepening empathy and emotional resonance",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels quietly hopeful and emotionally generous",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Emotional generosity overlaps with empathy, but hope does not capture the growing sense of connection."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row25",
+      "gold": {
+        "emotion": "feels profound unconditional love and resolve",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels determined and emotionally liberated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Determination captures resolve, but liberation misses the unconditional love."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row38",
+      "gold": {
+        "emotion": "feels exposed but agrees with the insight",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly self-aware and a little deflated",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Self-awareness reflects his acknowledgment, but feeling deflated differs from feeling exposed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13449,
+      "attempts": 1,
+      "promptChars": 6973,
+      "inputTokens": 2059,
+      "cachedTokens": 0,
+      "outputTokens": 694,
+      "reasoningTokens": 0,
+      "costUsd": 0.016587,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5279,
+        "attempts": 1,
+        "promptChars": 3866,
+        "inputTokens": 1045,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.006401,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

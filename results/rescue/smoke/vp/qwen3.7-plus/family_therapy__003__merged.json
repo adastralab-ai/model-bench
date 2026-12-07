@@ -1,0 +1,166 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "qwen3.7-plus",
+  "modelId": "qwen/qwen3.7-plus",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is isolated and lacks male support figures",
+          "attitude": "sympathetic concern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he feels lonely and lacks supportive male role models"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Maria’s concern about Joel’s loneliness and lack of male support."
+    },
+    {
+      "id": "family_therapy/003/merged__row10",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was full of anger which blocked connection",
+          "attitude": "observational regret"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was too angry to engage in shared activities with his father"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Shared activities are a concrete example of the connection Joel’s anger blocked."
+    },
+    {
+      "id": "family_therapy/003/merged__row33",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "believes she places an inappropriate and heavy burden on him to act as the man of the house",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she imposes a burden on him to be the man of the family and look after her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joel’s view that Maria burdens him with being the man of the family."
+    },
+    {
+      "id": "family_therapy/003/merged__row69",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel hasn't learned how to communicate properly within the family",
+          "attitude": "sympathetic but troubled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he has not learned how to communicate within the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "The communication difficulty matches almost exactly, but Maria is describing Joel, not Nick."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he has the capacity to overcome his struggles",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he can recover from his depression"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Recovery from depression is the specific struggle Maria believes Joel can overcome."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7449,
+      "attempts": 1,
+      "promptChars": 9043,
+      "inputTokens": 2653,
+      "outputTokens": 362,
+      "reasoningTokens": 0,
+      "costUsd": 0.00131232,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7179,
+        "attempts": 1,
+        "promptChars": 4115,
+        "inputTokens": 1091,
+        "outputTokens": 416,
+        "reasoningTokens": 0,
+        "costUsd": 0.027544,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

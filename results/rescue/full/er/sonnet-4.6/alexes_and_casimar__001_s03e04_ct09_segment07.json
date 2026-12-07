@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row12",
+      "gold": {
+        "emotion": "feels deeply entrenched in his belief and slightly amused by the therapist's attempt to change it",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insistent and defensive about his interpretation being valid",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his firm conviction but misses the slight amusement."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row17",
+      "gold": {
+        "emotion": "feels determined to prove he is right",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resistant and quietly frustrated at being reframed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures resistance, but frustration is not the same as determination to prove his case."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row19",
+      "gold": {
+        "emotion": "feels a need to justify his perspective through past events",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels hurt and compelled to prove his pain is real",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the urge to justify himself, but frames it as proving his pain rather than supporting his perspective with past events."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": {
+        "emotion": "feels vindicated by the pattern but deeply hurt by what it proves",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels a mix of bitter self-awareness and underlying pain about not mattering",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the underlying hurt, but bitter self-awareness misses the sense of vindication."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row27",
+      "gold": {
+        "emotion": "feels exhausted and deeply saddened by the repeated dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels grimly validated yet sad about confirming his worst fear",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the sadness but substitutes grim validation for exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11958,
+      "attempts": 1,
+      "promptChars": 6894,
+      "inputTokens": 2056,
+      "cachedTokens": 0,
+      "outputTokens": 653,
+      "reasoningTokens": 0,
+      "costUsd": 0.015963,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5999,
+        "attempts": 1,
+        "promptChars": 3497,
+        "inputTokens": 970,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.00568,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

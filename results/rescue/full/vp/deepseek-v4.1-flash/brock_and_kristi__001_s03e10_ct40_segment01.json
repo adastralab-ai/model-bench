@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/001_s03e10_ct40_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row3",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes Kristi viewed his continued church attendance as a personal betrayal",
+          "attitude": "feeling judged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she saw his continued church attendance as a betrayal of her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's belief that Kristi saw his continued attendance as a personal betrayal."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row5",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "understands that she was deeply hurt by the institution",
+          "attitude": "validating her perspective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "the church hurt her deeply and she couldn't understand why he kept going"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's recognition that the church deeply hurt Kristi; the added context fits the turn."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row7",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "experienced her behavior as pushing and yelling",
+          "attitude": "resistant and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she pushed and yelled at him, making him less willing to leave the church"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's experience of being pushed and yelled at, along with his stated reaction."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row9",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "felt he was unreachable and unsupportive during her crisis",
+          "attitude": "longing for alliance but feeling abandoned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wouldn't hear her or side with her, leaving her in a lonely place"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Kristi's sense that Brock was unreachable and unsupportive and that she felt alone."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2073,
+      "attempts": 1,
+      "promptChars": 7585,
+      "inputTokens": 2199,
+      "cachedTokens": 128,
+      "outputTokens": 352,
+      "reasoningTokens": 0,
+      "costUsd": 0.001044468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5454,
+        "attempts": 1,
+        "promptChars": 4307,
+        "inputTokens": 1192,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.0069585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

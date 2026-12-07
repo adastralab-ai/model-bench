@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/006_s04e09_ct49_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row4",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "missed him while he was away",
+          "attitude": "loving and attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he missed Alexes genuinely during the week apart"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures that Casimar missed Alexes during the week apart."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "is more emotionally expressive in text than in person",
+          "attitude": "fond but noting the discrepancy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is more affectionate and expressive in text than in person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Casimar is more affectionate and expressive over text than in person."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row7",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "wants to marry him and build a family together",
+          "attitude": "deeply committed and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes is someone Casimar deeply loves and wants to build a future with, including marriage and children"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Casimar's commitment to marrying Alexes and starting a family together."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row23",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner's controlling nature is actually a profound drive for safety and meaning",
+          "attitude": "empathic understanding and reframing of partner's flaws"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is controlling because he needs safety, driven by a deep survival instinct to make life meaningful"
+        },
+        {
+          "source": "Alexes",
+          "target": "Alexes",
+          "viewpoint": "Alexes sees himself as possibly appearing too complacent and lacking urgency to Casimar, but reframes this as being at peace"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately reframes Casimar's controlling behavior as a drive for safety and meaning. The extra self-view is supported by the turn but not annotated."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row25",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner teaches him not to feel shame for wanting more out of life",
+          "attitude": "deep appreciation and unconditional love"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar can help Alexes release shame around wanting more, and their relationship is worth sustaining despite its difficulties"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Casimar helps Alexes let go of shame about wanting more."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13698,
+      "attempts": 1,
+      "promptChars": 8475,
+      "inputTokens": 2551,
+      "cachedTokens": 0,
+      "outputTokens": 893,
+      "reasoningTokens": 0,
+      "costUsd": 0.021048,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10178,
+        "attempts": 1,
+        "promptChars": 5350,
+        "inputTokens": 1433,
+        "cachedTokens": 0,
+        "outputTokens": 491,
+        "reasoningTokens": 0,
+        "costUsd": 0.008491,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

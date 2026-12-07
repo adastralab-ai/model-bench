@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row14",
+      "gold": {
+        "emotion": "feels misunderstood, recalling a lighthearted moment that went wrong",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels lighthearted and eager to please",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Lighthearted describes the remembered wink, not Will's current feeling of being misunderstood."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row22",
+      "gold": {
+        "emotion": "feels irritated and protective of her standard for intimacy",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels irritated and dismissed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Irritation matches directly; feeling dismissed is related but misses her defense of what intimacy means to her."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row29",
+      "gold": {
+        "emotion": "feels a deep sense of rejection and sadness over emotional distance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels rejected and grieving",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Rejection matches directly, and grieving captures her sadness over lost closeness."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row36",
+      "gold": {
+        "emotion": "feels completely depleted and at the edge of giving up",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels exhausted and unheard",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Exhaustion captures depletion; feeling unheard fits her account but misses how close she feels to giving up."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row39",
+      "gold": {
+        "emotion": "feels dread and clarity about the pain of their cycle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels weary and disillusioned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Disillusionment partly captures her recognition of the painful cycle, but weariness differs from dread about continuing it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5969,
+      "attempts": 1,
+      "promptChars": 8490,
+      "inputTokens": 2420,
+      "outputTokens": 332,
+      "reasoningTokens": 0,
+      "costUsd": 0.004232,
+      "isCostKnown": true,
+      "provider": "PrimeIntellect",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7020,
+        "attempts": 1,
+        "promptChars": 4230,
+        "inputTokens": 1141,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.026524,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

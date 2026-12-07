@@ -1,0 +1,105 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/002_s03e02_ct62_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "002_s03e02_ct62_segment02__row14",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s03e02_ct62_segment02__row15",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s03e02_ct62_segment02__row16",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4674,
+      "attempts": 1,
+      "promptChars": 7279,
+      "inputTokens": 1976,
+      "cachedTokens": 0,
+      "outputTokens": 190,
+      "reasoningTokens": 0,
+      "costUsd": 0.01018725,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5040,
+      "attempts": 1,
+      "promptChars": 7444,
+      "inputTokens": 2030,
+      "cachedTokens": 1880,
+      "outputTokens": 175,
+      "reasoningTokens": 0,
+      "costUsd": 0.00367875,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6487,
+      "attempts": 1,
+      "promptChars": 7701,
+      "inputTokens": 2101,
+      "cachedTokens": 1934,
+      "outputTokens": 231,
+      "reasoningTokens": 0,
+      "costUsd": 0.0045987,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

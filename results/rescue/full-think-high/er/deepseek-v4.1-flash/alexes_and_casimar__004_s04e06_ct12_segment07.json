@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row13",
+      "gold": {
+        "emotion": "feels unappreciated despite his willingness to adapt and accommodate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-sacrificing and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Self-sacrifice and resentment capture the hurt of accommodating a partner without feeling appreciated."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row20",
+      "gold": {
+        "emotion": "feels heavy guilt and remorse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and guilty",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Guilt matches directly; shame is close but distinct from remorse."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row25",
+      "gold": {
+        "emotion": "feels deeply distressed by the loss of control and the prolonged physical distance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels remorseful and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Remorse overlaps with distress, but defensiveness misses the pain of losing control and feeling physically distant."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row29",
+      "gold": {
+        "emotion": "feels a strong, persisting desire and love for his partner despite the trauma barrier",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels affectionate and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Affection captures the love, but the prediction misses the enduring attraction and adds anxiety."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row36",
+      "gold": {
+        "emotion": "feels exhausted and overwhelmed by the complexity of their shared issues",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels disheartened and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Overwhelm matches directly; disheartenment is close to, but not the same as, exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6800,
+      "attempts": 1,
+      "promptChars": 7000,
+      "inputTokens": 2120,
+      "cachedTokens": 128,
+      "outputTokens": 1142,
+      "reasoningTokens": 748,
+      "costUsd": 0.001968768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11383,
+        "attempts": 1,
+        "promptChars": 3621,
+        "inputTokens": 992,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.005824,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

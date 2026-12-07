@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/005_s04e11_ct32_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row6",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "considers their physical relationship entirely halted",
+          "attitude": "detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Therapist",
+          "viewpoint": "the lack of intimacy is a legitimate topic worth discussing rather than avoiding"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes the lack of intimacy but targets the therapist and adds a claim about discussing it."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row18",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "sees her as verbally abusive and dismissive of the impact",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she verbally attacks him and may not register or remember the hurt she causes"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the verbal attacks and their unacknowledged impact, though it softens the dismissiveness."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row21",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes her volatility originates outside of his actions",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she was triggered by something else before coming into the house, not by him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rod's view that something other than his actions triggered Alison."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row22",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "acknowledges she unloads her outside frustrations onto him",
+          "attitude": "apologetic but desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has become her dumping ground for her emotions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Preserves Alison's acknowledgment that she unloads her emotions onto Rod."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row24",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "sees him as equally responsible for a toxic complementary cycle",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he does something that upsets her and turns her off, and there are two dynamics not working"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Rod's contribution and the two problematic dynamics, but leaves shared responsibility implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2951,
+      "attempts": 1,
+      "promptChars": 7671,
+      "inputTokens": 2306,
+      "cachedTokens": 128,
+      "outputTokens": 420,
+      "reasoningTokens": 0,
+      "costUsd": 0.001158168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6388,
+        "attempts": 1,
+        "promptChars": 4131,
+        "inputTokens": 1162,
+        "cachedTokens": 0,
+        "outputTokens": 474,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

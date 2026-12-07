@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row14",
+      "gold": {
+        "emotion": "feels put on the spot and reluctant to engage directly",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels hesitant and uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hesitation captures his reluctance but misses feeling put on the spot."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row18",
+      "gold": {
+        "emotion": "feels frustrated by the recurring conflict and wants to shut it down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures frustration, though defensiveness is not quite the wish to end the recurring conflict."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row28",
+      "gold": {
+        "emotion": "feels instantly overwhelmed and panicked by her confrontational response",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels flustered and cornered",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Feeling flustered and cornered closely matches being overwhelmed by confrontation."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row31",
+      "gold": {
+        "emotion": "feels deeply unimportant to him and insecure in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and devalued",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling devalued captures feeling unimportant to him, but leaves relationship insecurity implicit."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": {
+        "emotion": "feels afraid that the relationship is essentially dead and they are just roommates",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hopeless and disconnected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures disconnection but substitutes hopelessness for fear that the relationship is effectively over."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3331,
+      "attempts": 1,
+      "promptChars": 6773,
+      "inputTokens": 1954,
+      "cachedTokens": null,
+      "outputTokens": 334,
+      "reasoningTokens": 1,
+      "costUsd": 0.0042052,
+      "isCostKnown": true,
+      "provider": "Modal",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7315,
+        "attempts": 1,
+        "promptChars": 3263,
+        "inputTokens": 914,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005528,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

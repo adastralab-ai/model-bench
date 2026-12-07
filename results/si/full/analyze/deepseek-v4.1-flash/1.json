@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想借10块钱买烟，被用户邀约后觉得不现实，用自嘲方式婉拒",
+    "原因": "用户提出让对方面交拿烟，但对方连车费都没有，觉得这个提议不切实际且有点好笑",
+    "情绪态度": "轻松调侃，略带自嘲和防备，没有真正生气",
+    "社交意图": "情感维护，化解尴尬，保持轻松氛围",
+    "沟通策略": "顺着对方的自嘲幽默回应，不施压不追问，保持轻松感",
+    "回复": "哈哈那先欠着，改天再说"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方用自嘲反讽来拒绝赴约，但把提到缺钱直接认定为想借钱证据不足，回复里的“先欠着”也容易让人误以为有借贷约定。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2323,
+      "attempts": 1,
+      "promptChars": 784,
+      "inputTokens": 491,
+      "cachedTokens": 256,
+      "outputTokens": 127,
+      "reasoningTokens": 0,
+      "costUsd": 0.000112218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9754,
+        "attempts": 1,
+        "promptChars": 1164,
+        "inputTokens": 907,
+        "cachedTokens": 0,
+        "outputTokens": 209,
+        "reasoningTokens": 109,
+        "costUsd": 0.003904,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

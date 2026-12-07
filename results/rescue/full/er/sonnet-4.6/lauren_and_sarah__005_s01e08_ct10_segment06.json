@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/005_s01e08_ct10_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row13",
+      "gold": {
+        "emotion": "feels unfairly judged overall, triggering immediate defensiveness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defensiveness; feeling misunderstood is close to feeling unfairly judged."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row16",
+      "gold": {
+        "emotion": "feels validated in her anger but impatient",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and validated in her complaint",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures validation and frustration, though impatience is less explicit."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row24",
+      "gold": {
+        "emotion": "feels fundamentally deficient and incapable of meeting expectations",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels inadequate and feared to be a disappointment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures inadequacy, but fear of disappointing is not quite feeling incapable of meeting expectations."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row28",
+      "gold": {
+        "emotion": "feels an aching sense of exhausted effort",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels earnest and emotionally vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability is related, but the prediction misses the ache and exhaustion of trying hard."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row33",
+      "gold": {
+        "emotion": "feels exhausted, unappreciated, and deeply hurt by constant criticism despite maximum effort",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels exhausted, unappreciated, and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures exhaustion and feeling unappreciated, but resentment differs from hurt at repeated criticism."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11993,
+      "attempts": 1,
+      "promptChars": 6347,
+      "inputTokens": 1888,
+      "cachedTokens": 0,
+      "outputTokens": 679,
+      "reasoningTokens": 0,
+      "costUsd": 0.015849,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6597,
+        "attempts": 1,
+        "promptChars": 3565,
+        "inputTokens": 972,
+        "cachedTokens": 0,
+        "outputTokens": 371,
+        "reasoningTokens": 0,
+        "costUsd": 0.005654,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

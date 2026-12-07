@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/010_s02e07_ct91_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row16",
+      "gold": {
+        "emotion": "feels frustrated by the sudden shift in tone",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and caught off guard",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures being caught off guard by the shift, but misses the frustration."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row20",
+      "gold": {
+        "emotion": "feels vindicated by the therapist noticing the pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard, seeking validation",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on validation, but describes wanting it rather than feeling vindicated."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row30",
+      "gold": {
+        "emotion": "feels anxious about bringing up a sensitive vulnerability",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels eager to redirect and slightly impatient",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Captures the topic change, but substitutes eagerness and impatience for anxiety."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row37",
+      "gold": {
+        "emotion": "feels put on the spot regarding the sexual dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly hurt and burdened by the imbalance",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes discomfort around the imbalance, but frames it as hurt rather than feeling put on the spot."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row44",
+      "gold": {
+        "emotion": "feels playfully overwhelmed by being given more homework",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels exasperated and unfairly blamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Catches some exasperation, but reads playful overwhelm as feeling unfairly blamed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10817,
+      "attempts": 1,
+      "promptChars": 6639,
+      "inputTokens": 2001,
+      "cachedTokens": 0,
+      "outputTokens": 644,
+      "reasoningTokens": 0,
+      "costUsd": 0.015663,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7218,
+        "attempts": 1,
+        "promptChars": 3170,
+        "inputTokens": 893,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005586,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

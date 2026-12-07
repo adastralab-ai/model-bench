@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/010_s02e08_ct27_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row6",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "sees the connection between her anxiety and her family history",
+          "attitude": "validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she exhibits a dynamic similar to his mother's blueprint"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Recognizes a maternal parallel but assigns it to Michael's mother rather than Michal's and leaves the anxiety link implicit."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row17",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "sees her as unavoidably trapped by her anxiety despite his buffering",
+          "attitude": "accepting but resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is unable to escape her anxiety — it is inescapable for her, unlike him who handles it easily"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that her anxiety feels inescapable, though it emphasizes his resilience rather than his efforts to buffer her."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row27",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "considers him fundamentally unreliable",
+          "attitude": "critical and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is untrustworthy when it comes to following through on doing things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies her view that he cannot be relied on to follow through."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row35",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "sees him as entirely oriented around her emotional state",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is so focused on her that he neglects thinking about his own life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his exclusive focus on her, though it does not specifically name her emotional state."
+    },
+    {
+      "id": "michael_and_michal/010_s02e08_ct27_segment05__row43",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "wants to see his accommodation as pure love rather than anxiety management",
+          "attitude": "protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he genuinely loves her and truly wants her to be happy, not merely managing her anxiety"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her interpretation of his actions as motivated by genuine love rather than anxiety management."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11774,
+      "attempts": 1,
+      "promptChars": 7942,
+      "inputTokens": 2354,
+      "cachedTokens": 0,
+      "outputTokens": 796,
+      "reasoningTokens": 0,
+      "costUsd": 0.019002,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6471,
+        "attempts": 1,
+        "promptChars": 4231,
+        "inputTokens": 1171,
+        "cachedTokens": 0,
+        "outputTokens": 493,
+        "reasoningTokens": 0,
+        "costUsd": 0.007856,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

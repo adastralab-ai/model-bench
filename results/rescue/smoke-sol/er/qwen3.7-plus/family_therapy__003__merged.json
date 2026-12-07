@@ -1,0 +1,192 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "qwen3.7-plus",
+  "modelId": "qwen/qwen3.7-plus",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row37",
+      "gold": {
+        "emotion": "feels lonely and singled out by the pressure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and isolated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Isolation captures the loneliness, but defensiveness misses the feeling of being singled out."
+    },
+    {
+      "id": "family_therapy/003/merged__row52",
+      "gold": {
+        "emotion": "feels lingering resentment about favoritism shown to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels overlooked and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling overlooked and resentful closely matches her reaction to favoritism."
+    },
+    {
+      "id": "family_therapy/003/merged__row67",
+      "gold": {
+        "emotion": "feels empathetic toward Nick's limitations but frustrated by the resulting difficulty",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels empathetic and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Empathy matches, but resignation misses her frustration."
+    },
+    {
+      "id": "family_therapy/003/merged__row82",
+      "gold": {
+        "emotion": "feels deeply conflicted and anxious about how a split would damage her daughter",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and conflicted about family dynamics",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anxiety and conflict but not her specific worry about how a split would affect her daughter."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": {
+        "emotion": "feels hopeful and relieved about her son's prospects",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and relieved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Hope and relief match both core emotions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4132,
+      "attempts": 1,
+      "promptChars": 7738,
+      "inputTokens": 2331,
+      "cachedTokens": null,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.0008944,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict-single",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4660,
+      "attempts": 1,
+      "promptChars": 2324,
+      "inputTokens": 674,
+      "cachedTokens": null,
+      "outputTokens": 165,
+      "reasoningTokens": 0,
+      "costUsd": 0.00042688,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict-single",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4430,
+      "attempts": 1,
+      "promptChars": 2618,
+      "inputTokens": 730,
+      "cachedTokens": null,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.00038976,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict-single",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3670,
+      "attempts": 1,
+      "promptChars": 2515,
+      "inputTokens": 701,
+      "cachedTokens": null,
+      "outputTokens": 137,
+      "reasoningTokens": 0,
+      "costUsd": 0.00039968,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict-single",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3695,
+      "attempts": 1,
+      "promptChars": 2203,
+      "inputTokens": 633,
+      "cachedTokens": null,
+      "outputTokens": 110,
+      "reasoningTokens": 0,
+      "costUsd": 0.00034336,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5440,
+        "attempts": 1,
+        "promptChars": 3879,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 307,
+        "reasoningTokens": 0,
+        "costUsd": 0.005042,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

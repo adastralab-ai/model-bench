@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/008_s03e18_ct85_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row8",
+      "gold": {
+        "emotion": "feels reassured by the progress",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful and self-reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hopefulness is close, though she feels reassured by progress already made."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row9",
+      "gold": {
+        "emotion": "feels enlightened about her own previous communication flaws",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels genuinely reflective and mildly relieved by new self-understanding",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "New self-understanding captures her insight, though relief is not central."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row11",
+      "gold": {
+        "emotion": "feels eager to share a positive example but wants to respect his boundaries",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels eager and slightly urgent to be heard",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures eagerness, but urgency misses her care to ask permission."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row13",
+      "gold": {
+        "emotion": "feels frustrated that he holds back his warmth, but overall affectionately supportive",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels warmly amused and gently corrective",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures her warmth and gentle encouragement, but amusement misses her frustration."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row19",
+      "gold": {
+        "emotion": "feels seen and understood in her experience of the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels emotionally moved and quietly validated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling quietly validated closely matches feeling seen and understood."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13975,
+      "attempts": 1,
+      "promptChars": 8360,
+      "inputTokens": 2504,
+      "cachedTokens": 0,
+      "outputTokens": 714,
+      "reasoningTokens": 0,
+      "costUsd": 0.018222,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7242,
+        "attempts": 1,
+        "promptChars": 3528,
+        "inputTokens": 972,
+        "cachedTokens": 0,
+        "outputTokens": 356,
+        "reasoningTokens": 0,
+        "costUsd": 0.005504,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

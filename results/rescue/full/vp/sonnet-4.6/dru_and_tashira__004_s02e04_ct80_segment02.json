@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/004_s02e04_ct80_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "views her reaction to his gift as ungrateful and unnecessarily harsh",
+          "attitude": "resentful and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she ungratefully rejected his thoughtful Mother's Day gift and hurt his feelings by criticizing it bluntly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the perceived ingratitude and the hurtful bluntness."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row3",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she withheld her true feelings and instead caused unnecessary conflict",
+          "attitude": "critical and impatient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she should have communicated her real reason for disliking the shirt instead of just saying no"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Dru's criticism that she withheld her real reason, but leaves the resulting conflict implicit."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row5",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she chose to insult his gift rather than be honest, at his expense",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she chose to hurt his feelings rather than be honest about her body-image insecurity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Dru's belief that she chose to hurt him rather than be honest."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row10",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes his effort to be vulnerable and communicate his hurt",
+          "attitude": "appreciative and understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is emotionally tough and struggles to express hurt feelings, but when he finally did it de-escalated the situation"
+        },
+        {
+          "source": "Tashira",
+          "target": "Tashira",
+          "viewpoint": "she acknowledges she can be harsh and may push people away without a good excuse"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Recognizes that Dru shared his hurt despite the difficulty; the self-view is extra."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row24",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "sees him as someone who hides behind a tough exterior but is actually sensitive",
+          "attitude": "understanding and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is emotionally tough but struggles to express his feelings, and once he did the tension resolved"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his toughness and difficulty expressing feelings, but leaves his underlying sensitivity implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14515,
+      "attempts": 1,
+      "promptChars": 7374,
+      "inputTokens": 2317,
+      "cachedTokens": 0,
+      "outputTokens": 896,
+      "reasoningTokens": 0,
+      "costUsd": 0.020391,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6461,
+        "attempts": 1,
+        "promptChars": 5135,
+        "inputTokens": 1431,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.008336,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

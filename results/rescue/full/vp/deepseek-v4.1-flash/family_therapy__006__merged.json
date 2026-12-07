@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/006/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/006/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "saw him withdrawing and isolating in his room",
+          "attitude": "concerned and proactive about seeking medical help"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was crying in his room and said nothing was wrong"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Correct pairing, but focuses on the crying incident rather than the broader pattern of withdrawal."
+    },
+    {
+      "id": "family_therapy/006/merged__row13",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "wants to avoid arguing with him",
+          "attitude": "aversive and avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Therapist",
+          "viewpoint": "he does not want to get into arguments and it is not him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Joel's wish to avoid arguments but names the therapist instead of Nick."
+    },
+    {
+      "id": "family_therapy/006/merged__row36",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is the one who offers her the most sympathy",
+          "attitude": "feels aligned and comforted by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he shows her the most sympathy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Maria's view that Joel offers her the most sympathy."
+    },
+    {
+      "id": "family_therapy/006/merged__row48",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "notes that she is more visibly expressive with her emotions",
+          "attitude": "observant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she shows her unhappiness more openly than he does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Maria's greater expressiveness, though it narrows emotions to unhappiness."
+    },
+    {
+      "id": "family_therapy/006/merged__row63",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he struggles most to see past anger",
+          "attitude": "evaluative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he would find it hardest to see sadness rather than anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Close, but contrasts seeing sadness with seeing anger rather than describing difficulty seeing past anger."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2634,
+      "attempts": 1,
+      "promptChars": 9439,
+      "inputTokens": 2633,
+      "cachedTokens": 128,
+      "outputTokens": 324,
+      "reasoningTokens": 0,
+      "costUsd": 0.001141068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8975,
+        "attempts": 1,
+        "promptChars": 3762,
+        "inputTokens": 1027,
+        "cachedTokens": 0,
+        "outputTokens": 544,
+        "reasoningTokens": 120,
+        "costUsd": 0.008006,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

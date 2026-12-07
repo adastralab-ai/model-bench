@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 81,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1069,
+      "attempts": 1,
+      "promptChars": 983,
+      "inputTokens": 639,
+      "cachedTokens": 384,
+      "outputTokens": 11,
+      "reasoningTokens": 0,
+      "costUsd": 0.000046002,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "拒绝疏远-拒绝",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 0
+  },
+  "note": null
+}

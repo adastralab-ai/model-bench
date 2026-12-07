@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/004_s03e13_ct57_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row18",
+      "gold": {
+        "emotion": "feels misunderstood, protective of her lifelong struggle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-protective",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her self-protection but misses that she feels misunderstood."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row24",
+      "gold": {
+        "emotion": "feels misunderstood and compelled to deny her accusation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels dismissive and mildly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness fits his denial, but dismissiveness misses his sense of being misunderstood."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row37",
+      "gold": {
+        "emotion": "feels completely blocked by Erica and externalizes the problem",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and deflective",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Frustration and deflection fit, though the prediction does not specify that he feels blocked by Erica."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row47",
+      "gold": {
+        "emotion": "feels genuinely bewildered by the expectation to look at himself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and resistant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Confusion captures his bewilderment; resistance adds a stance not emphasized in the gold."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row54",
+      "gold": {
+        "emotion": "feels entirely committed to blaming Erica for the relational failure",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels deflective and subtly pressuring toward Erica",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the shift of responsibility toward Erica but misses his conviction that she is to blame."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13351,
+      "attempts": 1,
+      "promptChars": 6809,
+      "inputTokens": 2033,
+      "cachedTokens": 0,
+      "outputTokens": 697,
+      "reasoningTokens": 0,
+      "costUsd": 0.016554,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6758,
+        "attempts": 1,
+        "promptChars": 3346,
+        "inputTokens": 926,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005592,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

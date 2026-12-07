@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/003_s04e03_ct19_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes she fails to follow through on important symbolic repairs",
+          "attitude": "disappointed and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she does not follow through on plans and failed the symbolic repair, so he cannot trust a planned future"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the failed symbolic repair and its effect on Josh's trust."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row5",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "wants her to understand the underlying relational need rather than the logistical failure",
+          "attitude": "intense and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she is missing that what matters is planning together, not the specific show"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that planning together is the underlying need, not seeing the show."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row7",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes her excuses about money miss the entire point of his request",
+          "attitude": "dismissive of her barriers"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "he wants simple shared time with her, not an elaborate event"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his desire for simple shared time but omits his view that her money excuses miss the point."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row12",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "views her explanation as a repetitive excuse he has heard before",
+          "attitude": "cynical and entirely unpersuaded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist's described situation is understandable and he agrees with it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist instead of Lorena and reads agreement where the gold describes skepticism about a repeated excuse."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 18031,
+      "attempts": 1,
+      "promptChars": 7565,
+      "inputTokens": 2180,
+      "cachedTokens": 128,
+      "outputTokens": 3446,
+      "reasoningTokens": 3088,
+      "costUsd": 0.004751568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12136,
+        "attempts": 1,
+        "promptChars": 4303,
+        "inputTokens": 1163,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.006886,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

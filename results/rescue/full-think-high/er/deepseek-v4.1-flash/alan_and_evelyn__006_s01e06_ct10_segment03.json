@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/006_s01e06_ct10_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row12",
+      "gold": {
+        "emotion": "feels dismissed and misled by his actions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful over Alan's broken promise",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hurt over the broken promise is close, though resentment is less specific than feeling dismissed and misled."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row14",
+      "gold": {
+        "emotion": "feels desperate to justify her unhappiness against his accusations",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and invalidated, frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness and feeling invalidated are close, but the prediction misses her need to justify her unhappiness."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row18",
+      "gold": {
+        "emotion": "feels entirely depleted and empty of motivation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resigned and hopeless about the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Resignation is close to giving up, though hopelessness emphasizes the outlook rather than his loss of motivation."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row23",
+      "gold": {
+        "emotion": "feels deeply unsure and helpless about how to fix it",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels helpless and defeated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Helplessness matches directly, but feeling defeated misses his uncertainty about what to do."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row30",
+      "gold": {
+        "emotion": "feels scrutinized and wants the therapist's external judgment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and seeking clarification",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Seeking clarification partly captures the request for the therapist's assessment, but misses feeling scrutinized."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5470,
+      "attempts": 1,
+      "promptChars": 7596,
+      "inputTokens": 2234,
+      "cachedTokens": 128,
+      "outputTokens": 1073,
+      "reasoningTokens": 658,
+      "costUsd": 0.001920168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7442,
+        "attempts": 1,
+        "promptChars": 4118,
+        "inputTokens": 1104,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

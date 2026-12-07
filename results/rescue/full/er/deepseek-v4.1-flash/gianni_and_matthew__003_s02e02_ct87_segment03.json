@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/003_s02e02_ct87_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row30",
+      "gold": {
+        "emotion": "feels inadequate and undervalued",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels inadequate and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures inadequacy, but self-criticism is not quite the same as feeling undervalued."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row33",
+      "gold": {
+        "emotion": "feels overwhelmed by perceived expectations and a sense of failure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pressured and not good enough",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the pressure to meet expectations and the feeling of falling short."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row45",
+      "gold": {
+        "emotion": "feels profoundly lonely and disconnected in the relationship",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels abandoned and hopeless",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Abandonment closely reflects relational loneliness and disconnection, though hopelessness is less central."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row71",
+      "gold": {
+        "emotion": "feels overwhelmed, broken down, and deeply hurt",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and self-deprecating",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures overwhelm, but reads the sarcasm as self-criticism and misses the hurt."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row80",
+      "gold": {
+        "emotion": "feels intensely blamed, policed, and unfairly judged",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels blamed and defensive",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling blamed, but defensiveness is a reaction rather than the feeling of being policed or unfairly judged."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2383,
+      "attempts": 1,
+      "promptChars": 7090,
+      "inputTokens": 2123,
+      "cachedTokens": 128,
+      "outputTokens": 351,
+      "reasoningTokens": 0,
+      "costUsd": 0.001020468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5689,
+        "attempts": 1,
+        "promptChars": 3635,
+        "inputTokens": 999,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 0,
+        "costUsd": 0.005908,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

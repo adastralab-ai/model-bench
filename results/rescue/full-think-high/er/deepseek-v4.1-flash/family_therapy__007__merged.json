@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/007/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/007/merged__row41",
+      "gold": {
+        "emotion": "feels disconnected and unaware of Suzie's internal state",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels caught off guard and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Being caught off guard hints at unawareness, but defensiveness misses the disconnection from Suzie's feelings."
+    },
+    {
+      "id": "family_therapy/007/merged__row59",
+      "gold": {
+        "emotion": "feels avoidant and prefers isolation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reserved and matter-of-fact",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Reserved suggests some withdrawal, but the prediction misses active avoidance and a preference for solitude."
+    },
+    {
+      "id": "family_therapy/007/merged__row88",
+      "gold": {
+        "emotion": "feels excluded, hurt, and secondary to her sibling",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels excluded and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures exclusion, though resentment is less precise than feeling hurt and second to her sibling."
+    },
+    {
+      "id": "family_therapy/007/merged__row105",
+      "gold": {
+        "emotion": "feels wary about the fragility of the peace",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels wary but wanting reconnection",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures wariness but emphasizes reconnection rather than fear that the peace won't last."
+    },
+    {
+      "id": "family_therapy/007/merged__row127",
+      "gold": {
+        "emotion": "feels guilty that her protection caused harm",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels protective and regretful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Protectiveness and regret are close, but the prediction leaves implicit her guilt that trying to protect Jess made things worse."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7446,
+      "attempts": 1,
+      "promptChars": 7532,
+      "inputTokens": 2125,
+      "cachedTokens": 128,
+      "outputTokens": 1286,
+      "reasoningTokens": 958,
+      "costUsd": 0.002143068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6977,
+        "attempts": 1,
+        "promptChars": 3417,
+        "inputTokens": 903,
+        "cachedTokens": 0,
+        "outputTokens": 340,
+        "reasoningTokens": 0,
+        "costUsd": 0.005206,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

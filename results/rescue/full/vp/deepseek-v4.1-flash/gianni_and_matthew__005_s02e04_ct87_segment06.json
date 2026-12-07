@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row3",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is aware of my suffering",
+          "attitude": "assumes shared understanding of the burden"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is the one suffering and being emotionally affected by this situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures emotional distress but assigns it to Matthew rather than saying he recognizes Gianni's suffering."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row7",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he always pins the blame on me",
+          "attitude": "dismissive of the accusation as a repeating pattern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is the one responsible for this being his issue"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Recognizes a dispute about blame but misses that Matthew sees Gianni as repeatedly blaming him."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row13",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is willing to risk our relationship",
+          "attitude": "distrustful of his commitment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is willing to go through with it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Gianni's willingness to act but leaves the risk to the relationship implicit."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row20",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he uses ultimatums to control me",
+          "attitude": "resentful of perceived manipulation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he threatens to end the relationship if Gianni leaves"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the breakup ultimatum, though its use as a means of control is implicit."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row36",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is vulnerable and physically fragile",
+          "attitude": "protective but resentful of the tether it creates"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was frequently hospitalized and vulnerable, so leaving him felt dangerous"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's physical vulnerability and why Gianni feared leaving him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2562,
+      "attempts": 1,
+      "promptChars": 8395,
+      "inputTokens": 2542,
+      "cachedTokens": 128,
+      "outputTokens": 419,
+      "reasoningTokens": 0,
+      "costUsd": 0.001227768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8812,
+        "attempts": 1,
+        "promptChars": 4022,
+        "inputTokens": 1138,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

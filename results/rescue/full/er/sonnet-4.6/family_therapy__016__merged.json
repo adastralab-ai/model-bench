@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/016/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/016/merged__row49",
+      "gold": {
+        "emotion": "feels unsure of how to explain his own positive shift",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly uncertain and quietly surprised by own progress",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures uncertainty about his progress, but adds surprise rather than focusing on how hard it is to explain."
+    },
+    {
+      "id": "family_therapy/016/merged__row85",
+      "gold": {
+        "emotion": "feels positive about socializing",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly pleased and hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Pleased fits his enjoyment, though the prediction misses that seeing friends is what makes him feel good."
+    },
+    {
+      "id": "family_therapy/016/merged__row105",
+      "gold": {
+        "emotion": "feels a sense of shared experience with her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels touched and emotionally validated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling validated partly captures the connection, but misses the sense that she and Joe share the same experience."
+    },
+    {
+      "id": "family_therapy/016/merged__row127",
+      "gold": {
+        "emotion": "feels proud of his potential progress and wants it recognized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels assertive and self-confident, mildly defiant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Confidence and assertiveness fit, but the prediction misses his pride in what he could achieve and his wish for recognition."
+    },
+    {
+      "id": "family_therapy/016/merged__row154",
+      "gold": {
+        "emotion": "feels willing to try new avenues despite previous setbacks",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful but quietly burdened",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Cautious hope fits, but the prediction emphasizes feeling burdened rather than being willing to try a new approach."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11693,
+      "attempts": 1,
+      "promptChars": 6467,
+      "inputTokens": 1903,
+      "cachedTokens": 0,
+      "outputTokens": 559,
+      "reasoningTokens": 0,
+      "costUsd": 0.014094,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5063,
+        "attempts": 1,
+        "promptChars": 3215,
+        "inputTokens": 858,
+        "cachedTokens": 0,
+        "outputTokens": 347,
+        "reasoningTokens": 0,
+        "costUsd": 0.005186,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

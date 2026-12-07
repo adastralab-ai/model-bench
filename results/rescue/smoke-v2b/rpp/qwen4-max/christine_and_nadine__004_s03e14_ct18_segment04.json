@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "004_s03e14_ct18_segment04__row29",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "mixed_transition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e14_ct18_segment04__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5963,
+      "attempts": 1,
+      "promptChars": 12164,
+      "inputTokens": 3513,
+      "cachedTokens": 3328,
+      "outputTokens": 216,
+      "reasoningTokens": 0,
+      "costUsd": 0.001424145,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5193,
+      "attempts": 1,
+      "promptChars": 12641,
+      "inputTokens": 3639,
+      "cachedTokens": 3584,
+      "outputTokens": 290,
+      "reasoningTokens": 0,
+      "costUsd": 0.001573485,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/005_s03e05_ct80_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row9",
+      "gold": {
+        "emotion": "feels anxious when lacking control over her environment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels self-aware and mildly anxious explaining her need for control",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures anxiety about control but shifts the focus to explaining it rather than lacking it."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row10",
+      "gold": {
+        "emotion": "feels residual childhood fear and insecurity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unsettled and vulnerable recalling childhood instability",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling unsettled and vulnerable closely matches lingering childhood fear and insecurity."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row12",
+      "gold": {
+        "emotion": "feels heavy and overwhelmed by past instability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly pained recounting repeated maternal neglect",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the emotional weight, but resignation differs from feeling overwhelmed by instability."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row18",
+      "gold": {
+        "emotion": "feels actively angry and deeply resentful",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels rising anger and resentment toward her mother",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Directly matches the anger and resentment she is feeling."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row21",
+      "gold": {
+        "emotion": "feels the heavy impact of her past on her current relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels soberly acknowledged and emotionally burdened",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the emotional burden but misses its specific connection to her current relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13795,
+      "attempts": 1,
+      "promptChars": 7882,
+      "inputTokens": 2382,
+      "cachedTokens": 0,
+      "outputTokens": 724,
+      "reasoningTokens": 0,
+      "costUsd": 0.018006,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6360,
+        "attempts": 1,
+        "promptChars": 3710,
+        "inputTokens": 1031,
+        "cachedTokens": 0,
+        "outputTokens": 360,
+        "reasoningTokens": 0,
+        "costUsd": 0.006176,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

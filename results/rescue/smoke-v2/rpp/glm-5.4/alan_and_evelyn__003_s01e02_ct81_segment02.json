@@ -1,0 +1,353 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "003_s01e02_ct81_segment02__row8",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row9",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row10",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row11",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "constructive_alignment"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row19",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row23",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row25",
+      "gold": "mixed_transition",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row34",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row35",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4343,
+      "attempts": 1,
+      "promptChars": 5481,
+      "inputTokens": 1342,
+      "cachedTokens": 0,
+      "outputTokens": 107,
+      "reasoningTokens": 0,
+      "costUsd": 0.0023496,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2141,
+      "attempts": 1,
+      "promptChars": 5682,
+      "inputTokens": 1404,
+      "cachedTokens": 0,
+      "outputTokens": 121,
+      "reasoningTokens": 15,
+      "costUsd": 0.002498,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2646,
+      "attempts": 1,
+      "promptChars": 6008,
+      "inputTokens": 1497,
+      "cachedTokens": 0,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.0025622,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2163,
+      "attempts": 1,
+      "promptChars": 6342,
+      "inputTokens": 1592,
+      "cachedTokens": 1216,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.00133976,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2388,
+      "attempts": 1,
+      "promptChars": 6599,
+      "inputTokens": 1663,
+      "cachedTokens": 0,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.0027814,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2327,
+      "attempts": 1,
+      "promptChars": 8254,
+      "inputTokens": 2144,
+      "cachedTokens": 704,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.00272264,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2448,
+      "attempts": 1,
+      "promptChars": 9284,
+      "inputTokens": 2434,
+      "cachedTokens": 0,
+      "outputTokens": 114,
+      "reasoningTokens": 0,
+      "costUsd": 0.0039092,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2694,
+      "attempts": 1,
+      "promptChars": 9475,
+      "inputTokens": 2491,
+      "cachedTokens": 0,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.0039758,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3941,
+      "attempts": 1,
+      "promptChars": 9756,
+      "inputTokens": 2574,
+      "cachedTokens": 1536,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.00239376,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2208,
+      "attempts": 1,
+      "promptChars": 12222,
+      "inputTokens": 3312,
+      "cachedTokens": 0,
+      "outputTokens": 124,
+      "reasoningTokens": 0,
+      "costUsd": 0.0051824,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2759,
+      "attempts": 1,
+      "promptChars": 12531,
+      "inputTokens": 3399,
+      "cachedTokens": 2304,
+      "outputTokens": 176,
+      "reasoningTokens": 47,
+      "costUsd": 0.00290644,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

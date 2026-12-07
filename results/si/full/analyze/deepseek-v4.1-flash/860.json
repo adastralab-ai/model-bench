@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 860,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方对反复的寒暄和追问感到厌烦，想结束对话",
+    "原因": "用户多次重复问候、追问，对方已用简短冷淡回复表达无兴趣，但用户仍继续推进",
+    "情绪态度": "冷淡、不耐烦、敷衍",
+    "社交意图": "自我保护，避免继续被消耗，适时收尾",
+    "沟通策略": "边界管理，停止追问，用轻松自嘲化解尴尬并留出空间",
+    "回复": "哈哈那我不打扰啦"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了反复追问与冷淡拒绝的联系，但对对方想减轻互动压力的防御性退让挖掘不足，回复也只是轻松收尾，并未体现所说的自嘲。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1831,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 453,
+      "cachedTokens": 256,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.000093918,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8041,
+        "attempts": 1,
+        "promptChars": 1078,
+        "inputTokens": 838,
+        "cachedTokens": 0,
+        "outputTokens": 142,
+        "reasoningTokens": 43,
+        "costUsd": 0.003096,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

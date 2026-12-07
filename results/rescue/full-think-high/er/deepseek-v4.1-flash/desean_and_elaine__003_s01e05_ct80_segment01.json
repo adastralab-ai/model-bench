@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/003_s01e05_ct80_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row14",
+      "gold": {
+        "emotion": "feels protective concern witnessing her sudden distress",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels concerned and uncertain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his concern but misses its protective quality."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row17",
+      "gold": {
+        "emotion": "feels grounded in a sad historical truth about her life",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and sorrowful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures sadness and acceptance, though resignation is less grounded than her recognition of a longstanding truth."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row20",
+      "gold": {
+        "emotion": "feels profoundly understood in her core childhood wound",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lonely and painfully conflicted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Names the loneliness at the heart of the wound but misses the immediate feeling of being understood."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row24",
+      "gold": {
+        "emotion": "feels the raw bewilderment and betrayal of being framed by her family",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels betrayed and incredulous",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Betrayal and disbelief closely match the gold emotion."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row32",
+      "gold": {
+        "emotion": "feels burdened and exhausted by fighting against her history",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and sidelined",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Frustration captures some of the strain, but feeling sidelined misses the burden and exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5336,
+      "attempts": 1,
+      "promptChars": 7027,
+      "inputTokens": 2123,
+      "cachedTokens": 128,
+      "outputTokens": 934,
+      "reasoningTokens": 563,
+      "costUsd": 0.001720068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5261,
+        "attempts": 1,
+        "promptChars": 3114,
+        "inputTokens": 892,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.005574,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

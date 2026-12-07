@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/005_s03e06_ct16_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row5",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "views him as hesitant or non-compliant with the shared task",
+          "attitude": "mildly critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he did not do the reading she asked him to do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures perceived noncompliance, but states it more definitively than the gold."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row11",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees him as the initial source of hurt, though recognizes her own reactive cycle",
+          "attitude": "residual resentment paired with a desire for accountability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he does not understand where she is coming from"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Picks up on his lack of understanding but misses the initial hurt and her retaliatory cycle."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row17",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "sees her internal work as not translating into their shared daily interactions",
+          "attitude": "doubtful and withdrawn"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she has not produced noticeable improvement in their interactions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lack of visible improvement without explicitly linking it to Ping's internal work."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row20",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees him as unwilling to do the mutual self-reflection and take his share of accountability",
+          "attitude": "sad and disappointed by his lack of participation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is not on the same journey of recognizing his own contribution to their problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his lack of participation in mutual self-reflection and accountability."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row21",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "views him as stonewalling and withdrawing from her",
+          "attitude": "defensive and prepared to leave if his behavior does not change"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he stonewalls and withdraws from her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Ping's view that Will stonewalls and withdraws from her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3211,
+      "attempts": 1,
+      "promptChars": 8301,
+      "inputTokens": 2422,
+      "cachedTokens": 128,
+      "outputTokens": 395,
+      "reasoningTokens": 0,
+      "costUsd": 0.001162968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7442,
+        "attempts": 1,
+        "promptChars": 4626,
+        "inputTokens": 1236,
+        "cachedTokens": 0,
+        "outputTokens": 464,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

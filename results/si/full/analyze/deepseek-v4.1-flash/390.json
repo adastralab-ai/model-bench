@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 390,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "解释自己不是玩，维护自己认真工作的形象，同时回应被调侃不来找你",
+    "原因": "用户调侃他出去玩、不跟来威海，他需要澄清出差是办事不是玩，并强调要赚钱",
+    "情绪态度": "轻松带点辩解，半开玩笑地反驳",
+    "社交意图": "情感维护，化解调侃，保持暧昧互动",
+    "沟通策略": "顺着玩笑接话，认可他忙，再轻轻留个钩子",
+    "回复": "忙完记得来威海补上"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 10,
+    "回复": 10
+  },
+  "note": "分析抓住了出差辩解和玩笑语气，但没点明反问是在纠正‘你总在玩，就是不来威海’的暗示，也把熟络的打趣过早定性为暧昧。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1545,
+      "attempts": 1,
+      "promptChars": 692,
+      "inputTokens": 429,
+      "cachedTokens": 256,
+      "outputTokens": 114,
+      "reasoningTokens": 0,
+      "costUsd": 0.000095118,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7876,
+        "attempts": 1,
+        "promptChars": 1059,
+        "inputTokens": 811,
+        "cachedTokens": 0,
+        "outputTokens": 271,
+        "reasoningTokens": 171,
+        "costUsd": 0.004332,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

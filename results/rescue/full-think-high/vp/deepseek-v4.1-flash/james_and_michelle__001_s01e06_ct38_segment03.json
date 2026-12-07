@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "james_and_michelle/001_s01e06_ct38_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row4",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "finds her voice grating and hard to tolerate",
+          "attitude": "annoyed but attempts to rationalize it as circumstantial"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "her voice is grating, like nails on a chalkboard, though he says it is not her fault"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how grating he finds her voice and that he does not blame her."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row5",
+      "gold": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "believes he deliberately ignores her rather than just being overwhelmed",
+          "attitude": "distrustful and frustrated by his withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "he hears her but chooses to ignore her, which is annoying and frustrating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her belief that he deliberately ignores her and her frustration with it."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row6",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "thinks she misinterprets his self-regulation as deliberate ignoring",
+          "attitude": "defensive but viewing his own silence as responsible"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "she is wrong that he ignores her; his silence is self-control to avoid hostile words"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that she mistakes his effort to avoid hostile words for ignoring her."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row13",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "sees her as harboring extreme but unstated anger toward him",
+          "attitude": "mocking and slightly antagonistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "she may fantasize about hitting him upside the head with a frying pan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The frying-pan image conveys the intense anger he attributes to her, though the prediction leaves the mocking tone implicit."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row17",
+      "gold": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "cannot tolerate his presence or behavior right now",
+          "attitude": "deeply hostile and overwhelmed by aversion"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "she just cannot stand him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures her inability to stand him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9599,
+      "attempts": 1,
+      "promptChars": 7975,
+      "inputTokens": 2384,
+      "cachedTokens": 128,
+      "outputTokens": 1968,
+      "reasoningTokens": 1552,
+      "costUsd": 0.003039168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13140,
+        "attempts": 1,
+        "promptChars": 4560,
+        "inputTokens": 1240,
+        "cachedTokens": 0,
+        "outputTokens": 474,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

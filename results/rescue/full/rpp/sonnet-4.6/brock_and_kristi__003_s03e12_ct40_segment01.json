@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "003_s03e12_ct40_segment01__row6",
+      "gold": "attack_attack",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4406,
+      "attempts": 1,
+      "promptChars": 5276,
+      "inputTokens": 1413,
+      "cachedTokens": 0,
+      "outputTokens": 177,
+      "reasoningTokens": 0,
+      "costUsd": 0.00787875,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

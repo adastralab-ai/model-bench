@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row16",
+      "gold": {
+        "emotion": "feels comfortable and bonded over their shared coping style",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels warmly self-assured and gently proud",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Warm confidence captures some ease, but pride misses the feeling of connection through shared humor."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row20",
+      "gold": {
+        "emotion": "feels immense gratitude for the safety Christine provided",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply moved and tenderly hopeful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling moved fits the tenderness, but hope misses the gratitude for feeling safe with Christine."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row25",
+      "gold": {
+        "emotion": "feels deep feelings of inadequacy and rejection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wounded and deeply inadequate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the inadequacy and the hurt of feeling rejected."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row35",
+      "gold": {
+        "emotion": "feels a strong sense of moral duty and purpose",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnestly purposeful and morally driven",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Closely captures both moral duty and purpose."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row39",
+      "gold": {
+        "emotion": "feels overwhelmed by doubt regarding the future of the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxiously uncertain and genuinely conflicted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures anxious doubt and conflict, though it does not specify doubt about the relationship's future."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10622,
+      "attempts": 1,
+      "promptChars": 7349,
+      "inputTokens": 2108,
+      "cachedTokens": 0,
+      "outputTokens": 602,
+      "reasoningTokens": 0,
+      "costUsd": 0.015354,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5886,
+        "attempts": 1,
+        "promptChars": 3804,
+        "inputTokens": 999,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.005638,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

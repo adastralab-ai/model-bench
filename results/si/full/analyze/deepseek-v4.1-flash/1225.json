@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1225,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想保持距离，不愿被安排见面，用拒绝来划清边界",
+    "原因": "用户连续推进见面邀约，还替对方判断'没啥事做'，让对方感到被施压和越界",
+    "情绪态度": "略带抵触、防备，态度冷淡但未完全撕破脸",
+    "社交意图": "自我保护，缓和气氛，避免关系因强推见面而破裂",
+    "沟通策略": "以退为进，轻松化解，不再施压，把主动权交还对方",
+    "回复": "好，那等你方便再说"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了连续邀约带来的压力，却没充分区分对方愿意交友见面和拒绝这次去东山；回复虽停止催促，但“等你方便”仍把拒绝理解成了时间问题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1985,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 443,
+      "cachedTokens": 256,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.000102618,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6506,
+        "attempts": 1,
+        "promptChars": 1095,
+        "inputTokens": 841,
+        "cachedTokens": 0,
+        "outputTokens": 223,
+        "reasoningTokens": 124,
+        "costUsd": 0.003912,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

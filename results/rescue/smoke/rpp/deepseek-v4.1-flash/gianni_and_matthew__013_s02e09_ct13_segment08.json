@@ -1,0 +1,57 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "013_s02e09_ct13_segment08__row29",
+      "gold": "repair_softening",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "013_s02e09_ct13_segment08__row30",
+      "gold": "repair_softening",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1970,
+      "attempts": 1,
+      "promptChars": 21701,
+      "inputTokens": 6138,
+      "outputTokens": 163,
+      "reasoningTokens": 0,
+      "costUsd": 0.0010185,
+      "isCostKnown": true,
+      "provider": "Doubleword",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

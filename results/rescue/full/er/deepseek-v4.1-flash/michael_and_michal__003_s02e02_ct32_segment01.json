@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/003_s02e02_ct32_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row20",
+      "gold": {
+        "emotion": "feels the need to clarify his affection so his fear isn't misinterpreted",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and anxious, insisting he is not scared",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his effort to correct a misunderstanding but misses that he wants to reaffirm his affection."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row24",
+      "gold": {
+        "emotion": "feels misunderstood and instantly defensive of her behavior",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels invalidated and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling invalidated and defensive closely matches feeling misunderstood and defending her behavior."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row26",
+      "gold": {
+        "emotion": "feels tense and constantly required to brace himself for a hostile environment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels tense and apprehensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Tension and apprehension capture how he feels as he braces himself."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row28",
+      "gold": {
+        "emotion": "feels trapped in a lose-lose scenario where attempting to engage still results in rejection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and wary, braced for conflict",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his wariness but misses feeling trapped because even careful engagement ends in rejection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2234,
+      "attempts": 1,
+      "promptChars": 6405,
+      "inputTokens": 1853,
+      "cachedTokens": 128,
+      "outputTokens": 312,
+      "reasoningTokens": 0,
+      "costUsd": 0.000892668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7098,
+        "attempts": 1,
+        "promptChars": 3261,
+        "inputTokens": 880,
+        "cachedTokens": 0,
+        "outputTokens": 308,
+        "reasoningTokens": 0,
+        "costUsd": 0.00484,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row13",
+      "gold": {
+        "emotion": "feels trapped by financial logistics amidst heartbreak",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry, betrayed, and financially trapped",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Financial entrapment matches directly; anger and betrayal only partly capture the heartbreak."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row19",
+      "gold": {
+        "emotion": "feels rejected and misunderstood by her father",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed, ashamed, and destabilized",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Conveys distress but misses feeling rejected and misunderstood by her father. Shame is a different emotion."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row24",
+      "gold": {
+        "emotion": "feels profound grief and cognitive dissonance over her father's complete personality shift",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels profound grief and disbelief over lost paternal love",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Grief and disbelief capture her difficulty reconciling her father's former affection with his rejection."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row28",
+      "gold": {
+        "emotion": "feels the impossible weight of the bind she was placed in",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels caught in an impossible, self-negating bind",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Feeling caught in an impossible choice directly matches the weight of the bind."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": {
+        "emotion": "feels regret for her harshness and a renewed sense of connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and softened with compassion toward Nadine",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Guilt captures regret for her harshness, and compassion captures her shift toward reconnection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13817,
+      "attempts": 1,
+      "promptChars": 8250,
+      "inputTokens": 2405,
+      "outputTokens": 708,
+      "reasoningTokens": 0,
+      "costUsd": 0.017835,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7115,
+        "attempts": 1,
+        "promptChars": 4028,
+        "inputTokens": 1064,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.025554,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

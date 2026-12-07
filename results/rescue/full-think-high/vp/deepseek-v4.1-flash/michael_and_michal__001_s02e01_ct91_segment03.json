@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/001_s02e01_ct91_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row3",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "views him as the sole obstacle to achieving her desired life milestones",
+          "attitude": "blaming and deeply resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is to blame for her resentment and frustration and for their financial and family situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her blame and resentment, but not the view that he is the sole obstacle to her desired milestones."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row11",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "sees her demands as insatiable and unreasonable",
+          "attitude": "defensive and slightly mocking"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is unsatisfied and expects him to satisfy her every need"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the expectation that he meet every need, though it leaves his judgment that this is unreasonable implicit."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row32",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "views her core expectation of him as a punitive ransom rather than a partnership goal",
+          "attitude": "cynical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is making demands that feel like a ransom"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the ransom framing but omits the contrast with a shared partnership goal."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row58",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "believes he cruelly dismisses her massive efforts and mocks her pain",
+          "attitude": "hateful and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is dismissive and finds her pain funny, and she hates being around him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his dismissal and mockery of her pain, but omits that she feels he disregards her efforts."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row68",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "values her intense demands as a necessary catalyst for his own growth",
+          "attitude": "appreciative yet detached from the cost"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she provokes him to do more and be better, though it hurts her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how she pushes him to grow despite the pain it causes her, but not that he values that pressure as necessary."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11604,
+      "attempts": 1,
+      "promptChars": 7955,
+      "inputTokens": 2326,
+      "cachedTokens": 128,
+      "outputTokens": 2096,
+      "reasoningTokens": 1680,
+      "costUsd": 0.003175368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12358,
+        "attempts": 1,
+        "promptChars": 4952,
+        "inputTokens": 1347,
+        "cachedTokens": 0,
+        "outputTokens": 501,
+        "reasoningTokens": 0,
+        "costUsd": 0.008376,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

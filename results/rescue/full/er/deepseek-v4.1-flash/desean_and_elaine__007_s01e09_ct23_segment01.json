@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/007_s01e09_ct23_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row4",
+      "gold": {
+        "emotion": "feels relieved to confess his initial hubris and proud of his emotional growth",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels self-justified and quietly resentful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Mistakes the resentment he recalls for his current relief and pride in having moved past it."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row6",
+      "gold": {
+        "emotion": "feels profoundly committed and convicted in his choice to protect the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and determined to be heard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures his earnest resolve, but focuses on being heard rather than his commitment to protecting the relationship."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row7",
+      "gold": {
+        "emotion": "feels secure, resilient, and deeply bonded",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reassured and optimistic",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Reassurance and optimism are close, but miss his sense of a deep, unbreakable bond."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2510,
+      "attempts": 1,
+      "promptChars": 6126,
+      "inputTokens": 1763,
+      "cachedTokens": 0,
+      "outputTokens": 245,
+      "reasoningTokens": 0,
+      "costUsd": 0.0008229,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4545,
+        "attempts": 1,
+        "promptChars": 3054,
+        "inputTokens": 831,
+        "cachedTokens": 0,
+        "outputTokens": 256,
+        "reasoningTokens": 0,
+        "costUsd": 0.004222,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

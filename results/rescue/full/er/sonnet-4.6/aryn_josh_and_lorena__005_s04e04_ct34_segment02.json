@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/005_s04e04_ct34_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row11",
+      "gold": {
+        "emotion": "feels deprioritized and resentful",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful recounting being deprioritized",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both feeling deprioritized and resenting it."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row15",
+      "gold": {
+        "emotion": "feels frustrated by the unacknowledged misalignment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unheard and anxiously uncertain about the relationship's future",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unheard partly fits, but future anxiety misses the frustration with unacknowledged misalignment."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row21",
+      "gold": {
+        "emotion": "feels the need to ensure the severity of the dynamic is not downplayed",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously validated but still guarded",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness loosely fits, but feeling validated misses her concern that the dynamic will be downplayed."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row27",
+      "gold": {
+        "emotion": "feels slightly guilty but protective of the power she does hold",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-conscious but relieved to admit a difficult truth",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Self-consciousness approximates guilt, but relief misses her protectiveness of the control she holds."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row33",
+      "gold": {
+        "emotion": "feels fed up and entirely subjected to another person's authority",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and indignant at being structurally marginalized",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Indignation and marginalization are close, though less specific than feeling subject to Aryn's authority."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13352,
+      "attempts": 1,
+      "promptChars": 7081,
+      "inputTokens": 2160,
+      "cachedTokens": 0,
+      "outputTokens": 744,
+      "reasoningTokens": 0,
+      "costUsd": 0.01764,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6625,
+        "attempts": 1,
+        "promptChars": 3611,
+        "inputTokens": 1016,
+        "cachedTokens": 0,
+        "outputTokens": 392,
+        "reasoningTokens": 0,
+        "costUsd": 0.005952,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

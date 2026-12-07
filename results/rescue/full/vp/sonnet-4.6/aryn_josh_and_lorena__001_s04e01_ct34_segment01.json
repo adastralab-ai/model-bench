@@ -1,0 +1,190 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/001_s04e01_ct34_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row3",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "catalyzed a major personal transformation",
+          "attitude": "appreciative and amazed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Josh is explaining a transformative, brain-rewiring experience to"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes the transformation but mistakes the listener for Aryn, whom Josh credits with catalyzing it."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "an unexpectedly deep connection",
+          "attitude": "deeply loving and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she is someone he unexpectedly and completely fell in love with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the surprise and the depth of Josh's love for Lorena."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row13",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "the secure primary anchor in her life",
+          "attitude": "deeply loving and committed"
+        },
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "a positive and enriching presence for Josh",
+          "attitude": "supportive and glad"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "she is a welcome presence in Josh's life who brings out new sides of him, and Aryn is genuinely glad she is there"
+        },
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he is her anchor partner whom she always wants in her life, even though she knows one person will never be enough for all her connection needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's enduring role as Aryn's anchor and her genuine gladness that Lorena enriches his life."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row26",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "her trauma deeply shaped her and deserves understanding",
+          "attitude": "deeply empathetic and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "her entire 20s were consumed and overshadowed by the impending dread of her mother's death, which is an important and significant fact about her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how deeply the dread shaped Lorena's twenties, though Josh's protective empathy is less explicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row29",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "needed her presence to map out the dynamic safely",
+          "attitude": "respectful but structurally unsure"
+        },
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "deeply loves him but struggles to conceptualize their bond without traditional scripts",
+          "attitude": "loving but untethered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "she loves him but is uncertain where she fits in his life given his primary partnership with Aryn and the lack of a traditional relationship framework"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she wanted Aryn included in the conversation about the future because Aryn's primary-partner status with Josh directly affects where Lorena stands"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lorena's love for Josh, her uncertainty about their future, and why she wanted Aryn involved."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16363,
+      "attempts": 1,
+      "promptChars": 10843,
+      "inputTokens": 3203,
+      "cachedTokens": 0,
+      "outputTokens": 951,
+      "reasoningTokens": 0,
+      "costUsd": 0.023874,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8212,
+        "attempts": 1,
+        "promptChars": 6103,
+        "inputTokens": 1636,
+        "cachedTokens": 0,
+        "outputTokens": 505,
+        "reasoningTokens": 0,
+        "costUsd": 0.0091385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

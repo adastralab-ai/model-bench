@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/005_s04e06_ct02_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row2",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "views her as the one who abruptly ended their physical connection",
+          "attitude": "resigned and subtly blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Therapist",
+          "viewpoint": "their intimacy was strong early on but then completely stopped"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the abrupt end to intimacy but targets the therapist and omits Rex's attribution to Joey."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row4",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes her strict beliefs directly ruined their sex life",
+          "attitude": "critical and attributing fault"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Therapist",
+          "viewpoint": "Joey's belief in abstinence is what killed their intimacy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures Rex blaming Joey's abstinence beliefs, but incorrectly labels the therapist as the target."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row7",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "saw him as a temporary bad boy she wouldn't marry",
+          "attitude": "dismissive at the time but transparent now"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he was a 'bad boy' she engaged with casually during a rebellious phase, never intending to marry him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view of Rex as a temporary bad-boy partner she did not intend to marry."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row15",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "perceives him as easily disappointed if sexual goals aren't met",
+          "attitude": "anxious and pressured"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he gets disappointed when sex doesn't go well, adding pressure to an already painful and desire-less experience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view that Rex gets disappointed when sex doesn't go as hoped, adding pressure."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row19",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "believes he will inevitably push boundaries and be disappointed",
+          "attitude": "distrustful and anxious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he will push toward intercourse and then express disappointment, making intimacy feel pressured and anxiety-inducing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's fear that Rex will push for more and then express disappointment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14013,
+      "attempts": 1,
+      "promptChars": 7210,
+      "inputTokens": 2130,
+      "cachedTokens": 0,
+      "outputTokens": 811,
+      "reasoningTokens": 0,
+      "costUsd": 0.018555,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8943,
+        "attempts": 1,
+        "promptChars": 4485,
+        "inputTokens": 1248,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

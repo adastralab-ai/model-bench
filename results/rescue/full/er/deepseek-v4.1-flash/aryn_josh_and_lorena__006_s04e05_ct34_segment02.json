@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/006_s04e05_ct34_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row9",
+      "gold": {
+        "emotion": "feels overwhelmed by the memory of public exposure and impending ruin",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels tense and apprehensive recounting the fallout",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Apprehension captures the dread, but misses feeling overwhelmed by public exposure."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row11",
+      "gold": {
+        "emotion": "feels a deep sense of injustice and lasting betrayal by authorities",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels bitter and betrayed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Betrayal is exact, and bitterness conveys the sense of injustice."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row13",
+      "gold": {
+        "emotion": "feels weary recalling the protracted legal nightmare",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and burdened",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling burdened is close, though weariness better captures the toll of the prolonged ordeal."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row19",
+      "gold": {
+        "emotion": "feels a need to mitigate the heaviness of his trauma",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and self-focused",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Resignation is loosely related, but the prediction misses his effort to downplay the trauma."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row22",
+      "gold": {
+        "emotion": "feels helpless and shut out when his trauma gets triggered",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels helpless and hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Helplessness matches directly; hurt is less specific than feeling shut out."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2979,
+      "attempts": 1,
+      "promptChars": 11501,
+      "inputTokens": 3085,
+      "cachedTokens": 128,
+      "outputTokens": 367,
+      "reasoningTokens": 0,
+      "costUsd": 0.001328268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5403,
+        "attempts": 1,
+        "promptChars": 3949,
+        "inputTokens": 1062,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

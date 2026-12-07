@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/004_s04e03_ct07_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row1",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "acknowledges his feeling of being unprioritized",
+          "attitude": "understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he felt disappointed that she was not thinking of him first"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Aryn's acknowledgment that Josh felt unprioritized."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row4",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "recognizes his need to feel uniquely loved",
+          "attitude": "reparative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he needs to feel prioritized and loved in his own way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's need to feel prioritized and loved in a way that resonates with him."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "is aware that his detachment hurts her but accepts it",
+          "attitude": "callous"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she lacks empathy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 0,
+        "total": 2
+      },
+      "note": "The pairing is correct, but the prediction attributes the lack of empathy to Aryn rather than Josh."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row26",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "believes her current attentiveness is driven by guilt over cheating",
+          "attitude": "distrustful of her motives"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she cheated on him and her increased attentiveness is due to that near-relationship-destroying incident"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Links her increased attentiveness to the cheating but leaves guilt implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row30",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "sees her as brave and worthy of love",
+          "attitude": "loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she is brave for sharing this in therapy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his admiration for her bravery but omits his expression of love."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15809,
+      "attempts": 1,
+      "promptChars": 6864,
+      "inputTokens": 2054,
+      "cachedTokens": 128,
+      "outputTokens": 3195,
+      "reasoningTokens": 2789,
+      "costUsd": 0.004412568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12502,
+        "attempts": 1,
+        "promptChars": 4034,
+        "inputTokens": 1158,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

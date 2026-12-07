@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 36,
+  "scenario": "测试挑战-反制主导",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 19623,
+      "attempts": 1,
+      "promptChars": 914,
+      "inputTokens": 618,
+      "cachedTokens": 384,
+      "outputTokens": 3724,
+      "reasoningTokens": 3713,
+      "costUsd": 0.002270652,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "言外之意-讽刺",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 0
+  },
+  "note": null
+}

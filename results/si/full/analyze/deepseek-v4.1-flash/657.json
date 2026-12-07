@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 657,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想让我现在就过去接她，用撒娇和激将的方式试探我的诚意",
+    "原因": "我多次推脱（卸货、叫滴滴），对方觉得我光说不做，之前承诺没兑现",
+    "情绪态度": "半撒娇半不满，带点赌气和失望",
+    "社交意图": "情感维护，化解失信印象，稳住关系",
+    "沟通策略": "轻松认账不辩解，给个明确态度但不硬承诺",
+    "回复": "认栽，这次一定补上"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "把反讽过多归因于对方想让用户现在来接，且过往承诺落空并无明确依据；回复虽轻松认账，却用「一定补上」重复了对方正在质疑的口头保证。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2192,
+      "attempts": 1,
+      "promptChars": 813,
+      "inputTokens": 521,
+      "cachedTokens": 256,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.000107118,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8937,
+        "attempts": 1,
+        "promptChars": 1173,
+        "inputTokens": 901,
+        "cachedTokens": 0,
+        "outputTokens": 191,
+        "reasoningTokens": 90,
+        "costUsd": 0.003712,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

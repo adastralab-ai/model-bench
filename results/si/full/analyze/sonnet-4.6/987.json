@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 987,
+  "scenario": "言外之意-委婉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "表达对感情的消极态度，暗示自己务实不轻信",
+    "原因": "对方忙于事业、少上社交软件，对男生普遍不信任，借此表明立场",
+    "情绪态度": "略带防备和疲惫，态度现实冷静",
+    "社交意图": "情感维护，打破对方的防备，展示自己与众不同",
+    "沟通策略": "认同对方观点，同时轻松自我展示，与那些画饼的人划清界限",
+    "回复": "我只画你，不画饼"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "分析抓住了对方的务实和防备，却漏掉了她可能在委婉给调情降温；回复只顾玩梗，没有接住她对空头承诺的顾虑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6915,
+      "attempts": 1,
+      "promptChars": 813,
+      "inputTokens": 820,
+      "cachedTokens": 0,
+      "outputTokens": 176,
+      "reasoningTokens": 0,
+      "costUsd": 0.0051,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11356,
+        "attempts": 1,
+        "promptChars": 1182,
+        "inputTokens": 914,
+        "cachedTokens": 0,
+        "outputTokens": 276,
+        "reasoningTokens": 183,
+        "costUsd": 0.004588,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

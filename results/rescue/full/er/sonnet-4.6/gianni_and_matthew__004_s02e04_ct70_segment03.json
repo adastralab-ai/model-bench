@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/004_s02e04_ct70_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row7",
+      "gold": {
+        "emotion": "feels frustrated and unwilling to let Gianni minimize the regret",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and corrective, pushing back against Gianni's reframing",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the corrective pushback, though frustration is less explicit."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row9",
+      "gold": {
+        "emotion": "feels exposed and pushes back against being cast as the problem",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels blindsided and indignant at being blamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the reaction to being blamed, but emphasizes surprise over feeling exposed."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row10",
+      "gold": {
+        "emotion": "feels agitated and eager to keep laying out the resentment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and reluctant to continue airing grievances",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Reluctance contradicts Gianni's agitated eagerness to continue."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row16",
+      "gold": {
+        "emotion": "feels validated and unburdened by the therapist's sympathetic reframing of his past actions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and emotionally softened by the therapist's reframe",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Relief from the therapist's reframe closely matches feeling validated and unburdened."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row17",
+      "gold": {
+        "emotion": "feels defensive and resentful that his partner is being let off the hook so easily",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels bitter and skeptical, resenting Matthew's quick emotional relief",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures resentment, but frames it around Matthew's quick relief rather than his being let off the hook."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11817,
+      "attempts": 1,
+      "promptChars": 6705,
+      "inputTokens": 2021,
+      "cachedTokens": 0,
+      "outputTokens": 693,
+      "reasoningTokens": 0,
+      "costUsd": 0.016458,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5428,
+        "attempts": 1,
+        "promptChars": 3367,
+        "inputTokens": 941,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005652,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

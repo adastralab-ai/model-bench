@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/005_s03e14_ct18_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row21",
+      "gold": {
+        "emotion": "feels lonely and chronically overlooked",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels quietly resigned and self-reliant, with underlying sadness about being overlooked",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the sadness of being overlooked, but emphasizes resignation and self-reliance over loneliness."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row29",
+      "gold": {
+        "emotion": "feels a sobering clarity about her own reactions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels a mix of self-awareness and mild shame about using anger as an emotional outlet",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes her growing awareness of how she uses anger, but adds shame rather than capturing sobering clarity."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row38",
+      "gold": {
+        "emotion": "feels chaotic inside, lacking a container for her emotions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and emotionally displaced, struggling to articulate where her feelings belong",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the sense of having nowhere for her feelings to go, though frustration is not quite the same as inner chaos."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row45",
+      "gold": {
+        "emotion": "feels the heavy sorrow of her protective isolation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and quietly sorrowful, with dawning self-awareness about deep emotional isolation",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Closely captures the sorrow and isolation, though the protective function of her withdrawal is left implicit."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row51",
+      "gold": {
+        "emotion": "feels deeply tender and wanting to bridge the gap",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels genuinely supportive and emotionally engaged, with warmth toward Erica",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Warmth and support are close to tenderness, but the wish to bridge the gap is not explicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13665,
+      "attempts": 1,
+      "promptChars": 6514,
+      "inputTokens": 1956,
+      "cachedTokens": 0,
+      "outputTokens": 747,
+      "reasoningTokens": 0,
+      "costUsd": 0.017073,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8072,
+        "attempts": 1,
+        "promptChars": 3767,
+        "inputTokens": 1003,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 0,
+        "costUsd": 0.005916,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

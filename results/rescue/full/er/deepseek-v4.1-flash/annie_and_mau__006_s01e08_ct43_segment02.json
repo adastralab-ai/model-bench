@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/006_s01e08_ct43_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row18",
+      "gold": {
+        "emotion": "feels unfairly judged, invalidated, and angry about his condescension",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels invalidated and indignant",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Invalidation and indignation capture her anger at being judged unfairly."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row32",
+      "gold": {
+        "emotion": "feels intellectual about the problem, minimizing her depth of feeling",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Dismissiveness captures the minimization, but defensiveness misses his intellectualizing stance."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row43",
+      "gold": {
+        "emotion": "feels frustrated by her perceived dishonesty and need to villainize him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Criticism fits, but resignation misses his frustration at feeling misrepresented."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row47",
+      "gold": {
+        "emotion": "feels skeptical about the reality of a shared future",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and questioning",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Questioning and uncertainty are close to skepticism about their shared future."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row55",
+      "gold": {
+        "emotion": "feels grounded in her complex truth of loving him but disliking him",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels loving but hurt and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures love alongside negative feelings, but hurt and resentment miss her grounded acknowledgment that she dislikes him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2593,
+      "attempts": 1,
+      "promptChars": 6714,
+      "inputTokens": 2044,
+      "cachedTokens": 128,
+      "outputTokens": 385,
+      "reasoningTokens": 0,
+      "costUsd": 0.001037568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6472,
+        "attempts": 1,
+        "promptChars": 4022,
+        "inputTokens": 1093,
+        "cachedTokens": 0,
+        "outputTokens": 362,
+        "reasoningTokens": 0,
+        "costUsd": 0.006351,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

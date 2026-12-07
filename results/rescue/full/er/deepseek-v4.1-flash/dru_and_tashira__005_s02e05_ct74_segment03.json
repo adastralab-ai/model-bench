@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/005_s02e05_ct74_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row7",
+      "gold": {
+        "emotion": "feels a sense of lingering emptiness regarding her lack of a strong father figure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and matter-of-fact about absent parenting",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation is related, but matter-of-factness describes her tone and misses the lingering emptiness."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row8",
+      "gold": {
+        "emotion": "feels disturbed by the memory of the conflict between her father figures",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels tense and guarded discussing family conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Tension is close to feeling disturbed, though guardedness adds a different nuance."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row10",
+      "gold": {
+        "emotion": "feels residual trauma and sadness from childhood instability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels uneasy recounting violent memories",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Unease captures distress while recalling the violence but misses the lingering sadness and trauma."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row13",
+      "gold": {
+        "emotion": "feels profound self-doubt and fear of repeating her childhood patterns",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels fearful and insecure about relationships",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Fear and insecurity capture the core emotions but miss the specific fear of repeating her childhood patterns."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row14",
+      "gold": {
+        "emotion": "feels conflicted between her longing for a stable family and her ingrained fear of relationship failure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hopeful but self-doubting and conflicted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Hope and self-doubt capture the conflict between wanting a stable family and fearing relationship failure."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2195,
+      "attempts": 1,
+      "promptChars": 6768,
+      "inputTokens": 2075,
+      "cachedTokens": 128,
+      "outputTokens": 390,
+      "reasoningTokens": 0,
+      "costUsd": 0.001052868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6800,
+        "attempts": 1,
+        "promptChars": 3775,
+        "inputTokens": 1042,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

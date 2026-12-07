@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/006_s04e09_ct49_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row4",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "missed him while he was away",
+          "attitude": "loving and attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he was gone for a week and I missed him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures that Casimar missed Alexes while he was away."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "is more emotionally expressive in text than in person",
+          "attitude": "fond but noting the discrepancy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he says nice, affectionate things in texts but not in person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between Casimar's affection over text and in person."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row7",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "wants to marry him and build a family together",
+          "attitude": "deeply committed and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is the person I want to marry and have a child with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Casimar's desire to marry Alexes and have a child together."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row23",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner's controlling nature is actually a profound drive for safety and meaning",
+          "attitude": "empathic understanding and reframing of partner's flaws"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is controlling because he needs control to feel safe"
+        },
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he has a drive to make something so life feels worth living"
+        },
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he may see me as too complacent and lacking urgency"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures safety and meaning, but leaves their connection slightly implicit and adds a secondary observation."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row25",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner teaches him not to feel shame for wanting more out of life",
+          "attitude": "deep appreciation and unconditional love"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he can remind me that I don't need to feel shame for wanting more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Alexes's view that Casimar can remind him not to feel ashamed for wanting more."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 19378,
+      "attempts": 1,
+      "promptChars": 8475,
+      "inputTokens": 2507,
+      "cachedTokens": 128,
+      "outputTokens": 4310,
+      "reasoningTokens": 3837,
+      "costUsd": 0.005886468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10466,
+        "attempts": 1,
+        "promptChars": 5220,
+        "inputTokens": 1429,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.008321,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

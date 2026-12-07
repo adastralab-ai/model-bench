@@ -1,0 +1,159 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "experiences historical echoes of being kept away",
+          "attitude": "protective of his father's memory and sensitive to abandonment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist is a safe, receptive listener worth opening up to about deeply personal childhood memories"
+        },
+        {
+          "source": "Josh",
+          "target": "Josh's father",
+          "viewpoint": "his father was a heroic, devoted, and loving figure who went to extraordinary lengths to stay present in his life despite adversity"
+        },
+        {
+          "source": "Josh",
+          "target": "Josh's mother",
+          "viewpoint": "his mother was an adversary who kept him from his father and was the source of his childhood loneliness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures the childhood separation and loneliness but misses how Josh experiences those feelings in his relationship with Natasha."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row12",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes his reactions toward her are warranted",
+          "attitude": "justified and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "his feelings of loneliness and hurt within the relationship with Natasha are valid and justified, rooted in real emotional wounds"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Josh's belief that his feelings in the relationship are justified."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row14",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes she is being cast in the role of his adversarial mother",
+          "attitude": "observant but wary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "Josh may be unconsciously casting her as a parallel to his mother, making her a stand-in for the person who kept him from his father"
+        },
+        {
+          "source": "Natasha",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Natasha is offering a therapeutic interpretation to, framing the dynamic analytically and seeking validation of her insight"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies the parallel with Josh's mother; the added therapist pairing is not in the gold."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row22",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "rejects the role of being the one who withholds",
+          "attitude": "defensive and eager to distance herself"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "being cast as the villain or obstacle in Josh's emotional narrative (parallel to his mother) is deeply uncomfortable and something she instinctively wants to reject"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Natasha's discomfort and her impulse to reject being cast as the one who withholds."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 17315,
+      "attempts": 1,
+      "promptChars": 8787,
+      "inputTokens": 2476,
+      "cachedTokens": 0,
+      "outputTokens": 908,
+      "reasoningTokens": 0,
+      "costUsd": 0.021048,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7056,
+        "attempts": 1,
+        "promptChars": 5645,
+        "inputTokens": 1452,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

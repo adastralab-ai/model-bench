@@ -1,0 +1,118 @@
+{
+  "caseId": "r50",
+  "model": "deepseek-v4.1-flash+think",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "repeat": 0,
+  "preview": [
+    {
+      "isOk": true,
+      "output": {
+        "title": "下班后的一句问候",
+        "finding": {
+          "body": "整段聊天只有一句「你怎么还不睡」，没有前因，也没有后续。这句话本身与工作无关，说明你们偶尔会聊到工作时间以外的事。但仅凭这一句，还看不出这是习惯性的关心，还是偶尔顺口一问。",
+          "conclusion": "把它当成一次友好的信号并不夸张，但也还不足以说明你们平时的相处节奏。",
+          "evidence": [
+            0
+          ]
+        }
+      },
+      "durationMs": 2453,
+      "inputTokens": 1836,
+      "outputTokens": 312,
+      "reasoningTokens": 212,
+      "costUsd": 0.000217992,
+      "provider": "DeepSeek",
+      "finishReason": "stop",
+      "error": null,
+      "rawText": null
+    }
+  ],
+  "annotation": {
+    "isOk": true,
+    "output": {
+      "annotations": []
+    },
+    "durationMs": 1021,
+    "inputTokens": 1041,
+    "outputTokens": 79,
+    "reasoningTokens": 72,
+    "costUsd": 0.000071838,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "failedStage": null,
+  "failure": null,
+  "analysis": {
+    "isOk": true,
+    "output": {
+      "portrait": {
+        "verdict": "聊天停在半夜一句问候上，态度友好，但还看不出是不是常态。",
+        "tags": [
+          "夜间问候",
+          "单句互动",
+          "边界友好",
+          "待观察"
+        ]
+      },
+      "perspectives": {
+        "me": {
+          "title": "你这边还没接话",
+          "body": "整段记录里只有小林发来的一句话，你这边没有回应，所以暂时看不出你会怎么接这种工作之外的关心。"
+        },
+        "ta": {
+          "title": "TA先递了个话头",
+          "body": "小林在非工作时间发来一句和工作无关的问候，语气随意，没追问也没继续展开，像顺口一问，也可能只是想确认你还在不在。"
+        }
+      },
+      "keyFacts": [
+        "小林曾在深夜主动发消息，问用户怎么还不睡，内容与工作无关。"
+      ]
+    },
+    "durationMs": 4384,
+    "inputTokens": 3087,
+    "outputTokens": 702,
+    "reasoningTokens": 500,
+    "costUsd": 0.000470298,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "report": {
+    "portrait": {
+      "title": "下班后的一句问候",
+      "verdict": "聊天停在半夜一句问候上，态度友好，但还看不出是不是常态。",
+      "tags": [
+        "夜间问候",
+        "单句互动",
+        "边界友好",
+        "待观察"
+      ]
+    },
+    "finding": {
+      "headline": "",
+      "body": "整段聊天只有一句「你怎么还不睡」，没有前因，也没有后续。这句话本身与工作无关，说明你们偶尔会聊到工作时间以外的事。但仅凭这一句，还看不出这是习惯性的关心，还是偶尔顺口一问。",
+      "conclusion": "把它当成一次友好的信号并不夸张，但也还不足以说明你们平时的相处节奏。",
+      "evidence": [
+        0
+      ]
+    },
+    "perspectives": {
+      "me": {
+        "title": "你这边还没接话",
+        "body": "整段记录里只有小林发来的一句话，你这边没有回应，所以暂时看不出你会怎么接这种工作之外的关心。"
+      },
+      "ta": {
+        "title": "TA先递了个话头",
+        "body": "小林在非工作时间发来一句和工作无关的问候，语气随意，没追问也没继续展开，像顺口一问，也可能只是想确认你还在不在。"
+      }
+    },
+    "full": null,
+    "keyFacts": [
+      "小林曾在深夜主动发消息，问用户怎么还不睡，内容与工作无关。"
+    ]
+  },
+  "wallMs": 6837
+}

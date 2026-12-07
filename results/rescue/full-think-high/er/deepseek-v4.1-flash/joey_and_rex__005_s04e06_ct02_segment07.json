@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/005_s04e06_ct02_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row9",
+      "gold": {
+        "emotion": "feels intense retrospective shame and torment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and self-punishing",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the shame and self-directed torment."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row13",
+      "gold": {
+        "emotion": "feels exposed but determined to explain the depth of the guilt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels embarrassed and exposed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling exposed but misses her resolve to explain the guilt."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row15",
+      "gold": {
+        "emotion": "feels intense pressure, physical anxiety, and fear of failure",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels inadequate and anxious about disappointing him",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures fear of failure and disappointing him, but misses the physical anxiety."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row19",
+      "gold": {
+        "emotion": "feels fearful of his boundary-pushing and expectations",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels fearful and pressured",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Fear and pressure closely match her concern about his expectations and boundary-pushing."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row23",
+      "gold": {
+        "emotion": "feels uncertain and inexperienced",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels lost and unsure",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling lost and unsure captures her uncertainty about unfamiliar territory."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5076,
+      "attempts": 1,
+      "promptChars": 6840,
+      "inputTokens": 2053,
+      "cachedTokens": 128,
+      "outputTokens": 973,
+      "reasoningTokens": 619,
+      "costUsd": 0.001745868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6197,
+        "attempts": 1,
+        "promptChars": 3573,
+        "inputTokens": 990,
+        "cachedTokens": 0,
+        "outputTokens": 351,
+        "reasoningTokens": 0,
+        "costUsd": 0.00549,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

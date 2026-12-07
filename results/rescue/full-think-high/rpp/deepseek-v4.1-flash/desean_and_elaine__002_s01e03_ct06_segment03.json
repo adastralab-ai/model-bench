@@ -1,0 +1,198 @@
+{
+  "task": "rpp",
+  "sampleId": "desean_and_elaine/002_s01e03_ct06_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "002_s01e03_ct06_segment03__row20",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s01e03_ct06_segment03__row43",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s01e03_ct06_segment03__row46",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s01e03_ct06_segment03__row49",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s01e03_ct06_segment03__row50",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "002_s01e03_ct06_segment03__row51",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3501,
+      "attempts": 1,
+      "promptChars": 8632,
+      "inputTokens": 2367,
+      "cachedTokens": 640,
+      "outputTokens": 464,
+      "reasoningTokens": 354,
+      "costUsd": 0.00107874,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4056,
+      "attempts": 1,
+      "promptChars": 14072,
+      "inputTokens": 4035,
+      "cachedTokens": 2048,
+      "outputTokens": 459,
+      "reasoningTokens": 344,
+      "costUsd": 0.001159188,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7980,
+      "attempts": 1,
+      "promptChars": 14838,
+      "inputTokens": 4263,
+      "cachedTokens": 3712,
+      "outputTokens": 1245,
+      "reasoningTokens": 1135,
+      "costUsd": 0.001681572,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12290,
+      "attempts": 1,
+      "promptChars": 15572,
+      "inputTokens": 4489,
+      "cachedTokens": 3968,
+      "outputTokens": 1867,
+      "reasoningTokens": 1755,
+      "costUsd": 0.002420508,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9498,
+      "attempts": 1,
+      "promptChars": 15809,
+      "inputTokens": 4560,
+      "cachedTokens": 4224,
+      "outputTokens": 1475,
+      "reasoningTokens": 1358,
+      "costUsd": 0.001896144,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8382,
+      "attempts": 1,
+      "promptChars": 16078,
+      "inputTokens": 4637,
+      "cachedTokens": 4224,
+      "outputTokens": 1238,
+      "reasoningTokens": 1124,
+      "costUsd": 0.001634844,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

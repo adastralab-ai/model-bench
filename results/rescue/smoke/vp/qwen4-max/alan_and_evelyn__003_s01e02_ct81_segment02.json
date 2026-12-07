@@ -1,0 +1,166 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row7",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he continues to be dishonest in small ways",
+          "attitude": "critical and untrusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he tells little lies and is not fully honest"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "“Little lies” directly captures Evelyn’s view that Alan is repeatedly dishonest in small ways."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row17",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fears are unfounded and exaggerated",
+          "attitude": "invaliding of her anxiety"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fears and suspicions about his contacts are unfounded and never match reality"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Saying Evelyn’s suspicions never match reality captures Alan’s dismissal of her fears as unfounded."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row22",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she needs to change her view so he doesn't have to deal with the disagreement",
+          "attitude": "controlling of her reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she should see that his behavior is harmless and stop picking fights over it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Alan wants Evelyn to change her view so the disagreements stop, but “picking fights” adds blame for starting them."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row29",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and prioritizes his own wants",
+          "attitude": "critical but trying to analyze it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he comes across as selfish and just wants to do what he wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The prediction preserves both Evelyn’s tentative phrasing and her judgment that Alan puts his own wants first."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "their current path is leading to total disconnection",
+          "attitude": "despairing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he puts his own wants above her feelings and their relationship, leaving them living separate lives as mere cohabitants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Separate lives under one roof captures the disconnection Evelyn fears, but the prediction treats it as established and adds selfishness as its cause."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6200,
+      "attempts": 1,
+      "promptChars": 7719,
+      "inputTokens": 2492,
+      "outputTokens": 488,
+      "reasoningTokens": 0,
+      "costUsd": 0.00251826,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13701,
+        "attempts": 1,
+        "promptChars": 4017,
+        "inputTokens": 1141,
+        "outputTokens": 497,
+        "reasoningTokens": 0,
+        "costUsd": 0.031284,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

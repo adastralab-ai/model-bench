@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row1",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes there is a core value difference between them",
+          "attitude": "resigned observation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "there is a core value difference between Casimar and Alexes that needs to be explained"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the core value difference but lists the therapist instead of Alexes as the target."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row3",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes will never prioritize the relationship over his extended family",
+          "attitude": "deeply disappointed and convinced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "Alexes's family (his blood relatives) will never be what is most beneficial for Casimar and their relationship, and their differing loyalties represent a fundamental incompatibility they keep fighting against"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Recognizes conflicting loyalties but shifts the claim from what Alexes will prioritize to whether his family benefits the relationship. The target is also wrong."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is stubbornly ignoring the reality of his commitment and sacrifices",
+          "attitude": "frustrated desperation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar unfairly dismisses Alexes's demonstrated loyalty and commitment, and fails to recognize that Casimar is Alexes's highest priority despite six years of evidence"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Alexes's frustration that Casimar overlooks his demonstrated commitment and priority."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row8",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "sees Alexes' effort in cleaning for his niece as proof that family matters more",
+          "attitude": "hurt and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "Alexes prioritizes his family (niece Alicia) over Casimar, making Casimar feel less valued and less important than family members"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the perceived priority given to Alicia but omits the cleaning as evidence and mislabels the target."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes only truly cares and reacts when his family is threatened",
+          "attitude": "testing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "Alexes reacts most strongly and emotionally when his family is criticized, more so than when Casimar or their relationship is criticized, revealing where Alexes's true emotional investment lies"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the disproportionate reaction to family criticism, but softens the claim that only family criticism gets a reaction and mislabels the target."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14549,
+      "attempts": 1,
+      "promptChars": 7003,
+      "inputTokens": 2150,
+      "cachedTokens": 0,
+      "outputTokens": 911,
+      "reasoningTokens": 0,
+      "costUsd": 0.020115,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7924,
+        "attempts": 1,
+        "promptChars": 5313,
+        "inputTokens": 1424,
+        "cachedTokens": 0,
+        "outputTokens": 509,
+        "reasoningTokens": 0,
+        "costUsd": 0.0086485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

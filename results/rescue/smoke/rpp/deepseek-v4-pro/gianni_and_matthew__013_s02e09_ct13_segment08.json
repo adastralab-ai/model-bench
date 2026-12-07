@@ -1,0 +1,57 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "013_s02e09_ct13_segment08__row29",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "013_s02e09_ct13_segment08__row30",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14677,
+      "attempts": 1,
+      "promptChars": 21701,
+      "inputTokens": 6114,
+      "outputTokens": 268,
+      "reasoningTokens": 0,
+      "costUsd": 0.0076098,
+      "isCostKnown": true,
+      "provider": "Pearl Research",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

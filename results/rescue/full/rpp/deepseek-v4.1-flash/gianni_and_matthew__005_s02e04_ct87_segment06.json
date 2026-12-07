@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "005_s02e04_ct87_segment06__row27",
+      "gold": "mixed_transition",
+      "prediction": [
+        "attack_attack",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1840,
+      "attempts": 1,
+      "promptChars": 10671,
+      "inputTokens": 3049,
+      "cachedTokens": 768,
+      "outputTokens": 130,
+      "reasoningTokens": 0,
+      "costUsd": 0.000844908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

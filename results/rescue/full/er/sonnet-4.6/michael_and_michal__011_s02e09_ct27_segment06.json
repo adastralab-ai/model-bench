@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/011_s02e09_ct27_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row13",
+      "gold": {
+        "emotion": "feels concerned and eager to process the event",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels purposeful and mildly urgent",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her eagerness to discuss the event but misses her concern."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row20",
+      "gold": {
+        "emotion": "feels slightly uncomfortable remembering the feedback",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels hesitant and mildly anxious",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hesitancy and anxiety closely capture his discomfort recalling the feedback."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row26",
+      "gold": {
+        "emotion": "feels overwhelmed and stressed by his anxiety",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and protective of herself",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her defensive reaction but misses feeling overwhelmed by his anxiety."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row32",
+      "gold": {
+        "emotion": "feels uneasy about the transition",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly anxious and vulnerable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Quiet anxiety closely matches his unease about the transition."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row39",
+      "gold": {
+        "emotion": "feels deep affection and enjoyment of him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warmly affirmed and tenderly fond",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Tender fondness captures her affection but not quite how much she enjoys his company."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10946,
+      "attempts": 1,
+      "promptChars": 6668,
+      "inputTokens": 1968,
+      "cachedTokens": 0,
+      "outputTokens": 620,
+      "reasoningTokens": 0,
+      "costUsd": 0.015204,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5453,
+        "attempts": 1,
+        "promptChars": 3590,
+        "inputTokens": 984,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.005618,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

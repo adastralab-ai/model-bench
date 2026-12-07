@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/001_s01e01_ct25_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row6",
+      "gold": {
+        "emotion": "feels mischaracterized and a need to justify her reactions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and invalidated, needing to justify her unhappiness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling mischaracterized and needing to explain why she is unhappy."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row8",
+      "gold": {
+        "emotion": "feels deeply let down by his character",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels bitter and accusatory toward Alan",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Bitterness overlaps with disappointment, but being accusatory describes her tone more than feeling let down."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row9",
+      "gold": {
+        "emotion": "feels a sad resignation about his lack of commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeless and emotionally exhausted about the relationship",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hopelessness is close to sad resignation, though the prediction misses his lack of commitment as the focus."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8915,
+      "attempts": 1,
+      "promptChars": 4160,
+      "inputTokens": 1268,
+      "cachedTokens": 0,
+      "outputTokens": 420,
+      "reasoningTokens": 0,
+      "costUsd": 0.010104,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4395,
+        "attempts": 1,
+        "promptChars": 2368,
+        "inputTokens": 658,
+        "cachedTokens": 0,
+        "outputTokens": 244,
+        "reasoningTokens": 0,
+        "costUsd": 0.003756,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

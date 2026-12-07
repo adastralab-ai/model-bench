@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/006_s01e08_ct43_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row7",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "wants to end their marriage once the son is older",
+          "attitude": "resigned but clear"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "she does not want to be married to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her wish to end the marriage but omits that she wants to wait until their son is older."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row11",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "believes he is not a good companion for the life she wants",
+          "attitude": "rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is not a good fit for the life she wants, and she does not want more of him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that she sees him as a poor fit for the life she wants."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row32",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "believes she is just confused rather than purposefully malicious",
+          "attitude": "intellectualizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her scorekeeping is not deeply motivated and comes from confusion"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures confusion as the explanation, though it leaves the contrast with deliberate malice implicit."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row42",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "knows she simply does not like him and wants out",
+          "attitude": "accepting but hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she does not like him much and wants to be in a different relationship, not this one"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his belief that she does not like him and wants out of the relationship."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row55",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "loves him fundamentally but strongly dislikes who he is and how he treats her",
+          "attitude": "clear and unapologetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "she loves him but does not like him or how he treats her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that she loves him but dislikes both him and how he treats her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5309,
+      "attempts": 1,
+      "promptChars": 7090,
+      "inputTokens": 2241,
+      "cachedTokens": 128,
+      "outputTokens": 1132,
+      "reasoningTokens": 707,
+      "costUsd": 0.001993068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8320,
+        "attempts": 1,
+        "promptChars": 3989,
+        "inputTokens": 1158,
+        "cachedTokens": 0,
+        "outputTokens": 471,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

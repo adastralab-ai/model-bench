@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/006_s01e06_ct10_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row7",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "we are fundamentally incompatible as individuals",
+          "attitude": "resigned to their differences"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "they may not align as individuals in the marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the incompatibility, but frames it more tentatively than the gold."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is impossible to please and always finds fault",
+          "attitude": "blaming and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is never happy and it's always something with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches the view that Evelyn is impossible to please and always finds fault."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row12",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he makes unilateral decisions disguised as joint ones",
+          "attitude": "distrustful and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he bought the car for himself while claiming it was for both of us"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unilateral decision presented as joint, but only for the car purchase."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row13",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and lies about his intentions",
+          "attitude": "critical and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he says one thing and does the total opposite in a recurring pattern"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the recurring mismatch between words and actions without explicitly attributing selfishness or dishonesty."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2806,
+      "attempts": 1,
+      "promptChars": 7236,
+      "inputTokens": 2103,
+      "cachedTokens": 128,
+      "outputTokens": 366,
+      "reasoningTokens": 0,
+      "costUsd": 0.001032468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6628,
+        "attempts": 1,
+        "promptChars": 4269,
+        "inputTokens": 1160,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

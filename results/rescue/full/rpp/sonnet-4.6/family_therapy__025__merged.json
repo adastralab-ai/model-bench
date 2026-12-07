@@ -1,0 +1,1004 @@
+{
+  "task": "rpp",
+  "sampleId": "family_therapy/025/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "merged__row1",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "mutual_disengagement",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row3",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row8",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "mixed_transition",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row11",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row15",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "escalation_conflict",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row21",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "escalation_conflict",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row23",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row26",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row28",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row30",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row32",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row38",
+      "gold": "repair_softening",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row40",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row44",
+      "gold": "mixed_transition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row46",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row48",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row50",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row52",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row53",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row55",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row58",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row60",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row61",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row63",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row66",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row68",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row70",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row73",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row75",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row76",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row77",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row79",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10373,
+      "attempts": 1,
+      "promptChars": 4452,
+      "inputTokens": 1057,
+      "cachedTokens": 0,
+      "outputTokens": 138,
+      "reasoningTokens": 0,
+      "costUsd": 0.005241,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3800,
+      "attempts": 1,
+      "promptChars": 5575,
+      "inputTokens": 1338,
+      "cachedTokens": 0,
+      "outputTokens": 136,
+      "reasoningTokens": 0,
+      "costUsd": 0.00697725,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4803,
+      "attempts": 1,
+      "promptChars": 7341,
+      "inputTokens": 1809,
+      "cachedTokens": 1232,
+      "outputTokens": 157,
+      "reasoningTokens": 0,
+      "costUsd": 0.0048081,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5064,
+      "attempts": 1,
+      "promptChars": 8326,
+      "inputTokens": 2081,
+      "cachedTokens": 1703,
+      "outputTokens": 165,
+      "reasoningTokens": 0,
+      "costUsd": 0.00432315,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5237,
+      "attempts": 1,
+      "promptChars": 9396,
+      "inputTokens": 2381,
+      "cachedTokens": 1975,
+      "outputTokens": 184,
+      "reasoningTokens": 0,
+      "costUsd": 0.00479475,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5924,
+      "attempts": 1,
+      "promptChars": 10848,
+      "inputTokens": 2803,
+      "cachedTokens": 2275,
+      "outputTokens": 171,
+      "reasoningTokens": 0,
+      "costUsd": 0.00514725,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5727,
+      "attempts": 1,
+      "promptChars": 11367,
+      "inputTokens": 2951,
+      "cachedTokens": 2697,
+      "outputTokens": 150,
+      "reasoningTokens": 0,
+      "costUsd": 0.00393135,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5949,
+      "attempts": 1,
+      "promptChars": 12069,
+      "inputTokens": 3158,
+      "cachedTokens": 2845,
+      "outputTokens": 179,
+      "reasoningTokens": 0,
+      "costUsd": 0.004632,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5741,
+      "attempts": 1,
+      "promptChars": 12502,
+      "inputTokens": 3289,
+      "cachedTokens": 3052,
+      "outputTokens": 171,
+      "reasoningTokens": 0,
+      "costUsd": 0.0042891,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5426,
+      "attempts": 1,
+      "promptChars": 13510,
+      "inputTokens": 3545,
+      "cachedTokens": 3183,
+      "outputTokens": 173,
+      "reasoningTokens": 0,
+      "costUsd": 0.00482715,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6065,
+      "attempts": 1,
+      "promptChars": 14506,
+      "inputTokens": 3790,
+      "cachedTokens": 3439,
+      "outputTokens": 183,
+      "reasoningTokens": 0,
+      "costUsd": 0.0050127,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6890,
+      "attempts": 1,
+      "promptChars": 17386,
+      "inputTokens": 4542,
+      "cachedTokens": 3684,
+      "outputTokens": 204,
+      "reasoningTokens": 0,
+      "costUsd": 0.00730245,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5877,
+      "attempts": 1,
+      "promptChars": 18187,
+      "inputTokens": 4749,
+      "cachedTokens": 4436,
+      "outputTokens": 178,
+      "reasoningTokens": 0,
+      "costUsd": 0.0050943,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6864,
+      "attempts": 1,
+      "promptChars": 20004,
+      "inputTokens": 5222,
+      "cachedTokens": 4643,
+      "outputTokens": 194,
+      "reasoningTokens": 0,
+      "costUsd": 0.0063939,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6126,
+      "attempts": 1,
+      "promptChars": 20424,
+      "inputTokens": 5347,
+      "cachedTokens": 5116,
+      "outputTokens": 199,
+      "reasoningTokens": 0,
+      "costUsd": 0.0053058,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6415,
+      "attempts": 1,
+      "promptChars": 20865,
+      "inputTokens": 5482,
+      "cachedTokens": 5241,
+      "outputTokens": 183,
+      "reasoningTokens": 0,
+      "costUsd": 0.0051408,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6285,
+      "attempts": 1,
+      "promptChars": 21243,
+      "inputTokens": 5598,
+      "cachedTokens": 5376,
+      "outputTokens": 181,
+      "reasoningTokens": 0,
+      "costUsd": 0.00508005,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6287,
+      "attempts": 1,
+      "promptChars": 22188,
+      "inputTokens": 5841,
+      "cachedTokens": 5492,
+      "outputTokens": 187,
+      "reasoningTokens": 0,
+      "costUsd": 0.0056811,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6312,
+      "attempts": 1,
+      "promptChars": 22471,
+      "inputTokens": 5918,
+      "cachedTokens": 5735,
+      "outputTokens": 197,
+      "reasoningTokens": 0,
+      "costUsd": 0.0052815,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6399,
+      "attempts": 1,
+      "promptChars": 23060,
+      "inputTokens": 6082,
+      "cachedTokens": 5812,
+      "outputTokens": 197,
+      "reasoningTokens": 0,
+      "costUsd": 0.00563085,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5606,
+      "attempts": 1,
+      "promptChars": 23858,
+      "inputTokens": 6311,
+      "cachedTokens": 5976,
+      "outputTokens": 162,
+      "reasoningTokens": 0,
+      "costUsd": 0.0053988,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5557,
+      "attempts": 1,
+      "promptChars": 24242,
+      "inputTokens": 6429,
+      "cachedTokens": 6205,
+      "outputTokens": 171,
+      "reasoningTokens": 0,
+      "costUsd": 0.00518625,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5756,
+      "attempts": 1,
+      "promptChars": 24475,
+      "inputTokens": 6494,
+      "cachedTokens": 6323,
+      "outputTokens": 161,
+      "reasoningTokens": 0,
+      "costUsd": 0.0048729,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6792,
+      "attempts": 1,
+      "promptChars": 25744,
+      "inputTokens": 6803,
+      "cachedTokens": 6388,
+      "outputTokens": 204,
+      "reasoningTokens": 0,
+      "costUsd": 0.0064524,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6843,
+      "attempts": 1,
+      "promptChars": 26950,
+      "inputTokens": 7123,
+      "cachedTokens": 6697,
+      "outputTokens": 208,
+      "reasoningTokens": 0,
+      "costUsd": 0.00664635,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6235,
+      "attempts": 1,
+      "promptChars": 27479,
+      "inputTokens": 7276,
+      "cachedTokens": 7017,
+      "outputTokens": 193,
+      "reasoningTokens": 0,
+      "costUsd": 0.0058911,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5830,
+      "attempts": 1,
+      "promptChars": 28236,
+      "inputTokens": 7472,
+      "cachedTokens": 7170,
+      "outputTokens": 167,
+      "reasoningTokens": 0,
+      "costUsd": 0.00570825,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6195,
+      "attempts": 1,
+      "promptChars": 29332,
+      "inputTokens": 7767,
+      "cachedTokens": 7366,
+      "outputTokens": 187,
+      "reasoningTokens": 0,
+      "costUsd": 0.0064383,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6207,
+      "attempts": 1,
+      "promptChars": 29894,
+      "inputTokens": 7930,
+      "cachedTokens": 7661,
+      "outputTokens": 195,
+      "reasoningTokens": 0,
+      "costUsd": 0.0061518,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5965,
+      "attempts": 1,
+      "promptChars": 30140,
+      "inputTokens": 7999,
+      "cachedTokens": 7824,
+      "outputTokens": 185,
+      "reasoningTokens": 0,
+      "costUsd": 0.0056982,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5493,
+      "attempts": 1,
+      "promptChars": 30666,
+      "inputTokens": 8131,
+      "cachedTokens": 7893,
+      "outputTokens": 182,
+      "reasoningTokens": 0,
+      "costUsd": 0.00591015,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4905,
+      "attempts": 1,
+      "promptChars": 31424,
+      "inputTokens": 8337,
+      "cachedTokens": 8025,
+      "outputTokens": 159,
+      "reasoningTokens": 0,
+      "costUsd": 0.00588225,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

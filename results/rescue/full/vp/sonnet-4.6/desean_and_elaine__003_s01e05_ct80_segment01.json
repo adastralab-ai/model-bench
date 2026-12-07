@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/003_s01e05_ct80_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes she overreacted to a very short time delay",
+          "attitude": "mildly exasperated but presenting logically"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is impatient and demands immediate responses, texting again just one minute after her first message"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her reaction to the brief delay, though it frames her impatience as a general trait."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "believes his specific actions are the root trigger for her negative emotional state",
+          "attitude": "blaming but trying to be analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he did something that caused her to feel a certain negative way, and she holds onto that feeling"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Elaine's view that something Desean did triggered the negative feeling."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row6",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "feels his lack of attention threatens her safety in the relationship",
+          "attitude": "apprehensive and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Elaine",
+          "viewpoint": "she acknowledges she feels insecure, triggered when Desean does not pay attention to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the link between Desean's inattention and Elaine's insecurity, but names Elaine rather than Desean as the target."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "deeply believes he is fundamentally indifferent to her",
+          "attitude": "distrustful and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he does not care about her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Elaine's belief that Desean does not care about her."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row28",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "feels deep compassion for the trauma she endured",
+          "attitude": "sympathetic and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "he feels bad and troubled hearing about what she went through, viewing her past experience as seriously wrong and hurtful"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his sympathy and distress about what she endured, though it conveys less depth of compassion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13652,
+      "attempts": 1,
+      "promptChars": 6789,
+      "inputTokens": 2165,
+      "cachedTokens": 0,
+      "outputTokens": 799,
+      "reasoningTokens": 0,
+      "costUsd": 0.01848,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8492,
+        "attempts": 1,
+        "promptChars": 4037,
+        "inputTokens": 1160,
+        "cachedTokens": 0,
+        "outputTokens": 594,
+        "reasoningTokens": 97,
+        "costUsd": 0.0088385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

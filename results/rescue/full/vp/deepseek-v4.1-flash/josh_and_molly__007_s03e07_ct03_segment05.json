@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/007_s03e07_ct03_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row1",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is unnecessarily indecisive about simple tasks",
+          "attitude": "frustrated and burdened"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint predicted; Molly sees Josh as indecisive about a simple choice."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row12",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he avoids conflict through silence rather than taking responsibility",
+          "attitude": "disappointed and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was ambivalent and afraid to tell me no or ask for more time, so he just didn't make a choice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his conflict avoidance and failure to choose, though the responsibility judgment is implicit."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row19",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is so immovable that extreme destruction felt like the only way to get his attention",
+          "attitude": "desperate and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he may not feel the need to make changes and needs to do work on himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures his perceived need to change but misses that Molly felt only extreme actions would get his attention."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row23",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is stubbornly fixated on the past and ignoring their recent progress",
+          "attitude": "dismissive of her critique"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was pressuring me to figure out what was going on while asking me not to talk"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 0,
+        "total": 2
+      },
+      "note": "Matches the labeled pair but substitutes a complaint about pressure for the view that Molly dwells on the past and overlooks their progress."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row28",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is arrogant and entirely disconnected from the reality of his own lack of effort",
+          "attitude": "furious and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he sits there with an attitude that I am being ridiculous and interrogating him, and he has not done the work he claims"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's dismissive attitude and the gap between his claimed and actual effort."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2589,
+      "attempts": 1,
+      "promptChars": 10829,
+      "inputTokens": 3012,
+      "cachedTokens": 128,
+      "outputTokens": 425,
+      "reasoningTokens": 0,
+      "costUsd": 0.001375968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6685,
+        "attempts": 1,
+        "promptChars": 5009,
+        "inputTokens": 1350,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

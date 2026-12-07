@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "008_s04e13_ct38_segment07__row27",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2687,
+      "attempts": 1,
+      "promptChars": 11290,
+      "inputTokens": 2982,
+      "cachedTokens": 0,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.004694,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row1",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's orientation is the driving force behind their relationship shift",
+          "attitude": "accepting but challenged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is polyamorous and wants to transition the relationship into polyamory"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's polyamorous orientation as the reason for the shift."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row4",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "wants to find a mutually comfortable dynamic despite fundamental differences",
+          "attitude": "committed but weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "the relationship has love but they need a dynamic comfortable for both of them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the goal of mutual comfort without naming their underlying differences."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row8",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "was so infatuated that she compromised her true self initially",
+          "attitude": "adoring but self-sacrificing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she was so captivating that Nadine hid and suppressed herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Nadine's infatuation led her to suppress who she was."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row20",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "provided the unconditional love needed for her self-discovery",
+          "attitude": "profoundly grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she was the first woman Nadine felt romantic desire for and offered unconditional love and freedom"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures unconditional love and the freedom it gave Nadine, but leaves self-discovery implicit."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row38",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's intrinsic desire for polyamory feels threatening or invalidating",
+          "attitude": "hurt and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "her desire-based approach hurts Christine's feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Christine's hurt but not the more specific sense of threat or invalidation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2729,
+      "attempts": 1,
+      "promptChars": 7660,
+      "inputTokens": 2217,
+      "cachedTokens": 128,
+      "outputTokens": 445,
+      "reasoningTokens": 0,
+      "costUsd": 0.001161468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7936,
+        "attempts": 1,
+        "promptChars": 4648,
+        "inputTokens": 1233,
+        "cachedTokens": 0,
+        "outputTokens": 470,
+        "reasoningTokens": 0,
+        "costUsd": 0.007781,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

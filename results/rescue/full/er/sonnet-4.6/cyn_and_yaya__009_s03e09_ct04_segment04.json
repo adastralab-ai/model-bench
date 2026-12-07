@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/009_s03e09_ct04_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row7",
+      "gold": {
+        "emotion": "feels willing to look inward and take responsibility",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and redirecting",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Defensiveness and redirection run counter to looking inward and taking responsibility."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row10",
+      "gold": {
+        "emotion": "feels encouraged by their resilience",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously relieved and reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Relief fits the avoided setback, but misses the encouragement she draws from their resilience."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row12",
+      "gold": {
+        "emotion": "feels motivated to continue the work",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and determined",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Hope and determination capture her motivation to keep working on the relationship."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row16",
+      "gold": {
+        "emotion": "feels profound gratitude and relief for Yaya's presence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally vulnerable and grateful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the gratitude, but vulnerability does not fully capture the relief that Yaya stayed."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row18",
+      "gold": {
+        "emotion": "feels a deep sense of reconnection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels warmly affirmed and reconnected",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Reconnection directly matches the core emotion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14851,
+      "attempts": 1,
+      "promptChars": 8824,
+      "inputTokens": 2804,
+      "cachedTokens": 0,
+      "outputTokens": 754,
+      "reasoningTokens": 0,
+      "costUsd": 0.019722,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7098,
+        "attempts": 1,
+        "promptChars": 3482,
+        "inputTokens": 976,
+        "cachedTokens": 0,
+        "outputTokens": 360,
+        "reasoningTokens": 0,
+        "costUsd": 0.005552,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

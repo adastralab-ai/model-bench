@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1090,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方在喝酒微醺状态下，想通过红包和调侃维持互动，最后故意装傻逗用户，享受被需要和拉扯的感觉。",
+    "原因": "用户先要钱，对方说没有，用户反问后，对方用“要什么”来俏皮地反将一军，延续暧昧玩笑。",
+    "情绪态度": "轻松、微醺、带点调情和试探，态度是玩笑式的。",
+    "社交意图": "情感维护，保持暧昧互动，推进关系。",
+    "沟通策略": "顺着玩笑接住，不较真，用俏皮话回应，维持轻松氛围。",
+    "回复": "要你少喝点，早点睡"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 10
+  },
+  "note": "分析抓住了玩笑感，但没串起对方从“木有”到“你要。我就有”再到“要什么”的进退变化，就断定对方故意装傻、享受被需要。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1893,
+      "attempts": 1,
+      "promptChars": 761,
+      "inputTokens": 483,
+      "cachedTokens": 256,
+      "outputTokens": 150,
+      "reasoningTokens": 0,
+      "costUsd": 0.000124818,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9947,
+        "attempts": 1,
+        "promptChars": 1196,
+        "inputTokens": 936,
+        "cachedTokens": 0,
+        "outputTokens": 244,
+        "reasoningTokens": 125,
+        "costUsd": 0.004312,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

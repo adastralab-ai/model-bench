@@ -1,0 +1,90 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/005_s01e04_ct81_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row12",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes their current issues with mistrust are deeply infected by his father's history",
+          "attitude": "wants intensely for her to understand he is not like his father"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint predicted; Alan's link between their mistrust and his father's history is missing."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row13",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "views cheating on her as an absolute, unforgivable line he will never cross",
+          "attitude": "fiercely committed and protective of her trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she would never forgive cheating; there is no way back after betrayal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that cheating would be irreversible, but frames it as Evelyn's refusal to forgive rather than Alan's own line he would never cross."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9968,
+      "attempts": 1,
+      "promptChars": 3802,
+      "inputTokens": 1124,
+      "cachedTokens": 128,
+      "outputTokens": 1776,
+      "reasoningTokens": 1617,
+      "costUsd": 0.002430768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10383,
+        "attempts": 1,
+        "promptChars": 2262,
+        "inputTokens": 618,
+        "cachedTokens": 0,
+        "outputTokens": 224,
+        "reasoningTokens": 0,
+        "costUsd": 0.003476,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

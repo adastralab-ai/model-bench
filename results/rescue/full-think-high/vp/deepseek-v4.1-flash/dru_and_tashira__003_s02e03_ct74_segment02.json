@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/003_s02e03_ct74_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is dissatisfied with their intimacy",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is unhappy with our sex life and texted me about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Dru's dissatisfaction with their sex life."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row5",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is dismissive and treating their intimacy as an annoyance",
+          "attitude": "critical and wounded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she frequently denies sex or responds with annoyance and reluctance"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her dismissiveness through refusals and annoyed responses."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row11",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he lacks confidence in his body and she is not physically attracted to him",
+          "attitude": "critical and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is more attracted to me than I am to him and is insecure about his weight, avoiding full nudity during sex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his body insecurity but describes her attraction as weaker rather than absent."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row22",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she desires to be without him entirely",
+          "attitude": "bitter and accusatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she wants to be alone with the kids"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Being alone with the kids implies excluding Dru, though not as explicitly or broadly as the gold."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row31",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is a genuinely good partner whom she risks losing due to her own issues",
+          "attitude": "appreciative and fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is a good guy, one of the best men I have been with, and I may lose him if I continue this way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both her appreciation of Dru and her fear of losing him if she continues this way."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8287,
+      "attempts": 1,
+      "promptChars": 7050,
+      "inputTokens": 2155,
+      "cachedTokens": 128,
+      "outputTokens": 1537,
+      "reasoningTokens": 1089,
+      "costUsd": 0.002453268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13550,
+        "attempts": 1,
+        "promptChars": 4563,
+        "inputTokens": 1310,
+        "cachedTokens": 0,
+        "outputTokens": 470,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

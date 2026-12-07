@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/006_s01e09_ct84_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row4",
+      "gold": {
+        "emotion": "feels exposed sharing a complicated past boundary detail",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and cautious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Caution partly captures her vulnerability, but guilt is not the same as feeling exposed."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row5",
+      "gold": {
+        "emotion": "feels overwhelmed by the memory of her own naivete and intense infatuation",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels excited but conflicted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Excitement captures the infatuation, but conflict misses her reaction to remembering her own naivete."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row6",
+      "gold": {
+        "emotion": "feels empathetic and securely connected to her story",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and mildly frustrated",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Confusion and frustration miss his empathy and sense of connection."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row7",
+      "gold": {
+        "emotion": "feels profoundly connected to the core essence of her partner",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Earnestness fits her delivery, but defensiveness misses the deep connection she feels."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row8",
+      "gold": {
+        "emotion": "feels devoted and determined to maintain their deep connection",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels reflective and determined",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 1
+      },
+      "note": "Determination matches well, though reflection does not capture her devotion to the connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7991,
+      "attempts": 1,
+      "promptChars": 6569,
+      "inputTokens": 2068,
+      "cachedTokens": 128,
+      "outputTokens": 1410,
+      "reasoningTokens": 1045,
+      "costUsd": 0.002274768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11257,
+        "attempts": 1,
+        "promptChars": 3224,
+        "inputTokens": 929,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005718,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

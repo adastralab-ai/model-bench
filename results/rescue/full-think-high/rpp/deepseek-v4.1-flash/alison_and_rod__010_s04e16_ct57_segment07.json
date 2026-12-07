@@ -1,0 +1,105 @@
+{
+  "task": "rpp",
+  "sampleId": "alison_and_rod/010_s04e16_ct57_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "010_s04e16_ct57_segment07__row9",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "010_s04e16_ct57_segment07__row12",
+      "gold": "mixed_transition",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "010_s04e16_ct57_segment07__row32",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3948,
+      "attempts": 1,
+      "promptChars": 5419,
+      "inputTokens": 1415,
+      "cachedTokens": 640,
+      "outputTokens": 495,
+      "reasoningTokens": 398,
+      "costUsd": 0.00083034,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 17976,
+      "attempts": 1,
+      "promptChars": 6132,
+      "inputTokens": 1633,
+      "cachedTokens": 1152,
+      "outputTokens": 2667,
+      "reasoningTokens": 2559,
+      "costUsd": 0.003351612,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8997,
+      "attempts": 1,
+      "promptChars": 11647,
+      "inputTokens": 3347,
+      "cachedTokens": 1536,
+      "outputTokens": 1404,
+      "reasoningTokens": 1287,
+      "costUsd": 0.002237316,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

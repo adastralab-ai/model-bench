@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 13,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "半赌气地试探你是否会坚持，也想看你的诚意",
+    "原因": "你连续邀约且之前承诺未被完全信任，对方用拒绝和调侃保持距离",
+    "情绪态度": "带点撒娇、防备和观望，并非完全冷淡",
+    "社交意图": "维护关系并试探对方真实意愿，避免硬推进",
+    "沟通策略": "表达想同行的心意，同时给足空间，不继续强劝",
+    "回复": "想和你一起去，不勉强"
+  },
+  "metrics": {
+    "动机": 0,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "把多次拒绝后的“你去吧”解读成赌气试探，缺乏依据；回复虽表达了心意并尊重对方选择，但较为被动。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7673,
+      "attempts": 1,
+      "promptChars": 691,
+      "inputTokens": 456,
+      "cachedTokens": 256,
+      "outputTokens": 696,
+      "reasoningTokens": 588,
+      "costUsd": 0.000448368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3283,
+        "attempts": 1,
+        "promptChars": 1057,
+        "inputTokens": 796,
+        "cachedTokens": 0,
+        "outputTokens": 207,
+        "reasoningTokens": 97,
+        "costUsd": 0.003662,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

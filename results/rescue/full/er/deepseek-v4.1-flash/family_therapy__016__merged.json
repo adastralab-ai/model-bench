@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/016/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/016/merged__row49",
+      "gold": {
+        "emotion": "feels unsure of how to explain his own positive shift",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and self-conscious",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his uncertainty, though self-consciousness adds an unsupported nuance."
+    },
+    {
+      "id": "family_therapy/016/merged__row85",
+      "gold": {
+        "emotion": "feels positive about socializing",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels positive and engaged",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the positive feeling but doesn't specify that it comes from seeing friends."
+    },
+    {
+      "id": "family_therapy/016/merged__row105",
+      "gold": {
+        "emotion": "feels a sense of shared experience with her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels moved and connected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling connected fits the shared experience; feeling moved is less clearly supported."
+    },
+    {
+      "id": "family_therapy/016/merged__row127",
+      "gold": {
+        "emotion": "feels proud of his potential progress and wants it recognized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels assertive and hopeful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Hope and assertiveness fit, but the prediction misses pride in his potential progress and wanting it recognized."
+    },
+    {
+      "id": "family_therapy/016/merged__row154",
+      "gold": {
+        "emotion": "feels willing to try new avenues despite previous setbacks",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels determined but uncertain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Determination despite uncertainty is close to his willingness to try a new approach."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2452,
+      "attempts": 1,
+      "promptChars": 6467,
+      "inputTokens": 1920,
+      "cachedTokens": 128,
+      "outputTokens": 296,
+      "reasoningTokens": 0,
+      "costUsd": 0.000893568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4943,
+        "attempts": 1,
+        "promptChars": 3130,
+        "inputTokens": 843,
+        "cachedTokens": 0,
+        "outputTokens": 318,
+        "reasoningTokens": 0,
+        "costUsd": 0.004866,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/003_s01e05_ct80_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes she overreacted to a very short time delay",
+          "attitude": "mildly exasperated but presenting logically"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Desean's view that Elaine overreacted to a brief delay."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "believes his specific actions are the root trigger for her negative emotional state",
+          "attitude": "blaming but trying to be analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he did something that made me feel a certain way and I hold onto that feeling"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Desean's action triggered a feeling Elaine holds onto, but leaves its negative nature implicit."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row6",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "feels his lack of attention threatens her safety in the relationship",
+          "attitude": "apprehensive and hurt"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses that Desean's lack of attention makes Elaine feel insecure."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "deeply believes he is fundamentally indifferent to her",
+          "attitude": "distrustful and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he does not care"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately paraphrases Elaine's belief that Desean is indifferent to her."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row28",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "feels deep compassion for the trauma she endured",
+          "attitude": "sympathetic and protective"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Desean's compassion for what Elaine endured."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 20688,
+      "attempts": 1,
+      "promptChars": 6789,
+      "inputTokens": 2130,
+      "cachedTokens": 128,
+      "outputTokens": 4074,
+      "reasoningTokens": 3720,
+      "costUsd": 0.005490168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12972,
+        "attempts": 1,
+        "promptChars": 3525,
+        "inputTokens": 1042,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0074435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

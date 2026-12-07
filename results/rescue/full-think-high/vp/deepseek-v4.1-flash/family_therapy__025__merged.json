@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/025/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/025/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he was able to listen and understand her",
+          "attitude": "appreciative and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he was able to listen to me and made me feel understood and heard, improving our communication"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Charles listened and Tracy felt understood."
+    },
+    {
+      "id": "family_therapy/025/merged__row18",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "her mother's boundaries are just arbitrary tools of dominance",
+          "attitude": "hostile and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she wants to control me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the accusation of control but not the specific view that Tracy's boundaries are arbitrary."
+    },
+    {
+      "id": "family_therapy/025/merged__row34",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he and Tracy are only struggling because of her",
+          "attitude": "guilty and burdensome"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles and Tracy",
+          "viewpoint": "they would never be in this counseling room if I had never been born; I am the problem that brought them here"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Includes Charles in the joint target and captures Anna's belief that she caused their struggles."
+    },
+    {
+      "id": "family_therapy/025/merged__row54",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "perceives her mother as primarily lashing out rather than trying to know her",
+          "attitude": "hurt but desiring closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she just lashes out at me all the time; I want her to spend more time with me and get to know me"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "I have a relationship with my dad that I would like to have with my mom"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Tracy's lashing out and Anna's wish for closeness; the extra comparison with Charles is supported."
+    },
+    {
+      "id": "family_therapy/025/merged__row72",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "believes she unfairly placed all the blame on him for the communication breakdown",
+          "attitude": "hurt but willing to repair"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she makes me feel it was entirely my fault and that I just want to throw blame around"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Charles's feeling that Tracy put all the blame on him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11470,
+      "attempts": 1,
+      "promptChars": 9957,
+      "inputTokens": 2687,
+      "cachedTokens": 128,
+      "outputTokens": 2121,
+      "reasoningTokens": 1697,
+      "costUsd": 0.003313668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6915,
+        "attempts": 1,
+        "promptChars": 5009,
+        "inputTokens": 1299,
+        "cachedTokens": 0,
+        "outputTokens": 423,
+        "reasoningTokens": 0,
+        "costUsd": 0.007476,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

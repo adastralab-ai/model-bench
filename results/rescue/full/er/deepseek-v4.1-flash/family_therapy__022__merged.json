@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/022/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/022/merged__row13",
+      "gold": {
+        "emotion": "feels lonely, anxious, and deeply misunderstood in her intentions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and lonely, wanting to be seen as caring",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures loneliness and wanting her care to be understood, but substitutes guilt for anxiety."
+    },
+    {
+      "id": "family_therapy/022/merged__row19",
+      "gold": {
+        "emotion": "feels overwhelmed by solo parenting responsibilities and craves support",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unsupported and pleading for backup",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling unsupported and wanting backup, but misses feeling overwhelmed by parenting alone."
+    },
+    {
+      "id": "family_therapy/022/merged__row26",
+      "gold": {
+        "emotion": "feels a desire to align and reduce tension",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels tentative and cautiously agreeable",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Cautious agreement captures the wish to align, though it leaves the aim of easing tension implicit."
+    },
+    {
+      "id": "family_therapy/022/merged__row34",
+      "gold": {
+        "emotion": "feels emotionally burnt out and disconnected",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and frustrated about lost communication",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Resignation about lost communication closely reflects disconnection, though frustration does not fully capture burnout."
+    },
+    {
+      "id": "family_therapy/022/merged__row40",
+      "gold": {
+        "emotion": "feels overwhelmed and hijacked by physiological flooding, deeply desiring regulation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels self-critical and regretful about her anger",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Identifies distress about her anger, but emphasizes regret rather than feeling physically overwhelmed and wanting to regain control."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2155,
+      "attempts": 1,
+      "promptChars": 8373,
+      "inputTokens": 2301,
+      "cachedTokens": 128,
+      "outputTokens": 344,
+      "reasoningTokens": 0,
+      "costUsd": 0.001065468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5764,
+        "attempts": 1,
+        "promptChars": 4370,
+        "inputTokens": 1097,
+        "cachedTokens": 0,
+        "outputTokens": 303,
+        "reasoningTokens": 0,
+        "costUsd": 0.005771,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

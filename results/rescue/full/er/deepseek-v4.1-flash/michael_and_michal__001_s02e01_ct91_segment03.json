@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/001_s02e01_ct91_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row23",
+      "gold": {
+        "emotion": "feels unfairly minimized despite believing he fulfills his obligations",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels indignant and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Indignation and defensiveness capture his sense that his efforts are unfairly dismissed."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row37",
+      "gold": {
+        "emotion": "feels overwhelmingly tired of the recurring circular arguments",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exhausted and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Exhaustion matches the weariness with repeated arguments; resentment is less clearly supported."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row49",
+      "gold": {
+        "emotion": "feels overwhelmingly angry and triggered by his complacency",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels furious and contemptuous",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Fury captures the core anger; contempt is not central to the gold emotion."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row64",
+      "gold": {
+        "emotion": "feels disconnected from her pain, retreating into intellectualization and justification",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels amused but defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness overlaps with self-justification, but amusement misses his detachment from her pain."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row72",
+      "gold": {
+        "emotion": "feels somber as he acknowledges the pragmatic but painful reality of his role in the dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guarded and analytical",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Analytical overlaps with his pragmatic framing, but neither label captures the somber acknowledgment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2505,
+      "attempts": 1,
+      "promptChars": 6648,
+      "inputTokens": 1954,
+      "cachedTokens": 128,
+      "outputTokens": 371,
+      "reasoningTokens": 0,
+      "costUsd": 0.000993768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6204,
+        "attempts": 1,
+        "promptChars": 3804,
+        "inputTokens": 1025,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.00586,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

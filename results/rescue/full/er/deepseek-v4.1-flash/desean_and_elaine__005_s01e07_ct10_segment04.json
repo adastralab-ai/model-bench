@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/005_s01e07_ct10_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row13",
+      "gold": {
+        "emotion": "feels unable to trust words that contradict his actions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and distrustful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her distrust; the conflicting words and actions explain why she feels it."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row24",
+      "gold": {
+        "emotion": "feels trapped by an impossible and unfair set of rules",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his frustration but misses the sense that the rules leave him no fair option."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row30",
+      "gold": {
+        "emotion": "feels deeply impacted by the reality that his love feels insufficient",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels cornered and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Conveys distress but misses the pain of realizing his love feels insufficient to her."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row34",
+      "gold": {
+        "emotion": "feels entirely unequipped to manage her triggers",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and overwhelmed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Uncertainty and overwhelm are close to feeling at a loss about how to handle her triggers."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row40",
+      "gold": {
+        "emotion": "feels newly determined to fight her own trauma response",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resistant and determined",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her resolve to push back against the trauma response."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2418,
+      "attempts": 1,
+      "promptChars": 9179,
+      "inputTokens": 2668,
+      "cachedTokens": 128,
+      "outputTokens": 355,
+      "reasoningTokens": 0,
+      "costUsd": 0.001188768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6824,
+        "attempts": 1,
+        "promptChars": 3649,
+        "inputTokens": 1041,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.006401,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

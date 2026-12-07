@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/008_s01e09_ct36_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row4",
+      "gold": {
+        "emotion": "feels a lingering echo of his past desperation and hopelessness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved but still raw from how close he came to giving up",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Still feeling raw about nearly giving up captures the lingering despair, though relief is not in the gold."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row5",
+      "gold": {
+        "emotion": "feels determined and clear-headed about his commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels earnest and emotionally urgent, proud of his breakthrough moment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Earnest urgency partly conveys determination, but pride misses his clarity about his commitment."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row6",
+      "gold": {
+        "emotion": "feels protective and deeply connected to her",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels tender and quietly vulnerable while expressing commitment",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Tenderness and commitment suggest closeness, but vulnerability misses his protective stance."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row7",
+      "gold": {
+        "emotion": "feels secure, hopeful, and unbreakable",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hopeful and emotionally settled, with quiet pride in the relationship's resilience",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 1
+      },
+      "note": "Hopefulness, emotional security, and faith in the relationship's resilience closely match."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12645,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1905,
+      "cachedTokens": 0,
+      "outputTokens": 645,
+      "reasoningTokens": 0,
+      "costUsd": 0.01539,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6190,
+        "attempts": 1,
+        "promptChars": 3181,
+        "inputTokens": 881,
+        "cachedTokens": 0,
+        "outputTokens": 317,
+        "reasoningTokens": 0,
+        "costUsd": 0.004932,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

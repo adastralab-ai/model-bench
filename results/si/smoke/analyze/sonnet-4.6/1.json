@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1,
+  "scenario": "言外之意-讽刺",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "调侃用户的提议不切实际",
+    "原因": "用户说让她来拿烟，但她连车费都没有，觉得这个提议很荒唐",
+    "情绪态度": "轻松调侃，带着一点无奈和自嘲",
+    "社交意图": "情感维护，推进关系，制造轻松氛围",
+    "沟通策略": "顺着她的玩笑接梗，同时引导话题，展示幽默感",
+    "回复": "那我给你发车费过去？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 0
+  },
+  "note": "分析抓住了调侃和自嘲，却没读出“我还来”是在反讽式地回绝邀请，回复反而把车费当成需要解决的问题，继续邀约。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8274,
+      "attempts": 1,
+      "promptChars": 784,
+      "inputTokens": 805,
+      "cachedTokens": 0,
+      "outputTokens": 164,
+      "reasoningTokens": 0,
+      "costUsd": 0.004875,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13139,
+        "attempts": 1,
+        "promptChars": 1126,
+        "inputTokens": 874,
+        "cachedTokens": 0,
+        "outputTokens": 349,
+        "reasoningTokens": 235,
+        "costUsd": 0.005238,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

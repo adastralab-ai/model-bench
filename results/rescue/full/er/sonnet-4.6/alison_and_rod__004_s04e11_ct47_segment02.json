@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/004_s04e11_ct47_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row26",
+      "gold": {
+        "emotion": "feels exposed but willing to own her pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Shame overlaps with feeling exposed, but self-criticism misses her willingness to own the pattern."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row40",
+      "gold": {
+        "emotion": "longs for him to initiate so she doesn't have to risk rejection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels longing and emotionally unmet",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the longing, but misses that she wants him to initiate so she can avoid risking rejection."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row52",
+      "gold": {
+        "emotion": "feels profound shame, anxiety, and exposure discussing their lack of sex",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels anxious and caught off guard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the anxiety, but being caught off guard does not capture the shame or exposure."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row63",
+      "gold": {
+        "emotion": "feels physically closed off as a result of emotional injury",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and quietly hurt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hurt and guardedness are close, though the prediction misses his specific withdrawal from physical intimacy."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row71",
+      "gold": {
+        "emotion": "feels deeply aware of the damage they are doing to each other",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and distressed about the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Distress fits, but resignation is not the same as recognizing the harm they are doing to each other."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11676,
+      "attempts": 1,
+      "promptChars": 6397,
+      "inputTokens": 1957,
+      "cachedTokens": 0,
+      "outputTokens": 643,
+      "reasoningTokens": 0,
+      "costUsd": 0.015516,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5465,
+        "attempts": 1,
+        "promptChars": 3146,
+        "inputTokens": 894,
+        "cachedTokens": 0,
+        "outputTokens": 389,
+        "reasoningTokens": 0,
+        "costUsd": 0.005678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

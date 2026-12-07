@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row7",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he continues to be dishonest in small ways",
+          "attitude": "critical and untrusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has been caught in little lies"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the small lies; only the ongoing nature is less explicit."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row17",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fears are unfounded and exaggerated",
+          "attitude": "invaliding of her anxiety"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fear about my contacts is not what she thinks it is"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alan's dismissal of her fears as unfounded, without explicitly conveying that he sees them as exaggerated."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row22",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she needs to change her view so he doesn't have to deal with the disagreement",
+          "attitude": "controlling of her reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she should realize my behavior is fine and stop disagreeing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's expectation that Evelyn change her view so the disagreements stop."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row29",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and prioritizes his own wants",
+          "attitude": "critical but trying to analyze it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he comes across as selfish and just wants what he wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Evelyn's view that Alan comes across as selfish and prioritizes his own wants."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "their current path is leading to total disconnection",
+          "attitude": "despairing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is prioritizing his own wants, leaving us just cohabitating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures disconnection through mere cohabitation, but adds blame that is not explicit in this turn."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9185,
+      "attempts": 1,
+      "promptChars": 7719,
+      "inputTokens": 2389,
+      "cachedTokens": 2176,
+      "outputTokens": 1850,
+      "reasoningTokens": 1450,
+      "costUsd": 0.002296956,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 17677,
+        "attempts": 1,
+        "promptChars": 3900,
+        "inputTokens": 1123,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.007576,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

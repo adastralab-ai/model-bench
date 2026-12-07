@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "alison_and_rod/011_s04e17_ct19_segment11",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "011_s04e17_ct19_segment11__row8",
+      "gold": "attack_attack",
+      "prediction": [
+        "attack_attack",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1372,
+      "attempts": 1,
+      "promptChars": 5396,
+      "inputTokens": 1379,
+      "cachedTokens": 768,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000323508,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

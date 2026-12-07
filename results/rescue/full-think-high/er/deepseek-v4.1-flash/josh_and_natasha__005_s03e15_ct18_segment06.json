@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/005_s03e15_ct18_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row9",
+      "gold": {
+        "emotion": "feels defensive about his stance with his partner",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels justified and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Directly captures his defensiveness about his stance."
+    },
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row12",
+      "gold": {
+        "emotion": "feels cautious and unsettled by the implication of the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels analytical and uneasy",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Unease matches feeling unsettled, though analytical describes her approach rather than her caution."
+    },
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row20",
+      "gold": {
+        "emotion": "feels repelled by being cast in a negative parental role",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels shocked and avoidant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Shock and the urge to push the thought away closely convey her repulsion."
+    },
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row22",
+      "gold": {
+        "emotion": "feels overwhelmed by new psychological insight and the work ahead",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and daunted",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both feeling overwhelmed by the realization and daunted by the work ahead."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5061,
+      "attempts": 1,
+      "promptChars": 5718,
+      "inputTokens": 1690,
+      "cachedTokens": 128,
+      "outputTokens": 794,
+      "reasoningTokens": 490,
+      "costUsd": 0.001422168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7470,
+        "attempts": 1,
+        "promptChars": 3502,
+        "inputTokens": 934,
+        "cachedTokens": 0,
+        "outputTokens": 296,
+        "reasoningTokens": 0,
+        "costUsd": 0.004828,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 59,
+  "scenario": "言外之意-暗示",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "反复邀约和提问寻求关注，最后用“想你呢”试探好感并道晚安",
+    "原因": "多次邀约与提问被冷淡回应，改用暧昧示好和晚安来缓和气氛",
+    "情绪态度": "带撒娇和试探，略失落但仍保持友好",
+    "社交意图": "边界管理，温和结束对话且不接暧昧",
+    "沟通策略": "礼貌回应晚安，回避“想你”的暧昧表达",
+    "回复": "晚安，早点休息"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析把反复追问混同为多次邀约，而回复虽礼貌地避开暧昧，却主要是顺势收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2908,
+      "attempts": 1,
+      "promptChars": 672,
+      "inputTokens": 437,
+      "cachedTokens": 256,
+      "outputTokens": 323,
+      "reasoningTokens": 217,
+      "costUsd": 0.000221718,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6588,
+        "attempts": 1,
+        "promptChars": 1033,
+        "inputTokens": 792,
+        "cachedTokens": 0,
+        "outputTokens": 166,
+        "reasoningTokens": 65,
+        "costUsd": 0.003244,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

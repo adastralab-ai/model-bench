@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/005_s03e14_ct18_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row21",
+      "gold": {
+        "emotion": "feels lonely and chronically overlooked",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overlooked and quietly resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling overlooked, but resignation is not quite loneliness."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row29",
+      "gold": {
+        "emotion": "feels a sobering clarity about her own reactions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels angry and self-protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Names the anger she is reflecting on rather than the sobering clarity of recognizing it."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row38",
+      "gold": {
+        "emotion": "feels chaotic inside, lacking a container for her emotions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and emotionally stuck",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling stuck suggests having no outlet, but misses the sense of inner chaos."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row45",
+      "gold": {
+        "emotion": "feels the heavy sorrow of her protective isolation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels lonely and vulnerably self-reliant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures loneliness and protective self-reliance, though it is less specific about sorrow."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row51",
+      "gold": {
+        "emotion": "feels deeply tender and wanting to bridge the gap",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels supportive and earnest",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Earnest support is close, though it leaves the tenderness and wish to reconnect implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7246,
+      "attempts": 1,
+      "promptChars": 6514,
+      "inputTokens": 1952,
+      "cachedTokens": 128,
+      "outputTokens": 1354,
+      "reasoningTokens": 1002,
+      "costUsd": 0.002172768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9799,
+        "attempts": 1,
+        "promptChars": 3501,
+        "inputTokens": 962,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.005604,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

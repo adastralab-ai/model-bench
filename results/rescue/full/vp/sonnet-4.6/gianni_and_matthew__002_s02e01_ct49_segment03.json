@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/002_s02e01_ct49_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row10",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "recalls how endangered Matthew's life was and steps in to support the story",
+          "attitude": "protective and concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's alcohol use caused him serious, life-threatening health consequences (heart rate of 175, doctors telling him he can never drink again)"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the life-threatening danger but omits that Gianni steps in to support Matthew's account."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row21",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "sees Matthew as fully present and capable of a real partnership now that he is sober",
+          "attitude": "deeply loving, grateful, and connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "since going to rehab, Matthew has become genuinely present and emotionally accessible, allowing them to truly connect and share life together for the first time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Matthew's presence after rehab makes a genuine partnership possible."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row22",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "always believed Matthew's true self was still there underneath the addiction",
+          "attitude": "unwaveringly steadfast and fiercely supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "even when Matthew was consumed by alcohol and couldn't function day-to-day, Gianni believed the real Matthew was still there inside, which is why he refused to give up on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's belief that Matthew's true self was still there beneath the addiction."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9755,
+      "attempts": 1,
+      "promptChars": 5293,
+      "inputTokens": 1545,
+      "cachedTokens": 0,
+      "outputTokens": 556,
+      "reasoningTokens": 0,
+      "costUsd": 0.012975,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5589,
+        "attempts": 1,
+        "promptChars": 3424,
+        "inputTokens": 903,
+        "cachedTokens": 0,
+        "outputTokens": 304,
+        "reasoningTokens": 0,
+        "costUsd": 0.004846,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

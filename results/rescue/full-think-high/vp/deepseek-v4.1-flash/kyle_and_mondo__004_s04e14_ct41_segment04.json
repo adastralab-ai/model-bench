@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/004_s04e14_ct41_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he forces me into a parental role by not communicating",
+          "attitude": "resentful and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he is noncommittal and sulky, making me feel like the adult calling the shots"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Kyle's noncommittal response puts Mondo back in the parental role."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row6",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he deliberately ruins positive moments with sullenness",
+          "attitude": "blaming and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he shuts down, stops listening, and ruins the good mood"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the shutdown and ruined mood, but leaves out the sense that Kyle does it deliberately."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row24",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "your friends require me to work too hard to follow along",
+          "attitude": "exhausted and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he wants me to come back to being dull and responsible and to stop having fun"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Kyle's reluctance to stop having fun, but misses the effort and isolation of trying to follow dinner conversation with Mondo's friends."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row33",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "you will abandon me if I voice my needs",
+          "attitude": "fearful and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he would turn away and walk away if I said what I need"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Kyle's expectation that Mondo will walk away if Kyle voices his needs."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7335,
+      "attempts": 1,
+      "promptChars": 7507,
+      "inputTokens": 2231,
+      "cachedTokens": 128,
+      "outputTokens": 1261,
+      "reasoningTokens": 898,
+      "costUsd": 0.002144868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6995,
+        "attempts": 1,
+        "promptChars": 4333,
+        "inputTokens": 1195,
+        "cachedTokens": 0,
+        "outputTokens": 404,
+        "reasoningTokens": 0,
+        "costUsd": 0.007026,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

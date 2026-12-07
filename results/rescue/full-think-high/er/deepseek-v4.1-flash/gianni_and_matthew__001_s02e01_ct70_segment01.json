@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/001_s02e01_ct70_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row9",
+      "gold": {
+        "emotion": "feels warmly amused and affectionate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels candid and slightly self-conscious",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Candidness fits the disclosure, but self-consciousness misses the warm amusement and affection."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row12",
+      "gold": {
+        "emotion": "feels delighted and cherished by the memory",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels nostalgic and warmly moved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Warm nostalgia is close, though it does not quite capture the delight of feeling cherished."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row17",
+      "gold": {
+        "emotion": "feels vulnerable, realizing the depth of his past avoidance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability matches; shame is less central than recognizing his past avoidance."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row20",
+      "gold": {
+        "emotion": "feels validated in his patience and deeply loving",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels relieved and deeply devoted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Devotion captures the love, while relief only partly captures feeling that his patience paid off."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row23",
+      "gold": {
+        "emotion": "feels curious and slightly unsettled by their communicative block",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels puzzled and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Puzzlement and anxiety are close to curiosity and unease, though they sound less exploratory."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4478,
+      "attempts": 1,
+      "promptChars": 8652,
+      "inputTokens": 2591,
+      "cachedTokens": 128,
+      "outputTokens": 813,
+      "reasoningTokens": 452,
+      "costUsd": 0.001715268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11263,
+        "attempts": 1,
+        "promptChars": 4021,
+        "inputTokens": 1089,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.006521,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

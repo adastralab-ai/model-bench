@@ -1,0 +1,138 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/001_s04e01_ct41_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row35",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he does not express his emotions enough",
+          "attitude": "frustrated and unsatisfied"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he needs to communicate and express more of his emotions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view that Rex does not express his emotions enough."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row37",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "his calm exterior hides repressed emotion that will inevitably explode",
+          "attitude": "anxious and untrusting of his calm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is repressing things and will later explode emotionally"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the repression and expected outburst, but omits Rex's outward calm."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row39",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "arguments with her escalate quickly to the threat of breaking up",
+          "attitude": "fearful and highly accommodating"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Rex's view that arguments with Joey feel like impending breakups."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row41",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she forces her way and invalidates his opinions",
+          "attitude": "resentful and feeling erased"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she always has to have her way and his opinions do not matter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rex's view that Joey insists on her way and dismisses his opinions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11694,
+      "attempts": 1,
+      "promptChars": 6286,
+      "inputTokens": 1927,
+      "cachedTokens": 128,
+      "outputTokens": 2357,
+      "reasoningTokens": 2053,
+      "costUsd": 0.003368868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10780,
+        "attempts": 1,
+        "promptChars": 3321,
+        "inputTokens": 950,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.00573,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

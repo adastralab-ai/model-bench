@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/004/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/004/merged__row2",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "struggles to express worries or problems",
+          "attitude": "observant and concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick is not good at talking about his worries or problems"
+        },
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel is not good at talking about his worries or problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Maria's view of Joel almost exactly; the extra Nick pairing is supported by the dialogue."
+    },
+    {
+      "id": "family_therapy/004/merged__row32",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "agrees with his assessment",
+          "attitude": "validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick is not used to talking and keeps things to himself; Maria has to drag things out of him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Maria's explanation but misses that she is agreeing with Joel's assessment."
+    },
+    {
+      "id": "family_therapy/004/merged__row55",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Family",
+          "viewpoint": "believes the family needs firm external intervention to stop arguing",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Therapist",
+          "viewpoint": "the Therapist's role when conflict arises is simply to tell everyone to shut up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the call for firm intervention but frames it as the therapist's role rather than the family's need."
+    },
+    {
+      "id": "family_therapy/004/merged__row107",
+      "gold": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "wants him to engage with her and assist her more frequently",
+          "attitude": "seeking connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "Joel does not play with her or help her enough and she wishes he would engage with her more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Laura's wish for Joel to play with her and help her more."
+    },
+    {
+      "id": "family_therapy/004/merged__row120",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "sees the conflict as bilateral but still highlights Joel's negative attitude",
+          "attitude": "assessing and analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel's attitude toward Nick is a problem that needs to change"
+        },
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick's attitude toward Joel is also a problem that needs to change"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures both sides of the conflict and highlights Joel's attitude, though it narrows that attitude to Nick."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12033,
+      "attempts": 1,
+      "promptChars": 7808,
+      "inputTokens": 2180,
+      "cachedTokens": 0,
+      "outputTokens": 776,
+      "reasoningTokens": 0,
+      "costUsd": 0.01818,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6563,
+        "attempts": 1,
+        "promptChars": 4071,
+        "inputTokens": 1091,
+        "cachedTokens": 0,
+        "outputTokens": 437,
+        "reasoningTokens": 0,
+        "costUsd": 0.007096,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

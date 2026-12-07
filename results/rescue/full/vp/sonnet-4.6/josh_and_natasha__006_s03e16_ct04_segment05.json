@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/006_s03e16_ct04_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is not following through on intimacy commitments",
+          "attitude": "frustrated but attempting to be patient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist's explanation helps him understand that Natasha's process is different from what he assumed, which is useful and clarifying"
+        },
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she was not following through on commitments to intimacy and closeness that she said she would make"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Josh's view that Natasha hasn't followed through on intimacy commitments; adds an unannotated view of the therapist."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row15",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he dismisses the positive things happening as unimportant",
+          "attitude": "defensive and disappointed in his reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Therapist",
+          "viewpoint": "the therapist is too casually dismissive of significant relationship events, treating serious issues as ordinary and unremarkable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes the dismissiveness but attributes it to the therapist instead of Josh and recasts positive developments as serious issues."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row21",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he expects constant progress and will deem the relationship a failure otherwise",
+          "attitude": "fearful of his expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he sets an unrealistic standard of constant weekly progress and she fears he will declare the relationship a failure if she does not meet it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Natasha's fear that Josh expects weekly progress and will otherwise see the relationship as a failure."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row31",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her progress is independently important and shouldn't be undercut by his feelings",
+          "attitude": "respectful and accountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "what she went through is genuinely important and his own feelings do not diminish that; he was unfair to her by qualifying his support with 'but'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's acknowledgment that Natasha's experience matters independently of his feelings and that he was unfair to qualify it."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row34",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "receives his repair and loves him in return",
+          "attitude": "loving and receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "she loves him deeply and is emotionally moved by what he has just expressed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Natasha's love and emotional receptiveness to Josh's repair."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16009,
+      "attempts": 1,
+      "promptChars": 8927,
+      "inputTokens": 2604,
+      "cachedTokens": 0,
+      "outputTokens": 891,
+      "reasoningTokens": 0,
+      "costUsd": 0.021177,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7627,
+        "attempts": 1,
+        "promptChars": 5374,
+        "inputTokens": 1393,
+        "cachedTokens": 0,
+        "outputTokens": 491,
+        "reasoningTokens": 0,
+        "costUsd": 0.008391,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

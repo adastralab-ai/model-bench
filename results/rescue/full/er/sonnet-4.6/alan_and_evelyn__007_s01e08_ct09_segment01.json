@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/007_s01e08_ct09_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row9",
+      "gold": {
+        "emotion": "desperately wants acknowledgment for his caretaking",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unappreciated and defensively resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unappreciated closely reflects his wish for acknowledgment, though the prediction emphasizes resentment over recognition for his care."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row13",
+      "gold": {
+        "emotion": "feels taken aback by the depth of his unspoken hurt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels surprised and quietly hurt",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her surprise, but treats the hurt as hers rather than what she is discovering in him."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row15",
+      "gold": {
+        "emotion": "feels genuinely unaware of his long-held resentment",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and caught off guard",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Being caught off guard fits her prior unawareness, but defensiveness misses the emphasis on genuine discovery."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row18",
+      "gold": {
+        "emotion": "feels aware of his own toxic cycle of resentment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and self-aware about his resentment",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his awareness of his resentment, though not quite his recognition of it as a recurring harmful pattern."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row23",
+      "gold": {
+        "emotion": "feels a sense of clarity about his own punitive detachment",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels sarcastically bitter and emotionally guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness overlaps with detachment, but the prediction reads the sarcastic tone without capturing his recognition of how he uses distance to punish."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13871,
+      "attempts": 1,
+      "promptChars": 6380,
+      "inputTokens": 1933,
+      "cachedTokens": 0,
+      "outputTokens": 768,
+      "reasoningTokens": 0,
+      "costUsd": 0.017319,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8212,
+        "attempts": 1,
+        "promptChars": 3295,
+        "inputTokens": 930,
+        "cachedTokens": 0,
+        "outputTokens": 403,
+        "reasoningTokens": 0,
+        "costUsd": 0.00589,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1835,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "不想现在答应见面，先含糊拖延",
+    "原因": "对方以麻将结束晚为由推脱，用户连续邀约追问带来压力",
+    "情绪态度": "敷衍、回避，想保持距离",
+    "社交意图": "自我保护、维护关系，避免继续施压",
+    "沟通策略": "轻松给台阶，停止追问，保留余地",
+    "回复": "好，你先忙，改天再说"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了暂不承诺的回避态度，但把保持距离说得过于确定，未点出既不想答应又不愿直接拒绝的两难；回复虽能降压，却只是把邀约推到改天。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2907,
+      "attempts": 1,
+      "promptChars": 625,
+      "inputTokens": 409,
+      "cachedTokens": 256,
+      "outputTokens": 302,
+      "reasoningTokens": 211,
+      "costUsd": 0.000204918,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5959,
+        "attempts": 1,
+        "promptChars": 976,
+        "inputTokens": 742,
+        "cachedTokens": 0,
+        "outputTokens": 211,
+        "reasoningTokens": 109,
+        "costUsd": 0.003594,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

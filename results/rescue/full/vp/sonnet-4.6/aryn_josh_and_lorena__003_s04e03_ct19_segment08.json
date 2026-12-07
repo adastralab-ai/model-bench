@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/003_s04e03_ct19_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes she fails to follow through on important symbolic repairs",
+          "attitude": "disappointed and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she promised to plan something as a symbolic act of repair but ultimately failed to follow through, undermining his trust in her ability to plan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lorena's failure to follow through on the promised symbolic repair."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row5",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "wants her to understand the underlying relational need rather than the logistical failure",
+          "attitude": "intense and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "the specific activity does not matter to him; what he values is the act of planning and sharing experiences with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that planning together matters more than the specific activity, though it leaves implicit that Josh wants Lorena to understand this."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row7",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes her excuses about money miss the entire point of his request",
+          "attitude": "dismissive of her barriers"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "even the simplest, cheapest shared plan would satisfy him; what he craves from her is the intention to plan together, not grand gestures"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Recognizes that a cheap plan would meet his need, but misses his criticism that Lorena's money explanations miss the point."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row12",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "views her explanation as a repetitive excuse he has heard before",
+          "attitude": "cynical and entirely unpersuaded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist's empathetic statement about the situation is understandable and relatable to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and reads agreement where the gold describes skepticism toward Lorena's repeated explanation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12037,
+      "attempts": 1,
+      "promptChars": 7565,
+      "inputTokens": 2184,
+      "cachedTokens": 0,
+      "outputTokens": 705,
+      "reasoningTokens": 0,
+      "costUsd": 0.017127,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7610,
+        "attempts": 1,
+        "promptChars": 4479,
+        "inputTokens": 1196,
+        "cachedTokens": 0,
+        "outputTokens": 411,
+        "reasoningTokens": 0,
+        "costUsd": 0.0070985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/003_s02e02_ct87_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row8",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "sees himself as the easygoing partner in contrast to the planning struggle",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Matthew's portrayal of himself as the easygoing partner."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row12",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes Gianni is the one who is truly controlling and rigid about plans",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he wants the entire trip planned out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly attributes rigid planning to Gianni, though the accusation of being controlling is implicit."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row32",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes Gianni views him as a buzzkill who requires special handling",
+          "attitude": "hurt and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has to step around me because I am sensitive and sober"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's belief that Gianni sees him as needing special handling, but omits the loss of his life-of-the-party role."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row59",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "believes Matthew will reliably choose withdrawal and avoidance",
+          "attitude": "pessimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is not going to go"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the immediate prediction that Matthew won't go, but not the broader expectation of habitual withdrawal."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row80",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "believes Matthew creates his own fragility and blames Gianni for it",
+          "attitude": "resentful and fed up"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is hard to please and constantly projects blame onto me, making me the cause of everything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the accusation that Matthew projects blame onto Gianni, but does not explicitly say that Matthew creates his own fragility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16636,
+      "attempts": 1,
+      "promptChars": 8030,
+      "inputTokens": 2405,
+      "cachedTokens": 128,
+      "outputTokens": 3372,
+      "reasoningTokens": 2968,
+      "costUsd": 0.004730268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8339,
+        "attempts": 1,
+        "promptChars": 4178,
+        "inputTokens": 1160,
+        "cachedTokens": 0,
+        "outputTokens": 499,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

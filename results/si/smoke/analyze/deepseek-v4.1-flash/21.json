@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 21,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用模糊回应保持距离，不想明确答应或拒绝",
+    "原因": "用户连续追问和评价性格让对方有些防备，用轻松方式回避",
+    "情绪态度": "轻松随意，略带敷衍和保留",
+    "社交意图": "试探边界，推进对话",
+    "沟通策略": "轻松接话，不施压，留出空间",
+    "回复": "那心情好了喊我"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "把回避归因于对方有防备，证据不足；回复虽轻松，却把接话交给对方，还可能暗示对方现在心情不好。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1267,
+      "attempts": 1,
+      "promptChars": 668,
+      "inputTokens": 418,
+      "cachedTokens": 128,
+      "outputTokens": 87,
+      "reasoningTokens": 0,
+      "costUsd": 0.000096084,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7152,
+        "attempts": 1,
+        "promptChars": 1016,
+        "inputTokens": 780,
+        "cachedTokens": 0,
+        "outputTokens": 196,
+        "reasoningTokens": 89,
+        "costUsd": 0.00352,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/007_s03e18_ct23_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row7",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "views her partner's coping mechanisms as stereotypically millennial",
+          "attitude": "affectionately teasing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "her thinking reflects a stereotypical millennial mindset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the millennial stereotype, though thinking is broader than coping."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row10",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Therapist",
+          "viewpoint": "sees the therapeutic space as loving and connected despite external political tensions",
+          "attitude": "feels connected and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "their Israeli-Jewish and Palestinian dynamic makes her anxious but she feels love and shared experience with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures love and shared experience despite political tension, but targets Christine rather than the therapist."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row13",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "recognizes her partner as a human who shares trauma rather than an enemy",
+          "attitude": "empathic and humanizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "her enemies are just people who are also trying to live and carry trauma"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the humanizing point about shared trauma but leaves its application to Christine implicit."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row16",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "hopes their relationship transforms into a lasting friendship",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she supports her and hopes their relationship continues and transforms over time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures support and hope for a lasting bond, without naming friendship specifically."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row18",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "views Christine as a profound catalyst for her personal growth",
+          "attitude": "deeply grateful and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she has learned and grown so much from being her partner and thanks her for creating that space"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Christine's role in Nadine's growth and Nadine's gratitude."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3151,
+      "attempts": 1,
+      "promptChars": 10269,
+      "inputTokens": 2957,
+      "cachedTokens": 128,
+      "outputTokens": 453,
+      "reasoningTokens": 0,
+      "costUsd": 0.001393068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6206,
+        "attempts": 1,
+        "promptChars": 5013,
+        "inputTokens": 1290,
+        "cachedTokens": 0,
+        "outputTokens": 470,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

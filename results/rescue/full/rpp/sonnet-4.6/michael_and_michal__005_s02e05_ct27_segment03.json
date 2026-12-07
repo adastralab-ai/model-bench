@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "005_s02e05_ct27_segment03__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6984,
+      "attempts": 1,
+      "promptChars": 11543,
+      "inputTokens": 3186,
+      "cachedTokens": 0,
+      "outputTokens": 243,
+      "reasoningTokens": 0,
+      "costUsd": 0.015519,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

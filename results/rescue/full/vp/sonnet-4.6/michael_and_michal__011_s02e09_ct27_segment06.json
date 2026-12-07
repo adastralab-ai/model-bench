@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/011_s02e09_ct27_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row13",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he experienced an anxiety-inducing event",
+          "attitude": "concerned and focused on his state"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he experienced something anxiety-inducing this week that is important to discuss"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the anxiety-inducing event and Michal's wish to discuss it."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row16",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he rarely shows anxiety",
+          "attitude": "surprised by his reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he rarely gets anxious, so his current anxiety is unusual and noteworthy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how unusual it is for Michael to show anxiety."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row18",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "I offloaded my stress onto him",
+          "attitude": "guilty and self-reflective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "she may have transferred her anxiety onto him, making him carry the emotional burden she used to carry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Michal wondering whether she shifted her anxiety onto Michael."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row26",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he dumped his anxiety onto me instead of managing it",
+          "attitude": "resentful and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he offloads his anxiety onto her by talking about his worries, which stresses her out rather than helping either of them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the offloading and its impact on Michal, but adds that it helped neither of them."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row39",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is fun and her favorite person to spend time with",
+          "attitude": "deeply fond and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is her favorite person to spend time with and is genuinely fun"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches both that Michael is fun and that he is her favorite person to spend time with."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11591,
+      "attempts": 1,
+      "promptChars": 7851,
+      "inputTokens": 2310,
+      "cachedTokens": 0,
+      "outputTokens": 748,
+      "reasoningTokens": 0,
+      "costUsd": 0.01815,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6555,
+        "attempts": 1,
+        "promptChars": 4564,
+        "inputTokens": 1242,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

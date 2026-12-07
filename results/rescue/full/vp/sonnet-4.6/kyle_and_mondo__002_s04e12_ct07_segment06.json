@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/002_s04e12_ct07_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row1",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "forces unfair ultimatums regarding the relationship",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo gave Kyle an ultimatum about the relationship terms"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the relationship ultimatum but leaves Kyle's sense that it was unfair implicit."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row9",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "becomes unpredictable and emotionally distant when intoxicated",
+          "attitude": "fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle becomes a different, untrustworthy person when intoxicated and drifts away, causing Mondo deep fear and emotional distress"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle changing and drifting away when intoxicated, though 'untrustworthy' is stronger than 'unpredictable.'"
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row11",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "is overbearing, naggy, and unrealistic",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo is overprotective, naggy, overreacting, and over-analyzing, rooted in childhood issues, and unrealistically restricts Kyle's freedom"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches Kyle's view that Mondo is overbearing, naggy, and unrealistic."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row12",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "acts too parental rather than like a partner",
+          "attitude": "rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo acts like a parent rather than an equal partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Kyle's view that Mondo acts like a parent rather than a partner."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row28",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "is an amazing partner worthy of deep consideration",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo is an amazing partner whose emotional wellbeing deserves genuine consideration in Kyle's decisions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Kyle's appreciation of Mondo and belief that his feelings deserve genuine consideration."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13266,
+      "attempts": 1,
+      "promptChars": 9581,
+      "inputTokens": 2708,
+      "cachedTokens": 0,
+      "outputTokens": 757,
+      "reasoningTokens": 0,
+      "costUsd": 0.019479,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6683,
+        "attempts": 1,
+        "promptChars": 4782,
+        "inputTokens": 1298,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

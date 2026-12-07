@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 1923,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5042,
+      "attempts": 1,
+      "promptChars": 980,
+      "inputTokens": 669,
+      "cachedTokens": 512,
+      "outputTokens": 787,
+      "reasoningTokens": 775,
+      "costUsd": 0.000497286,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "言外之意-幽默",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 1
+  },
+  "note": null
+}

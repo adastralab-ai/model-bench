@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "001_s02e01_ct74_segment01__row34",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "withdraw_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5127,
+      "attempts": 1,
+      "promptChars": 11840,
+      "inputTokens": 3436,
+      "cachedTokens": 0,
+      "outputTokens": 190,
+      "reasoningTokens": 0,
+      "costUsd": 0.01565925,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

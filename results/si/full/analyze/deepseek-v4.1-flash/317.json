@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 317,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方觉得被冷落或试探后失去耐心，想结束对话",
+    "原因": "用户之前回复冷淡（只回“嗯”），又连续追问位置，对方感到被催促且未得到足够热情回应",
+    "情绪态度": "略带不满、冷淡、防御",
+    "社交意图": "情感维护、化解冲突",
+    "沟通策略": "软化语气，表达理解，不追问，留出空间",
+    "回复": "好，那你歇着"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析把婉拒见面笼统地理解为想结束对话，推测对方被冷落或试探的依据不足，也没考虑对方刚到家又嫌热、可能只想休息；回复得体，但主要是顺势收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1830,
+      "attempts": 1,
+      "promptChars": 590,
+      "inputTokens": 368,
+      "cachedTokens": 128,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000096984,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7569,
+        "attempts": 1,
+        "promptChars": 945,
+        "inputTokens": 719,
+        "cachedTokens": 0,
+        "outputTokens": 168,
+        "reasoningTokens": 62,
+        "costUsd": 0.003118,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

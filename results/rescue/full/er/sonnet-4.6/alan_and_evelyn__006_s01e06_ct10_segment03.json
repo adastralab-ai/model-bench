@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/006_s01e06_ct10_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row12",
+      "gold": {
+        "emotion": "feels dismissed and misled by his actions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and compelled to justify her grievances",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures her hurt but misses the specific sense of being dismissed and misled."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row14",
+      "gold": {
+        "emotion": "feels desperate to justify her unhappiness against his accusations",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and validated in her pain",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness fits, but feeling validated is not the same as needing to justify her unhappiness."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row18",
+      "gold": {
+        "emotion": "feels entirely depleted and empty of motivation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally exhausted and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Exhaustion and resignation capture his depletion and loss of motivation."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row23",
+      "gold": {
+        "emotion": "feels deeply unsure and helpless about how to fix it",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels lost and helpless about the relationship",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling lost and helpless closely matches not knowing how to fix the relationship."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row30",
+      "gold": {
+        "emotion": "feels scrutinized and wants the therapist's external judgment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and seeking external validation for giving up",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes that he wants an outside view, but misses feeling scrutinized and assumes he wants permission to give up."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12289,
+      "attempts": 1,
+      "promptChars": 7596,
+      "inputTokens": 2232,
+      "cachedTokens": 0,
+      "outputTokens": 672,
+      "reasoningTokens": 0,
+      "costUsd": 0.016776,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7054,
+        "attempts": 1,
+        "promptChars": 4144,
+        "inputTokens": 1107,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.006526,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

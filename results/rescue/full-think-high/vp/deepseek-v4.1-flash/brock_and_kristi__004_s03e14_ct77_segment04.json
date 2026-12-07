@@ -1,0 +1,114 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/004_s03e14_ct77_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row1",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she didn't truly choose him",
+          "attitude": "feels like a backup option"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Brock's feeling that Kristi saw him as a backup."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row7",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he was always her primary choice",
+          "attitude": "wants him to see her loyalty"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is the one she chose and keeps choosing, but he doubts her commitment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Brock was Kristi's choice and that she continues to choose him."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row20",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is deeply valued",
+          "attitude": "wants him to feel secure in her love"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is deeply loved by her but does not believe her love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Kristi deeply loves Brock, though it states his disbelief more firmly than she does."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7888,
+      "attempts": 1,
+      "promptChars": 4420,
+      "inputTokens": 1316,
+      "cachedTokens": 128,
+      "outputTokens": 1755,
+      "reasoningTokens": 1513,
+      "costUsd": 0.002463168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7855,
+        "attempts": 1,
+        "promptChars": 2860,
+        "inputTokens": 823,
+        "cachedTokens": 0,
+        "outputTokens": 304,
+        "reasoningTokens": 0,
+        "costUsd": 0.004686,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

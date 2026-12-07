@@ -1,0 +1,19 @@
+{
+  "name": "model-bench",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "rescue": "tsx --env-file-if-exists=.env.local src/rescue/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "si": "tsx --env-file-if-exists=.env.local src/si/cli.ts"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

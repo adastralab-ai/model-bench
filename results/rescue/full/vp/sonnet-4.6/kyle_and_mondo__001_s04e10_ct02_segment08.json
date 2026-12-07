@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/001_s04e10_ct02_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row10",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views the dynamic as forcing him into a parental role due to Kyle's accessibility needs",
+          "attitude": "frustrated and burdened by the imbalance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle needs constant caretaking due to his deafness, making Mondo feel like an unwanted parental figure rather than an equal partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unwanted parental role but overstates Kyle's accessibility needs as constant caretaking."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row18",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "perceives Kyle as demanding and uncompromising regarding his sexual exploration",
+          "attitude": "threatened and destabilized by the lack of choice"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle issued a non-negotiable ultimatum demanding an open relationship, giving Mondo no real choice but to accept or leave"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The ultimatum framing captures Kyle's uncompromising stance and Mondo's sense of having no choice."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row21",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "refuses to let the relationship dictate his boundaries",
+          "attitude": "protective of his own freedom"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo's preference for monogamy feels constraining and confining to Kyle"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle's resistance to being constrained, though it narrows that stance to Mondo's preference for monogamy."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row22",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "admires Kyle's fierce independence even though it hurts him",
+          "attitude": "loving but highly conflicted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Mondo deeply loves Kyle but would personally choose not to have an open relationship if the decision were his alone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Mondo's love and conflicting preference but misses that Kyle's independence is part of what Mondo loves about him."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row25",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "prioritizes Kyle's happiness and fulfillment over his own anxiety",
+          "attitude": "deeply loving and accommodating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle is someone Mondo adores so deeply that Mondo feels compelled to suppress his own anxiety and sacrifice his preference in order to fulfill Kyle's identity needs and happiness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely captures Mondo putting Kyle's happiness and fulfillment ahead of his own anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15548,
+      "attempts": 1,
+      "promptChars": 8394,
+      "inputTokens": 2476,
+      "cachedTokens": 0,
+      "outputTokens": 891,
+      "reasoningTokens": 0,
+      "costUsd": 0.020793,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9070,
+        "attempts": 1,
+        "promptChars": 5007,
+        "inputTokens": 1345,
+        "cachedTokens": 0,
+        "outputTokens": 494,
+        "reasoningTokens": 0,
+        "costUsd": 0.008301,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

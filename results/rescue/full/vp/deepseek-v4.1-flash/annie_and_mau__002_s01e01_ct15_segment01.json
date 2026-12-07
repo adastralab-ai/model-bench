@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/002_s01e01_ct15_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau is not as easy to deal with as he claims",
+          "attitude": "disbelieving and challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is the one who is difficult and complicated, not her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Annie's challenge to Mau's claim that he is easy to deal with, but adds a comparison with herself."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row15",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "believes her grand gestures are ultimately about what she wants, not what he needs",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she does what she wants for him rather than what he wants her to do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Mau's criticism that Annie prioritizes what she wants to do over what he wants from her."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row26",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau has framed their relationship solely through the lens of their mismatched sexual appetites",
+          "attitude": "resigned to his perspective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he would describe them as sexually incompatible because he always wants sex and she never does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly attributes the mismatched-appetite framing to Mau, though it does not emphasize how exclusively he relied on it."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row30",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau's demands were disordered, overwhelming, and held the entire relationship hostage",
+          "attitude": "highly critical and boundary-setting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he had a sex addiction and a disordered relationship to sex and sexuality"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Annie's past view of Mau's sexuality as disordered, but misses the pressure of his demands and their effect on the whole relationship."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row38",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she navigates the emotional world with a grace that highlights his own profound struggle",
+          "attitude": "admiring and slightly sorrowful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she is emotionally attached to life and walks effortlessly on top of what he struggles to hold back"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Preserves the contrast between Annie's emotional ease and Mau's struggle."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2873,
+      "attempts": 1,
+      "promptChars": 8821,
+      "inputTokens": 2584,
+      "cachedTokens": 128,
+      "outputTokens": 430,
+      "reasoningTokens": 0,
+      "costUsd": 0.001253568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6659,
+        "attempts": 1,
+        "promptChars": 4882,
+        "inputTokens": 1331,
+        "cachedTokens": 0,
+        "outputTokens": 494,
+        "reasoningTokens": 0,
+        "costUsd": 0.008266,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

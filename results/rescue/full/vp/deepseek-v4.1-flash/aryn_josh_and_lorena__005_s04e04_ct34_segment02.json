@@ -1,0 +1,179 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/005_s04e04_ct34_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row1",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes they are trapped together in a negative cycle",
+          "attitude": "resigned but united"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "he and she are stuck in a deep hole and losing hope"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lorena's sense that she and Josh are stuck together in a worsening situation."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row15",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he is operating on unspoken hierarchical rules",
+          "attitude": "critical"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "believes she is benefiting from unspoken hierarchy",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "he is not fully aligned with the others about what's going on"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she is not fully aligned with the others about what's going on"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Recovers both pairings, but general misalignment misses the unspoken hierarchy and each person's role in it."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row18",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "feels he stripped her of all negotiation rights after her mistake",
+          "attitude": "disempowered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he believed she lost all rights to have a say in their relationship after she cheated"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Aryn's sense that Josh no longer saw her as entitled to a say after she cheated."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row28",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "believes Aryn lost the right to control due to her betrayal",
+          "attitude": "distrustful and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she should be given less control after cheating on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's wish to give Aryn less control because she cheated, though it softens the idea that she forfeited that right."
+    },
+    {
+      "id": "aryn_josh_and_lorena/005_s04e04_ct34_segment02__row33",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "sees Aryn as holding the ultimate decision-making power in her own relationship with Josh",
+          "attitude": "frustrated and secondary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "he is not the main decision-maker; Aryn controls access to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Recognizes Aryn's control over access to Josh, but names Josh rather than Aryn as the target."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3006,
+      "attempts": 1,
+      "promptChars": 7354,
+      "inputTokens": 2225,
+      "cachedTokens": 128,
+      "outputTokens": 472,
+      "reasoningTokens": 0,
+      "costUsd": 0.001196268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7317,
+        "attempts": 1,
+        "promptChars": 4593,
+        "inputTokens": 1294,
+        "cachedTokens": 0,
+        "outputTokens": 550,
+        "reasoningTokens": 35,
+        "costUsd": 0.0087335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

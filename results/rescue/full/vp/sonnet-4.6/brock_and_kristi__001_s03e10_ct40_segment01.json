@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/001_s03e10_ct40_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row3",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes Kristi viewed his continued church attendance as a personal betrayal",
+          "attitude": "feeling judged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she saw his continued church attendance as a betrayal of her after she left"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's belief that Kristi saw his continued attendance as a personal betrayal."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row5",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "understands that she was deeply hurt by the institution",
+          "attitude": "validating her perspective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "the church deeply hurt her, making his continued attendance incomprehensible and hurtful to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's recognition that the church deeply hurt Kristi, with relevant context about his continued attendance."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row7",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "experienced her behavior as pushing and yelling",
+          "attitude": "resistant and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she pressured and yelled at him to leave the church, which made him less willing to do so, and they could not stop fighting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's experience of being pressured and yelled at, as well as his resistance."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row9",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "felt he was unreachable and unsupportive during her crisis",
+          "attitude": "longing for alliance but feeling abandoned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he failed to hear her or stand by her, leaving her feeling profoundly alone for a long time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Kristi's sense that Brock did not hear or support her and that she was left feeling alone."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10742,
+      "attempts": 1,
+      "promptChars": 7585,
+      "inputTokens": 2277,
+      "cachedTokens": 0,
+      "outputTokens": 696,
+      "reasoningTokens": 0,
+      "costUsd": 0.017271,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6404,
+        "attempts": 1,
+        "promptChars": 4418,
+        "inputTokens": 1215,
+        "cachedTokens": 0,
+        "outputTokens": 401,
+        "reasoningTokens": 0,
+        "costUsd": 0.007046,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "kyle_and_mondo/003_s04e14_ct20_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "003_s04e14_ct20_segment01__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4160,
+      "attempts": 1,
+      "promptChars": 8112,
+      "inputTokens": 2158,
+      "cachedTokens": 640,
+      "outputTokens": 454,
+      "reasoningTokens": 350,
+      "costUsd": 0.00100404,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

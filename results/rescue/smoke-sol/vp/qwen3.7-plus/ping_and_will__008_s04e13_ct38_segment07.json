@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "qwen3.7-plus",
+  "modelId": "qwen/qwen3.7-plus",
+  "items": [
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row8",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "acknowledges he is making some effort",
+          "attitude": "guarded and hesitant to give full credit"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is making more effort to spend time together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Ping's acknowledgment that Will is making more effort."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row10",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is incapable of deep presence and relies on distracting behavior",
+          "attitude": "critical and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is incapable of being present and is constantly distracted"
+        },
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his attempts at connection are conditional and obnoxious rather than genuine"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his inability to be present and his distractibility; the claim that his attempts are not genuine goes beyond the gold."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row22",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his attempts at flirtation are obnoxious and block genuine depth",
+          "attitude": "critical and rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his behavior is obnoxious and prevents deep conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that his behavior is obnoxious and blocks depth, but does not specify the attempted flirtation."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row37",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is entirely absorbed in his own issues and blind to the damage he causes",
+          "attitude": "hostile and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is self-absorbed and blind to the negative impact of his behavior"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches both his self-absorption and his blindness to the harm he causes."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row38",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is an immature child stuck in his own world rather than a true partner",
+          "attitude": "contemptuous and weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is emotionally immature and isolated in his own world"
+        },
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is not a true partner or kindred spirit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Together, the predictions capture his immaturity, his being stuck in his own world, and Ping's view that he is not a true partner."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13408,
+      "attempts": 1,
+      "promptChars": 9697,
+      "inputTokens": 2917,
+      "cachedTokens": null,
+      "outputTokens": 730,
+      "reasoningTokens": 0,
+      "costUsd": 0.00186784,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7982,
+        "attempts": 1,
+        "promptChars": 5351,
+        "inputTokens": 1438,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.0084635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

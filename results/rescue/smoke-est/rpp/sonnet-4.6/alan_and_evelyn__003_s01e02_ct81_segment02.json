@@ -1,0 +1,353 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "003_s01e02_ct81_segment02__row8",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row9",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row10",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row11",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "constructive_alignment"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row19",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row23",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row25",
+      "gold": "mixed_transition",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row34",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row35",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6833,
+      "attempts": 1,
+      "promptChars": 5481,
+      "inputTokens": 1464,
+      "cachedTokens": 0,
+      "outputTokens": 169,
+      "reasoningTokens": 0,
+      "costUsd": 0.0079515,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5988,
+      "attempts": 1,
+      "promptChars": 5682,
+      "inputTokens": 1528,
+      "cachedTokens": 1367,
+      "outputTokens": 215,
+      "reasoningTokens": 0,
+      "costUsd": 0.00416535,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4735,
+      "attempts": 1,
+      "promptChars": 6008,
+      "inputTokens": 1625,
+      "cachedTokens": 1431,
+      "outputTokens": 188,
+      "reasoningTokens": 0,
+      "costUsd": 0.0039033,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5270,
+      "attempts": 1,
+      "promptChars": 6342,
+      "inputTokens": 1726,
+      "cachedTokens": 1528,
+      "outputTokens": 181,
+      "reasoningTokens": 0,
+      "costUsd": 0.0038424,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4430,
+      "attempts": 1,
+      "promptChars": 6599,
+      "inputTokens": 1800,
+      "cachedTokens": 1629,
+      "outputTokens": 157,
+      "reasoningTokens": 0,
+      "costUsd": 0.00341145,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6236,
+      "attempts": 1,
+      "promptChars": 8254,
+      "inputTokens": 2290,
+      "cachedTokens": 1703,
+      "outputTokens": 221,
+      "reasoningTokens": 0,
+      "costUsd": 0.00595365,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5049,
+      "attempts": 1,
+      "promptChars": 9284,
+      "inputTokens": 2590,
+      "cachedTokens": 2193,
+      "outputTokens": 187,
+      "reasoningTokens": 0,
+      "costUsd": 0.00487815,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6263,
+      "attempts": 1,
+      "promptChars": 9475,
+      "inputTokens": 2648,
+      "cachedTokens": 2493,
+      "outputTokens": 222,
+      "reasoningTokens": 0,
+      "costUsd": 0.00458565,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5796,
+      "attempts": 1,
+      "promptChars": 9756,
+      "inputTokens": 2734,
+      "cachedTokens": 2551,
+      "outputTokens": 209,
+      "reasoningTokens": 0,
+      "costUsd": 0.00451305,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6027,
+      "attempts": 1,
+      "promptChars": 12222,
+      "inputTokens": 3496,
+      "cachedTokens": 2637,
+      "outputTokens": 197,
+      "reasoningTokens": 0,
+      "costUsd": 0.00689385,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6305,
+      "attempts": 1,
+      "promptChars": 12531,
+      "inputTokens": 3583,
+      "cachedTokens": 3399,
+      "outputTokens": 212,
+      "reasoningTokens": 0,
+      "costUsd": 0.0048162,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/003_s03e03_ct62_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row5",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes Ping is unapproachable",
+          "attitude": "feels unsafe opening up to her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "their sex life is absent, communication is nil, and he cannot tell her anything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "His feeling that he cannot tell her anything captures her unapproachability; the sex-life detail is incidental."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row6",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes Ping twists harmless requests into personal attacks",
+          "attitude": "feels frustrated by her irrationality"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she turns a simple golf request into an accusation that he always chooses other people over her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how she turns a harmless request into a personal grievance."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row9",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes her mind creates unreasonable narratives",
+          "attitude": "judges her logic as fundamentally flawed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "in her mind he is choosing everything over her, even when he only asked to play golf"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The contrast with the simple golf request conveys that Will sees her interpretation as unreasonable."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row14",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "believes Will constantly plays the victim",
+          "attitude": "feels dismissive of his expressed helplessness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is always a victim"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "In context, 'always a victim' closely matches her view that he constantly plays the victim."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row15",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes she is hypocritical in how she handles vulnerability",
+          "attitude": "angry that his feelings are minimized while hers demand attention"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she goes off about him leaving the area and plays the victim"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Treats a hypothetical accusation as literal and misses Will's point about a double standard for whose feelings get heard."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7048,
+      "attempts": 1,
+      "promptChars": 8017,
+      "inputTokens": 2412,
+      "cachedTokens": 128,
+      "outputTokens": 1378,
+      "reasoningTokens": 948,
+      "costUsd": 0.002339568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9077,
+        "attempts": 1,
+        "promptChars": 4349,
+        "inputTokens": 1194,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

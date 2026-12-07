@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/010_s04e16_ct57_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row4",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is fundamentally supportive of his career",
+          "attitude": "appreciative but protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she has always been incredibly supportive of his career and he would not be where he is without her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rod's view that Alison has been essential to his career."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row14",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is bold and loud, which is attractive but overwhelming",
+          "attitude": "respectful but feeling suppressed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is bold and loud, which is attractive but sometimes overwhelming, causing him to take a back seat in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the appeal of Alison's boldness and how it can overwhelm him."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row24",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is acting superior by analyzing her 'awareness'",
+          "attitude": "resentful and challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she is uncertain whether Rod truly understands that the therapy process is giving her enlightenment and awareness, and she questions his assumption about her experience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her challenge to Rod's assumptions but softens her criticism that he is acting superior."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row30",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he consistently avoids his own reflection by focusing entirely on her",
+          "attitude": "frustrated and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he always makes everything about her, which triggers a strong negative reaction in her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her frustration with his constant focus on her, but omits that she sees it as avoiding self-reflection."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row37",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is much more lovable when he takes up space and speaks up",
+          "attitude": "fond and strongly connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she likes him more right now than she has in weeks because he actually spoke up and owned his space"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her renewed affection for Rod because he spoke up and took up space."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13970,
+      "attempts": 1,
+      "promptChars": 8185,
+      "inputTokens": 2578,
+      "cachedTokens": 0,
+      "outputTokens": 798,
+      "reasoningTokens": 0,
+      "costUsd": 0.019704,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6941,
+        "attempts": 1,
+        "promptChars": 4688,
+        "inputTokens": 1270,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "007_s04e06_ct34_segment03__row19",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10037,
+      "attempts": 1,
+      "promptChars": 8452,
+      "inputTokens": 2310,
+      "cachedTokens": 640,
+      "outputTokens": 1537,
+      "reasoningTokens": 1417,
+      "costUsd": 0.00234924,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 987,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "提醒你务实，暗示别画饼，也在筛选真诚",
+    "原因": "你夸她追求者多又说还好遇到，她警惕甜言蜜语",
+    "情绪态度": "理性、防御、轻微试探",
+    "社交意图": "展现真诚、维护好感、避免被当成画饼男",
+    "沟通策略": "认同现实，简短表态行动派，不急着推进",
+    "回复": "认同，我不画饼，做实事"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方委婉提醒别只说好听话的意思，但没结合她此前反复淡化夸奖、强调很少聊天的疏离信号，把戒备读成试探略显武断，回复也落入了自我保证。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5738,
+      "attempts": 1,
+      "promptChars": 813,
+      "inputTokens": 532,
+      "cachedTokens": 128,
+      "outputTokens": 438,
+      "reasoningTokens": 339,
+      "costUsd": 0.000323784,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9677,
+        "attempts": 1,
+        "promptChars": 1159,
+        "inputTokens": 900,
+        "cachedTokens": 0,
+        "outputTokens": 206,
+        "reasoningTokens": 77,
+        "costUsd": 0.00386,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/020/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/020/merged__row1",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "believes her distress is temporary and situational",
+          "attitude": "minimizing her emotional pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she is temporarily upset due to friends leaving and will feel better in a few days"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures George's view that Sonia's distress is situational and will soon pass."
+    },
+    {
+      "id": "family_therapy/020/merged__row7",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "wants to comfort and protect her",
+          "attitude": "paternal affection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she needs physical comfort and reassurance, and he wants to provide her with nurturing care he may have failed to give his own daughter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures George's wish to give Sonia paternal comfort and reassurance."
+    },
+    {
+      "id": "family_therapy/020/merged__row9",
+      "gold": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "appreciates his supportive stance",
+          "attitude": "warmth and gratitude"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "he says exactly what she needs to hear and his offer of comfort is genuinely meaningful to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sonia's appreciation for George's support, though 'exactly' is slightly stronger than her wording."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7985,
+      "attempts": 1,
+      "promptChars": 4831,
+      "inputTokens": 1389,
+      "cachedTokens": 0,
+      "outputTokens": 470,
+      "reasoningTokens": 0,
+      "costUsd": 0.011217,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5008,
+        "attempts": 1,
+        "promptChars": 2887,
+        "inputTokens": 764,
+        "cachedTokens": 0,
+        "outputTokens": 268,
+        "reasoningTokens": 0,
+        "costUsd": 0.004208,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/001_s01e01_ct91_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row1",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "wants her to anticipate his needs without him having to explicitly ask",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Therapist",
+          "viewpoint": "she should anticipate his needs without him having to ask"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures Mau's wish almost exactly, but he directs it at Annie, not the therapist."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row3",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "perceives his relationship expectations as rooted in a desire for maternal care",
+          "attitude": "analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "what he describes sounds like a maternal mother-infant bond"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Annie's view that Mau's expectations resemble a desire for maternal care."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row5",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "treats her insight as an unoriginal cliché",
+          "attitude": "dismissive and superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Therapist",
+          "viewpoint": "her observation is obvious, insignificant, and not profound"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Mau's dismissal of the insight as obvious, but the insight is Annie's, not the therapist's."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row13",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "finds his pedantic corrections obvious and frustrating",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he corrects her wording and cannot see that 'devastating' might fit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Annie's criticism of Mau's correction, though her frustration is left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2102,
+      "attempts": 1,
+      "promptChars": 6654,
+      "inputTokens": 1974,
+      "cachedTokens": 128,
+      "outputTokens": 345,
+      "reasoningTokens": 0,
+      "costUsd": 0.000968568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5497,
+        "attempts": 1,
+        "promptChars": 3830,
+        "inputTokens": 1066,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

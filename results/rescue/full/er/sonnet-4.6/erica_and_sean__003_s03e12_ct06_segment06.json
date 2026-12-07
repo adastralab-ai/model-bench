@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/003_s03e12_ct06_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row19",
+      "gold": {
+        "emotion": "feels helpless and stuck regarding how to satisfy her",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and defensively hopeless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resignation and hopelessness closely capture feeling helpless and stuck; defensiveness is secondary."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row26",
+      "gold": {
+        "emotion": "feels battered and victimized by her ongoing anger",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unfairly judged and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unfairly judged captures some of his grievance, but resentment misses the sense of being worn down by repeated attacks."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row28",
+      "gold": {
+        "emotion": "feels hopeless about successfully resolving the issue",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exhausted and cornered",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling cornered captures being stuck, but exhaustion is not the same as believing the issue cannot be resolved."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row31",
+      "gold": {
+        "emotion": "feels outraged by his excuse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry and dismissive",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Anger and rejection of the excuse capture her outrage."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row39",
+      "gold": {
+        "emotion": "feels completely justified in his compartmentalized logic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-justified and emotionally detached",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Self-justification captures the core emotion, and detachment fits his compartmentalized stance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12202,
+      "attempts": 1,
+      "promptChars": 6853,
+      "inputTokens": 2029,
+      "cachedTokens": 0,
+      "outputTokens": 700,
+      "reasoningTokens": 0,
+      "costUsd": 0.016587,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5469,
+        "attempts": 1,
+        "promptChars": 3558,
+        "inputTokens": 980,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.00575,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

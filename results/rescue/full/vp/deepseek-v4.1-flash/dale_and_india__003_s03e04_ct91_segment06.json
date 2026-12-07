@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/003_s03e04_ct91_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row1",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes she needs to contribute more in the mornings",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is gone every evening and needs to step up more in the morning"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dale's view that India should contribute more in the mornings."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row4",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "sees him as a harsh, unyielding critic",
+          "attitude": "defensive and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is constantly criticizing her across the board"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the relentless criticism, though its harshness is less explicit."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row7",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "sees him as keeping score in a self-serving way",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he gives himself too much credit and complains about doing morning tasks when upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Taking too much credit and bringing up chores when upset conveys self-serving scorekeeping."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row19",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes her work schedule is objectively unreasonable",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she works an excessive amount, gone six days a week"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Dale's judgment that working six days a week is excessive."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row30",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "experiences his words as a demand to sacrifice her career",
+          "attitude": "pressured"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he pressures her by repeatedly saying she is gone six days a week, forcing her to choose work or home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the pressure to choose between work and home, though it leaves the implied career sacrifice unstated."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2140,
+      "attempts": 1,
+      "promptChars": 8020,
+      "inputTokens": 2325,
+      "cachedTokens": 128,
+      "outputTokens": 394,
+      "reasoningTokens": 0,
+      "costUsd": 0.001132668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7467,
+        "attempts": 1,
+        "promptChars": 4361,
+        "inputTokens": 1215,
+        "cachedTokens": 0,
+        "outputTokens": 460,
+        "reasoningTokens": 0,
+        "costUsd": 0.007636,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

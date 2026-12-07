@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/008_s03e08_ct72_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row9",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "assuming Yaya might dismiss or minimize the significance of a crush",
+          "attitude": "preemptively defensive of the importance of her disclosure"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya dismisses Cyn's crushes as trivial when they are actually significant to Cyn"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the minimization Cyn anticipates, though it states it more definitively."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row12",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "viewing Cyn's comment as intentionally destructive or careless",
+          "attitude": "profoundly wounded and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Therapist",
+          "viewpoint": "the situation or what is being discussed is complete nonsense and unworthy of serious attention"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Targets the therapist instead of Cyn and reads the comment as nonsense rather than hurtful or careless."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row15",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "viewing Cyn's focus on crushes as cruel and completely misaligned with the moment",
+          "attitude": "resentful, critical, and profoundly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn is focused on trivial concerns like crushes while Yaya is dealing with far more serious emotional pain"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how out of place the focus on crushes feels, but softens Yaya's judgment that it is cruel."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row17",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "viewing Yaya's reaction as an uncharitable misinterpretation of her intent",
+          "attitude": "defensive and eager to clarify"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya needs to understand that Cyn is making a genuine effort to be open and transparent with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Cyn's defense of her honest intent but leaves Yaya's uncharitable reading implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10981,
+      "attempts": 1,
+      "promptChars": 5935,
+      "inputTokens": 1918,
+      "cachedTokens": 0,
+      "outputTokens": 692,
+      "reasoningTokens": 0,
+      "costUsd": 0.016134,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5880,
+        "attempts": 1,
+        "promptChars": 3530,
+        "inputTokens": 996,
+        "cachedTokens": 0,
+        "outputTokens": 399,
+        "reasoningTokens": 0,
+        "costUsd": 0.005982,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

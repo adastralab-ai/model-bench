@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/004_s03e06_ct09_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row1",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she makes her opinion known when upset",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she makes her opinion known when she's upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the gold viewpoint almost word for word."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row9",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he unfairly holds the past against her",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he never lets her live it down and always throws the christening incident in her face, portraying her as an angry person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that he unfairly holds the past against her, with the specific incident as context."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row11",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she misinterprets his concern for the environment as not being on her side",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she finds every reason to claim he wasn't on her side and disrupts the environment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her claim that he wasn't on her side, but misses that she mistook his concern about the disruption for a lack of support."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row12",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he uses harsh labels to shut her down",
+          "attitude": "angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he argued that she was emotionally immature and always used to say she was emotionally immature"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies the repeated harsh label but misses India's view that he used it to shut her down."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2074,
+      "attempts": 1,
+      "promptChars": 6822,
+      "inputTokens": 1953,
+      "cachedTokens": 128,
+      "outputTokens": 349,
+      "reasoningTokens": 0,
+      "costUsd": 0.000967068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5297,
+        "attempts": 1,
+        "promptChars": 3860,
+        "inputTokens": 1055,
+        "cachedTokens": 0,
+        "outputTokens": 388,
+        "reasoningTokens": 0,
+        "costUsd": 0.006516,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/009_s04e09_ct34_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row6",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "views Lorena as a permanent part of their lives",
+          "attitude": "reassuring and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "she can trust that I will never veto her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The promise never to veto Lorena conveys lasting commitment, though it leaves her permanent place implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row13",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "acknowledges Aryn's position is difficult",
+          "attitude": "empathetic and grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she is someone I am grateful for and whose difficult position I try to keep in mind"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lorena's gratitude and her recognition of Aryn's difficult position."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1570,
+      "attempts": 1,
+      "promptChars": 4587,
+      "inputTokens": 1360,
+      "cachedTokens": 128,
+      "outputTokens": 210,
+      "reasoningTokens": 0,
+      "costUsd": 0.000622368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4839,
+        "attempts": 1,
+        "promptChars": 2368,
+        "inputTokens": 654,
+        "cachedTokens": 0,
+        "outputTokens": 219,
+        "reasoningTokens": 0,
+        "costUsd": 0.003498,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

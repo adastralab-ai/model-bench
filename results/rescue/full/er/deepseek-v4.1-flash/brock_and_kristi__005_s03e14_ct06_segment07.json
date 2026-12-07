@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/005_s03e14_ct06_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row14",
+      "gold": {
+        "emotion": "feels deeply hopeless, tired, and questioning the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels weary and resigned about the recurring conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures weariness and resignation, but not his doubts about continuing the relationship."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row19",
+      "gold": {
+        "emotion": "feels acutely aware of his disgust and preemptively voices it",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and put-upon",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Picks up the hostility but treats it as her resentment rather than his disgust, which she anticipates and voices."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row26",
+      "gold": {
+        "emotion": "feels like talking about the betrayal yields no comfort, only more pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defeated and at a loss",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures his sense of defeat but misses that talking about the betrayal brings more pain rather than relief."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row33",
+      "gold": {
+        "emotion": "feels intensely pressured and doomed no matter how she answers",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels cornered and frustrated by hypotheticals",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling cornered by the hypotheticals captures the pressure of having no good answer."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row40",
+      "gold": {
+        "emotion": "feels punished for trying to do the right thing by telling the truth",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful that it backfires",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt and unfairness of it backfiring, but leaves out that she feels punished for being honest."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2642,
+      "attempts": 1,
+      "promptChars": 6289,
+      "inputTokens": 1931,
+      "cachedTokens": 128,
+      "outputTokens": 385,
+      "reasoningTokens": 0,
+      "costUsd": 0.001003668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6222,
+        "attempts": 1,
+        "promptChars": 3428,
+        "inputTokens": 971,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.005892,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

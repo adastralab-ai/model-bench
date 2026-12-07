@@ -1,0 +1,138 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row6",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "willing to explore and accommodate his changing needs",
+          "attitude": "supportive and eager"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Gianni's willingness to accommodate Matthew's changing needs."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row7",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "wants him as a partner for life experiences but doesn't know how to ease the sexual block",
+          "attitude": "committed but puzzled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he wants Matthew to be there with him experiencing new things, and he is unsure how to help make things flow"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the desire for shared experiences and uncertainty about how to help, but leaves the sexual block implicit."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row8",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "finds him very physically attractive",
+          "attitude": "attracted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is very attracted to Gianni and sex is easy once they are in it, but he struggles to take the initiative"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Matthew's strong attraction to Gianni and adds context consistent with the turn."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row10",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels that his partner knows too much about him, creating pressure",
+          "attitude": "intimidated by the closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni knows and has seen a lot about him, which makes him feel even more vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how being deeply known makes Matthew feel vulnerable, though it frames the effect as vulnerability rather than pressure."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2340,
+      "attempts": 1,
+      "promptChars": 8272,
+      "inputTokens": 2456,
+      "cachedTokens": 128,
+      "outputTokens": 351,
+      "reasoningTokens": 0,
+      "costUsd": 0.001120368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6368,
+        "attempts": 1,
+        "promptChars": 3855,
+        "inputTokens": 1061,
+        "cachedTokens": 0,
+        "outputTokens": 400,
+        "reasoningTokens": 0,
+        "costUsd": 0.006651,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

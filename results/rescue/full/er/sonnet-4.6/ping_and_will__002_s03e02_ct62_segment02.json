@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/002_s03e02_ct62_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row10",
+      "gold": {
+        "emotion": "feels intensely pressured and unfairly burdened with fixing the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentful, with underlying impatience",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the unfair burden, but emphasizes resentment over pressure to fix things."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row12",
+      "gold": {
+        "emotion": "feels betrayed by his lack of communication",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and accusatory, with hurt underneath",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes the hurt beneath the accusation, but misses the sense of betrayal."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row20",
+      "gold": {
+        "emotion": "feels mildly amused and relieved by the metaphor",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels a mix of wry amusement and mild pride",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures amusement but substitutes pride for relief."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row24",
+      "gold": {
+        "emotion": "feels deep empathy for her underlying vulnerability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels empathetic and gently explanatory",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Identifies empathy, the central emotion; the explanatory tone is compatible."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row26",
+      "gold": {
+        "emotion": "feels sadness and grief over how infrequent their genuine connection is",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels longing and quietly discouraged",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Longing and discouragement come close to the sadness over rare moments of connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12941,
+      "attempts": 1,
+      "promptChars": 6265,
+      "inputTokens": 1886,
+      "cachedTokens": 0,
+      "outputTokens": 701,
+      "reasoningTokens": 0,
+      "costUsd": 0.016173,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5435,
+        "attempts": 1,
+        "promptChars": 3250,
+        "inputTokens": 897,
+        "cachedTokens": 0,
+        "outputTokens": 351,
+        "reasoningTokens": 0,
+        "costUsd": 0.005304,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

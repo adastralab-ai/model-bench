@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/001_s03e10_ct18_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row19",
+      "gold": {
+        "emotion": "feels unfairly accused",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and disbelieved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the defensive reaction, though being disbelieved is not quite the same as feeling unfairly accused."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row24",
+      "gold": {
+        "emotion": "feels deeply insecure, hurt, and dismissed",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-blaming",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-blame reflects his insecurity, but guilt misses the hurt and sense of being dismissed."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by sadness and self-criticism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and tearful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Overwhelm and tearfulness convey sadness but leave out self-criticism."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row34",
+      "gold": {
+        "emotion": "feels like an imposter struggling with her true identity",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insecure and self-doubting",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her self-doubt but not the specific fear that her confident self is inauthentic."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row38",
+      "gold": {
+        "emotion": "feels profound love mixed with helplessness about her pain",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels loving but helpless and confused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the central mix of love and helplessness; confusion is a compatible detail."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2580,
+      "attempts": 1,
+      "promptChars": 7178,
+      "inputTokens": 2129,
+      "cachedTokens": 128,
+      "outputTokens": 366,
+      "reasoningTokens": 0,
+      "costUsd": 0.001040268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6018,
+        "attempts": 1,
+        "promptChars": 4225,
+        "inputTokens": 1154,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

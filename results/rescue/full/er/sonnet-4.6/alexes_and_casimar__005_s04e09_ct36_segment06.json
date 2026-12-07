@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/005_s04e09_ct36_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row10",
+      "gold": {
+        "emotion": "feels loved but wants to point out the avoidance of in-person vulnerability",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly hurt and left out",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on the lack of face-to-face openness but substitutes hurt for feeling loved."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row17",
+      "gold": {
+        "emotion": "feels immense love and a profound sense of stepping into faith",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally moved and vulnerably hopeful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Vulnerable hope partly captures the leap of faith, but misses the love."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row22",
+      "gold": {
+        "emotion": "feels fearful of the commitment and regretful of his closed-off communication",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels anxious and ashamed of withholding",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures fear and discomfort about not opening up; shame is not quite regret, and the fear is not tied to commitment."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row25",
+      "gold": {
+        "emotion": "feels a deep, compassionate understanding of his partner's defenses",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels thoughtfully empathetic and quietly resolved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Thoughtful empathy closely matches compassionate understanding; resolve is extra."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row29",
+      "gold": {
+        "emotion": "feels profound, unconditional commitment to his partner despite the challenges",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels purposeful and emotionally stirred",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Purposefulness captures determination, but misses the unconditional commitment to his partner."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12716,
+      "attempts": 1,
+      "promptChars": 6670,
+      "inputTokens": 2001,
+      "cachedTokens": 0,
+      "outputTokens": 670,
+      "reasoningTokens": 0,
+      "costUsd": 0.016053,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7575,
+        "attempts": 1,
+        "promptChars": 3669,
+        "inputTokens": 995,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.0058,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

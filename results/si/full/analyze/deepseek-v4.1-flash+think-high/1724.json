@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1724,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "觉得你频繁找她，有点被打扰，想试探你的真实意图并划清边界",
+    "原因": "你连续主动问候却没有具体事由，让她感到被关注过度，产生防备和调侃",
+    "情绪态度": "略带防备、不耐烦，同时用玩笑语气表达距离感",
+    "社交意图": "化解尴尬、维护关系、管理边界，避免显得过度主动",
+    "沟通策略": "轻松否认“粘人”标签，淡化目的性，给对方空间",
+    "回复": "想多了，就随口问问"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析看到了试探和划界，但没进一步说明拉开距离如何起到试探对方在意程度的作用；回复里的“想多了”也容易显得在否定对方的感受。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2898,
+      "attempts": 1,
+      "promptChars": 534,
+      "inputTokens": 346,
+      "cachedTokens": 128,
+      "outputTokens": 323,
+      "reasoningTokens": 206,
+      "costUsd": 0.000226884,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14570,
+        "attempts": 1,
+        "promptChars": 943,
+        "inputTokens": 713,
+        "cachedTokens": 0,
+        "outputTokens": 335,
+        "reasoningTokens": 241,
+        "costUsd": 0.004776,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

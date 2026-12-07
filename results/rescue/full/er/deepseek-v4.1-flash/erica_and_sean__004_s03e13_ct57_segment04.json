@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/004_s03e13_ct57_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row18",
+      "gold": {
+        "emotion": "feels misunderstood, protective of her lifelong struggle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her self-protection but misses feeling misunderstood and why it matters to her."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row24",
+      "gold": {
+        "emotion": "feels misunderstood and compelled to deny her accusation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness captures his urge to deny the accusation; feeling dismissed is less precise than feeling misunderstood."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row37",
+      "gold": {
+        "emotion": "feels completely blocked by Erica and externalizes the problem",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and blamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Frustration fits, but feeling blamed misses that he sees Erica as the obstacle."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row47",
+      "gold": {
+        "emotion": "feels genuinely bewildered by the expectation to look at himself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cornered and resistant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Resistance is related, but the core feeling is genuine confusion about why he is being asked to examine himself."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row54",
+      "gold": {
+        "emotion": "feels entirely committed to blaming Erica for the relational failure",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and redirecting blame",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the shift of blame but leaves implicit that he sees Erica as responsible for the relationship problem."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2907,
+      "attempts": 1,
+      "promptChars": 6809,
+      "inputTokens": 2018,
+      "cachedTokens": 128,
+      "outputTokens": 363,
+      "reasoningTokens": 0,
+      "costUsd": 0.001003368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5254,
+        "attempts": 1,
+        "promptChars": 3320,
+        "inputTokens": 919,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.005678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

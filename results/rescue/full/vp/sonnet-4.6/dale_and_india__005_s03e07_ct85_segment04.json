@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/005_s03e07_ct85_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row12",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes she might not know what to do with his emotional weight",
+          "attitude": "protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she doesn't know what to do with his shared feelings, so sharing with her feels purposeless or unresolved"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his uncertainty about what India can do with his feelings, but makes it sound more definite and adds that sharing feels purposeless."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row21",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "wants her to be more emotionally accessible and vulnerable with him",
+          "attitude": "yearning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is not vulnerable enough, and he deeply longs for her to be more emotionally open"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Dale's yearning for India to be more emotionally open and vulnerable with him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6071,
+      "attempts": 1,
+      "promptChars": 4328,
+      "inputTokens": 1236,
+      "cachedTokens": 0,
+      "outputTokens": 342,
+      "reasoningTokens": 0,
+      "costUsd": 0.008838,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3738,
+        "attempts": 1,
+        "promptChars": 2304,
+        "inputTokens": 633,
+        "cachedTokens": 0,
+        "outputTokens": 221,
+        "reasoningTokens": 0,
+        "costUsd": 0.003476,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

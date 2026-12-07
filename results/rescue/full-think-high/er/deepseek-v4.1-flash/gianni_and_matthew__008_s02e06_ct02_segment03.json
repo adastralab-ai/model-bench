@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/008_s02e06_ct02_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by the truth of his shame",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the shame, though self-criticism is not quite the same as recognizing a painful truth."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row17",
+      "gold": {
+        "emotion": "feels a need to salvage some sense of loyalty or care",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness is plausible but misses his need to preserve a sense of loyalty or care."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row25",
+      "gold": {
+        "emotion": "feels profound shame, regret, and overwhelm",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels sad, ashamed, and overwhelmed by regret",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures shame, regret, and overwhelm; the added sadness is consistent."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row27",
+      "gold": {
+        "emotion": "feels utterly devoid of grace for himself",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-critical and resistant to self-compassion",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Closely captures the lack of self-compassion, though resistance suggests an active stance."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row35",
+      "gold": {
+        "emotion": "feels rigidly attached to his own guilt as a form of taking responsibility",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-blaming and conflicted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-blame but misses how he holds on to guilt as a way of taking responsibility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6353,
+      "attempts": 1,
+      "promptChars": 6686,
+      "inputTokens": 1993,
+      "cachedTokens": 128,
+      "outputTokens": 1084,
+      "reasoningTokens": 696,
+      "costUsd": 0.001861068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11277,
+        "attempts": 1,
+        "promptChars": 3430,
+        "inputTokens": 962,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005784,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/007_s03e07_ct16_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "acknowledges that Yaya made a massive, difficult effort",
+          "attitude": "appreciative and validating"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Cyn's acknowledgment of Yaya's effort."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row20",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "worried about failing to meet Cyn's expectations",
+          "attitude": "anxious to please"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she was worried about whether the experience would be good enough for Cyn"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's worry that the experience might not meet Cyn's expectations."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row26",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "sees Cyn as being too hard on herself",
+          "attitude": "protective and sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she is putting too much pressure on the situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the excessive pressure but frames it as pressure on the situation rather than on Cyn herself."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row28",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "wants to ensure Yaya knows she is not the cause of the emotional gap",
+          "attitude": "protective of Yaya"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "her emotional disconnection had nothing to do with Yaya; it was entirely her own issue"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Clearly captures Cyn's point that Yaya was not responsible for the emotional disconnect."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row45",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "loves the current dynamic and closeness between them",
+          "attitude": "deeply affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she likes the energy between them right now and is enjoying it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Cyn's enjoyment of their current dynamic, though the gold emphasizes closeness and stronger affection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3017,
+      "attempts": 1,
+      "promptChars": 7793,
+      "inputTokens": 2420,
+      "cachedTokens": 128,
+      "outputTokens": 439,
+      "reasoningTokens": 0,
+      "costUsd": 0.001215168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6356,
+        "attempts": 1,
+        "promptChars": 3838,
+        "inputTokens": 1126,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

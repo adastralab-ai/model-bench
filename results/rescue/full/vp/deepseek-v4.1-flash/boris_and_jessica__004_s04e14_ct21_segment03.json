@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/004_s04e14_ct21_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row5",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is taking up all the emotional room in the session",
+          "attitude": "feels resentful of his self-focus"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is not focusing on her and she needs the conversation to be about her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Jessica's need for room to talk about herself, though it softens how much space Boris takes up."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row11",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is preoccupied with abstract needs while she is left managing their actual survival",
+          "attitude": "feels abandoned and unsupported in practical matters"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is focused on all the things he feels he needs to do while she carries the burden of making money and being less stable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between his priorities and her financial burden, though it underplays that she is keeping them both afloat."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row19",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she must carry his emotional burden alongside him",
+          "attitude": "demands profound shared suffering and acknowledgement"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she tolerates and acknowledges his difficult moments by engaging in a way that makes him feel it is her burden too"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the expectation of sharing his burden but frames it as something she already does rather than something she must do."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row29",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she is fundamentally angry at him and has no patience left for his suffering",
+          "attitude": "feels rejected but understands why she is rejecting him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she is existentially furious with him and has little patience, not wanting to deal with or hear about what he is going through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches his view that she is deeply angry with him and has almost no patience left for his suffering."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row39",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his issues consume everything, leaving nothing for her survival",
+          "attitude": "feels erased by the sheer scale of his problems"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his problem is so big that there is no room for her considerations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how his problem crowds out her needs, though it leaves the stakes for her survival implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8023,
+      "attempts": 2,
+      "promptChars": 8509,
+      "inputTokens": 2481,
+      "cachedTokens": 128,
+      "outputTokens": 433,
+      "reasoningTokens": 0,
+      "costUsd": 0.001226268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7141,
+        "attempts": 1,
+        "promptChars": 5066,
+        "inputTokens": 1338,
+        "cachedTokens": 0,
+        "outputTokens": 506,
+        "reasoningTokens": 0,
+        "costUsd": 0.0084035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

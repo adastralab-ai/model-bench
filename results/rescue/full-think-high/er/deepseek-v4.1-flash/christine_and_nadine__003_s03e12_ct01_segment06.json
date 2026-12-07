@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/003_s03e12_ct01_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row14",
+      "gold": {
+        "emotion": "feels intense guilt, confusion, and despair over causing pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and overwhelmed about her feelings",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures confusion and distress but misses guilt and despair over causing pain."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row21",
+      "gold": {
+        "emotion": "feels misunderstood, grieving the loss of their singular bond, and desperate to prove her love",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and resentfully accommodating",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, but resentment misses the grief and urgency to prove her love."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row26",
+      "gold": {
+        "emotion": "feels exposed but stands by her desire for absolute autonomy",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-justifying",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Self-justification weakly echoes standing by her choice, but guilt misses feeling exposed and resolute about autonomy."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row33",
+      "gold": {
+        "emotion": "feels deeply rejected, unmoored, and unwanted by her families",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels abandoned and excluded",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Abandonment and exclusion closely capture feeling rejected and unwanted by both families."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row40",
+      "gold": {
+        "emotion": "feels profound love, certainty, and spiritual connection",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels deeply loving and devoted",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures profound love and commitment, but leaves the certainty and spiritual connection less explicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8544,
+      "attempts": 1,
+      "promptChars": 8014,
+      "inputTokens": 2348,
+      "cachedTokens": 128,
+      "outputTokens": 1282,
+      "reasoningTokens": 903,
+      "costUsd": 0.002205168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10616,
+        "attempts": 1,
+        "promptChars": 4427,
+        "inputTokens": 1164,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

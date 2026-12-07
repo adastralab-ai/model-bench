@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/001_s03e01_ct07_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row1",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "former co-explorers in an open dynamic",
+          "attitude": "neutral and accepting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Ping is explaining their relationship origin story to — no evaluative viewpoint about the therapist is expressed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "The therapist is the listener; Ping describes Will as a fellow explorer in an open relationship."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row15",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "overly controlling of her outside experiences",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he imposed overly restrictive and controlling boundaries on her outside relationships"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Ping's criticism of Will's controlling restrictions."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row30",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "someone who rejects inclusion but falsely claims to be left out",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she claims to feel left out but in reality people are always trying to include her, making her complaint ironic and unfounded"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Will's dismissal of her complaint but leaves out that he sees her as rejecting inclusion."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row35",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "someone who refuses to accept or believe his efforts",
+          "attitude": "resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she dismisses and invalidates his expressed feelings toward her, refusing to accept them as genuine"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Will's sense that Ping refuses to believe what he tells her about his feelings."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row51",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "takes her for granted while performing for strangers",
+          "attitude": "bitter"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he reserves his best self for others and takes her for granted as the comfortable home base, prioritizing others' needs over hers"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between taking Ping for granted and showing his best side to others."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 18060,
+      "attempts": 1,
+      "promptChars": 7253,
+      "inputTokens": 2129,
+      "cachedTokens": 0,
+      "outputTokens": 845,
+      "reasoningTokens": 0,
+      "costUsd": 0.019062,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8402,
+        "attempts": 1,
+        "promptChars": 4382,
+        "inputTokens": 1184,
+        "cachedTokens": 0,
+        "outputTokens": 465,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

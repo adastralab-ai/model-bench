@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/003_s03e03_ct62_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row5",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes Ping is unapproachable",
+          "attitude": "feels unsafe opening up to her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she is emotionally and sexually unavailable, and he cannot openly communicate with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Will cannot open up to Ping, though it adds sexual unavailability."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row6",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes Ping twists harmless requests into personal attacks",
+          "attitude": "feels frustrated by her irrationality"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she overreacts and misinterprets innocent requests as evidence that he always prioritises others over her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Will's view that Ping turns a harmless request into a personal slight."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row9",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes her mind creates unreasonable narratives",
+          "attitude": "judges her logic as fundamentally flawed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she distorts a harmless request into proof that he consistently chooses everything over her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Gives the concrete example of the unreasonable narrative Will attributes to Ping."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row14",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "believes Will constantly plays the victim",
+          "attitude": "feels dismissive of his expressed helplessness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is always playing the victim and is difficult to work with because of it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly matches Ping's view that Will constantly plays the victim."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row15",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes she is hypocritical in how she handles vulnerability",
+          "attitude": "angry that his feelings are minimized while hers demand attention"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she dismisses his feelings by labelling him a victim, which is hurtful and hypocritical given her own emotional expressions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the double standard Will sees in how Ping treats his feelings versus her own."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13445,
+      "attempts": 1,
+      "promptChars": 8017,
+      "inputTokens": 2414,
+      "cachedTokens": 0,
+      "outputTokens": 780,
+      "reasoningTokens": 0,
+      "costUsd": 0.018942,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7124,
+        "attempts": 1,
+        "promptChars": 4490,
+        "inputTokens": 1214,
+        "cachedTokens": 0,
+        "outputTokens": 461,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

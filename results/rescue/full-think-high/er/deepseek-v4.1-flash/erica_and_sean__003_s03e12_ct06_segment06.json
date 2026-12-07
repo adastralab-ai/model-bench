@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/003_s03e12_ct06_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row19",
+      "gold": {
+        "emotion": "feels helpless and stuck regarding how to satisfy her",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resignation partly captures feeling stuck, but defensiveness misses his helplessness."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row26",
+      "gold": {
+        "emotion": "feels battered and victimized by her ongoing anger",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unfairly blamed and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unfairly blamed is close to feeling victimized, though it misses how worn down he feels."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row28",
+      "gold": {
+        "emotion": "feels hopeless about successfully resolving the issue",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and helpless",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Helplessness is close to feeling hopeless about resolving the issue."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row31",
+      "gold": {
+        "emotion": "feels outraged by his excuse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels furious and disbelieving",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Fury and disbelief closely capture her outrage at the excuse."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row39",
+      "gold": {
+        "emotion": "feels completely justified in his compartmentalized logic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and avoidant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Avoidance describes his stance, but misses his conviction that it is justified."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6220,
+      "attempts": 1,
+      "promptChars": 6853,
+      "inputTokens": 2043,
+      "cachedTokens": 128,
+      "outputTokens": 1259,
+      "reasoningTokens": 881,
+      "costUsd": 0.002086068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10214,
+        "attempts": 1,
+        "promptChars": 3535,
+        "inputTokens": 975,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.00559,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

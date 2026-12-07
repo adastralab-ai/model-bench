@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/002_s04e12_ct07_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row11",
+      "gold": {
+        "emotion": "feels suffocated by Mondo's anxiety",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissive of Mondo's concerns",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures Kyle's defensive reaction but misses his underlying sense of being stifled."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row14",
+      "gold": {
+        "emotion": "feels suddenly overwhelmed by trauma memory",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally overwhelmed and distressed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the emotional overwhelm, though it does not name the trauma memory as the trigger."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row18",
+      "gold": {
+        "emotion": "feels exposed and deeply sad recounting the trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and pained while disclosing past trauma",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability and emotional pain closely match feeling exposed and sad during the disclosure."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row25",
+      "gold": {
+        "emotion": "feels sympathetic and comprehends the logic of Mondo's fear",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels empathetic and newly understanding toward Mondo",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both Kyle's sympathy and his new understanding of Mondo's fear."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row28",
+      "gold": {
+        "emotion": "feels empathetic and responsible for Mondo's feelings",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sobered and genuinely moved to reconsider his actions",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures being moved to reconsider, but leaves empathy and responsibility for Mondo's feelings implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12345,
+      "attempts": 1,
+      "promptChars": 8829,
+      "inputTokens": 2506,
+      "cachedTokens": 0,
+      "outputTokens": 651,
+      "reasoningTokens": 0,
+      "costUsd": 0.017283,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7486,
+        "attempts": 1,
+        "promptChars": 3818,
+        "inputTokens": 1034,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

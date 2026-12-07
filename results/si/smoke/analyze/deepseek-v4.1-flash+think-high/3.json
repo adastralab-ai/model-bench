@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 3,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "用家庭责任说明没时间见面，想结束这段关系",
+    "原因": "她要照顾老妈和孙女，且此前可能因被催促而生气",
+    "情绪态度": "坚定、疏离、无奈且决绝",
+    "社交意图": "自我保护并维护体面，避免继续纠缠",
+    "沟通策略": "共情接纳，尊重边界，暂不施压推进",
+    "回复": "理解，先照顾好家人"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "动机停留在对方明说的没空和结束关系，策略与回复虽表达理解，却未明确接住“到此为止”的边界，“先”还容易让人以为只是暂缓联系。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6261,
+      "attempts": 1,
+      "promptChars": 683,
+      "inputTokens": 448,
+      "cachedTokens": 128,
+      "outputTokens": 350,
+      "reasoningTokens": 255,
+      "costUsd": 0.000258384,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8029,
+        "attempts": 1,
+        "promptChars": 1025,
+        "inputTokens": 787,
+        "cachedTokens": 0,
+        "outputTokens": 181,
+        "reasoningTokens": 86,
+        "costUsd": 0.003384,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

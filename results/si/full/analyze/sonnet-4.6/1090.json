@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1090,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "故意装傻或撒娇，想让用户明说想要什么",
+    "原因": "用户说要红包，对方先说没有，又说用户要就有，现在反问要什么，是在逗用户",
+    "情绪态度": "微醺状态下轻松调侃，带点撩拨意味",
+    "社交意图": "顺势互动，推进关系，保持轻松氛围",
+    "沟通策略": "顺着对方的玩笑接话，俏皮回应不显得太直接",
+    "回复": "要你发红包呀"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析串起了对方从说没有到改口再反问的变化，但主要解读为调侃，未考虑先退后拉可能是在试探用户是否会继续主动；回复自然，却只是重申要红包。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5068,
+      "attempts": 1,
+      "promptChars": 761,
+      "inputTokens": 768,
+      "cachedTokens": 0,
+      "outputTokens": 187,
+      "reasoningTokens": 0,
+      "costUsd": 0.005109,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6055,
+        "attempts": 1,
+        "promptChars": 1146,
+        "inputTokens": 886,
+        "cachedTokens": 0,
+        "outputTokens": 142,
+        "reasoningTokens": 45,
+        "costUsd": 0.003192,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

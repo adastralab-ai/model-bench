@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/005_s04e14_ct21_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row8",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "saw his emotional needs as a threat to her own space",
+          "attitude": "defensive and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his unhappiness was something she felt pressured to validate, and doing so would cost her the personal time she had just reclaimed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her fear that acknowledging his unhappiness would cost her the time she had reclaimed."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row22",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "recalls how intensely he would push her away into an adversary role",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "when disconnected, he intensely 'others' her by lumping her in with dismissive parents who don't understand him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how intensely he cast her as another parent who did not understand him."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row24",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "believes her exhaustion with his behavior was completely justified",
+          "attitude": "validating and yielding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she justifiably grew tired of his repeated alienating behavior toward her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his view that she was justified in growing tired of his repeated behavior."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row33",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "felt she became more open and receptive after the fun evening",
+          "attitude": "grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "a positive shared experience created enough emotional space in her to finally be receptive to hearing his perspective"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that the enjoyable evening helped her become more receptive to his perspective."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row40",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "understands the heavy burden of responsibility he has carried since childhood",
+          "attitude": "deeply empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is a man shaped by a privileged childhood who was thrust into unwanted adult responsibilities, leading to growing resentment that made it harder for him to sustain the leadership role imposed on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the burden and growing resentment, though it is less explicit that he took on those responsibilities while still a child."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14552,
+      "attempts": 1,
+      "promptChars": 9205,
+      "inputTokens": 2582,
+      "cachedTokens": 0,
+      "outputTokens": 823,
+      "reasoningTokens": 0,
+      "costUsd": 0.020091,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7542,
+        "attempts": 1,
+        "promptChars": 5229,
+        "inputTokens": 1370,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

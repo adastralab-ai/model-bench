@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/020/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/020/merged__row7",
+      "gold": {
+        "emotion": "feels a mix of paternal protectiveness and regret over past shortcomings",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels tender and regretful, wanting to give comfort",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "The wish to comfort captures his paternal protectiveness, alongside regret."
+    },
+    {
+      "id": "family_therapy/020/merged__row9",
+      "gold": {
+        "emotion": "feels comforted and validated by his words",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels moved and approving",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures her positive response but not quite the feeling of being comforted and validated."
+    },
+    {
+      "id": "family_therapy/020/merged__row15",
+      "gold": {
+        "emotion": "feels humiliated and stripped of his independence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels humiliated and diminished by dependency",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures humiliation and the loss of independence that comes with dependency."
+    },
+    {
+      "id": "family_therapy/020/merged__row17",
+      "gold": {
+        "emotion": "feels deeply disoriented and is grieving his past role as a helper",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and uncertain, grieving lost role",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both disorientation and grief over his lost role."
+    },
+    {
+      "id": "family_therapy/020/merged__row18",
+      "gold": {
+        "emotion": "feels empty and fearful of the unknown future",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels empty and hopeless",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures emptiness, but substitutes hopelessness for fear of the unknown."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2338,
+      "attempts": 1,
+      "promptChars": 7635,
+      "inputTokens": 2183,
+      "cachedTokens": 128,
+      "outputTokens": 311,
+      "reasoningTokens": 0,
+      "costUsd": 0.000990468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5101,
+        "attempts": 1,
+        "promptChars": 3460,
+        "inputTokens": 915,
+        "cachedTokens": 0,
+        "outputTokens": 312,
+        "reasoningTokens": 0,
+        "costUsd": 0.00495,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/004/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/004/merged__row41",
+      "gold": {
+        "emotion": "feels protective of her younger daughter's shyness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly concerned and matter-of-fact about her daughter",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Concern for her daughter fits, but the protective stance is missing."
+    },
+    {
+      "id": "family_therapy/004/merged__row77",
+      "gold": {
+        "emotion": "feels uncomfortable and empathetic when seeing his mother cry",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly uncomfortable and unsettled",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his discomfort but misses his empathy for his mother."
+    },
+    {
+      "id": "family_therapy/004/merged__row105",
+      "gold": {
+        "emotion": "feels slightly nervous but purposeful in stating her need",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels tentatively hopeful but hesitant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Hesitation fits her nervousness, but hopefulness misses her resolve to state a need."
+    },
+    {
+      "id": "family_therapy/004/merged__row112",
+      "gold": {
+        "emotion": "feels ready to pass the attention off to someone else",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels mildly uncertain and at a loss",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Being at a loss is related, but it misses his readiness to hand the floor to someone else."
+    },
+    {
+      "id": "family_therapy/004/merged__row126",
+      "gold": {
+        "emotion": "feels relaxed and playful in the interaction",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels slightly playful and mildly uncertain",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Playfulness matches, but uncertainty replaces her relaxed ease."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10619,
+      "attempts": 1,
+      "promptChars": 6253,
+      "inputTokens": 1794,
+      "cachedTokens": 0,
+      "outputTokens": 548,
+      "reasoningTokens": 0,
+      "costUsd": 0.013602,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5346,
+        "attempts": 1,
+        "promptChars": 2996,
+        "inputTokens": 795,
+        "cachedTokens": 0,
+        "outputTokens": 317,
+        "reasoningTokens": 0,
+        "costUsd": 0.00476,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

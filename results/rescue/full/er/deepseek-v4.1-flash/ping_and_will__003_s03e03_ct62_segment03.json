@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/003_s03e03_ct62_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row14",
+      "gold": {
+        "emotion": "feels contemptuous of his complaints and eager to defend herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and irritated, wanting to justify her side",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her urge to defend herself, but irritation misses her contempt for his complaints."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row15",
+      "gold": {
+        "emotion": "feels enraged by her dismissal and wants her to feel the sting of her own words",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry and accused, lashing out defensively",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his anger and lashing out, but misses his wish for her to feel the sting of her own words."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row16",
+      "gold": {
+        "emotion": "feels a need to intellectualize and step back from his anger",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and stuck, searching for the missing piece",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Notices her search for what's missing, but substitutes frustration for her urge to analyze and distance herself from his anger."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row33",
+      "gold": {
+        "emotion": "feels confused but actively searching for the underlying bond",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels lost and weary, grasping for understanding",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures confusion and active searching, but adds weariness and leaves the underlying bond unspecified."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row35",
+      "gold": {
+        "emotion": "feels defensive and unwilling to reopen old family wounds",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissed about revisiting his family",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defensiveness about revisiting family, but feeling dismissed is not the same as not wanting to reopen old wounds."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2523,
+      "attempts": 1,
+      "promptChars": 7074,
+      "inputTokens": 2106,
+      "cachedTokens": 128,
+      "outputTokens": 371,
+      "reasoningTokens": 0,
+      "costUsd": 0.001039368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5887,
+        "attempts": 1,
+        "promptChars": 3812,
+        "inputTokens": 1039,
+        "cachedTokens": 0,
+        "outputTokens": 389,
+        "reasoningTokens": 0,
+        "costUsd": 0.006486,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

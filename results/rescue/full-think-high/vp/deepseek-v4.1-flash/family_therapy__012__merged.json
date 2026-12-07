@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/012/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/012/merged__row1",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Therapist",
+          "viewpoint": "seeking guidance",
+          "attitude": "receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Therapist",
+          "viewpoint": "he needs the therapist to understand that the children already know and that handling it may backfire"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing, but the prediction explains Father's concern rather than capturing that he is seeking guidance."
+    },
+    {
+      "id": "family_therapy/012/merged__row4",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "wants to protect him",
+          "attitude": "caring and firm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "he is being hurt by his mother and needs to be protected from seeing her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Father's wish to protect Aaron and specifies the reason."
+    },
+    {
+      "id": "family_therapy/012/merged__row5",
+      "gold": [
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "disagrees with father's assessment of mother",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "he is wrong that his mother hurts him; she likes him and does not hurt him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Aaron's disagreement with Father's assessment of his mother."
+    },
+    {
+      "id": "family_therapy/012/merged__row7",
+      "gold": [
+        {
+          "source": "Aaron",
+          "target": "Robbie",
+          "viewpoint": "sees brother as a source of harm",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aaron",
+          "target": "Robbie",
+          "viewpoint": "Robbie hurts him"
+        },
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "Father should intervene because Robbie hurts him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly identifies Robbie as a source of harm, but adds an unsupported appeal for Father to intervene."
+    },
+    {
+      "id": "family_therapy/012/merged__row9",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "requires safe behavior from him",
+          "attitude": "firm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "he might hurt Robbie and I will not allow it"
+        },
+        {
+          "source": "Father",
+          "target": "Robbie",
+          "viewpoint": "he might hurt Aaron and I will not allow it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Father's firm limit on Aaron hurting Robbie. The extra Father-to-Robbie pairing is not in the gold annotation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 30608,
+      "attempts": 1,
+      "promptChars": 9121,
+      "inputTokens": 2526,
+      "cachedTokens": 128,
+      "outputTokens": 6125,
+      "reasoningTokens": 5733,
+      "costUsd": 0.008070168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10426,
+        "attempts": 1,
+        "promptChars": 3908,
+        "inputTokens": 1067,
+        "cachedTokens": 0,
+        "outputTokens": 430,
+        "reasoningTokens": 0,
+        "costUsd": 0.006966,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

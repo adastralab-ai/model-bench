@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/012_s04e18_ct04_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row5",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "recognizes they have been inflicting pain on each other without realizing it",
+          "attitude": "regretful awareness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Therapist",
+          "viewpoint": "the therapy has made a huge change and we needed more help than I realized"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Alison's realization that they needed help, but targets the therapist rather than Rod and misses her recognition that they hurt each other."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row10",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "believes he places the responsibility for his own openness entirely on her behavior",
+          "attitude": "resentful and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he lets what I do dictate how he is, which makes me angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alison's anger that Rod makes his behavior depend on hers, though it doesn't specify his openness."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row16",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "appreciates when she drops her defenses and allows vulnerability",
+          "attitude": "warm and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she let her guard down last week, and I like that"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rod's appreciation of Alison letting her guard down."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9697,
+      "attempts": 1,
+      "promptChars": 5613,
+      "inputTokens": 1632,
+      "cachedTokens": 128,
+      "outputTokens": 1845,
+      "reasoningTokens": 1579,
+      "costUsd": 0.002665968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7886,
+        "attempts": 1,
+        "promptChars": 3047,
+        "inputTokens": 840,
+        "cachedTokens": 0,
+        "outputTokens": 310,
+        "reasoningTokens": 0,
+        "costUsd": 0.00478,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

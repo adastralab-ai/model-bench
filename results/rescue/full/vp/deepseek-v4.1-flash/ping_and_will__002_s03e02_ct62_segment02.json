@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/002_s03e02_ct62_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row3",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes she is repeatedly using an unfair label to describe his return",
+          "attitude": "dismissive of the phrase"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she keeps saying he came back a stranger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the repeated label but leaves Will's sense that it is unfair implicit."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row10",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "believes she is unfairly demanding that he solve their intimacy issues alone",
+          "attitude": "frustrated and overwhelmed by her expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she is putting the no-sex problem entirely on him to solve and is losing patience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Will's view that Ping expects him to solve the intimacy problem alone and quickly."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row12",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "believes he has completely failed to communicate with her",
+          "attitude": "hostile and blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he has been anything but open with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Ping's view that Will has not been open with her at all."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row13",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees him as a profound disappointment who has failed as a partner",
+          "attitude": "condemning and rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he disappointed her deeply and she does not want to stay married without sex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Ping's profound disappointment in Will and her unwillingness to stay in a sexless marriage."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row25",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "views her soft, vulnerable side as deeply lovable and connecting",
+          "attitude": "adoring and yearning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "when she shows vulnerability, desperation, and fear, it melts his heart and they instantly connect"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Will's tenderness toward Ping's vulnerability and the immediate connection he feels."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3023,
+      "attempts": 1,
+      "promptChars": 7447,
+      "inputTokens": 2209,
+      "cachedTokens": 128,
+      "outputTokens": 385,
+      "reasoningTokens": 0,
+      "costUsd": 0.001087068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8250,
+        "attempts": 1,
+        "promptChars": 4276,
+        "inputTokens": 1167,
+        "cachedTokens": 0,
+        "outputTokens": 471,
+        "reasoningTokens": 0,
+        "costUsd": 0.007626,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

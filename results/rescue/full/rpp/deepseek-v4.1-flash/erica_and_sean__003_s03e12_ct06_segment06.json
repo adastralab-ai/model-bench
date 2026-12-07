@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "erica_and_sean/003_s03e12_ct06_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "003_s03e12_ct06_segment06__row13",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "attack_attack",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "003_s03e12_ct06_segment06__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1263,
+      "attempts": 1,
+      "promptChars": 6699,
+      "inputTokens": 1761,
+      "cachedTokens": 768,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.000421308,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1895,
+      "attempts": 1,
+      "promptChars": 9268,
+      "inputTokens": 2523,
+      "cachedTokens": 1664,
+      "outputTokens": 110,
+      "reasoningTokens": 0,
+      "costUsd": 0.000399684,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

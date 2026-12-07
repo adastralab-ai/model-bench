@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/001_s03e01_ct07_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row20",
+      "gold": {
+        "emotion": "feels disdain for the transactional nature of the rules",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels detached and matter-of-fact",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Captures the clipped delivery but misses her disdain for the transactional rules."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row25",
+      "gold": {
+        "emotion": "feels furious at the double standard",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and wronged",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resentment and feeling wronged capture her anger at the unfairness."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row35",
+      "gold": {
+        "emotion": "feels helpless and blocked from successfully reassuring her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels invalidated and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the frustration of being dismissed, but misses his helplessness at being unable to reassure her."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row42",
+      "gold": {
+        "emotion": "feels angrily validated that his efforts are always rejected",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and bitter",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Bitterness captures some of the anger, but defensiveness misses his sense of vindication."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row51",
+      "gold": {
+        "emotion": "feels taken for granted and deprived of his best energy",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels unappreciated and hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Unappreciated and hurt closely matches feeling taken for granted, though it misses that he saves his best for others."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2785,
+      "attempts": 1,
+      "promptChars": 7474,
+      "inputTokens": 2197,
+      "cachedTokens": 128,
+      "outputTokens": 339,
+      "reasoningTokens": 0,
+      "costUsd": 0.001028268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5787,
+        "attempts": 1,
+        "promptChars": 3290,
+        "inputTokens": 933,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005616,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/002_s03e03_ct75_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row13",
+      "gold": {
+        "emotion": "feels a surge of old resentment and pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry and self-aware",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Anger captures the resentment, but misses the underlying hurt."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row24",
+      "gold": {
+        "emotion": "feels internally agitated despite outward stoicism",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels angry but suppressed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the contrast between inner anger and outward composure."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row29",
+      "gold": {
+        "emotion": "feels anxious about conflict and prefers avoidance to preserve safety",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautious and avoidant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures guarded avoidance, though the anxiety about conflict is less explicit."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row33",
+      "gold": {
+        "emotion": "feels burdened by years of emotional suppression",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and emotionally bottled up",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures emotional suppression, but resignation is not quite the same as feeling burdened by it."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row35",
+      "gold": {
+        "emotion": "feels completely alienated by Yaya's stoic exterior",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unseen",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling unseen overlaps with disconnection, but misses the alienation Cyn feels in response to Yaya's composure."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6578,
+      "attempts": 2,
+      "promptChars": 6271,
+      "inputTokens": 1898,
+      "cachedTokens": 128,
+      "outputTokens": 357,
+      "reasoningTokens": 0,
+      "costUsd": 0.000960168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6760,
+        "attempts": 1,
+        "promptChars": 3160,
+        "inputTokens": 911,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.005502,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row8",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "acknowledges he is making some effort",
+          "attitude": "guarded and hesitant to give full credit"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is making more effort to spend time together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Ping's acknowledgment that Will is making more effort."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row10",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is incapable of deep presence and relies on distracting behavior",
+          "attitude": "critical and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he cannot be present with her and is always distracted"
+        },
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his comical winks are not flirtatious but obnoxious"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Will's inability to be present and identifies his winking as part of the distraction."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row22",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his attempts at flirtation are obnoxious and block genuine depth",
+          "attitude": "critical and rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his repeated winking is obnoxious and not flirtatious"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that the winking is obnoxious rather than flirtatious, but leaves implicit how it blocks deeper connection."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row37",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is entirely absorbed in his own issues and blind to the damage he causes",
+          "attitude": "hostile and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is so encapsulated in his own issues that he cannot see what he is throwing out"
+        },
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "if he wants to throw it out, he should let her go so she can move on"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Will's self-absorption and blindness to what he is throwing away."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row38",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is an immature child stuck in his own world rather than a true partner",
+          "attitude": "contemptuous and weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is a fucking little boy who cannot get out of his own bubble or cave"
+        },
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is not the partner or kindred spirit she thought he was"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Will's immaturity and isolation and Ping's realization that he is not the partner she thought he was."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4335,
+      "attempts": 1,
+      "promptChars": 9697,
+      "inputTokens": 2799,
+      "cachedTokens": null,
+      "outputTokens": 721,
+      "reasoningTokens": 0,
+      "costUsd": 0.00654984,
+      "isCostKnown": true,
+      "provider": "DigitalOcean",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6427,
+        "attempts": 1,
+        "promptChars": 5484,
+        "inputTokens": 1490,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0085235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

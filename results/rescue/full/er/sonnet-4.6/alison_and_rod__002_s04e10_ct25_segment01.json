@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/002_s04e10_ct25_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row8",
+      "gold": {
+        "emotion": "feels deeply moved, sobered, and aware of the damage in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels genuinely moved and overwhelmed by self-awareness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling moved by the realization, but misses the specific recognition of mutual hurt."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row12",
+      "gold": {
+        "emotion": "feels cautiously hopeful that her insight will create room for him",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously validated but slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his guarded positivity, but misses his hope that her insight will give him more room."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row15",
+      "gold": {
+        "emotion": "feels exposed and immediately unsafe, aborting her vulnerability to protect herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and conflicted about needing Rod",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her vulnerability and conflict about needing Rod, but not the immediate sense of danger and protective retreat."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row16",
+      "gold": {
+        "emotion": "feels caught but safely held by the therapist's boundary",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels called out and mildly indignant toward the therapist",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling called out matches feeling caught, but indignation misses the safety she feels in the therapist's boundary."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row19",
+      "gold": {
+        "emotion": "feels appreciative and warmly responsive to his openness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels hopeful yet gently pressing Rod to reconnect",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Shares a positive orientation toward connection, but she is appreciating Rod's recent openness rather than pressing him to reconnect."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13280,
+      "attempts": 1,
+      "promptChars": 7455,
+      "inputTokens": 2232,
+      "cachedTokens": 0,
+      "outputTokens": 711,
+      "reasoningTokens": 0,
+      "costUsd": 0.017361,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7324,
+        "attempts": 1,
+        "promptChars": 3569,
+        "inputTokens": 981,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.005862,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

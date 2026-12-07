@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/007_s03e07_ct03_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row11",
+      "gold": {
+        "emotion": "feels the weight of past grief and unresolved conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels weary and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Weariness captures the burden of unresolved conflict, but resentment misses the grief."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row16",
+      "gold": {
+        "emotion": "feels defensive and triggered by any suggestion she is asking too much",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and desperate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Frustration and desperation fit the distress but miss her defensiveness about asking too much."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by the therapy dynamic always favoring his sensitivity over her needs",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Exasperation and resentment closely capture her anger, though they leave out the perceived imbalance in therapy."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row24",
+      "gold": {
+        "emotion": "feels a desperate need to shatter his illusion that things are fine",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry and defiant",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Anger and defiance capture her confrontational stance but miss her desperation to make him see that things are not fine."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row28",
+      "gold": {
+        "emotion": "feels entirely dismissed and furious at his posture and tone",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels furious and dismissed",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both her fury and her feeling of being dismissed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9046,
+      "attempts": 1,
+      "promptChars": 10737,
+      "inputTokens": 2987,
+      "cachedTokens": 128,
+      "outputTokens": 1668,
+      "reasoningTokens": 1305,
+      "costUsd": 0.002860068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6643,
+        "attempts": 1,
+        "promptChars": 3670,
+        "inputTokens": 1006,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005812,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

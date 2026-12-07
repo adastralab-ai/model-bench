@@ -1,0 +1,237 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "003_s01e02_ct81_segment02__row8",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row9",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row10",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row11",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "constructive_alignment",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "constructive_alignment",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row19",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row23",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row25",
+      "gold": "mixed_transition",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row34",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row35",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1976,
+      "attempts": 1,
+      "promptChars": 10115,
+      "inputTokens": 2848,
+      "outputTokens": 232,
+      "reasoningTokens": 0,
+      "costUsd": 0.00019856,
+      "isCostKnown": true,
+      "provider": "Wafer",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2936,
+      "attempts": 1,
+      "promptChars": 14139,
+      "inputTokens": 4046,
+      "outputTokens": 262,
+      "reasoningTokens": 0,
+      "costUsd": 0.00091692,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3794,
+      "attempts": 1,
+      "promptChars": 21459,
+      "inputTokens": 6248,
+      "outputTokens": 242,
+      "reasoningTokens": 0,
+      "costUsd": 0.0005797,
+      "isCostKnown": true,
+      "provider": "Relace",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2528,
+      "attempts": 1,
+      "promptChars": 21225,
+      "inputTokens": 6187,
+      "outputTokens": 191,
+      "reasoningTokens": 0,
+      "costUsd": 0.000616245,
+      "isCostKnown": true,
+      "provider": "InferenceNet",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

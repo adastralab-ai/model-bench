@@ -1,0 +1,130 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/008_s04e08_ct05_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row1",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes she is continually letting him down",
+          "attitude": "guilty and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "she feels she has let him down"
+        },
+        {
+          "source": "Lorena",
+          "target": "Therapist",
+          "viewpoint": "she is nervous about not handling the connection between her partners correctly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lorena's sense of letting Josh down, but misses that she sees it as recurring and incorrectly treats the therapist as a target."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "sees her as stuck and failing to take basic action",
+          "attitude": "critical but seeking to understand"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she has taken zero action on the invitation despite the day arriving"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's criticism of Lorena's inaction, though it leaves implicit his sense that she is stuck."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row11",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "admires his ability to reflect and pause",
+          "attitude": "appreciative and proud"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he is able to create deeper reflection and pause"
+        },
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "she and Josh were like fire and fire together and had a messy breakup"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's ability to reflect and pause but leaves Aryn's admiration implicit and adds an unsupported Lorena pairing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6565,
+      "attempts": 2,
+      "promptChars": 5488,
+      "inputTokens": 1514,
+      "cachedTokens": 128,
+      "outputTokens": 317,
+      "reasoningTokens": 0,
+      "costUsd": 0.000796968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4835,
+        "attempts": 1,
+        "promptChars": 3997,
+        "inputTokens": 1068,
+        "cachedTokens": 0,
+        "outputTokens": 331,
+        "reasoningTokens": 0,
+        "costUsd": 0.0059785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "013_s02e09_ct13_segment08__row29",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "013_s02e09_ct13_segment08__row30",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3608,
+      "attempts": 1,
+      "promptChars": 21701,
+      "inputTokens": 5960,
+      "outputTokens": 156,
+      "reasoningTokens": 1,
+      "costUsd": 0.0090304,
+      "isCostKnown": true,
+      "provider": "Modal",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1861,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "敷衍或试探用户的真实态度",
+    "原因": "对方对见面兴趣不大，但未完全拒绝，用\"是吗\"保持距离",
+    "情绪态度": "冷淡、疏离，略带怀疑",
+    "社交意图": "维持对话热度，软化对方态度，推进见面可能",
+    "沟通策略": "真诚表达想念，不强求，给对方留空间",
+    "回复": "真的，挺想你的"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 0,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "对方已多次明确拒绝见面，“是吗”并不表示松口；回复自然且没有再次邀约，但只是重复表达想念，未能主动缓和压力。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4783,
+      "attempts": 1,
+      "promptChars": 657,
+      "inputTokens": 653,
+      "cachedTokens": 0,
+      "outputTokens": 153,
+      "reasoningTokens": 0,
+      "costUsd": 0.004254,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5088,
+        "attempts": 1,
+        "promptChars": 1015,
+        "inputTokens": 772,
+        "cachedTokens": 0,
+        "outputTokens": 107,
+        "reasoningTokens": 0,
+        "costUsd": 0.002614,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

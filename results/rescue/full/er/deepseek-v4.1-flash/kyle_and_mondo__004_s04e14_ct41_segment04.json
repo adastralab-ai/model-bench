@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/004_s04e14_ct41_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row18",
+      "gold": {
+        "emotion": "feels misunderstood, trying to explain his intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautious and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness fits his effort to explain, but misses that he feels misunderstood."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row23",
+      "gold": {
+        "emotion": "feels nostalgic and vulnerable recalling the positive connection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels warm and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Warm reflection captures the nostalgia, but misses the vulnerability."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row25",
+      "gold": {
+        "emotion": "feels defeated and overwhelmed by communication barriers",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Overwhelm and resignation closely match feeling overwhelmed and defeated."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row33",
+      "gold": {
+        "emotion": "feels afraid of rejection and abandonment if he speaks up",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels fearful and self-protective",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures fear and guardedness, but leaves the fear of rejection and abandonment implicit."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row37",
+      "gold": {
+        "emotion": "feels clarity mixed with sadness about his own behavior",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and self-aware",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-awareness captures his clarity, though resignation is not quite the same as sadness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2234,
+      "attempts": 1,
+      "promptChars": 6859,
+      "inputTokens": 2036,
+      "cachedTokens": 128,
+      "outputTokens": 350,
+      "reasoningTokens": 0,
+      "costUsd": 0.000993168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6813,
+        "attempts": 1,
+        "promptChars": 3625,
+        "inputTokens": 988,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.005586,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

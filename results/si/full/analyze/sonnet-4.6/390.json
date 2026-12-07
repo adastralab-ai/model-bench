@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 390,
+  "scenario": "言外之意-讽刺",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "解释自己是出差而非玩耍，暗示自己很忙很辛苦",
+    "原因": "用户调侃他不来威海玩，他想澄清自己是工作出差，同时隐含羡慕用户在外游玩",
+    "情绪态度": "略带委屈和自嘲，语气轻松但有点小抱怨",
+    "社交意图": "情感维护，顺势调侃拉近距离，同时为邀约埋伏笔",
+    "沟通策略": "顺着他的话打趣，表示理解他辛苦，同时留个小钩子",
+    "回复": "辛苦了，挣钱来威海"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方澄清出差和略带抱怨的语气，却没点透反问是在打趣回怼“每天玩”的调侃，且“羡慕”缺乏依据，“挣钱来威海”也略显生硬。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6914,
+      "attempts": 1,
+      "promptChars": 692,
+      "inputTokens": 700,
+      "cachedTokens": 0,
+      "outputTokens": 210,
+      "reasoningTokens": 0,
+      "costUsd": 0.00525,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 35476,
+        "attempts": 1,
+        "promptChars": 1063,
+        "inputTokens": 822,
+        "cachedTokens": 0,
+        "outputTokens": 184,
+        "reasoningTokens": 54,
+        "costUsd": 0.003484,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

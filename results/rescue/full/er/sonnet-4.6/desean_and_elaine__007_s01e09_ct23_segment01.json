@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/007_s01e09_ct23_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row4",
+      "gold": {
+        "emotion": "feels relieved to confess his initial hubris and proud of his emotional growth",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels self-aware and mildly sheepish about his initial blame-shifting, but proud of his growth",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures pride in his growth and acknowledgment of blame-shifting, but sheepishness differs from relief."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row6",
+      "gold": {
+        "emotion": "feels profoundly committed and convicted in his choice to protect the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally moved and earnest, recalling a pivotal moment of commitment",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the earnest commitment but foregrounds being moved rather than feeling resolved to protect the relationship."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row7",
+      "gold": {
+        "emotion": "feels secure, resilient, and deeply bonded",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hopeful and quietly triumphant about the relationship's strength",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures confidence in the relationship's resilience, though hope and triumph are not quite the same as security and closeness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10672,
+      "attempts": 1,
+      "promptChars": 6126,
+      "inputTokens": 1785,
+      "cachedTokens": 0,
+      "outputTokens": 496,
+      "reasoningTokens": 0,
+      "costUsd": 0.012795,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5374,
+        "attempts": 1,
+        "promptChars": 3183,
+        "inputTokens": 852,
+        "cachedTokens": 0,
+        "outputTokens": 260,
+        "reasoningTokens": 0,
+        "costUsd": 0.004304,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1724,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想确认用户频繁联系的目的，并表达对过度亲近的不适，划出距离。",
+    "原因": "用户连续主动问候，对方觉得被过度关注，产生被粘着的感觉。",
+    "情绪态度": "略带防备、不耐烦，保持距离感。",
+    "社交意图": "自我保护，试探边界，缓和对方防备。",
+    "沟通策略": "轻松化解，承认但不纠缠，降低压迫感。",
+    "回复": "哈哈被发现了，那我不粘了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方的防备和拉开距离的意图，但未结合两句追问辨析试探的可能；回复虽轻松，却顺势认领了“粘”的标签，偏被动退让。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2381,
+      "attempts": 1,
+      "promptChars": 534,
+      "inputTokens": 322,
+      "cachedTokens": 128,
+      "outputTokens": 107,
+      "reasoningTokens": 0,
+      "costUsd": 0.000093684,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4659,
+        "attempts": 1,
+        "promptChars": 930,
+        "inputTokens": 695,
+        "cachedTokens": 0,
+        "outputTokens": 159,
+        "reasoningTokens": 61,
+        "costUsd": 0.00298,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

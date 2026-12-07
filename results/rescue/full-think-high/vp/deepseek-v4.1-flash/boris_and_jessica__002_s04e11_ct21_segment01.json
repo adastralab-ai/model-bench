@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/002_s04e11_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row16",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She was highly unstable and lost after leaving her husband",
+          "attitude": "protective but judgmental of her fragility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she was extremely disoriented after coming out of the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Boris's view that Jessica was extremely disoriented after leaving the relationship."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row20",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She leaves all the anticipation and labor to him",
+          "attitude": "deeply resentful and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she does not anticipate problems, so he ends up doing everything and feels rage at the imbalance"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the burden of anticipating and doing everything and his resentment about it."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row26",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He rewrites her history to make her seem incompetent",
+          "attitude": "indignant and deeply hurt by his view of her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his account of her competence and ability is unfair"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her sense of unfairness but not the more specific claim that he recasts her past to make her seem incompetent."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row30",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He uses rigid, impossible standards to block her participation and then complains he does everything",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is inflexible about efficiency and economy and uses one mistake to prove she cannot meet his standards, so he must do it himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the rigid standards and how he uses one mistake to justify taking over, but omits his later complaints."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row36",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He views her fundamentally as broken, unreliable, and untrustworthy",
+          "attitude": "deeply pained and resentful of his assessment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he sees her as forgetful, unreliable, flighty, unable to concentrate, and not trustworthy, so he must do everything himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Jessica's view that Boris sees her as unreliable and therefore believes he must do everything himself."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14037,
+      "attempts": 1,
+      "promptChars": 8273,
+      "inputTokens": 2376,
+      "cachedTokens": 128,
+      "outputTokens": 2854,
+      "reasoningTokens": 2411,
+      "costUsd": 0.004099968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12688,
+        "attempts": 1,
+        "promptChars": 4897,
+        "inputTokens": 1301,
+        "cachedTokens": 0,
+        "outputTokens": 497,
+        "reasoningTokens": 0,
+        "costUsd": 0.008221,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

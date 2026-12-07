@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/001_s03e01_ct77_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row7",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "the relationship has been consistently difficult and dramatic",
+          "attitude": "frustrated but seeking change"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "their relationship has been a whirlwind of drama with underlying issues, and it is more stressful and hard than it needs to be"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the ongoing drama and difficulty, as well as India's sense that the stress is avoidable."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row20",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he consciously altered himself to fit in, unlike his family",
+          "attitude": "scrutinizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he deliberately changed himself by losing his native accent, which she finds noteworthy and unusual compared to his family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the deliberate accent change and family contrast, but omits the motive of fitting in."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row25",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is overconfident and uses it to shrink her",
+          "attitude": "resentful and diminished"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he has strong self-confidence to the point of arrogance, and his judgmental comments make her feel insecure and small"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Dale's overconfidence and how his judgment makes India feel small."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row33",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is rigid in her hurtful beliefs when angry",
+          "attitude": "despairing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is immovable and cannot be reasoned with once she has formed a belief, leaving him with no way forward"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her rigidity and his sense of being stuck, but generalizes beyond hurtful beliefs held in anger."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row34",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he uses his prior experience to highlight her inexperience",
+          "attitude": "threatened and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is experienced from a prior marriage and child, which makes her feel criticized and inadequate as a parent, and he consistently makes her feel inadequate in everything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Links his prior experience to her feeling criticized and inadequate, but is less explicit that she sees him as using it to highlight her inexperience."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15312,
+      "attempts": 1,
+      "promptChars": 8043,
+      "inputTokens": 2368,
+      "cachedTokens": 0,
+      "outputTokens": 880,
+      "reasoningTokens": 0,
+      "costUsd": 0.020304,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9215,
+        "attempts": 1,
+        "promptChars": 5221,
+        "inputTokens": 1378,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

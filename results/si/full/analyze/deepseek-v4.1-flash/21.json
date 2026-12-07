@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 21,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用模糊回应保持距离，不想明确答应邀约",
+    "原因": "用户连续追问私人情况，对方以简短回应回避深入交流",
+    "情绪态度": "轻松随意，略带敷衍和保留",
+    "社交意图": "试探边界，推进对话",
+    "沟通策略": "轻松接话，不施压，留出空间",
+    "回复": "那心情好了喊我"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方轻松却不置可否的态度，但把“雨休”的提议当成了明确邀约，回复也把继续聊天的主动权留给了对方。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1799,
+      "attempts": 1,
+      "promptChars": 668,
+      "inputTokens": 418,
+      "cachedTokens": 256,
+      "outputTokens": 86,
+      "reasoningTokens": 0,
+      "costUsd": 0.000076668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5969,
+        "attempts": 1,
+        "promptChars": 1013,
+        "inputTokens": 774,
+        "cachedTokens": 0,
+        "outputTokens": 206,
+        "reasoningTokens": 115,
+        "costUsd": 0.003608,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

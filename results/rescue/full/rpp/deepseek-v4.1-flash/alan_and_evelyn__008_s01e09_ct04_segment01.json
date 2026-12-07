@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/008_s01e09_ct04_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "008_s01e09_ct04_segment01__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1637,
+      "attempts": 1,
+      "promptChars": 6877,
+      "inputTokens": 1843,
+      "cachedTokens": 768,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000439908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

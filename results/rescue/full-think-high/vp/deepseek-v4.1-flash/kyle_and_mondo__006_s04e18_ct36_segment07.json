@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/006_s04e18_ct36_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row2",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views their relationship as having a solid foundational history",
+          "attitude": "appreciative and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "their relationship has been good"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures their positive history, though not explicitly as a foundation."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row4",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views them as capable of building a stronger mutual understanding",
+          "attitude": "hopeful and united"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he wants a mutual exchange that creates balance and understanding"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the path to mutual understanding, but frames it as a desire rather than confidence in their ability."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "acknowledges profound positive growth in his partner",
+          "attitude": "deeply appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he is a much more responsible person now"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Becoming much more responsible is the specific growth Mondo recognizes."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row8",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views their dynamic as a playful, innocent connection between their inner children",
+          "attitude": "deeply loving and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he has a young inner child named Kalushu, and the two of them are like kids playing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures their playful connection through the image of their inner children."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row16",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views partner as his ultimate refuge from a lonely world",
+          "attitude": "immensely grateful and dependent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he is one of two lost little kids, and they found each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the metaphor of two lost children finding each other, but leaves the refuge from loneliness implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15278,
+      "attempts": 1,
+      "promptChars": 7843,
+      "inputTokens": 2372,
+      "cachedTokens": 128,
+      "outputTokens": 2947,
+      "reasoningTokens": 2518,
+      "costUsd": 0.004210368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8019,
+        "attempts": 1,
+        "promptChars": 4244,
+        "inputTokens": 1179,
+        "cachedTokens": 0,
+        "outputTokens": 468,
+        "reasoningTokens": 0,
+        "costUsd": 0.007626,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

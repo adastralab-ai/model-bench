@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/011_s02e08_ct85_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row10",
+      "gold": {
+        "emotion": "feels deeply rejected, condemned, and heartbroken by his father's words",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and resigned about paternal rejection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the hurt of paternal rejection, but resignation misses the sense of condemnation."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row15",
+      "gold": {
+        "emotion": "feels profound shame and sorrow about his past coping mechanisms",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exposed and ashamed about suppressed sexuality",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures shame but shifts its focus from past coping to suppressed sexuality and misses sorrow."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row17",
+      "gold": {
+        "emotion": "feels the heavy, lingering weight of internalized homophobia and self-shame",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deep, ongoing shame about his identity",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Closely captures the lingering shame about his identity."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row22",
+      "gold": {
+        "emotion": "feels profound admiration and love for his partner's resilience",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels quietly proud and warmly affirming toward Matthew",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Warm pride is close to loving admiration, though the focus on Matthew's resilience is missing."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row28",
+      "gold": {
+        "emotion": "feels profoundly touched and momentarily hopeful about his life and relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful but emotionally fragile",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures hope but substitutes fragility for feeling touched."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11722,
+      "attempts": 1,
+      "promptChars": 7141,
+      "inputTokens": 2132,
+      "cachedTokens": 0,
+      "outputTokens": 645,
+      "reasoningTokens": 0,
+      "costUsd": 0.016071,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6813,
+        "attempts": 1,
+        "promptChars": 3780,
+        "inputTokens": 1034,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.0062435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

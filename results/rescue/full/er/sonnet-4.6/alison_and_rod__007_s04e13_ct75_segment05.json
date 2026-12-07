@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/007_s04e13_ct75_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row15",
+      "gold": {
+        "emotion": "feels validated that the therapist sees her reactivity",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels vindicated and exasperated, seeking validation from therapist",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Vindication captures feeling validated, though the prediction adds exasperation and emphasizes seeking validation."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by his counter-attack",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels accused and defensively angry",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Anger at feeling accused captures her reaction to the counterattack."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row28",
+      "gold": {
+        "emotion": "feels profound grief and pain over years of suppression",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally exhausted and deeply hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Deep hurt captures the pain, but exhaustion does not fully capture the grief."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row33",
+      "gold": {
+        "emotion": "feels intense guilt, shame, and self-directed anger",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels self-directed anger and shame",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures self-directed anger and shame but leaves out guilt."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row41",
+      "gold": {
+        "emotion": "feels completely depleted and wants to collapse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed relief through dark humor",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Overwhelm is related, but relief misreads laughter that expresses depletion and a wish to collapse."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12543,
+      "attempts": 1,
+      "promptChars": 7261,
+      "inputTokens": 2183,
+      "cachedTokens": 0,
+      "outputTokens": 692,
+      "reasoningTokens": 0,
+      "costUsd": 0.016929,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6654,
+        "attempts": 1,
+        "promptChars": 3596,
+        "inputTokens": 1002,
+        "cachedTokens": 0,
+        "outputTokens": 367,
+        "reasoningTokens": 0,
+        "costUsd": 0.005674,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

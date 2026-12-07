@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row8",
+      "gold": {
+        "emotion": "feels unsettled by the parallel",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels anxious and unsettled",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the unease Erica feels on recognizing the parallel."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row10",
+      "gold": {
+        "emotion": "feels deep unresolved grief and a sense of abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels grief-stricken and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the grief, but resentment is not quite the same as feeling abandoned."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": {
+        "emotion": "feels a painful overlap between his wife's choices and his mother's abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and disconnected",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and disconnection but misses the hurt of reliving his mother's abandonment."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row17",
+      "gold": {
+        "emotion": "feels empathetic towards him but defensive and confused about how to balance success and family",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels upset and conflicted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures her mixed feelings but misses that she feels for Sean and is defensive and unsure about balancing work and family."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2239,
+      "attempts": 1,
+      "promptChars": 6728,
+      "inputTokens": 1921,
+      "cachedTokens": 128,
+      "outputTokens": 305,
+      "reasoningTokens": 0,
+      "costUsd": 0.000904668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6506,
+        "attempts": 1,
+        "promptChars": 3342,
+        "inputTokens": 904,
+        "cachedTokens": 0,
+        "outputTokens": 306,
+        "reasoningTokens": 0,
+        "costUsd": 0.004868,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

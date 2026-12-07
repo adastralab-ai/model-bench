@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is isolated and lacks male support figures",
+          "attitude": "sympathetic concern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he may feel lonely and only has Nick beside him"
+        },
+        {
+          "source": "Maria",
+          "target": "Jack",
+          "viewpoint": "he is no use and not helpful to Joel"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joel's isolation and limited male support. The extra Jack pairing is supported by the turn."
+    },
+    {
+      "id": "family_therapy/003/merged__row10",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was full of anger which blocked connection",
+          "attitude": "observational regret"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was too angry to go out with Nick or share interests like football and cars"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures how Joel's anger blocked connection with Nick."
+    },
+    {
+      "id": "family_therapy/003/merged__row33",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "believes she places an inappropriate and heavy burden on him to act as the man of the house",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Family",
+          "viewpoint": "they impose 'be a man' expectations to look after his mom and be like his granddad and uncle"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 1,
+        "viewpoint": 3,
+        "total": 4
+      },
+      "note": "Captures the pressure to be the man of the house but attributes it to the family broadly rather than Maria specifically."
+    },
+    {
+      "id": "family_therapy/003/merged__row69",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel hasn't learned how to communicate properly within the family",
+          "attitude": "sympathetic but troubled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he just hasn't learned how to communicate within the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "The communication assessment matches almost exactly, but Maria is referring to Joel, not Nick."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he has the capacity to overcome his struggles",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he can get out of his depression"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Maria's optimism that Joel can overcome his depression."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3612,
+      "attempts": 1,
+      "promptChars": 9043,
+      "inputTokens": 2532,
+      "cachedTokens": null,
+      "outputTokens": 400,
+      "reasoningTokens": 0,
+      "costUsd": 0.0006198,
+      "isCostKnown": true,
+      "provider": "Doubleword",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6046,
+        "attempts": 1,
+        "promptChars": 4237,
+        "inputTokens": 1127,
+        "cachedTokens": 0,
+        "outputTokens": 427,
+        "reasoningTokens": 0,
+        "costUsd": 0.007086,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

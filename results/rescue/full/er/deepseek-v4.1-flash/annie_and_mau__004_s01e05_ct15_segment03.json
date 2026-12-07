@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/004_s01e05_ct15_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row23",
+      "gold": {
+        "emotion": "feels the cumulative weight of repeated violations",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and pained recounting trauma",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the pain of recounting trauma, but misses the cumulative weight of repeated violations."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row30",
+      "gold": {
+        "emotion": "feels the old pressure and objectification masquerading as support",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and objectified while trying to be fair",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures objectification and ambivalence, but misses how the apparent support felt like renewed pressure."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row42",
+      "gold": {
+        "emotion": "feels he is being reasonable while she is angry",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels placating and slightly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on his conciliatory tone but misses his sense that he is being reasonable while she is angry."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row53",
+      "gold": {
+        "emotion": "feels need to defend the validity of her complaint",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and determined to be seen as truthful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Closely captures her need to defend her complaint as truthful and valid."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row63",
+      "gold": {
+        "emotion": "feels hopeless that they can ever bridge the gap, ready to surrender the marriage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels sorrowful and self-sacrificing about the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures sorrow and willingness to let her go, but misses his hopelessness about repairing the marriage."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3501,
+      "attempts": 1,
+      "promptChars": 6743,
+      "inputTokens": 2056,
+      "cachedTokens": 128,
+      "outputTokens": 404,
+      "reasoningTokens": 0,
+      "costUsd": 0.001063968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5846,
+        "attempts": 1,
+        "promptChars": 3864,
+        "inputTokens": 1050,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

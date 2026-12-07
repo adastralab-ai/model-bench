@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/003_s02e02_ct87_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row30",
+      "gold": {
+        "emotion": "feels inadequate and undervalued",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels inadequate and deflated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures inadequacy directly; deflation is close but misses feeling undervalued."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row33",
+      "gold": {
+        "emotion": "feels overwhelmed by perceived expectations and a sense of failure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels like a burden and ashamed of falling short",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the sense of falling short, but misses feeling overwhelmed by expectations."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row45",
+      "gold": {
+        "emotion": "feels profoundly lonely and disconnected in the relationship",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels desperate and emotionally abandoned",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Emotional abandonment closely reflects loneliness and disconnection; desperation adds a different note."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row71",
+      "gold": {
+        "emotion": "feels overwhelmed, broken down, and deeply hurt",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels exasperated and overwhelmed by the conflict",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures overwhelm, but exasperation misses the hurt and sense of being broken down."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row80",
+      "gold": {
+        "emotion": "feels intensely blamed, policed, and unfairly judged",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unfairly blamed",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures unfair blame, but misses the specific sense of being policed and judged."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11559,
+      "attempts": 1,
+      "promptChars": 7090,
+      "inputTokens": 2128,
+      "cachedTokens": 0,
+      "outputTokens": 667,
+      "reasoningTokens": 0,
+      "costUsd": 0.016389,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7718,
+        "attempts": 1,
+        "promptChars": 3677,
+        "inputTokens": 1007,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005784,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

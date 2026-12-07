@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1577,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想加关注继续聊，用做指甲的玩笑化解打字不便，同时保持轻松暧昧氛围",
+    "原因": "聊到喝酒和地域玩笑后气氛热络，对方想推进关系但不想显得太主动，用俏皮方式提出关注",
+    "情绪态度": "轻松俏皮，带点撒娇和试探，态度积极",
+    "社交意图": "推进关系，交换联系方式",
+    "沟通策略": "顺势答应关注，用轻松回应接住玩笑",
+    "回复": "行，这就关注你"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因没有结合“5块2巨款”的反差解释玩笑为何能降低开口的压力，把关注说成交换联系方式也不够准确，回复则只答应关注，没接住指甲梗。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2362,
+      "attempts": 1,
+      "promptChars": 1002,
+      "inputTokens": 645,
+      "cachedTokens": 256,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000126918,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8581,
+        "attempts": 1,
+        "promptChars": 1372,
+        "inputTokens": 1074,
+        "cachedTokens": 0,
+        "outputTokens": 179,
+        "reasoningTokens": 85,
+        "costUsd": 0.0044735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

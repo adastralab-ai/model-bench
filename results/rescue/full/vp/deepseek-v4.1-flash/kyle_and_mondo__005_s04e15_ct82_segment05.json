@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/005_s04e15_ct82_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row9",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "believes Kyle replicates the painful conditional love of his parents",
+          "attitude": "resentful and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he only gives love conditionally, the way Mondo himself knows it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the familiar pattern of conditional love without explicitly linking it to Mondo's parents."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row13",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "sees Kyle's narrative as completely false or self-serving",
+          "attitude": "dismissive and opposed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "everything he is saying is wrong and I completely disagree with it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Mondo's wholesale rejection of Kyle's account."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row15",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "believes Kyle is blinded by his racial privilege and male validation",
+          "attitude": "critical and unseen"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he doesn't notice the racial dynamic because he is caught up in being validated by another White man"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how validation from another White man keeps Kyle from noticing the racial dynamic."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row18",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "experiences Kyle's lack of intervention as active rejection",
+          "attitude": "betrayed and abandoned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he rejected and failed to acknowledge me when he got attention from another person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Mondo experienced Kyle's failure to acknowledge him as rejection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2768,
+      "attempts": 1,
+      "promptChars": 9374,
+      "inputTokens": 2699,
+      "cachedTokens": 128,
+      "outputTokens": 349,
+      "reasoningTokens": 0,
+      "costUsd": 0.001190868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12393,
+        "attempts": 1,
+        "promptChars": 4324,
+        "inputTokens": 1152,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

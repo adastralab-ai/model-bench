@@ -1,0 +1,138 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/003_s04e03_ct19_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes she fails to follow through on important symbolic repairs",
+          "attitude": "disappointed and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she never follows through on the symbolic repair gestures she promises"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's view that Lorena fails to follow through on symbolic repairs."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row5",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "wants her to understand the underlying relational need rather than the logistical failure",
+          "attitude": "intense and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she focuses on the specific event rather than the real issue of planning things together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between the specific event and planning together, though it frames Josh's appeal as a criticism of Lorena's focus."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row7",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "believes her excuses about money miss the entire point of his request",
+          "attitude": "dismissive of her barriers"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "the specific activity doesn't matter; what he craves is simply being able to plan and share something with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures why the activity is beside the point, but omits Josh's dismissal of Lorena's money explanation."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row12",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "views her explanation as a repetitive excuse he has heard before",
+          "attitude": "cynical and entirely unpersuaded"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Josh's skepticism toward what he sees as a repeated excuse."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2420,
+      "attempts": 1,
+      "promptChars": 7565,
+      "inputTokens": 2156,
+      "cachedTokens": 128,
+      "outputTokens": 350,
+      "reasoningTokens": 0,
+      "costUsd": 0.001029168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7352,
+        "attempts": 1,
+        "promptChars": 4198,
+        "inputTokens": 1132,
+        "cachedTokens": 0,
+        "outputTokens": 409,
+        "reasoningTokens": 0,
+        "costUsd": 0.0069185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/004_s03e03_ct16_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row9",
+      "gold": {
+        "emotion": "feels vibrant and liberated when recounting the experience",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wistful and exhilarated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Exhilaration captures feeling alive and free; wistfulness adds a different tone."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row12",
+      "gold": {
+        "emotion": "feels frustrated by the memory of his distrust",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and guilty",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness is related, but guilt misses her frustration with his distrust."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row16",
+      "gold": {
+        "emotion": "feels anxious and defensive about the timeline and severity of her connections",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and resentment are related but miss his anxiety and defensiveness."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row22",
+      "gold": {
+        "emotion": "feels angry and hurt about the resentment that built up between them",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels angry and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Anger matches, and resentment is close, though the hurt is missing."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row24",
+      "gold": {
+        "emotion": "feels lonely and longs for direct emotional contact from him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and yearning for connection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Yearning for connection matches closely; hurt is less specific than loneliness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8013,
+      "attempts": 1,
+      "promptChars": 7733,
+      "inputTokens": 2263,
+      "cachedTokens": 128,
+      "outputTokens": 1547,
+      "reasoningTokens": 1194,
+      "costUsd": 0.002497668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10832,
+        "attempts": 1,
+        "promptChars": 3581,
+        "inputTokens": 989,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.005608,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

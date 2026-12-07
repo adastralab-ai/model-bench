@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/001_s03e01_ct07_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row1",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "former co-explorers in an open dynamic",
+          "attitude": "neutral and accepting"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; missed Ping's view of Will as a fellow explorer in an open relationship."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row15",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "overly controlling of her outside experiences",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his boundaries were restrictive and controlling, forbidding her from long walks, cuddling, and other things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Ping's view that Will was overly controlling about what she could do with others."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row30",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "someone who rejects inclusion but falsely claims to be left out",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she claims to feel left out even though people are always trying to include her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Will's skepticism about Ping feeling left out, but does not say she rejects attempts to include her."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row35",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "someone who refuses to accept or believe his efforts",
+          "attitude": "resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she dismisses and invalidates his feelings by telling him that's not how he feels"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Will's view that Ping refuses to believe what he tells her about his feelings."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row51",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "takes her for granted while performing for strangers",
+          "attitude": "bitter"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he puts on his best self for other people but not for her, while she is the one he can be comfortable and himself with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Will saves his best for others, but leaves implicit that Ping feels taken for granted."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3806,
+      "attempts": 1,
+      "promptChars": 7253,
+      "inputTokens": 2107,
+      "cachedTokens": 128,
+      "outputTokens": 399,
+      "reasoningTokens": 0,
+      "costUsd": 0.001073268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6922,
+        "attempts": 1,
+        "promptChars": 4134,
+        "inputTokens": 1142,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

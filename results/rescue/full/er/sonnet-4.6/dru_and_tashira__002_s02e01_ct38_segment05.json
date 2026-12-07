@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/002_s02e01_ct38_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row16",
+      "gold": {
+        "emotion": "feels resigned and frustrated by perceived inequity in household tasks",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and resigned from repeated unmet requests",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both frustration and resignation after repeated unmet requests."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row32",
+      "gold": {
+        "emotion": "feels somewhat self-aware but resigned to the reactive pattern",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly self-aware but defensively justified",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-awareness but substitutes defensive justification for resignation."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row40",
+      "gold": {
+        "emotion": "feels overwhelmed, angry, and trapped by heavy household responsibilities",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply resentful and trapped in an unwanted role",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Resentment and feeling trapped fit closely, though overwhelm is less explicit."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row43",
+      "gold": {
+        "emotion": "feels weighed down by expectations and a life path she didn't fully choose",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened, resentful, and emotionally overwhelmed by a life she didn't choose",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the central feeling of being burdened by a life she did not fully choose."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row45",
+      "gold": {
+        "emotion": "feels deeply ambivalent and vulnerable about her core life choices",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels profound doubt and quiet despair about her commitment to the relationship",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Doubt captures ambivalence, but despair misses the vulnerability and the focus is narrower than her broader life choices."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13435,
+      "attempts": 1,
+      "promptChars": 7511,
+      "inputTokens": 2277,
+      "cachedTokens": 0,
+      "outputTokens": 726,
+      "reasoningTokens": 0,
+      "costUsd": 0.017721,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5216,
+        "attempts": 1,
+        "promptChars": 4108,
+        "inputTokens": 1126,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

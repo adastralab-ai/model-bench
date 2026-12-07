@@ -1,0 +1,126 @@
+{
+  "caseId": "r06",
+  "model": "deepseek-v4.1-flash+think",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "repeat": 0,
+  "preview": [
+    {
+      "isOk": true,
+      "output": {
+        "title": "一个人的转播",
+        "finding": {
+          "body": "你一口气发了三十张综艺字幕截图，从\"不是你主动加的\"到\"那是你们的事情\"，几乎把整段对话完整搬了过来。对方一条回应都没有。截图里两个人争的是谁主动、谁有责任感，跟工作没什么关系。",
+          "conclusion": "分享欲很明显，但这样整段搬过来，对方大概会不知道从哪句接起。",
+          "evidence": [
+            0,
+            6,
+            19,
+            23,
+            30
+          ]
+        }
+      },
+      "durationMs": 3817,
+      "inputTokens": 2428,
+      "outputTokens": 405,
+      "reasoningTokens": 290,
+      "costUsd": 0.000362592,
+      "provider": "DeepSeek",
+      "finishReason": "stop",
+      "error": null,
+      "rawText": null
+    }
+  ],
+  "annotation": {
+    "isOk": true,
+    "output": {
+      "annotations": []
+    },
+    "durationMs": 1764,
+    "inputTokens": 1633,
+    "outputTokens": 70,
+    "reasoningTokens": 63,
+    "costUsd": 0.00028695,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "failedStage": null,
+  "failure": null,
+  "analysis": {
+    "isOk": true,
+    "output": {
+      "portrait": {
+        "verdict": "三十张截图全是你发的，小林一条没回，这个话题到现在还悬着。",
+        "tags": [
+          "单向输出",
+          "零回应",
+          "综艺搬运",
+          "话头悬着"
+        ]
+      },
+      "perspectives": {
+        "me": {
+          "title": "你一口气把整段搬了过来",
+          "body": "从谁主动加联系方式聊到谁有责任感，你把三十张截图连着发完，信息很完整，却没有给小林留出一个能插话的空档。"
+        },
+        "ta": {
+          "title": "小林这边一直没出声",
+          "body": "整段聊天里小林没有任何回复，连个表情都没回。可能是截屏太密，不知道接哪句，也可能正忙没顾上看，现在没法确定是哪种。"
+        }
+      },
+      "keyFacts": [
+        "用户与同事小林的这段聊天中，用户连续发送了30条消息，全部为综艺字幕截图，小林未作任何回复。"
+      ]
+    },
+    "durationMs": 5353,
+    "inputTokens": 4402,
+    "outputTokens": 882,
+    "reasoningTokens": 694,
+    "costUsd": 0.000794364,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "report": {
+    "portrait": {
+      "title": "一个人的转播",
+      "verdict": "三十张截图全是你发的，小林一条没回，这个话题到现在还悬着。",
+      "tags": [
+        "单向输出",
+        "零回应",
+        "综艺搬运",
+        "话头悬着"
+      ]
+    },
+    "finding": {
+      "headline": "",
+      "body": "你一口气发了三十张综艺字幕截图，从\"不是你主动加的\"到\"那是你们的事情\"，几乎把整段对话完整搬了过来。对方一条回应都没有。截图里两个人争的是谁主动、谁有责任感，跟工作没什么关系。",
+      "conclusion": "分享欲很明显，但这样整段搬过来，对方大概会不知道从哪句接起。",
+      "evidence": [
+        0,
+        6,
+        19,
+        23,
+        30
+      ]
+    },
+    "perspectives": {
+      "me": {
+        "title": "你一口气把整段搬了过来",
+        "body": "从谁主动加联系方式聊到谁有责任感，你把三十张截图连着发完，信息很完整，却没有给小林留出一个能插话的空档。"
+      },
+      "ta": {
+        "title": "小林这边一直没出声",
+        "body": "整段聊天里小林没有任何回复，连个表情都没回。可能是截屏太密，不知道接哪句，也可能正忙没顾上看，现在没法确定是哪种。"
+      }
+    },
+    "full": null,
+    "keyFacts": [
+      "用户与同事小林的这段聊天中，用户连续发送了30条消息，全部为综艺字幕截图，小林未作任何回复。"
+    ]
+  },
+  "wallMs": 9171
+}

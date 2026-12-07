@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/006_s04e08_ct04_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row15",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she stepped out of her usual comfort zone",
+          "attitude": "delighted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she went along with it, which he finds funny"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her willingness to go along and his amusement, but leaves her step outside her comfort zone implicit."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row21",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he was brave and protective when it counted",
+          "attitude": "deeply admiring and feeling safe"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he was brave during the bear encounter and she felt protected and could rely on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his bravery and how protected and able to rely on him she felt."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row28",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he made an effort to care for her at home",
+          "attitude": "deeply appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he cooked for her that night, which contributed to their intimacy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies cooking as the caring gesture, though it emphasizes intimacy rather than his effort to care for her."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row33",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is letting her into his heart and hopes",
+          "attitude": "profoundly moved and deeply connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he opens up to her about his heart, thoughts, and hopes for the future"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rex letting Joey into his inner life and sharing his hopes."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row34",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she is deeply loved and they survived the year together",
+          "attitude": "unconditional love and vulnerability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he loves her very much"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his deep love but omits their having made it through the year together."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2831,
+      "attempts": 1,
+      "promptChars": 8435,
+      "inputTokens": 2569,
+      "cachedTokens": 128,
+      "outputTokens": 405,
+      "reasoningTokens": 0,
+      "costUsd": 0.001219068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6315,
+        "attempts": 1,
+        "promptChars": 4334,
+        "inputTokens": 1244,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

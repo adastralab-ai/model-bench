@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/010/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/010/merged__row19",
+      "gold": {
+        "emotion": "feels a complex mix of dependency ('I need you') and defensive rejection ('get out of my life')",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and slightly defensive while explaining his anger",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures some defensiveness but misses the tension between needing closeness and pushing it away."
+    },
+    {
+      "id": "family_therapy/010/merged__row25",
+      "gold": {
+        "emotion": "feels unsure and put on the spot",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and mildly disagreeing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures uncertainty but substitutes disagreement for feeling put on the spot."
+    },
+    {
+      "id": "family_therapy/010/merged__row31",
+      "gold": {
+        "emotion": "feels uncertain but trying to be honest",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels hesitant and unsure",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Closely captures uncertainty and hesitation, but misses the effort to answer honestly."
+    },
+    {
+      "id": "family_therapy/010/merged__row36",
+      "gold": {
+        "emotion": "feels exposed but in agreement",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and put on the spot",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling put on the spot captures some exposure, but frustration does not capture agreement."
+    },
+    {
+      "id": "family_therapy/010/merged__row45",
+      "gold": {
+        "emotion": "feels considered and takes the question seriously",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels skeptical and mildly resistant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Skepticism and resistance miss the speaker's thoughtful, serious engagement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3019,
+      "attempts": 1,
+      "promptChars": 9221,
+      "inputTokens": 2438,
+      "cachedTokens": 128,
+      "outputTokens": 335,
+      "reasoningTokens": 0,
+      "costUsd": 0.001095768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5762,
+        "attempts": 1,
+        "promptChars": 3558,
+        "inputTokens": 920,
+        "cachedTokens": 0,
+        "outputTokens": 320,
+        "reasoningTokens": 0,
+        "costUsd": 0.00504,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

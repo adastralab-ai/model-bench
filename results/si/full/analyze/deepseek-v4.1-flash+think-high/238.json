@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 238,
+  "scenario": "言外之意-暗示",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "暗示有双人票可以一起玩",
+    "原因": "你说一个人不好玩，他用双人票回应，可能在试探邀约",
+    "情绪态度": "轻松、期待、略带暗示",
+    "社交意图": "推进关系，促成见面",
+    "沟通策略": "接住暗示，轻松确认同行",
+    "回复": "双人票正好一起？"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了用“双人票”间接邀约的意思，但没有结合此前的票务和饭后安排来印证，回复也只是确认要不要同行，没有进一步敲定安排。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3743,
+      "attempts": 1,
+      "promptChars": 649,
+      "inputTokens": 432,
+      "cachedTokens": 256,
+      "outputTokens": 452,
+      "reasoningTokens": 382,
+      "costUsd": 0.000298368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8163,
+        "attempts": 1,
+        "promptChars": 971,
+        "inputTokens": 726,
+        "cachedTokens": 0,
+        "outputTokens": 206,
+        "reasoningTokens": 95,
+        "costUsd": 0.003512,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/010/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/010/merged__row6",
+      "gold": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "he is constantly angry",
+          "attitude": "frustrated and overwhelmed by his constant anger"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "he is always angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing and an exact paraphrase of Joel's constant anger."
+    },
+    {
+      "id": "family_therapy/010/merged__row15",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she is the only one who sees his true unhappiness",
+          "attitude": "feels safer showing vulnerability to her than to others"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "Mum is the one most likely to see him when he is unhappy, unlike Nick or Laura"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Joel shows his unhappiness to Maria rather than Nick or Laura, though 'most likely' is weaker than 'only.'"
+    },
+    {
+      "id": "family_therapy/010/merged__row22",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "daughter's anger is complicated",
+          "attitude": "struggles to decode the underlying need"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "she only recognises his 'get out of my life' anger and cannot distinguish it from his 'I need you' anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Maria's difficulty recognizing the need behind the anger, but attributes the anger to Joel instead of Laura."
+    },
+    {
+      "id": "family_therapy/010/merged__row26",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "daughter's anger might be a call for help",
+          "attitude": "shifting from viewing it as annoyance to seeing the underlying need"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "she sometimes misreads Laura's anger as mere annoyance at not getting what she wanted, when it may actually be a call for help or attention"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Maria's realization that Laura's apparent annoyance might be a call for help or attention."
+    },
+    {
+      "id": "family_therapy/010/merged__row41",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Family",
+          "viewpoint": "family members should look past the anger to see the underlying communication",
+          "attitude": "receptive and constructive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Family",
+          "viewpoint": "the family needs to understand each other properly by recognising anger without taking offence and trying to figure out what the person is really trying to communicate behind it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Maria's suggestion that the family look past anger to understand what the person is communicating."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13425,
+      "attempts": 1,
+      "promptChars": 10322,
+      "inputTokens": 2782,
+      "cachedTokens": 0,
+      "outputTokens": 757,
+      "reasoningTokens": 0,
+      "costUsd": 0.019701,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6029,
+        "attempts": 1,
+        "promptChars": 4487,
+        "inputTokens": 1154,
+        "cachedTokens": 0,
+        "outputTokens": 444,
+        "reasoningTokens": 0,
+        "costUsd": 0.0073235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

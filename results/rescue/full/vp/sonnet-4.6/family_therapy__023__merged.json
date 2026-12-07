@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/023/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/023/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Anna",
+          "viewpoint": "believes her daughter is acting out of control",
+          "attitude": "worried and distressed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "the situation with Anna is serious and out of control — alcohol use by a minor has escalated to the point of arrest and authorities being involved"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Tracy's concern that Anna's behavior is out of control, but names the therapist as the target."
+    },
+    {
+      "id": "family_therapy/023/merged__row27",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "believes she is controlling, overly dramatic, unappreciative of his work, and hypocritical",
+          "attitude": "hostile and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she overreacts and makes everything a big deal, does nothing productive at home, drinks, and unfairly takes her frustrations out on him and Anna"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Charles's resentment and his view that Tracy overreacts, though her alleged hypocrisy and lack of appreciation are less explicit."
+    },
+    {
+      "id": "family_therapy/023/merged__row37",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "believes her mother is overreacting to normal teenage behavior",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Therapist",
+          "viewpoint": "her drinking is not a big deal because she fulfills her responsibilities and teenage experimentation is normal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Anna's view that her drinking is normal teenage behavior, but misses that she sees Tracy as overreacting."
+    },
+    {
+      "id": "family_therapy/023/merged__row54",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "sees him as uncooperative with household management attempts",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "she bears an unfair and unacknowledged burden running the household alone for 20 years while her husband works outside the home, and her efforts have gone unrecognized"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Recognizes Tracy's household burden, but targets the therapist and misses her frustration with Charles's lack of cooperation."
+    },
+    {
+      "id": "family_therapy/023/merged__row64",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "views her parents' conflict as the core stressor in her life",
+          "attitude": "resentful and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "Tracy's and Charles's constant conflict and blame is so unbearable that it drives Anna to want to drink"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "Charles's and Tracy's arguing is so unbearable that it drives Anna to want to drink"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Recovers the gold pairing and closely captures the stress Anna feels from her parents' conflict. Charles is an extra target."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16785,
+      "attempts": 1,
+      "promptChars": 9566,
+      "inputTokens": 2580,
+      "cachedTokens": 0,
+      "outputTokens": 880,
+      "reasoningTokens": 0,
+      "costUsd": 0.02094,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8412,
+        "attempts": 1,
+        "promptChars": 5283,
+        "inputTokens": 1345,
+        "cachedTokens": 0,
+        "outputTokens": 460,
+        "reasoningTokens": 0,
+        "costUsd": 0.007961,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

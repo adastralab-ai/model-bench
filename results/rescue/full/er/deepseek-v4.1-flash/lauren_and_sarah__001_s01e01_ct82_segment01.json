@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/001_s01e01_ct82_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row12",
+      "gold": {
+        "emotion": "feels profound fear of losing her identity right after securing it",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and scared",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the fear but not its focus on losing her identity."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row17",
+      "gold": {
+        "emotion": "feels exposed but understood in her panic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels dismissed and hurt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Hurt loosely captures vulnerability, but feeling dismissed misses feeling understood."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row21",
+      "gold": {
+        "emotion": "feels exhausted recalling the fight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels weary and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Weariness captures exhaustion; resignation adds a feeling not in the gold annotation."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row27",
+      "gold": {
+        "emotion": "feels utterly abandoned and betrayed by the person she needed most",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels betrayed and desperate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures betrayal, but desperation is not the same as feeling abandoned."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row36",
+      "gold": {
+        "emotion": "feels defensive and firm on her boundary regarding the baby",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and firm",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Matches both defensiveness and firmness about her boundary."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2667,
+      "attempts": 1,
+      "promptChars": 7328,
+      "inputTokens": 2112,
+      "cachedTokens": 128,
+      "outputTokens": 355,
+      "reasoningTokens": 0,
+      "costUsd": 0.001021968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5264,
+        "attempts": 1,
+        "promptChars": 3451,
+        "inputTokens": 956,
+        "cachedTokens": 0,
+        "outputTokens": 354,
+        "reasoningTokens": 0,
+        "costUsd": 0.005452,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

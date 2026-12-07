@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/001_s03e10_ct18_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row24",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as unresponsive and dismissive to his vulnerability",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her reaction has taken a huge toll on him and made him blame himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Josh's hurt and self-blame but misses his view that Natasha was dismissive when he opened up."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row32",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes that he is also hurting",
+          "attitude": "sympathetic but paralyzed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he also feels shitty but sharing those feelings is difficult"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Natasha's recognition that Josh is hurting too."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row34",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "views him as genuinely confident and highly intelligent",
+          "attitude": "admiring but intimidated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he is a super confident and super intelligent man whose confidence rubbed off on her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Natasha's view of Josh as highly confident and intelligent."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row37",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as possessing many amazing qualities",
+          "attitude": "appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she has so many amazing qualities that her self-doubt doesn't make sense to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Josh's view that Natasha has many amazing qualities."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row38",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she improved his life exponentially",
+          "attitude": "deeply grateful and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she feels bad about herself in a way he doesn't understand but wants to help with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Josh's wish to help but misses his belief that Natasha made his life much better."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2800,
+      "attempts": 1,
+      "promptChars": 9255,
+      "inputTokens": 2684,
+      "cachedTokens": 128,
+      "outputTokens": 427,
+      "reasoningTokens": 0,
+      "costUsd": 0.001279968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7899,
+        "attempts": 1,
+        "promptChars": 5113,
+        "inputTokens": 1383,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.008176,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/001_s02e01_ct70_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row3",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes his partner ruminates on past mistakes",
+          "attitude": "understanding but burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni tends to dwell on and frequently reflect on past events that have happened"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures rumination, though past events is broader than past mistakes."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row10",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "found him surprisingly handsome despite his usual preferences",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew was unexpectedly handsome and attractive despite not fitting Gianni's usual type"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Gianni's surprise at finding Matthew handsome despite his usual preferences."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row12",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "sees him as incredibly romantic and bold",
+          "attitude": "deeply appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew made a romantically bold and memorable gesture by singling Gianni out on stage with a flower"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Conveys Matthew's romantic boldness through the specific gesture."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row19",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "sees him as finally present and accessible",
+          "attitude": "loving and relieved"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew has only truly been present and available as a partner since entering rehab"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Gianni's sense that Matthew finally became present and available as a partner."
+    },
+    {
+      "id": "gianni_and_matthew/001_s02e01_ct70_segment01__row20",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "always saw his underlying potential and capacity for connection",
+          "attitude": "devoted and unyielding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew was previously unable to function day-to-day due to addiction, but his true self was always worth fighting for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's enduring belief in Matthew, but leaves his capacity for connection implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13846,
+      "attempts": 1,
+      "promptChars": 9234,
+      "inputTokens": 2748,
+      "cachedTokens": 0,
+      "outputTokens": 788,
+      "reasoningTokens": 0,
+      "costUsd": 0.020064,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7626,
+        "attempts": 1,
+        "promptChars": 4634,
+        "inputTokens": 1264,
+        "cachedTokens": 0,
+        "outputTokens": 468,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

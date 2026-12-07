@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1110,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用'啊'表达困惑和犹豫，不确定是否真要见面",
+    "原因": "用户连续追问几点到、表达孤单等待，给对方造成压力，对方一直没明确答应",
+    "情绪态度": "犹豫、被动、略带敷衍",
+    "社交意图": "试探边界，确认对方真实意愿",
+    "沟通策略": "降低压力，给对方台阶，轻松化解",
+    "回复": "不方便就算啦，改天"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方的犹豫，却没点明含糊回应可能是为了既不承诺见面、也不直接拒绝；回复给了台阶，但没有落实确认意愿的目标。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1692,
+      "attempts": 1,
+      "promptChars": 711,
+      "inputTokens": 449,
+      "cachedTokens": 256,
+      "outputTokens": 93,
+      "reasoningTokens": 0,
+      "costUsd": 0.000085518,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5298,
+        "attempts": 1,
+        "promptChars": 1079,
+        "inputTokens": 838,
+        "cachedTokens": 0,
+        "outputTokens": 164,
+        "reasoningTokens": 47,
+        "costUsd": 0.003316,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

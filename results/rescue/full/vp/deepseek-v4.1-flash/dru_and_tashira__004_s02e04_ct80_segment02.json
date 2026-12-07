@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/004_s02e04_ct80_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "views her reaction to his gift as ungrateful and unnecessarily harsh",
+          "attitude": "resentful and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is ungrateful and critical, rejecting his Mother's Day gift by complaining about the v-neck and material"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's view of her response to the gift as ungrateful and harsh."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row3",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she withheld her true feelings and instead caused unnecessary conflict",
+          "attitude": "critical and impatient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she failed to explain her real reason for disliking the shirt"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that she didn't share her real reason, but omits Dru's view that this caused unnecessary conflict."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row5",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she chose to insult his gift rather than be honest, at his expense",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she chose to hurt his feelings rather than be honest"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's belief that she chose to hurt him rather than be honest."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row10",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes his effort to be vulnerable and communicate his hurt",
+          "attitude": "appreciative and understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he struggles to express his feelings and was huffing and puffing while saying it hurt him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Dru expressed his hurt despite struggling, but underplays Tashira's appreciation of his effort."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row24",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "sees him as someone who hides behind a tough exterior but is actually sensitive",
+          "attitude": "understanding and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is tough and has a hard time expressing his feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his toughness and difficulty expressing feelings, but misses the sensitivity beneath his tough exterior."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2526,
+      "attempts": 1,
+      "promptChars": 7374,
+      "inputTokens": 2233,
+      "cachedTokens": 128,
+      "outputTokens": 441,
+      "reasoningTokens": 0,
+      "costUsd": 0.001161468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6729,
+        "attempts": 1,
+        "promptChars": 4859,
+        "inputTokens": 1374,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

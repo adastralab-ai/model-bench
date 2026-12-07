@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/004_s04e04_ct45_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row1",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he avoids giving a clear opinion",
+          "attitude": "mildly frustrated and confused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he does not give his opinion when asked about having children; he is evasive and uncommunicative"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view that Rex avoids giving an opinion."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row9",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I want a child with you under the right circumstances",
+          "attitude": "affectionate and desiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he is willing to have a child with her only if their schedule is perfect"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the scheduling condition, though 'willing' is weaker than 'wants.'"
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row12",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "my mother opposes me having children with him",
+          "attitude": "conflicted and sorrowful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "she is reluctant to have children with him, partly because her mother warns her against it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Includes her mother's opposition but foregrounds Joey's own reluctance."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row37",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I deeply desire her physically",
+          "attitude": "longing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he wants her physically and completely, 'body and all'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rex's strong physical desire for Joey."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row43",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "I have sacrificed a lot to stay with her despite the lack of sex",
+          "attitude": "martyred"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "staying with her without sex for years has been a big sacrifice for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Rex sees staying for years without sex as a major sacrifice."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12191,
+      "attempts": 1,
+      "promptChars": 6563,
+      "inputTokens": 2043,
+      "cachedTokens": 128,
+      "outputTokens": 2304,
+      "reasoningTokens": 1871,
+      "costUsd": 0.003340068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12525,
+        "attempts": 1,
+        "promptChars": 3986,
+        "inputTokens": 1164,
+        "cachedTokens": 0,
+        "outputTokens": 461,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

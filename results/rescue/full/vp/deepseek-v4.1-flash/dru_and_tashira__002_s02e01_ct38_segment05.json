@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/002_s02e01_ct38_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he prefers her to suppress negative emotions to keep the peace",
+          "attitude": "resentful and somewhat disconnected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "everything is only good for him when she hides her emotions and pretends to be OK"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her view that things are fine for him only when she hides her feelings."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row4",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she fails to communicate issues clearly in the moment",
+          "attitude": "critical and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is not a good communicator, especially when something is bothering her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his criticism of her communication when upset, but leaves the timing implicit."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row7",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she unjustly deflects his gentle reminders by bringing up unrelated grievances",
+          "attitude": "aggrieved and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she throws things in his face, like criticizing how he puts laundry away"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the laundry grievance but misses that he sees it as an unfair deflection from his reminders."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row12",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are actually hostile dismissals, not genuine repair",
+          "attitude": "resentful and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are basically a silent shut up, leave me alone, get out of my face"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Conveys that he hears her apologies as hostile dismissals rather than genuine repair."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row43",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is the one who wanted this traditional family structure, which leaves her burdened",
+          "attitude": "resentful and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he wanted this family and wife life all his life, and it is heavy and a lot of responsibility for her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that he wanted this family arrangement and she feels burdened by it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3044,
+      "attempts": 1,
+      "promptChars": 7569,
+      "inputTokens": 2272,
+      "cachedTokens": 128,
+      "outputTokens": 442,
+      "reasoningTokens": 0,
+      "costUsd": 0.001174368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7941,
+        "attempts": 1,
+        "promptChars": 4726,
+        "inputTokens": 1328,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

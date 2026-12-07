@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 657,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "借玩笑表达不满，想确认你是否真的会来",
+    "原因": "你多次说想见却总有理由推脱，让她觉得被敷衍",
+    "情绪态度": "半开玩笑带埋怨，失望又试探",
+    "社交意图": "情感维护，修复信任并推进见面",
+    "沟通策略": "认下失信，少解释，给明确行动承诺",
+    "回复": "这次不画饼，卸完货找你"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析略把实际工作限制当成推脱，回复又把‘等她们回老家’改成‘卸完货就去’，在可行性未确认时容易再添一次失约。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5093,
+      "attempts": 1,
+      "promptChars": 813,
+      "inputTokens": 545,
+      "cachedTokens": 128,
+      "outputTokens": 381,
+      "reasoningTokens": 285,
+      "costUsd": 0.000291534,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5653,
+        "attempts": 1,
+        "promptChars": 1149,
+        "inputTokens": 883,
+        "cachedTokens": 0,
+        "outputTokens": 111,
+        "reasoningTokens": 0,
+        "costUsd": 0.002876,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

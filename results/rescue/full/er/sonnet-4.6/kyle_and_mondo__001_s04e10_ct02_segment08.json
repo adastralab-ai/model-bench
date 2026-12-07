@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/001_s04e10_ct02_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row10",
+      "gold": {
+        "emotion": "feels exhausted and resentful of the caretaking dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and burdened by the caretaker role",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures resentment and the emotional toll of caretaking."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row16",
+      "gold": {
+        "emotion": "feels intense anxiety and dread about the open relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels anxious and unsettled about the open relationship",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures anxiety about the open relationship, though not the anticipatory dread."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row20",
+      "gold": {
+        "emotion": "feels the acute fear of abandonment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels cornered and resigned to an ultimatum",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the ultimatum but substitutes resignation for fear of abandonment."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row22",
+      "gold": {
+        "emotion": "feels deeply conflicted between his love and his own safety needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted between love and reluctance",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the conflict between love and reluctance without naming the need for safety."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row26",
+      "gold": {
+        "emotion": "feels desperate for comprehension to make the sacrifice bearable",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels genuinely confused and emotionally strained trying to understand Kyle's need",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures the strained search for understanding but misses why understanding matters: it would make the sacrifice bearable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11613,
+      "attempts": 1,
+      "promptChars": 7522,
+      "inputTokens": 2208,
+      "cachedTokens": 0,
+      "outputTokens": 681,
+      "reasoningTokens": 0,
+      "costUsd": 0.016839,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6887,
+        "attempts": 1,
+        "promptChars": 3751,
+        "inputTokens": 1027,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.006216,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

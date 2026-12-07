@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/004/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/004/merged__row2",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "struggles to express worries or problems",
+          "attitude": "observant and concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he is not good at talking about his worries or problems"
+        },
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is not good at talking about his worries or problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the gold view of Joel; the additional view of Nick is supported by the dialogue."
+    },
+    {
+      "id": "family_therapy/004/merged__row32",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "agrees with his assessment",
+          "attitude": "validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he is not used to talking and she has to drag things out of him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Names Nick instead of Joel and captures Maria's explanation rather than her agreement with Joel."
+    },
+    {
+      "id": "family_therapy/004/merged__row55",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Family",
+          "viewpoint": "believes the family needs firm external intervention to stop arguing",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she should just tell everyone to shut up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the call for firm intervention but targets Maria rather than the family."
+    },
+    {
+      "id": "family_therapy/004/merged__row107",
+      "gold": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "wants him to engage with her and assist her more frequently",
+          "attitude": "seeking connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "he could play with her sometimes or help her with her iPad"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Laura's wish for Joel to play with her or help with her iPad."
+    },
+    {
+      "id": "family_therapy/004/merged__row120",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "sees the conflict as bilateral but still highlights Joel's negative attitude",
+          "attitude": "assessing and analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "his attitude toward them is a problem"
+        },
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "his attitude toward Joel is a problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies Joel's attitude as a problem and captures both sides across the two entries."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2824,
+      "attempts": 1,
+      "promptChars": 7808,
+      "inputTokens": 2219,
+      "cachedTokens": 128,
+      "outputTokens": 389,
+      "reasoningTokens": 0,
+      "costUsd": 0.001094868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7456,
+        "attempts": 1,
+        "promptChars": 3909,
+        "inputTokens": 1060,
+        "cachedTokens": 0,
+        "outputTokens": 428,
+        "reasoningTokens": 0,
+        "costUsd": 0.0069285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

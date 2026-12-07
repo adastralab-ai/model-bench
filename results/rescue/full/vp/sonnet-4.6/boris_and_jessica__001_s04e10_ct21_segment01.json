@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/001_s04e10_ct21_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row6",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She was content and didn't need to leave",
+          "attitude": "acknowledges her differing disposition"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she was happy in New York (implying the moves were the source of her unhappiness, not him)"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her contentment in New York, though it adds an inference that Boris was not the source of her unhappiness."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row19",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He has dominated their life choices",
+          "attitude": "resents his needs taking constant precedence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his needs consistently took priority over hers throughout their moves, and it is now finally her turn to have her needs met"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Boris's needs drove their moves at Jessica's expense."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row24",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He endlessly complains",
+          "attitude": "views his behavior as punishing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is unable to contain his grievances and compulsively unloads his complaints whenever they encounter each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Compulsively unloading grievances closely matches the view that he endlessly complains."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row36",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is rewriting history to play the victim",
+          "attitude": "distrusts her version of events entirely"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "her account of events is inaccurate or distorted"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his rejection of her account but misses the implied motive of casting herself as the victim."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row40",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is fundamentally incompatible with his nature",
+          "attitude": "views the marriage as a trap for both of them"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she has incompatible aspirations for home and stability, responds sarcastically when challenged, and is fundamentally difficult to live with given their opposing ways of life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures their fundamental incompatibility, but adds unsupported sarcasm and misses his sense that both are trapped."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13766,
+      "attempts": 1,
+      "promptChars": 8709,
+      "inputTokens": 2493,
+      "cachedTokens": 0,
+      "outputTokens": 815,
+      "reasoningTokens": 0,
+      "costUsd": 0.019704,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8989,
+        "attempts": 1,
+        "promptChars": 4538,
+        "inputTokens": 1226,
+        "cachedTokens": 0,
+        "outputTokens": 489,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

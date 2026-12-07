@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "lauren_and_sarah/001_s01e01_ct82_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row2",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah's timeline for having children was erratic",
+          "attitude": "frustrated but accommodating"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint was predicted."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row8",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah pushed the timeline forward without considering Lauren's readiness",
+          "attitude": "feeling sidelined"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "she accelerated our timeline without my input"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Sarah moved the timeline forward without involving Lauren."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row15",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren's concerns are perpetual and will indefinitely block them from having a child",
+          "attitude": "dismissive out of self-protective fear"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "her concerns are valid but not important enough to delay having kids, and her concerns will last forever"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that the concerns will persist, but leaves implicit Sarah's fear that they could block parenthood indefinitely."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row20",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren's reasons are real but still fundamentally selfish compared to Sarah's dream",
+          "attitude": "judging and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "her concerns are valid but not valid enough to justify delaying having a child"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that Sarah sees the concerns as real but insufficient to justify delay, while missing her judgment that Lauren's reasons are selfish."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row36",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah was trying to use a baby as a tool to fix her depression, which is unacceptable",
+          "attitude": "resistant and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "she expects me to just say yes, but having a child now would be to fix things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Lauren's objection to having a child to fix a problem, but does not identify Sarah's depression as the problem."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15674,
+      "attempts": 1,
+      "promptChars": 7222,
+      "inputTokens": 2149,
+      "cachedTokens": 128,
+      "outputTokens": 3204,
+      "reasoningTokens": 2820,
+      "costUsd": 0.004451868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12351,
+        "attempts": 1,
+        "promptChars": 4534,
+        "inputTokens": 1220,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

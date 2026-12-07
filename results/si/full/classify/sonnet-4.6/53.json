@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 53,
+  "scenario": "言外之意-委婉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1465,
+      "attempts": 1,
+      "promptChars": 1115,
+      "inputTokens": 1212,
+      "cachedTokens": 0,
+      "outputTokens": 21,
+      "reasoningTokens": 0,
+      "costUsd": 0.003951,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "模糊含蓄-模棱两可",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 0
+  },
+  "note": null
+}

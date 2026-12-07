@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row37",
+      "gold": {
+        "emotion": "feels lonely and singled out by the pressure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels disconnected and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Disconnection captures some of Joel's loneliness, but defensiveness does not capture feeling singled out."
+    },
+    {
+      "id": "family_therapy/003/merged__row52",
+      "gold": {
+        "emotion": "feels lingering resentment about favoritism shown to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and overlooked",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Resentment matches directly, and feeling overlooked captures Maria's experience of her brother receiving the praise."
+    },
+    {
+      "id": "family_therapy/003/merged__row67",
+      "gold": {
+        "emotion": "feels empathetic toward Nick's limitations but frustrated by the resulting difficulty",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels protective but resigned",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Protectiveness partly reflects Maria's empathy for Nick, but resignation differs from frustration."
+    },
+    {
+      "id": "family_therapy/003/merged__row82",
+      "gold": {
+        "emotion": "feels deeply conflicted and anxious about how a split would damage her daughter",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Conflict and anxiety match both emotions; the prediction leaves their cause unstated."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": {
+        "emotion": "feels hopeful and relieved about her son's prospects",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and relieved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Hope and relief match Maria's feelings about her son's prospects."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4157,
+      "attempts": 1,
+      "promptChars": 7738,
+      "inputTokens": 2176,
+      "outputTokens": 497,
+      "reasoningTokens": 0,
+      "costUsd": 0.00381262,
+      "isCostKnown": true,
+      "provider": "Wafer",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6633,
+        "attempts": 1,
+        "promptChars": 3861,
+        "inputTokens": 982,
+        "outputTokens": 324,
+        "reasoningTokens": 0,
+        "costUsd": 0.020816,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

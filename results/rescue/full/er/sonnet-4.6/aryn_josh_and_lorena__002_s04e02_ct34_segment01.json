@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/002_s04e02_ct34_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row19",
+      "gold": {
+        "emotion": "feels desperate to establish the logical sequence of events",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted and mildly defensive about accountability",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Accountability is related, but defensiveness misses his need to establish the sequence of events."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row27",
+      "gold": {
+        "emotion": "feels uncertain and insecure about her structural place in the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels uncertain and quietly longing for stability",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her uncertainty, though longing for stability is less specific than insecurity about her place."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row34",
+      "gold": {
+        "emotion": "feels discarded and disrespected",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unimportant due to being deprioritized",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unimportant because she was deprioritized closely captures feeling discarded and disrespected."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row39",
+      "gold": {
+        "emotion": "feels he is missing the deeper structural wound",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious to be truly understood beyond the surface issue",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her wish for him to see past the timing issue, though it leaves the deeper relationship hurt implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row45",
+      "gold": {
+        "emotion": "feels a need to correct the record and assert ideological clarity",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and eager to correct a perceived mischaracterization",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his urge to correct the record, but not his wish to clarify the relationship philosophy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15607,
+      "attempts": 1,
+      "promptChars": 7398,
+      "inputTokens": 2189,
+      "cachedTokens": 0,
+      "outputTokens": 803,
+      "reasoningTokens": 0,
+      "costUsd": 0.018612,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5981,
+        "attempts": 1,
+        "promptChars": 3914,
+        "inputTokens": 1052,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

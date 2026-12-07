@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/009_s04e09_ct34_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row11",
+      "gold": {
+        "emotion": "feels accepting of their primary bond",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels caring and eager to reassure",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Caring fits the supportive tone, but eagerness to reassure misses her acceptance of their primary bond."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row12",
+      "gold": {
+        "emotion": "feels relieved and safe",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels safe and emotionally held",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling safe and emotionally held closely captures her relief and sense of safety."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row17",
+      "gold": {
+        "emotion": "feels confused and disappointed by mixed signals",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels let down and uncertain",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling let down and uncertain closely matches disappointment and confusion about mixed signals."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5596,
+      "attempts": 1,
+      "promptChars": 5834,
+      "inputTokens": 1695,
+      "cachedTokens": 128,
+      "outputTokens": 943,
+      "reasoningTokens": 703,
+      "costUsd": 0.001602468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5810,
+        "attempts": 1,
+        "promptChars": 2501,
+        "inputTokens": 688,
+        "cachedTokens": 0,
+        "outputTokens": 246,
+        "reasoningTokens": 0,
+        "costUsd": 0.003836,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

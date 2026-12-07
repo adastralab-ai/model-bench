@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/005_s04e09_ct36_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row4",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "missed his presence deeply",
+          "attitude": "loving, attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes was gone for a week and Casimar missed him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures that Casimar missed Alexes while he was away."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row9",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "wants a permanent future, marriage, and family",
+          "attitude": "devoted, aspirational"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes is the person Casimar wants to marry and have a child with, and Casimar wants them both to become their best selves"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Marriage and having a child capture the shared future Casimar wants."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row25",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "understands that Casimar's controlling behavior is a protective mechanism for safety",
+          "attitude": "empathetic, insightful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is controlling in a negative way and seeks control because it makes him feel safe"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's understanding that control helps Casimar feel safe."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row26",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "sees their differences as reciprocal gifts to each other",
+          "attitude": "deeply loving, integrative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar can remind Alexes not to feel shame, and Alexes can show him how to see peace"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures what each can offer the other, but the turn does not specify shame."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row29",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "views Casimar as a survivor who is inherently worthy of love despite the difficulty",
+          "attitude": "unconditionally loving, committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is a survivor whom Alexes loves and must learn how to survive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures love for Casimar as a survivor, though the wording makes loving him despite the difficulty less explicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 21498,
+      "attempts": 1,
+      "promptChars": 8192,
+      "inputTokens": 2436,
+      "cachedTokens": 128,
+      "outputTokens": 4219,
+      "reasoningTokens": 3759,
+      "costUsd": 0.005755968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 20245,
+        "attempts": 1,
+        "promptChars": 4841,
+        "inputTokens": 1336,
+        "cachedTokens": 0,
+        "outputTokens": 559,
+        "reasoningTokens": 83,
+        "costUsd": 0.0089285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

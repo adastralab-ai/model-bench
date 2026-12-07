@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/001_s04e10_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row6",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She was content and didn't need to leave",
+          "attitude": "acknowledges her differing disposition"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Therapist",
+          "viewpoint": "he is answering the therapist's question about what motivated the moves"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses Boris's view that Jessica was happy in New York."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row19",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He has dominated their life choices",
+          "attitude": "resents his needs taking constant precedence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "his needs drove most of their moves and her own needs were repeatedly put aside"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Boris's needs drove their decisions while Jessica's were sidelined."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row24",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He endlessly complains",
+          "attitude": "views his behavior as punishing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he will just start listing the things that bother him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the pattern of listing complaints, though not the sense that it goes on endlessly."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row36",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is rewriting history to play the victim",
+          "attitude": "distrusts her version of events entirely"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "her narrative is one he disagrees with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures disagreement but misses the gold attribution that Jessica rewrites history to cast herself as the victim."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row40",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is fundamentally incompatible with his nature",
+          "attitude": "views the marriage as a trap for both of them"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she wants peace and stability, which conflicts with how he lives and makes their life more complicated"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the clash between Jessica's desire for stability and Boris's way of life, but frames it as less fundamental."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3014,
+      "attempts": 1,
+      "promptChars": 8709,
+      "inputTokens": 2524,
+      "cachedTokens": 128,
+      "outputTokens": 415,
+      "reasoningTokens": 0,
+      "costUsd": 0.001217568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9063,
+        "attempts": 1,
+        "promptChars": 4335,
+        "inputTokens": 1190,
+        "cachedTokens": 0,
+        "outputTokens": 489,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

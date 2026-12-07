@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/003_s03e03_ct62_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row14",
+      "gold": {
+        "emotion": "feels contemptuous of his complaints and eager to defend herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels dismissive and barely containing contempt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her contempt but misses her eagerness to defend herself."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row15",
+      "gold": {
+        "emotion": "feels enraged by her dismissal and wants her to feel the sting of her own words",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels defensive and indignant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Indignation captures his anger, but misses his wish for her to feel the sting of her words."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row16",
+      "gold": {
+        "emotion": "feels a need to intellectualize and step back from his anger",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard, trying to stay analytical",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Staying analytical fits, but frustration and feeling unheard miss her effort to step back from his anger."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row33",
+      "gold": {
+        "emotion": "feels confused but actively searching for the underlying bond",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels lost and emotionally exhausted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling lost captures her confusion, but exhaustion misses her active search for their underlying bond."
+    },
+    {
+      "id": "ping_and_will/003_s03e03_ct62_segment03__row35",
+      "gold": {
+        "emotion": "feels defensive and unwilling to reopen old family wounds",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and minimizing about family history",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his defensiveness and downplaying, though not his specific reluctance to reopen old wounds."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11473,
+      "attempts": 1,
+      "promptChars": 7074,
+      "inputTokens": 2119,
+      "cachedTokens": 0,
+      "outputTokens": 631,
+      "reasoningTokens": 0,
+      "costUsd": 0.015822,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5675,
+        "attempts": 1,
+        "promptChars": 3760,
+        "inputTokens": 1024,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.005778,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

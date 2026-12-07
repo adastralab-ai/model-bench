@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/008_s04e13_ct29_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row1",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is not giving enough",
+          "attitude": "disappointed and expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Therapist",
+          "viewpoint": "the therapy is not giving her as much as she expects"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures unmet expectations but directs the disappointment at therapy rather than Rod."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row26",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is unjustly accusing her",
+          "attitude": "hostile and reactive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is not making his feelings clear"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing, but unclear feelings are not the same as an unfair accusation."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row39",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is volatile and triggers instantly",
+          "attitude": "exasperated and relieved to be seen"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is triggered very quickly and easily"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both how easily and how quickly Rod thinks Alison gets triggered."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row56",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he hijacks conversations with unfair attacks",
+          "attitude": "furious and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is turning the conversation into an argument about her spending"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Rod derailing the conversation into an argument, though it does not explicitly convey that Alison sees his attacks as unfair."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row68",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is condescending and twists her words",
+          "attitude": "dismissive and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is condescending"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the condescension but omits that Alison thinks Rod twists her words."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14734,
+      "attempts": 1,
+      "promptChars": 6463,
+      "inputTokens": 1956,
+      "cachedTokens": 128,
+      "outputTokens": 3087,
+      "reasoningTokens": 2701,
+      "costUsd": 0.004253568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13779,
+        "attempts": 1,
+        "promptChars": 3837,
+        "inputTokens": 1100,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.0074985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

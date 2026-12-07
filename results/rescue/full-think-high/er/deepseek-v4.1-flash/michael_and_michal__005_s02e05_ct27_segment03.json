@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row13",
+      "gold": {
+        "emotion": "feels relieved and validated by his recent changes",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and cautiously hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures relief, but cautious hope misses her feeling validated by his changes."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row19",
+      "gold": {
+        "emotion": "feels guilty about the unbalanced narrative and desires to be fair to him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt and self-criticism, but misses her desire to be fair to him."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row20",
+      "gold": {
+        "emotion": "feels ready to accept her share of the blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels humble and eager for guidance",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Humility and openness to feedback closely reflect her readiness to own her part."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row21",
+      "gold": {
+        "emotion": "feels highly amused and warmly surprised by her self-awareness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels surprised and skeptical",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures surprise, but skepticism misses the warmth and amusement."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row26",
+      "gold": {
+        "emotion": "feels confronted and tries to quickly resolve it with a simple action plan",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and skeptical",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resignation loosely fits her conditional acceptance, but misses feeling confronted and looking for a quick fix."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7168,
+      "attempts": 1,
+      "promptChars": 10533,
+      "inputTokens": 2912,
+      "cachedTokens": 128,
+      "outputTokens": 1263,
+      "reasoningTokens": 892,
+      "costUsd": 0.002351568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10257,
+        "attempts": 1,
+        "promptChars": 4319,
+        "inputTokens": 1134,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

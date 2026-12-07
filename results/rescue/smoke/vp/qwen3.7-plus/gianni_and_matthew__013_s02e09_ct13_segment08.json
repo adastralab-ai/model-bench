@@ -1,0 +1,160 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "qwen3.7-plus",
+  "modelId": "qwen/qwen3.7-plus",
+  "items": [
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row5",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have been highly effective",
+          "attitude": "appreciative and crediting"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Matthew crediting the therapist for helping him understand his substance use."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row12",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his partner's stability directly improves his own mental state",
+          "attitude": "interdependent and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "seeing him in a good place positively affects Gianni's own emotional state"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Gianni's view that Matthew's well-being improves his own emotional state."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he loves his partner more deeply now that past anger is resolved",
+          "attitude": "deeply devoted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he feels even more in love with Matthew than before"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's deeper love for Matthew but omits its connection to his anger subsiding."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row22",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he lacks experience in long-term serious relationships",
+          "attitude": "doubtful of his partner's staying power"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "this is Gianni's first real significant relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifying this as Gianni's first significant relationship conveys the inexperience Matthew sees, though the long-term aspect is implicit."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row24",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he has already proven his commitment by staying through the worst times",
+          "attitude": "frustrated by the lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his fear of abandonment is unfounded given Gianni's past loyalty during unacceptable times"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's reasoning: staying through the worst times already demonstrated the commitment Matthew doubts."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10065,
+      "attempts": 1,
+      "promptChars": 9105,
+      "inputTokens": 2712,
+      "outputTokens": 465,
+      "reasoningTokens": 0,
+      "costUsd": 0.00146304,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7141,
+        "attempts": 1,
+        "promptChars": 4462,
+        "inputTokens": 1212,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.031794,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

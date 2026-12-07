@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/002_s01e02_ct81_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row1",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes she fundamentally lacks trust in him",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she does not trust him fully"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Alan's belief that Evelyn does not fully trust him."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row3",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "believes he did not take their relationship seriously enough",
+          "attitude": "hurt and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he made her feel insecure about how much he valued their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her doubts about how much he valued the relationship, but stops short of saying he did not take it seriously enough."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row10",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes her suspicions are entirely baseless and unfair",
+          "attitude": "defensive and dismissive of her doubts"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is upset over nothing because he never cheated on her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his dismissal of her suspicions as baseless, though it does not explicitly call them unfair."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row12",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "thinks her suspicion stems from his work environment demographics rather than his actions",
+          "attitude": "analytical but slightly dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she was suspicious because most of his coworkers were women"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly attributes her suspicions to the makeup of his workplace."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row16",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes their recurring cycle of mistrust threatens the entire relationship",
+          "attitude": "resigned and deeply concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she repeatedly fails to trust him, making them question the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how recurring mistrust leads them to question the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9878,
+      "attempts": 1,
+      "promptChars": 6440,
+      "inputTokens": 1941,
+      "cachedTokens": 128,
+      "outputTokens": 1745,
+      "reasoningTokens": 1344,
+      "costUsd": 0.002638668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10285,
+        "attempts": 1,
+        "promptChars": 4268,
+        "inputTokens": 1180,
+        "cachedTokens": 0,
+        "outputTokens": 474,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

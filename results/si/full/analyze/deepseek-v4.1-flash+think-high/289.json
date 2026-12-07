@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 289,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "明确拒绝喝酒，并试探你是否尊重她的边界",
+    "原因": "你多次以酒为话题邀约，她担心被劝酒或灌醉，所以反复强调不喝并解释原因",
+    "情绪态度": "平静但略带防备，回应不热情",
+    "社交意图": "情感维护、尊重边界、低压推进关系",
+    "沟通策略": "接受不喝酒，转向茶和简单饭菜，降低邀约压力",
+    "回复": "那喝茶，我随便做几样"
+  },
+  "metrics": {
+    "动机": 0,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析把末句的含糊回应误当成拒酒和试探边界，没看到对方可能在回避对赴约表态；回复虽换成了茶，却默认对方会来。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3748,
+      "attempts": 1,
+      "promptChars": 705,
+      "inputTokens": 456,
+      "cachedTokens": 256,
+      "outputTokens": 433,
+      "reasoningTokens": 324,
+      "costUsd": 0.000290568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8919,
+        "attempts": 1,
+        "promptChars": 1082,
+        "inputTokens": 834,
+        "cachedTokens": 0,
+        "outputTokens": 206,
+        "reasoningTokens": 113,
+        "costUsd": 0.003728,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

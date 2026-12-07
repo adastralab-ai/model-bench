@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/002_s03e02_ct75_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row11",
+      "gold": {
+        "emotion": "feels misunderstood and dismissed",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and misrepresented",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, but misses feeling dismissed."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row14",
+      "gold": {
+        "emotion": "feels overwhelmed by her quick temper",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously self-justifying and slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on defensiveness but misses feeling overwhelmed by how quickly she gets angry."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row16",
+      "gold": {
+        "emotion": "feels unfairly villainized and provoked",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt, wrongly villainized, and emotionally wounded",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling unfairly villainized, but emphasizes hurt rather than feeling provoked."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row23",
+      "gold": {
+        "emotion": "feels unfairly pathologized by him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unfairly pathologized and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Directly captures feeling unfairly pathologized."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row25",
+      "gold": {
+        "emotion": "feels defensive and desires to shift the blame",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels indignant and resistant to being singled out as the problem",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures defensiveness about being singled out, but misses the desire to redirect blame."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12947,
+      "attempts": 1,
+      "promptChars": 7338,
+      "inputTokens": 2192,
+      "cachedTokens": 0,
+      "outputTokens": 713,
+      "reasoningTokens": 0,
+      "costUsd": 0.017271,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6755,
+        "attempts": 1,
+        "promptChars": 3834,
+        "inputTokens": 1040,
+        "cachedTokens": 0,
+        "outputTokens": 353,
+        "reasoningTokens": 0,
+        "costUsd": 0.0061285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

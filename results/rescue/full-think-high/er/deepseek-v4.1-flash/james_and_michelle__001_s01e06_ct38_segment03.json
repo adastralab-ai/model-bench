@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "james_and_michelle/001_s01e06_ct38_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row9",
+      "gold": {
+        "emotion": "feels amused but deeply resentful",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and dismissive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures resentment but substitutes dismissiveness for amusement."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row13",
+      "gold": {
+        "emotion": "feels somewhat defensive but masks it with sarcastic humor",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels annoyed and sarcastic",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes the sarcasm but mistakes the underlying defensiveness for annoyance."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row14",
+      "gold": {
+        "emotion": "feels exasperated and reluctant to engage",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cornered and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Suggests discomfort but misses exasperation and reluctance to engage."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row16",
+      "gold": {
+        "emotion": "feels a mix of impatience and a desire to just get everything out in the open",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels impatient and pushy",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures impatience and urgency but leaves the desire for openness implicit."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row17",
+      "gold": {
+        "emotion": "feels intense aversion, exhaustion, and frustration",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and fed up",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Being fed up captures frustration and weariness; resentment is less direct than aversion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5669,
+      "attempts": 1,
+      "promptChars": 5958,
+      "inputTokens": 1851,
+      "cachedTokens": 128,
+      "outputTokens": 982,
+      "reasoningTokens": 617,
+      "costUsd": 0.001696068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6552,
+        "attempts": 1,
+        "promptChars": 3086,
+        "inputTokens": 889,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.005428,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

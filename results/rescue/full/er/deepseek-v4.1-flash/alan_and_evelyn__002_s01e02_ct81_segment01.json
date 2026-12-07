@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/002_s01e02_ct81_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row8",
+      "gold": {
+        "emotion": "feels paranoid and untrusting of her partner's narrative",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and self-doubting",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Hurt is related, but she doubts her partner's account, not herself."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row10",
+      "gold": {
+        "emotion": "feels falsely accused, misunderstood, and frustrated",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels annoyed and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and defensiveness, but leaves the sense of being falsely accused implicit."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row12",
+      "gold": {
+        "emotion": "feels eager to logically explain the context of her paranoia",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels explanatory and slightly guarded",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the impulse to explain, but guardedness misses his eagerness to clarify."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row15",
+      "gold": {
+        "emotion": "feels avoidant of conflict but acknowledges his poor decision",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and avoidant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures conflict avoidance; guilt is plausible but goes beyond acknowledging a poor choice."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row16",
+      "gold": {
+        "emotion": "feels hopeless and doubtful about the viability of the relationship without trust",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels doubtful and concerned about trust",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures doubt tied to trust, but misses the hopelessness about the relationship's future."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2395,
+      "attempts": 1,
+      "promptChars": 6515,
+      "inputTokens": 1948,
+      "cachedTokens": 128,
+      "outputTokens": 360,
+      "reasoningTokens": 0,
+      "costUsd": 0.000978768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6795,
+        "attempts": 1,
+        "promptChars": 3625,
+        "inputTokens": 997,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005734,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

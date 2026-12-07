@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "the relationship has been a source of unacknowledged frustration",
+          "attitude": "dissatisfied but taking personal responsibility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is frustrated with the relationship and has been lying to herself about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's previously unacknowledged frustration with the relationship."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row9",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "is no longer sure if she is romantically in love with her",
+          "attitude": "distanced, uncertain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is unsure whether she is still in love with her; they haven't felt that in a while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Nadine's uncertainty about still being in love with Christine."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row12",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine utilized their relationship structure as a cowardly way out",
+          "attitude": "deeply distrustful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she has used polyamory as a vehicle to leave her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures polyamory as a means of leaving but omits Christine's judgment that it was cowardly."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row33",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine seeks out familiar pain because it registers as love",
+          "attitude": "empathic, de-escalated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is comfortable with that dynamic (treating it as love)"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures comfort with a dynamic understood as love, but omits that Nadine seeks out familiar pain."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is not a heartless villain, just a struggling human being",
+          "attitude": "forgiving, compassionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is just a person, not heartless or out to get her, and deserves empathy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Christine's compassionate shift from seeing Nadine as malicious to seeing her as human."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2678,
+      "attempts": 1,
+      "promptChars": 9812,
+      "inputTokens": 2848,
+      "cachedTokens": null,
+      "outputTokens": 405,
+      "reasoningTokens": 0,
+      "costUsd": 0.0050376,
+      "isCostKnown": true,
+      "provider": "PrimeIntellect",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6639,
+        "attempts": 1,
+        "promptChars": 4645,
+        "inputTokens": 1257,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.007931,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

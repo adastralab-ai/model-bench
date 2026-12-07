@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/019/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/019/merged__row9",
+      "gold": {
+        "emotion": "feels irritated and tired of the continuous lying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels irritated and validated in her frustration",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her irritation, but feeling validated misses how worn down she is by the repeated lying."
+    },
+    {
+      "id": "family_therapy/019/merged__row11",
+      "gold": {
+        "emotion": "feels comfortable with his peripheral disciplinary role",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels detached and mildly defensive about his limited involvement",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes his limited involvement, but defensiveness misses his comfort with that role."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6598,
+      "attempts": 1,
+      "promptChars": 4007,
+      "inputTokens": 1091,
+      "cachedTokens": 0,
+      "outputTokens": 311,
+      "reasoningTokens": 0,
+      "costUsd": 0.007938,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4175,
+        "attempts": 1,
+        "promptChars": 2268,
+        "inputTokens": 560,
+        "cachedTokens": 0,
+        "outputTokens": 150,
+        "reasoningTokens": 0,
+        "costUsd": 0.00262,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

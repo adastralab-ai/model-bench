@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/002_s04e11_ct21_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row14",
+      "gold": {
+        "emotion": "feels hesitant but determined to transition to the core issue",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels eager and slightly defensive about reclaiming the floor",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures his resolve to speak, but eagerness misses the hesitation and focus on the core issue."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row20",
+      "gold": {
+        "emotion": "feels profound resentment and overwhelming burden",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentfully overwhelmed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both resentment and feeling overwhelmed by the burden."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row28",
+      "gold": {
+        "emotion": "feels determined to defend her autonomy and competence",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and indignant at being mischaracterized",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her pushback, though it emphasizes indignation over resolve to defend her competence."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row33",
+      "gold": {
+        "emotion": "feels righteous in her challenge",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly challenging and sardonic",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the challenge, but sardonic amusement is not the same as feeling justified."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row38",
+      "gold": {
+        "emotion": "feels confused, alienated from her own identity, and mysterious to herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and quietly distressed about her identity in the relationship",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures confusion about her identity in the relationship, but understates how unfamiliar she feels to herself."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12656,
+      "attempts": 1,
+      "promptChars": 6960,
+      "inputTokens": 1985,
+      "cachedTokens": 0,
+      "outputTokens": 687,
+      "reasoningTokens": 0,
+      "costUsd": 0.01626,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7373,
+        "attempts": 1,
+        "promptChars": 3768,
+        "inputTokens": 1003,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005836,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

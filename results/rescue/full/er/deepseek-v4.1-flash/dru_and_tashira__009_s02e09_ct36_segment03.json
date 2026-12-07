@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row13",
+      "gold": {
+        "emotion": "feels a profound sense of novelty and value in being cared for",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels moved and vulnerable, overwhelmed by the gesture",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures being moved by the gesture, but misses how new it feels to be cared for this way."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row18",
+      "gold": {
+        "emotion": "feels hesitant and aware of her own internal barriers to receiving love",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels blocked and confused about accepting happiness",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures awareness of the block, though confusion is less precise than hesitance about receiving love."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row22",
+      "gold": {
+        "emotion": "feels fond and playful",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels lightly teasing and reassuring",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Light teasing captures playfulness, but reassurance is not quite fondness."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row29",
+      "gold": {
+        "emotion": "feels a shared sense of accomplishment in overcoming their pride",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and insightfully sad about shared pride",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes reflection on shared pride, but sadness misses the sense of accomplishment in overcoming it."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row33",
+      "gold": {
+        "emotion": "feels confident in their ability to maintain their progress independently",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and reassuring",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hope and reassurance are close, but miss the specific confidence that they can sustain progress on their own."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3207,
+      "attempts": 1,
+      "promptChars": 7370,
+      "inputTokens": 2247,
+      "cachedTokens": 128,
+      "outputTokens": 381,
+      "reasoningTokens": 0,
+      "costUsd": 0.001093668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7016,
+        "attempts": 1,
+        "promptChars": 3590,
+        "inputTokens": 991,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.005852,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

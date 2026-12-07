@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/007_s03e09_ct16_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row3",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is emotionally unavailable",
+          "attitude": "dismissive and blocked"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is emotionally closed off and there is nothing to work with in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Emotionally closed off is a near-exact paraphrase of emotionally unavailable."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row17",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is entirely unparticipatory",
+          "attitude": "unwilling to keep trying alone"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is unwilling to participate in fixing the relationship, making resolution impossible without his involvement"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his lack of participation, though 'unwilling' adds an inference about intent."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row27",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is unable to truly see her",
+          "attitude": "sad but accepting of his inability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he does not truly see or acknowledge her, and he is not the right partner for her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Will does not truly see her and reflects her conclusion that he is not the partner she wants."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7588,
+      "attempts": 1,
+      "promptChars": 5623,
+      "inputTokens": 1629,
+      "cachedTokens": 0,
+      "outputTokens": 469,
+      "reasoningTokens": 0,
+      "costUsd": 0.011922,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4593,
+        "attempts": 1,
+        "promptChars": 3118,
+        "inputTokens": 852,
+        "cachedTokens": 0,
+        "outputTokens": 300,
+        "reasoningTokens": 0,
+        "costUsd": 0.004704,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 420,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方在调侃用户说的'约会'，想确认用户到底在做什么，同时表达关心（催找吃的）和轻微吃醋/不服气",
+    "原因": "用户反复强调'约会'，对方觉得不像真约会（人多、没饭吃），于是用'约锤子'调侃，又追问地点和'约会都不管饭'来试探真相",
+    "情绪态度": "轻松调侃、略带好奇和不服气，语气亲近随意",
+    "社交意图": "情感维护，保持轻松互动，顺势澄清并延续话题",
+    "沟通策略": "化解调侃，用幽默自嘲回应，不正面较真，保持暧昧轻松氛围",
+    "回复": "哈哈管饭的才叫约会"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了调侃和关心，但吃醋、不服气缺乏依据；回复自然接梗，却没有自嘲，也没回应地点或顺势澄清。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2077,
+      "attempts": 1,
+      "promptChars": 696,
+      "inputTokens": 444,
+      "cachedTokens": 256,
+      "outputTokens": 153,
+      "reasoningTokens": 0,
+      "costUsd": 0.000120768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4819,
+        "attempts": 1,
+        "promptChars": 1124,
+        "inputTokens": 893,
+        "cachedTokens": 0,
+        "outputTokens": 176,
+        "reasoningTokens": 87,
+        "costUsd": 0.003546,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

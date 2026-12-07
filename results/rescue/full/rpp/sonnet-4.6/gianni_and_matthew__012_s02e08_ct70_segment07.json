@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "012_s02e08_ct70_segment07__row4",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4881,
+      "attempts": 1,
+      "promptChars": 4628,
+      "inputTokens": 1188,
+      "cachedTokens": 0,
+      "outputTokens": 195,
+      "reasoningTokens": 0,
+      "costUsd": 0.0073065,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

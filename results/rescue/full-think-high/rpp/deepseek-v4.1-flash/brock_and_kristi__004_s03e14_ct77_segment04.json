@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "brock_and_kristi/004_s03e14_ct77_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "004_s03e14_ct77_segment04__row17",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10286,
+      "attempts": 1,
+      "promptChars": 8775,
+      "inputTokens": 2373,
+      "cachedTokens": 640,
+      "outputTokens": 1443,
+      "reasoningTokens": 1319,
+      "costUsd": 0.00225534,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

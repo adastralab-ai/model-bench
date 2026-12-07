@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/001_s04e10_ct02_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row10",
+      "gold": {
+        "emotion": "feels exhausted and resentful of the caretaking dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the strain and resentment of the caretaking role."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row16",
+      "gold": {
+        "emotion": "feels intense anxiety and dread about the open relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels anxious and apprehensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Anxiety and apprehension closely match anxiety and dread."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row20",
+      "gold": {
+        "emotion": "feels the acute fear of abandonment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels cornered and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Feeling cornered fits the dilemma, but resignation misses the fear of abandonment."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row22",
+      "gold": {
+        "emotion": "feels deeply conflicted between his love and his own safety needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and affectionate",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures love and conflict but leaves out the need for safety."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row26",
+      "gold": {
+        "emotion": "feels desperate for comprehension to make the sacrifice bearable",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and curious",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures the wish to understand but misses that understanding would help him bear the sacrifice."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5110,
+      "attempts": 1,
+      "promptChars": 7522,
+      "inputTokens": 2232,
+      "cachedTokens": 128,
+      "outputTokens": 981,
+      "reasoningTokens": 629,
+      "costUsd": 0.001809168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9844,
+        "attempts": 1,
+        "promptChars": 3621,
+        "inputTokens": 1004,
+        "cachedTokens": 0,
+        "outputTokens": 357,
+        "reasoningTokens": 0,
+        "costUsd": 0.005578,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

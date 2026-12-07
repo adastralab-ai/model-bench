@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/003_s02e03_ct74_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row11",
+      "gold": {
+        "emotion": "feels guilty but resolved in her lack of physical attraction",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels embarrassed and guilty",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures guilt but misses her resolve about her lack of attraction."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row16",
+      "gold": {
+        "emotion": "feels exposed but willing to admit her detachment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exposed and ashamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling exposed but substitutes shame for willingness to admit detachment."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row24",
+      "gold": {
+        "emotion": "feels torn between her reliance on his support and her fear of commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and scared",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures conflict and fear without specifying the tension between relying on his support and fearing commitment."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row28",
+      "gold": {
+        "emotion": "momentarily shifts into a practical caretaking mode",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels distracted and relieved",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up the shift in attention but misses the practical caretaking focus and adds unsupported relief."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row33",
+      "gold": {
+        "emotion": "feels helpless, overwhelmed, and unsure of her own capacity to change",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and doubtful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures overwhelm and doubt but misses helplessness and the specific doubt about her ability to change."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7771,
+      "attempts": 1,
+      "promptChars": 7844,
+      "inputTokens": 2377,
+      "cachedTokens": 128,
+      "outputTokens": 1341,
+      "reasoningTokens": 982,
+      "costUsd": 0.002284668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8954,
+        "attempts": 1,
+        "promptChars": 3584,
+        "inputTokens": 1014,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.005818,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

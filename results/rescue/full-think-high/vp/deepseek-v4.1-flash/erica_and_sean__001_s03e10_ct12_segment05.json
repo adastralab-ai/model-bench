@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/001_s03e10_ct12_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he has serially broken their marital vows in secret",
+          "attitude": "deeply resentful and betrayed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he has cheated on her multiple times throughout their marriage and it has been going on since 2016"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures repeated marital infidelity but leaves the secrecy implicit."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row16",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her past comments gave him tacit permission to fulfill his needs",
+          "attitude": "justified and unaccountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she was dismissive of his missing and desiring her, implying he could have paid someone to take care of his physical needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the implication that he could pay someone, but frames it as dismissiveness rather than tacit permission."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row23",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is the catalyst for their arguments and unreasonably harps on the issue",
+          "attitude": "blaming and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she repeatedly accuses him of cheating and keeps wanting to talk about it, which fuels their arguments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his view that her repeated accusations fuel their arguments, though it softens his judgment that she harps on the issue."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row41",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he was an exciting partner whose boundaries she thought were mutually agreed upon",
+          "attitude": "possessive but seeking consent-based openness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he is intimate, sexy, and open to experimental sex, and she wants him all to herself in a monogamous relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his appeal and her desire for exclusivity, but misses her belief that exceptions were mutually agreed upon."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row49",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her anger is a preexisting condition that has nothing to do with his cheating",
+          "attitude": "deflecting and minimizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is assigning blame to him for behaviors that existed before she knew about his activities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his claim that the behaviors predated her discovery, but leaves unclear that he uses this to dismiss cheating as the cause of her anger."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10064,
+      "attempts": 1,
+      "promptChars": 8785,
+      "inputTokens": 2544,
+      "cachedTokens": 128,
+      "outputTokens": 2004,
+      "reasoningTokens": 1546,
+      "costUsd": 0.003130368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9136,
+        "attempts": 1,
+        "promptChars": 5029,
+        "inputTokens": 1343,
+        "cachedTokens": 0,
+        "outputTokens": 499,
+        "reasoningTokens": 0,
+        "costUsd": 0.008346,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

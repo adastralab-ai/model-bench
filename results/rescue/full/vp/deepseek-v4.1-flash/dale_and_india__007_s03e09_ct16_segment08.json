@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/007_s03e09_ct16_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "realizes she has been unfairly pouring her internal stress onto him",
+          "attitude": "apologetic and accountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he did not recognize how much she was projecting onto him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Mentions the projection but focuses on Dale not noticing it rather than India taking responsibility."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row2",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "views the projecting as a mutual flaw rather than just her fault",
+          "attitude": "supportive and forgiving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she also projects a lot onto him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "The word 'also' hints at mutual projection, but the prediction puts the emphasis on India's part."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row19",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "values her willingness to finally listen to his experience",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she needed to hear him out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the importance of being heard but frames it as an obligation rather than appreciation for her listening."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row20",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "sees her as a safe and trustworthy partner requiring a new way of relating",
+          "attitude": "deeply trusting and secure"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is someone he can trust"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his trust in India but omits how that trust calls for a new way of relating."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2569,
+      "attempts": 1,
+      "promptChars": 5710,
+      "inputTokens": 1644,
+      "cachedTokens": 128,
+      "outputTokens": 300,
+      "reasoningTokens": 0,
+      "costUsd": 0.000815568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6478,
+        "attempts": 1,
+        "promptChars": 3430,
+        "inputTokens": 957,
+        "cachedTokens": 0,
+        "outputTokens": 442,
+        "reasoningTokens": 49,
+        "costUsd": 0.006334,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

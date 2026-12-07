@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/004_s02e04_ct80_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row10",
+      "gold": {
+        "emotion": "feels remorseful and insightful about her own defensive mechanisms",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-criticism overlaps with remorse, but she is recognizing her defensiveness rather than feeling defensive in the moment."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row14",
+      "gold": {
+        "emotion": "feels vulnerable and slightly ashamed of finding emotional expression difficult",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and embarrassed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Vulnerability and embarrassment closely match his discomfort and shame about expressing hurt."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row18",
+      "gold": {
+        "emotion": "feels a profound realization about his own emotional blockages",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and exposed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Reflection fits, but feeling exposed misses the realization about what keeps him from being vulnerable."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row22",
+      "gold": {
+        "emotion": "feels ashamed and fears appearing weak or emasculated",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Shame matches, and defensiveness is close, though it does not name his fear of appearing weak."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row26",
+      "gold": {
+        "emotion": "feels connected and satisfied with the positive resolution",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels proud and playful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Pride and playfulness capture the positive tone but miss her sense of reconnection and satisfaction with the repair."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3096,
+      "attempts": 1,
+      "promptChars": 7103,
+      "inputTokens": 2155,
+      "cachedTokens": 128,
+      "outputTokens": 390,
+      "reasoningTokens": 0,
+      "costUsd": 0.001076868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8245,
+        "attempts": 1,
+        "promptChars": 4142,
+        "inputTokens": 1148,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.0068085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

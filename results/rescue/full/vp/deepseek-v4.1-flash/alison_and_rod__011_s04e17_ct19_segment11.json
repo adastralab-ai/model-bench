@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/011_s04e17_ct19_segment11",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row1",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "her expectations regarding the dog are rigid and unreasonable",
+          "attitude": "frustrated with her demands"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she gets really upset with him over the dog not going to the bathroom"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures the dispute but focuses on Alison getting upset rather than Rod seeing her expectations as unreasonable."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row2",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he gives up too easily on walking the dog",
+          "attitude": "critical and dismissive of his effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he should keep walking the dog until it goes, rather than giving up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Saying he should keep walking rather than give up captures the criticism that he gives up too soon."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row4",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is being lazy",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is just lazy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly matches Alison's judgment that Rod is being lazy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1715,
+      "attempts": 1,
+      "promptChars": 3955,
+      "inputTokens": 1137,
+      "cachedTokens": 128,
+      "outputTokens": 239,
+      "reasoningTokens": 0,
+      "costUsd": 0.000590268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4855,
+        "attempts": 1,
+        "promptChars": 2765,
+        "inputTokens": 789,
+        "cachedTokens": 0,
+        "outputTokens": 300,
+        "reasoningTokens": 0,
+        "costUsd": 0.004578,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/001_s04e10_ct02_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row10",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views the dynamic as forcing him into a parental role due to Kyle's accessibility needs",
+          "attitude": "frustrated and burdened by the imbalance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he needs me to act as the responsible adult and make sure he is okay, which feels like parenting him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the parental burden but leaves Kyle's accessibility needs implicit."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row18",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "perceives Kyle as demanding and uncompromising regarding his sexual exploration",
+          "attitude": "threatened and destabilized by the lack of choice"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he demanded an open relationship and gave me an ultimatum: accept it or we part ways"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The ultimatum captures how uncompromising Mondo sees Kyle as being."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row21",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "refuses to let the relationship dictate his boundaries",
+          "attitude": "protective of his own freedom"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he is containing or restricting me, and I do not like it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle's resistance to being restricted, though it frames Mondo as actively restricting him."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row22",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "admires Kyle's fierce independence even though it hurts him",
+          "attitude": "loving but highly conflicted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "I love him very much, partly because of his refusal to be contained"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Mondo's love for Kyle's independence but omits the pain and conflict it also brings."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row25",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "prioritizes Kyle's happiness and fulfillment over his own anxiety",
+          "attitude": "deeply loving and accommodating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "I love and adore him, and he needs this experience to be happy and fulfilled"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Mondo's love and concern for Kyle's fulfillment but misses his willingness to set aside his own anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12769,
+      "attempts": 1,
+      "promptChars": 8394,
+      "inputTokens": 2519,
+      "cachedTokens": 128,
+      "outputTokens": 2685,
+      "reasoningTokens": 2226,
+      "costUsd": 0.003940068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8056,
+        "attempts": 1,
+        "promptChars": 4773,
+        "inputTokens": 1307,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.008056,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

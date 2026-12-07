@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/002_s03e11_ct80_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row4",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "believes Christine is overly needy rather than just desiring her",
+          "attitude": "feels suffocated by expectation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she was feeling down and expected me to hang out with her because she needed me, and I do not want to feel needed by her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unwanted sense of being needed, though it leaves the contrast with being wanted implicit."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "views Christine's sexual requests as an obligatory demand",
+          "attitude": "resents the pressure to perform sexually"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she feels entitled to sex because we are partners and expects me to have sex with her even when I am not feeling it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's view that Christine treats sex as a relationship obligation."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row7",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "believes Christine escalates issues and doesn't listen",
+          "attitude": "feels critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she never listened to me and claims we are sexually incompatible, turning it into a big escalating issue"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the lack of listening and the escalation."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row38",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "feels she is being forced into polyamory against her will",
+          "attitude": "feels resentful and pressured"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she has given me an ultimatum to do polyamory or break up, leaving me confused and unable to move forward"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The polyamory-or-breakup ultimatum captures the pressure Christine feels."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14186,
+      "attempts": 1,
+      "promptChars": 8068,
+      "inputTokens": 2351,
+      "cachedTokens": 128,
+      "outputTokens": 2751,
+      "reasoningTokens": 2352,
+      "costUsd": 0.003968868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9308,
+        "attempts": 1,
+        "promptChars": 4618,
+        "inputTokens": 1218,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.0068235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/007_s03e18_ct36_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row13",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he is part of the joy she is blocking",
+          "attitude": "desiring to be more present with him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "her relationship with Josh is affected by her own lack of self-worth, and she needs to feel she deserves intimacy and connection with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures how self-worth blocks connection with Josh, but leaves implicit that he is part of the joy she's holding herself back from."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row14",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her effort to accept herself is positive",
+          "attitude": "supportive and admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "he approves of and appreciates her self-love approach"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's approval of Natasha's efforts toward self-acceptance."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row15",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her self-love directly improves their shared bond",
+          "attitude": "loving and deeply encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her self-improvement directly benefits him and their relationship — her loving herself better makes him and them better"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Josh's view that Natasha's self-love benefits him and strengthens their bond."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row18",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "wants playful romance and sexual connection with him",
+          "attitude": "flirtatious and warm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "she wants not just emotional love from Josh but also playful, flirtatious, and sexual desire"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Natasha's desire for playful flirtation and sexual connection with Josh."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row23",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she carries an unfair and heavy burden of expectations",
+          "attitude": "profoundly sympathetic and respectful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is doing incredibly hard inner work and he admires her for it, but also feels sad that she carries the heavy burden of feeling not enough"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's admiration and sympathy for Natasha's heavy burden, emphasizing the feeling of not being enough rather than the unfair expectations behind it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13974,
+      "attempts": 1,
+      "promptChars": 7740,
+      "inputTokens": 2337,
+      "cachedTokens": 0,
+      "outputTokens": 823,
+      "reasoningTokens": 0,
+      "costUsd": 0.019356,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8596,
+        "attempts": 1,
+        "promptChars": 4493,
+        "inputTokens": 1213,
+        "cachedTokens": 0,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.007951,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

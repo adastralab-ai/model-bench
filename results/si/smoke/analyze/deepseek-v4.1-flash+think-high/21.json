@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 21,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "轻松回应，避免被安排",
+    "原因": "你连续关心并建议雨休，对方用哈哈和看心情保持距离",
+    "情绪态度": "随意、轻松、略敷衍",
+    "社交意图": "情感维护，试探边界",
+    "沟通策略": "轻松接话，不施压，给对方空间",
+    "回复": "好，随你心情～"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "看出了对方想轻松带过、保留自主权，但“试探边界”不够具体，回复也只是顺势收尾，“随你心情”还可能被读成反话。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4598,
+      "attempts": 1,
+      "promptChars": 668,
+      "inputTokens": 442,
+      "cachedTokens": 128,
+      "outputTokens": 329,
+      "reasoningTokens": 246,
+      "costUsd": 0.000244884,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7236,
+        "attempts": 1,
+        "promptChars": 1001,
+        "inputTokens": 766,
+        "cachedTokens": 0,
+        "outputTokens": 183,
+        "reasoningTokens": 91,
+        "costUsd": 0.003362,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

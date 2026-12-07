@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/009_s03e18_ct78_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "unsafe to trust",
+          "attitude": "guarded and protective"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; Brock's distrust of Kristi is missing."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row16",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "demanding and withholding",
+          "attitude": "resentful of the ultimatum"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he issued a coercive ultimatum and made his openness conditional on my commitment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The ultimatum and conditional openness capture both demanding and withholding."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row19",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "playing cruel games",
+          "attitude": "accusing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his ultimatum was cruel"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the accusation of cruelty, though not the broader suggestion of game-playing."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row26",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "capable of abandoning him easily",
+          "attitude": "fearful of her independence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she has the power to forget about me and act without me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Brock's fear that Kristi can leave him behind, without emphasizing how easily."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row41",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "soulmate and partner",
+          "attitude": "deeply loving and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is deeply loved and will be part of my soul forever, though I cannot protect him from all pain"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lifelong bond and deep love, but leaves her commitment to care and repair implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8526,
+      "attempts": 1,
+      "promptChars": 8568,
+      "inputTokens": 2542,
+      "cachedTokens": 128,
+      "outputTokens": 1596,
+      "reasoningTokens": 1161,
+      "costUsd": 0.002640168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12468,
+        "attempts": 1,
+        "promptChars": 4291,
+        "inputTokens": 1220,
+        "cachedTokens": 0,
+        "outputTokens": 471,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

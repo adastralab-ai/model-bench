@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/001_s04e16_ct77_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row11",
+      "gold": {
+        "emotion": "feels exasperated by the recurring pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and vindicated, building a case",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Frustration closely matches exasperation, but vindication is not evident."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row16",
+      "gold": {
+        "emotion": "feels deep insecurity and lingering shame from her youth",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and self-conscious, grappling with old wounds",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-consciousness and old wounds capture much of the insecurity, though lingering shame is less explicit."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row20",
+      "gold": {
+        "emotion": "feels responsible for his own rigid control over money",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-aware and earnestly conflicted, carrying guilt and empathy",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-awareness and guilt partly capture accountability, but the prediction misses his sense of responsibility for rigid financial control."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row25",
+      "gold": {
+        "emotion": "feels deeply hurt, lonely, and longing for his unconditional love",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally hurt and longing, grieving lost warmth",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and longing for lost warmth closely capture the loneliness and desire for his love."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row31",
+      "gold": {
+        "emotion": "feels exposed but validated in naming her core need",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels quietly yearning and emotionally raw, craving reassurance",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Emotional rawness captures feeling exposed, but craving reassurance misses the validation she feels in naming her need."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14296,
+      "attempts": 1,
+      "promptChars": 8215,
+      "inputTokens": 2381,
+      "cachedTokens": 0,
+      "outputTokens": 732,
+      "reasoningTokens": 0,
+      "costUsd": 0.018123,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5329,
+        "attempts": 1,
+        "promptChars": 4365,
+        "inputTokens": 1173,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.006751,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

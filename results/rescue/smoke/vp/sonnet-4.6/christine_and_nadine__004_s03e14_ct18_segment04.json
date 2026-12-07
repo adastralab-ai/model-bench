@@ -1,0 +1,166 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "the relationship has been a source of unacknowledged frustration",
+          "attitude": "dissatisfied but taking personal responsibility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Therapist",
+          "viewpoint": "the therapy session uncovered a truth she had been hiding from herself — she was frustrated with the relationship and had been lying to herself for a long time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Nadine's previously unacknowledged relationship frustration, but names the therapist rather than Christine as its target."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row9",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "is no longer sure if she is romantically in love with her",
+          "attitude": "distanced, uncertain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is no longer sure she is in love with Christine and has not felt that way for a while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Nadine's uncertainty about still being in love with Christine."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row12",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine utilized their relationship structure as a cowardly way out",
+          "attitude": "deeply distrustful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine used polyamory as a vehicle or excuse to exit the relationship rather than as a genuine lifestyle choice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Christine's accusation that Nadine used polyamory as a way out; questioning whether it was a genuine lifestyle choice goes slightly further."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row33",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine seeks out familiar pain because it registers as love",
+          "attitude": "empathic, de-escalated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine recreates a controlling dynamic because it is familiar and comfortable to her, not because she genuinely wants it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Christine's belief that Nadine returns to a familiar painful dynamic, but misses that Nadine experiences that pain as love."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is not a heartless villain, just a struggling human being",
+          "attitude": "forgiving, compassionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is ultimately just a flawed, struggling person — not heartless or malicious — and Christine has not been kind enough to her lately"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Christine's shift from seeing Nadine as malicious to seeing her as a struggling person."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13694,
+      "attempts": 1,
+      "promptChars": 9812,
+      "inputTokens": 2872,
+      "outputTokens": 829,
+      "reasoningTokens": 0,
+      "costUsd": 0.021051,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11079,
+        "attempts": 1,
+        "promptChars": 4916,
+        "inputTokens": 1302,
+        "outputTokens": 505,
+        "reasoningTokens": 0,
+        "costUsd": 0.033214,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

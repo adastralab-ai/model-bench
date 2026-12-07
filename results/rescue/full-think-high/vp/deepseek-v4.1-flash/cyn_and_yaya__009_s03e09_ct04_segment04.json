@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/009_s03e09_ct04_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row6",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "She said something hurtful and was over-communicating.",
+          "attitude": "firm, slightly critical of the behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she said hurtful things and kept pushing for conversations that she should be having with herself, not with me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the hurtful remarks and Cyn's insistence on talking."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Despite my fears, she is the one I want.",
+          "attitude": "committed, loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she would not hear it, but she is the one I want"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Cyn wants Yaya, but omits Cyn's own fears."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row11",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "We should be proud of how we handled this setback.",
+          "attitude": "supportive, collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "we should be proud and this setback is okay"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures shared pride and acceptance of the setback, but leaves what they handled well implicit."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row16",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "She stayed despite my difficult emotions.",
+          "attitude": "appreciative, humbled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she did not walk away and is still here despite my draining emotions, which makes me happy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Cyn's appreciation that Yaya stayed despite the difficult emotions."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row18",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "We are a real couple again, not just roommates.",
+          "attitude": "proud, connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "we are back to being in a relationship, not just roommates"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the distinction between being a couple again and merely being roommates."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10804,
+      "attempts": 1,
+      "promptChars": 10617,
+      "inputTokens": 3301,
+      "cachedTokens": 128,
+      "outputTokens": 2029,
+      "reasoningTokens": 1566,
+      "costUsd": 0.003387468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12891,
+        "attempts": 1,
+        "promptChars": 4603,
+        "inputTokens": 1310,
+        "cachedTokens": 0,
+        "outputTokens": 464,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 419,
+  "scenario": "测试挑战-诚意测试",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "对方在质疑我的诚意，并借机设立不见面的边界，试探我是否尊重她。",
+    "原因": "我连续追问见面、强调一直看资料，让对方觉得推进太快、口头表达多而安全感不足。",
+    "情绪态度": "防备、审慎，略带不满和试探。",
+    "社交意图": "化解真诚质疑，维护关系，尊重边界，避免继续逼迫见面。",
+    "沟通策略": "先接住质疑，明确不逼她，用行动慢慢证明真诚。",
+    "回复": "我明白，不逼你，真心会证明"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "追问见面能解释对方的防备，但安全感不足仍是推测，分析也漏掉了对方先说喜欢、后拒绝见面的复杂态度，回复则只笼统承诺证明真心，未邀请对方说出具体顾虑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5282,
+      "attempts": 1,
+      "promptChars": 787,
+      "inputTokens": 512,
+      "cachedTokens": 256,
+      "outputTokens": 565,
+      "reasoningTokens": 449,
+      "costUsd": 0.000378168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5007,
+        "attempts": 1,
+        "promptChars": 1193,
+        "inputTokens": 901,
+        "cachedTokens": 0,
+        "outputTokens": 128,
+        "reasoningTokens": 0,
+        "costUsd": 0.003082,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/004_s02e04_ct80_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row10",
+      "gold": {
+        "emotion": "feels remorseful and insightful about her own defensive mechanisms",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and defensively ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-criticism overlaps with remorse, but the prediction misses her insight into why she pushes people away."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row14",
+      "gold": {
+        "emotion": "feels vulnerable and slightly ashamed of finding emotional expression difficult",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally exposed and vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his vulnerability and exposure, but misses his embarrassment about how hard it is to express hurt."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row18",
+      "gold": {
+        "emotion": "feels a profound realization about his own emotional blockages",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels surprised and humbled by his own vulnerability",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Surprise hints at a realization, but being humbled is not the same as recognizing his difficulty opening up."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row22",
+      "gold": {
+        "emotion": "feels ashamed and fears appearing weak or emasculated",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and emasculated by showing hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Closely captures the shame and fear that showing hurt makes him look weak or emasculated."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row26",
+      "gold": {
+        "emotion": "feels connected and satisfied with the positive resolution",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and playfully proud",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Relief and playful pride capture some positive feeling, but miss her sense of connection after making up."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11868,
+      "attempts": 1,
+      "promptChars": 7103,
+      "inputTokens": 2193,
+      "cachedTokens": 0,
+      "outputTokens": 661,
+      "reasoningTokens": 0,
+      "costUsd": 0.016494,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7018,
+        "attempts": 1,
+        "promptChars": 4213,
+        "inputTokens": 1161,
+        "cachedTokens": 0,
+        "outputTokens": 397,
+        "reasoningTokens": 0,
+        "costUsd": 0.006871,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

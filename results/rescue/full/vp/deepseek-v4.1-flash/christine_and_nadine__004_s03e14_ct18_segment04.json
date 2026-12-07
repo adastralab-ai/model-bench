@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "the relationship has been a source of unacknowledged frustration",
+          "attitude": "dissatisfied but taking personal responsibility"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Misses Nadine's previously unacknowledged frustration with the relationship."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row9",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "is no longer sure if she is romantically in love with her",
+          "attitude": "distanced, uncertain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she asked whether Nadine was in love with her, and Nadine has not felt that in a while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lack of recent romantic feelings but understates Nadine's uncertainty."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row12",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine utilized their relationship structure as a cowardly way out",
+          "attitude": "deeply distrustful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she has used polyamory as a vehicle to leave Christine"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the claim that Nadine used polyamory to leave, without the judgment that it was cowardly."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row33",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine seeks out familiar pain because it registers as love",
+          "attitude": "empathic, de-escalated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is comfortable with that dynamic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures comfort with the dynamic but misses that Nadine seeks familiar pain because it feels like love."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is not a heartless villain, just a struggling human being",
+          "attitude": "forgiving, compassionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "her narrative paints Nadine as heartless and out to get her, but Nadine is just a person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Christine rejecting her own hostile narrative and seeing Nadine as human."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2688,
+      "attempts": 1,
+      "promptChars": 9812,
+      "inputTokens": 2898,
+      "cachedTokens": 128,
+      "outputTokens": 430,
+      "reasoningTokens": 0,
+      "costUsd": 0.001347768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8442,
+        "attempts": 1,
+        "promptChars": 4504,
+        "inputTokens": 1222,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

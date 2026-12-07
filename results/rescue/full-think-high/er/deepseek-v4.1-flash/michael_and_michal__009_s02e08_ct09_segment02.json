@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/009_s02e08_ct09_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row17",
+      "gold": {
+        "emotion": "feels disconnected from her own joy, functioning only for survival",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels sad and emotionally depleted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Emotional depletion is close, though sadness is less precise than feeling cut off from joy and just getting by."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row28",
+      "gold": {
+        "emotion": "feels slightly embarrassed by how transparent her inherited patterns are",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels self-conscious but amused",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Self-conscious amusement closely captures her embarrassment at how obvious the pattern is."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row35",
+      "gold": {
+        "emotion": "feels defensive and shifts blame to avoid the spotlight",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly frustrated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the defensiveness but misses how she redirects attention by blaming him."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row45",
+      "gold": {
+        "emotion": "feels sudden clarity about how much space her anxiety takes up in his mind",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels irritated and skeptical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Irritation and skepticism miss her sudden realization about how much her anxiety occupies his thoughts."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row50",
+      "gold": {
+        "emotion": "feels a need to reframe his management as pure love rather than symptom accommodation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels affectionate and protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "The protective tone fits, but the prediction misses her need to see his care as love rather than a response to her anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6315,
+      "attempts": 1,
+      "promptChars": 7749,
+      "inputTokens": 2285,
+      "cachedTokens": 128,
+      "outputTokens": 1173,
+      "reasoningTokens": 790,
+      "costUsd": 0.002055468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11029,
+        "attempts": 1,
+        "promptChars": 3781,
+        "inputTokens": 1036,
+        "cachedTokens": 0,
+        "outputTokens": 388,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

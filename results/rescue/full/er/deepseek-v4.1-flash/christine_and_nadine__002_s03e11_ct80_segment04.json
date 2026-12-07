@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/002_s03e11_ct80_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row15",
+      "gold": {
+        "emotion": "feels clear insight about the connection between anxiety and physical pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "reflective and mildly uneasy recalling anxiety",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures reflection but substitutes unease for insight into the link between anxiety and pain."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row19",
+      "gold": {
+        "emotion": "feels defiant but uses humor to deflect pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "tense and defiant recalling strict gendered control",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defiance but misses the humor used to deflect pain."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row30",
+      "gold": {
+        "emotion": "feels amused but recognizes the underlying rejection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "wry and resentful about forced feminization",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Wryness captures the amusement, though resentment is not quite the same as recognizing rejection."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row33",
+      "gold": {
+        "emotion": "feels incapable of managing her own somatic distress",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "overwhelmed and discouraged about running out of coping tools",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Feeling overwhelmed and out of coping tools closely captures her sense that she cannot manage the distress."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row38",
+      "gold": {
+        "emotion": "feels cornered, exhausted, and hopelessly stuck",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "confused and distressed by the relationship ultimatum",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures distress and uncertainty but misses the exhaustion and hopeless sense of being trapped."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7593,
+      "attempts": 2,
+      "promptChars": 8564,
+      "inputTokens": 2450,
+      "cachedTokens": 128,
+      "outputTokens": 429,
+      "reasoningTokens": 0,
+      "costUsd": 0.001212168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6979,
+        "attempts": 1,
+        "promptChars": 4048,
+        "inputTokens": 1079,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.006426,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

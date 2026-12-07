@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/006/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/006/merged__row21",
+      "gold": {
+        "emotion": "feels overwhelmed and unsure how to articulate his needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and uncertain, self-doubting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures uncertainty, but guilt replaces the sense of being overwhelmed and unable to express his needs."
+    },
+    {
+      "id": "family_therapy/006/merged__row26",
+      "gold": {
+        "emotion": "feels burdened by being positioned as the cause of the problem",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels tentative and hedging",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Captures his hesitant delivery, not the burden of being seen as the cause of the problem."
+    },
+    {
+      "id": "family_therapy/006/merged__row42",
+      "gold": {
+        "emotion": "feels guilty and conflicted about relying on her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels concerned and conflicted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the conflict, but concern is less specific than guilt about relying on her son."
+    },
+    {
+      "id": "family_therapy/006/merged__row52",
+      "gold": {
+        "emotion": "feels intuitive maternal concern for her withdrawn son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels worried and protective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Worry and protectiveness closely match her maternal concern for her withdrawn son."
+    },
+    {
+      "id": "family_therapy/006/merged__row56",
+      "gold": {
+        "emotion": "feels easily provoked by familial sadness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels anxious and self-conscious",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Anxiety suggests unease, but self-consciousness misses his emotional reactivity to family sadness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2452,
+      "attempts": 1,
+      "promptChars": 7015,
+      "inputTokens": 1978,
+      "cachedTokens": 128,
+      "outputTokens": 324,
+      "reasoningTokens": 0,
+      "costUsd": 0.000944568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5913,
+        "attempts": 1,
+        "promptChars": 3348,
+        "inputTokens": 879,
+        "cachedTokens": 0,
+        "outputTokens": 331,
+        "reasoningTokens": 0,
+        "costUsd": 0.005068,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

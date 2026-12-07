@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/001_s03e01_ct02_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row5",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "acknowledges her partner's rejection of an open relationship",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she does not want an open marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Cyn's acknowledgment that Yaya does not want an open marriage."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row14",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "remembers seeing her as a positive turning point",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is great"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Cyn's positive impression but not the significance of meeting Yaya as a turning point."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row17",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "perceives her as having a rigid view of marriage",
+          "attitude": "frustrated but accepting of the difference"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she believes a healthy marriage must be strictly monogamous and rejects non-monogamy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Specifies exactly what Cyn sees as rigid: Yaya considers only monogamous marriages healthy."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row21",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "sees her as an idealized, almost overwhelmingly perfect caretaker",
+          "attitude": "admiring but distanced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is seen by everyone as angelic, motherly, and able to take care of everyone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the idealized caretaker image, though it emphasizes everyone's perception over Cyn's own."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row30",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "experiences her as a safe but suffocating enclosure",
+          "attitude": "claustrophobic"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Cyn's sense of safety alongside feeling confined."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12276,
+      "attempts": 1,
+      "promptChars": 8114,
+      "inputTokens": 2495,
+      "cachedTokens": 128,
+      "outputTokens": 2574,
+      "reasoningTokens": 2167,
+      "costUsd": 0.003799668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13619,
+        "attempts": 1,
+        "promptChars": 4185,
+        "inputTokens": 1210,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

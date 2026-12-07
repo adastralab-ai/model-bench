@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/002_s04e12_ct07_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row11",
+      "gold": {
+        "emotion": "feels suffocated by Mondo's anxiety",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels irritated and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Irritation fits, but misses the central feeling of being smothered."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row14",
+      "gold": {
+        "emotion": "feels suddenly overwhelmed by trauma memory",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and apologetic",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core overwhelm, though it does not name the trauma trigger."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row18",
+      "gold": {
+        "emotion": "feels exposed and deeply sad recounting the trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels shaken and vulnerable",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability closely matches feeling exposed, but shaken does not quite capture sadness."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row25",
+      "gold": {
+        "emotion": "feels sympathetic and comprehends the logic of Mondo's fear",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels understanding and empathetic",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both sympathy and understanding of Mondo's fear."
+    },
+    {
+      "id": "kyle_and_mondo/002_s04e12_ct07_segment06__row28",
+      "gold": {
+        "emotion": "feels empathetic and responsible for Mondo's feelings",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and considerate",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Considerateness captures empathic concern, but the sense of responsibility is less explicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3604,
+      "attempts": 1,
+      "promptChars": 8829,
+      "inputTokens": 2534,
+      "cachedTokens": 128,
+      "outputTokens": 386,
+      "reasoningTokens": 0,
+      "costUsd": 0.001185768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5776,
+        "attempts": 1,
+        "promptChars": 3710,
+        "inputTokens": 1012,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.005654,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/001_s03e10_ct12_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row17",
+      "gold": {
+        "emotion": "feels exasperated by his mental gymnastics",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and compelled to correct the record",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Catches the urge to correct him but misses her exasperation at his reasoning."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row19",
+      "gold": {
+        "emotion": "feels defensive and unwilling to be exposed on specifics",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and dismissive of Erica's framing",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his pushback but misses his defensiveness about the specifics coming out."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row24",
+      "gold": {
+        "emotion": "feels the lingering trauma of being gaslit",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels invalidated and emotionally wounded",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt of being invalidated, though not the lingering self-doubt from being gaslit."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row27",
+      "gold": {
+        "emotion": "feels completely detached from the impact of his actions on her",
+        "intensity": 2
+      },
+      "prediction": {
+        "emotion": "feels minimizing guilt and self-justifying",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Suggests downplaying responsibility but adds guilt rather than capturing detachment from her pain."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row49",
+      "gold": {
+        "emotion": "feels unfairly blamed, stubbornly clinging to his justification",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and deflecting blame onto Erica",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures his defensiveness, though it emphasizes shifting blame over feeling unfairly blamed and sticking to his explanation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12202,
+      "attempts": 1,
+      "promptChars": 7160,
+      "inputTokens": 2090,
+      "cachedTokens": 0,
+      "outputTokens": 657,
+      "reasoningTokens": 0,
+      "costUsd": 0.016125,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7152,
+        "attempts": 1,
+        "promptChars": 3343,
+        "inputTokens": 922,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005674,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/025/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/025/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he was able to listen and understand her",
+          "attitude": "appreciative and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "she has made real progress in calmly communicating with her husband and feeling heard"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures Tracy feeling heard, but targets the therapist instead of Charles and focuses on her own progress rather than his listening."
+    },
+    {
+      "id": "family_therapy/025/merged__row18",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "her mother's boundaries are just arbitrary tools of dominance",
+          "attitude": "hostile and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she wants to control me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Anna's view that Tracy wants to control her, though it does not frame the boundaries as arbitrary."
+    },
+    {
+      "id": "family_therapy/025/merged__row34",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he and Tracy are only struggling because of her",
+          "attitude": "guilty and burdensome"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "they would never be in counseling if she had never been born"
+        },
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "they would never be in counseling if she had never been born"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Recovers the Charles pairing and Anna's belief that she caused the couple's difficulties; adds a redundant Tracy pairing."
+    },
+    {
+      "id": "family_therapy/025/merged__row54",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "perceives her mother as primarily lashing out rather than trying to know her",
+          "attitude": "hurt but desiring closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she is always lashing out at her instead of spending time getting to know her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Anna's view that Tracy lashes out rather than spending time getting to know her."
+    },
+    {
+      "id": "family_therapy/025/merged__row72",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "believes she unfairly placed all the blame on him for the communication breakdown",
+          "attitude": "hurt but willing to repair"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she makes him feel it was absolutely his fault and that he just wants to throw blame around"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Charles feeling that Tracy put all the blame on him, though it leaves the communication breakdown implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2963,
+      "attempts": 1,
+      "promptChars": 9957,
+      "inputTokens": 2663,
+      "cachedTokens": 128,
+      "outputTokens": 392,
+      "reasoningTokens": 0,
+      "costUsd": 0.001231668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6457,
+        "attempts": 1,
+        "promptChars": 4917,
+        "inputTokens": 1273,
+        "cachedTokens": 0,
+        "outputTokens": 448,
+        "reasoningTokens": 0,
+        "costUsd": 0.007661,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

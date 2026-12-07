@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/008_s02e08_ct74_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she undermined his parenting authority",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Therapist",
+          "viewpoint": "the topic being raised is very sketchy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses Dru's belief that Tashira undermined his parenting authority."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row7",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his assertion of authority feels inherently threatening or bothersome",
+          "attitude": "resistant and uncomfortable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "when he tells him to do something it bothers her and triggers her defensiveness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru's exercise of authority bothers Tashira and makes her defensive."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row11",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes he needs authority for the family to work, but struggles to grant it",
+          "attitude": "intellectually accepting but emotionally resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he needs to have authority as part of the family unit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures why Dru needs authority but omits Tashira's struggle to grant it."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row20",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her inability to trust him is a frustrating barrier that he endures",
+          "attitude": "resigned but caring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she takes a long time to realize things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Dru's impatience but misses that Tashira's lack of trust is the specific barrier."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row32",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he might eventually realize she is not worth the effort and leave",
+          "attitude": "fearful and self-doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he may not want to keep putting in the work forever"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her fear that Dru may stop trying, but leaves out her self-doubt and fear that he might leave."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2623,
+      "attempts": 1,
+      "promptChars": 7778,
+      "inputTokens": 2352,
+      "cachedTokens": 128,
+      "outputTokens": 402,
+      "reasoningTokens": 0,
+      "costUsd": 0.001150368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6518,
+        "attempts": 1,
+        "promptChars": 4336,
+        "inputTokens": 1244,
+        "cachedTokens": 0,
+        "outputTokens": 493,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

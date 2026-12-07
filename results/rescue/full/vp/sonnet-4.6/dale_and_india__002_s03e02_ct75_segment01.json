@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/002_s03e02_ct75_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he was guarded and carrying baggage from his past marriage",
+          "attitude": "felt burdened by his needs"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "she felt immediate pressure to measure up to Dale's ex-wife and had to manage Dale's emotional guard from the very start of the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Dale's guardedness and the burden India felt, but names the therapist as the target instead of Dale."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row9",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she approaches conflict too aggressively",
+          "attitude": "critical of her communication style"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she always approaches issues aggressively and confrontationally rather than calmly and collaboratively"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Dale's criticism that India approaches conflict aggressively rather than discussing it calmly."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row14",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she escalates issues too quickly into explosions",
+          "attitude": "judges her emotional volatility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she has a low tolerance threshold and escalates quickly to explosive reactions when she has a grievance"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Dale's view that India escalates grievances into explosive reactions too quickly."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row16",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he turns her into the bad guy when she is just trying to be heard",
+          "attitude": "resentful of how he casts her in the conflict"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he makes her feel angry, aggressive, and cast as the villain when she sees herself as the victim simply trying to communicate her concerns"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures India's feeling that Dale casts her as the villain when she is trying to be heard."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row25",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is the one who is truly broken and needs fixing",
+          "attitude": "dismissive of his attempts to label her as the problem"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he tries to label her as overly traumatized, insecure, and too emotional, is uncomfortable with confrontation, and may himself be the one who is broken rather than her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures India's core view that Dale may be the one who is broken, but adds claims about specific labels and his discomfort with confrontation that are not stated in this turn."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14439,
+      "attempts": 1,
+      "promptChars": 7244,
+      "inputTokens": 2143,
+      "cachedTokens": 0,
+      "outputTokens": 830,
+      "reasoningTokens": 0,
+      "costUsd": 0.018879,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6806,
+        "attempts": 1,
+        "promptChars": 5043,
+        "inputTokens": 1347,
+        "cachedTokens": 0,
+        "outputTokens": 497,
+        "reasoningTokens": 0,
+        "costUsd": 0.008336,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

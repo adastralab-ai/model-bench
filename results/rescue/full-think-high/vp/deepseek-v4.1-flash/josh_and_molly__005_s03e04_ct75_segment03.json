@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/005_s03e04_ct75_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row7",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he ignores her clear requests about cleanliness",
+          "attitude": "critical and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he leaves dishes in the sink despite my repeated requests to keep the kitchen clean"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Josh leaves dishes in the sink despite Molly's repeated requests."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "her anger is unjustified given his long history of doing the chore",
+          "attitude": "defensive and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she gets unfairly upset over one missed night even though I have done the dishes for years; she should lay off"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures why Josh sees Molly's anger over one missed night as unfair."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row24",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his non-verbal communication is cowardly",
+          "attitude": "critical and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is cowardly and indirect because he will not just say what he means"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's view that Josh is cowardly for communicating indirectly."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row33",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is secretly angry and hurt, which causes him to neglect her",
+          "attitude": "understanding but pained"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is very angry and hurt by me, and he neglects me because of that anger and hurt"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's belief that Josh neglects her because he feels hurt and angry."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row38",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he uses withholding as a weapon because he cannot express anger directly",
+          "attitude": "resigned but perceptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he knows what I need but withholds it deliberately to show his anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures withholding as a way to show anger but leaves implicit that Josh cannot express it directly."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9556,
+      "attempts": 1,
+      "promptChars": 9253,
+      "inputTokens": 2776,
+      "cachedTokens": 128,
+      "outputTokens": 1752,
+      "reasoningTokens": 1290,
+      "costUsd": 0.002897568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12415,
+        "attempts": 1,
+        "promptChars": 4508,
+        "inputTokens": 1266,
+        "cachedTokens": 0,
+        "outputTokens": 468,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

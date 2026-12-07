@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/006_s04e18_ct36_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row2",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views their relationship as having a solid foundational history",
+          "attitude": "appreciative and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Therapist",
+          "viewpoint": "coming here has made him feel more grounded and confident"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Describes Kyle's increased confidence rather than his view that his relationship with Mondo was already good."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row4",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views them as capable of building a stronger mutual understanding",
+          "attitude": "hopeful and united"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Therapist",
+          "viewpoint": "they are exchanging balance and can understand each other from that place"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the link between balance and mutual understanding, but names the therapist instead of Kyle."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "acknowledges profound positive growth in his partner",
+          "attitude": "deeply appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he is a much more responsible person now"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Mondo's recognition of Kyle's growth in responsibility."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row8",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views their dynamic as a playful, innocent connection between their inner children",
+          "attitude": "deeply loving and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Therapist",
+          "viewpoint": "the two of them have inner children that were playing together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the playful connection between their inner children, but names the therapist instead of Kyle."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row16",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views partner as his ultimate refuge from a lonely world",
+          "attitude": "immensely grateful and dependent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Therapist",
+          "viewpoint": "they were two lost little kids who would have been lonely without each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures how finding each other spared them loneliness, but names the therapist instead of Mondo."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3308,
+      "attempts": 1,
+      "promptChars": 7843,
+      "inputTokens": 2348,
+      "cachedTokens": 128,
+      "outputTokens": 408,
+      "reasoningTokens": 0,
+      "costUsd": 0.001156368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6921,
+        "attempts": 1,
+        "promptChars": 4290,
+        "inputTokens": 1184,
+        "cachedTokens": 0,
+        "outputTokens": 533,
+        "reasoningTokens": 52,
+        "costUsd": 0.0082885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

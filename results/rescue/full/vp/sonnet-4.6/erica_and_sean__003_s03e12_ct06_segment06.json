@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/003_s03e12_ct06_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row4",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "She is fixated on punishing him rather than moving forward",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is more focused on punishing him for past hurts than moving forward, and keeps rehashing old grievances even after good moments together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's view that Erica prioritizes punishing him over moving forward."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row5",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "He does not grasp the depth of the damage he caused",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he does not fully understand the depth of damage he has caused to her and to the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's view that Sean does not grasp how deeply he hurt her and damaged the relationship."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row6",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "He is deceitful and deeply disrespectful",
+          "attitude": "blaming and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he betrayed her through lies and treated her in a degrading, disrespectful way that she did not deserve"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Sean's deceit and his deeply disrespectful treatment of Erica."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row30",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "Her past words indirectly permitted his actions",
+          "attitude": "blame-shifting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she bears no real blame for his infidelity, though her past statements gave him a perceived sense of leeway; his cheating was ultimately his own selfishness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the perceived leeway from Erica's past words, but downplays the gold's blame-shifting emphasis."
+    },
+    {
+      "id": "erica_and_sean/003_s03e12_ct06_segment06__row39",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "She should not expect or demand full transparency",
+          "attitude": "rigid and distancing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she should not expect full disclosure of infidelity; what she does not know cannot hurt her, and he prefers secrets be kept rather than shared"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's view that Erica should not expect full disclosure about infidelity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14259,
+      "attempts": 1,
+      "promptChars": 8481,
+      "inputTokens": 2506,
+      "cachedTokens": 0,
+      "outputTokens": 844,
+      "reasoningTokens": 0,
+      "costUsd": 0.020178,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6462,
+        "attempts": 1,
+        "promptChars": 5005,
+        "inputTokens": 1348,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

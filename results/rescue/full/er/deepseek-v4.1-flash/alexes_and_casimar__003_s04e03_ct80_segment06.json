@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/003_s04e03_ct80_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row13",
+      "gold": {
+        "emotion": "feels trapped and fearful",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels scared and overwhelmed recalling the memory",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the fear, though feeling overwhelmed is less specific than feeling trapped."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row18",
+      "gold": {
+        "emotion": "feels exhausted, at his limit, and desperate for relief",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation captures being at his limit, but resentment misses the exhaustion and need for relief."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row25",
+      "gold": {
+        "emotion": "feels resigned and burdened by the painful history",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and cautious",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Reflection fits the act of looking back, but misses the resignation and emotional burden."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row32",
+      "gold": {
+        "emotion": "feels alienated from his own internal protective part",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels confused and uncertain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Confusion fits the question but misses his sense of alienation from his protective part."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row40",
+      "gold": {
+        "emotion": "feels intense guilt and fear that his trauma makes him dangerous to the person he loves",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels scared and self-protective",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures fear, but misses guilt and frames withdrawal as self-protection rather than protecting his partner."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2622,
+      "attempts": 1,
+      "promptChars": 6950,
+      "inputTokens": 2093,
+      "cachedTokens": 128,
+      "outputTokens": 373,
+      "reasoningTokens": 0,
+      "costUsd": 0.001037868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5800,
+        "attempts": 1,
+        "promptChars": 3573,
+        "inputTokens": 997,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005824,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

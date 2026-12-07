@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/011_s02e09_ct27_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row13",
+      "gold": {
+        "emotion": "feels concerned and eager to process the event",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels purposeful and slightly anxious to raise the topic",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her concern and resolve to raise the topic, though resolve is not quite eagerness to process it."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row20",
+      "gold": {
+        "emotion": "feels slightly uncomfortable remembering the feedback",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels hesitant and uneasy recounting the work feedback",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Unease while recounting the feedback closely matches discomfort remembering it."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row26",
+      "gold": {
+        "emotion": "feels overwhelmed and stressed by his anxiety",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels stressed and resentful about absorbing his anxiety",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the stress of absorbing his anxiety, but adds resentment rather than overwhelm."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row32",
+      "gold": {
+        "emotion": "feels uneasy about the transition",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly anxious and reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Anxious is a near-exact match for uneasy; reflection is compatible with the context."
+    },
+    {
+      "id": "michael_and_michal/011_s02e09_ct27_segment06__row39",
+      "gold": {
+        "emotion": "feels deep affection and enjoyment of him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warm and affectionate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Warmth and affection capture the core feeling, but omit her enjoyment of his company."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4293,
+      "attempts": 1,
+      "promptChars": 6668,
+      "inputTokens": 1958,
+      "cachedTokens": 128,
+      "outputTokens": 396,
+      "reasoningTokens": 0,
+      "costUsd": 0.001024968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5238,
+        "attempts": 1,
+        "promptChars": 3634,
+        "inputTokens": 992,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.005804,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

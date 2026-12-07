@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/009_s04e09_ct34_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row6",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "views Lorena as a permanent part of their lives",
+          "attitude": "reassuring and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "she has autonomy and I will not override or veto her decisions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing and related reassurance, but respecting Lorena's autonomy is not the same as seeing her as a permanent part of their lives."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row13",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "acknowledges Aryn's position is difficult",
+          "attitude": "empathetic and grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she is in a destabilizing and challenging position balancing a long relationship and her career while I develop a significant relationship with Josh"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Lorena's recognition that Aryn is in a difficult position and explains why."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4320,
+      "attempts": 1,
+      "promptChars": 4587,
+      "inputTokens": 1384,
+      "cachedTokens": 128,
+      "outputTokens": 685,
+      "reasoningTokens": 469,
+      "costUsd": 0.001199568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3785,
+        "attempts": 1,
+        "promptChars": 2455,
+        "inputTokens": 664,
+        "cachedTokens": 0,
+        "outputTokens": 231,
+        "reasoningTokens": 0,
+        "costUsd": 0.003638,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

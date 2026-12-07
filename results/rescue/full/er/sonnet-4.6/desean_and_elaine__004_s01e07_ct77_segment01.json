@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row9",
+      "gold": {
+        "emotion": "feels unsafe trusting words when actions feel like physical blows",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unheard and righteously indignant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Indignation is plausible, but misses the hurt and distrust when actions contradict words."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": {
+        "emotion": "feels unfairly cornered by impossible logic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and exasperated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness and exasperation fit, though the sense of being unfairly cornered is less explicit."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": {
+        "emotion": "feels a profound sense of failure and hopelessness regarding his marriage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels defeated and helpless",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Defeat and helplessness closely capture his sense of failure and hopelessness."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row16",
+      "gold": {
+        "emotion": "feels intense shame and worthlessness, contemplating leaving to avoid causing more pain",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels inadequate and emotionally overwhelmed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Inadequacy captures much of the shame and low self-worth, but overwhelm misses his urge to withdraw."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10074,
+      "attempts": 1,
+      "promptChars": 8102,
+      "inputTokens": 2341,
+      "cachedTokens": 0,
+      "outputTokens": 570,
+      "reasoningTokens": 0,
+      "costUsd": 0.015573,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6431,
+        "attempts": 1,
+        "promptChars": 3837,
+        "inputTokens": 1036,
+        "cachedTokens": 0,
+        "outputTokens": 322,
+        "reasoningTokens": 0,
+        "costUsd": 0.0058085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

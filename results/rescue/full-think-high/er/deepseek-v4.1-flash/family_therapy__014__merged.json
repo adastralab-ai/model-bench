@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/014/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/014/merged__row34",
+      "gold": {
+        "emotion": "feels highly anxious and deeply upset",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels worried and upset about Joe",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Worry and upset capture both core emotions."
+    },
+    {
+      "id": "family_therapy/014/merged__row54",
+      "gold": {
+        "emotion": "feels sad recognizing the loss of his past interests and vitality",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sad and concerned about Joe's loss",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures Jane's sadness at what Joe has lost."
+    },
+    {
+      "id": "family_therapy/014/merged__row66",
+      "gold": {
+        "emotion": "feels profound discouragement and personal failure regarding unemployment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels discouraged and vulnerable about unemployment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures discouragement about unemployment, but vulnerability is less specific than feeling like a failure."
+    },
+    {
+      "id": "family_therapy/014/merged__row87",
+      "gold": {
+        "emotion": "feels helpless and deeply anxious about her son's condition",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and helpless, worried about Joe",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures helplessness and worry about Joe; confusion is an extra detail."
+    },
+    {
+      "id": "family_therapy/014/merged__row109",
+      "gold": {
+        "emotion": "feels slightly more safe to share his thoughts",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels hesitant and anxious about opening up",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes that opening up feels tentative, but misses Joe's growing sense of safety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4668,
+      "attempts": 1,
+      "promptChars": 6604,
+      "inputTokens": 1933,
+      "cachedTokens": 128,
+      "outputTokens": 718,
+      "reasoningTokens": 406,
+      "costUsd": 0.001403868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6179,
+        "attempts": 1,
+        "promptChars": 3431,
+        "inputTokens": 900,
+        "cachedTokens": 0,
+        "outputTokens": 310,
+        "reasoningTokens": 0,
+        "costUsd": 0.0049,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

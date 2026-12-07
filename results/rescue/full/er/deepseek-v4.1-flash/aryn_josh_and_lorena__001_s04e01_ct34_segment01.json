@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/001_s04e01_ct34_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row10",
+      "gold": {
+        "emotion": "feels vulnerable recalling past heartbreak but appreciative of the present",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and cautiously open, with lingering hurt",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the lingering hurt and guarded openness, but misses her appreciation of the present."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row13",
+      "gold": {
+        "emotion": "feels deep security, compersion, and clarity about her needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warm, secure, and slightly amused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures warmth and security, but not her joy in their connection or clarity about her own needs."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row21",
+      "gold": {
+        "emotion": "feels anxious and evasive about long-term planning",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels awkward and avoidant, deflecting with nervous humor",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Nervous awkwardness and deflection closely match her anxiety and evasiveness."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row27",
+      "gold": {
+        "emotion": "feels flooded, unsafe, and highly dysregulated at the thought of the future",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unsafe and overwhelmed, somatic dread",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unsafe and physically overwhelmed closely matches her sense of being flooded."
+    },
+    {
+      "id": "aryn_josh_and_lorena/001_s04e01_ct34_segment01__row29",
+      "gold": {
+        "emotion": "feels confused and displaced without traditional structural markers",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and displaced, seeking clarity about her role",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both her uncertainty and her sense of not knowing where she fits."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4699,
+      "attempts": 1,
+      "promptChars": 10273,
+      "inputTokens": 2903,
+      "cachedTokens": 128,
+      "outputTokens": 433,
+      "reasoningTokens": 0,
+      "costUsd": 0.001352868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5812,
+        "attempts": 1,
+        "promptChars": 5574,
+        "inputTokens": 1471,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.007486,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

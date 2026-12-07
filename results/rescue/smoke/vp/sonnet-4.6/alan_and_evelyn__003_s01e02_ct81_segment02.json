@@ -1,0 +1,166 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row7",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he continues to be dishonest in small ways",
+          "attitude": "critical and untrusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he tells small lies and is not fully honest"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Telling small lies directly captures Alan's recurring dishonesty in small matters."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row17",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fears are unfounded and exaggerated",
+          "attitude": "invaliding of her anxiety"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her fears and suspicions about his contacts are unfounded and mistaken"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alan's dismissal of Evelyn's fears as unfounded, though calling them mistaken does not quite capture exaggeration."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row22",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she needs to change her view so he doesn't have to deal with the disagreement",
+          "attitude": "controlling of her reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is failing to recognize that his behavior is acceptable, causing unnecessary conflict"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alan's belief that Evelyn's view sustains the disagreement, but leaves his wish for her to change it implicit."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row29",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and prioritizes his own wants",
+          "attitude": "critical but trying to analyze it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "his stance initially comes across as selfish, prioritizing what he wants over the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches both Evelyn's judgment that Alan prioritizes his wants and her qualification that this is her initial impression."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "their current path is leading to total disconnection",
+          "attitude": "despairing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "if he simply does what he wants without regard for her feelings, they are effectively just roommates rather than true partners"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The roommate comparison captures the disconnection Evelyn foresees, while adding a condition about Alan disregarding her feelings."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13919,
+      "attempts": 1,
+      "promptChars": 7719,
+      "inputTokens": 2374,
+      "outputTokens": 814,
+      "reasoningTokens": 0,
+      "costUsd": 0.019332,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11087,
+        "attempts": 1,
+        "promptChars": 4058,
+        "inputTokens": 1142,
+        "outputTokens": 496,
+        "reasoningTokens": 0,
+        "costUsd": 0.031254,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1463,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "用激将法试探用户是否愿意为她付出，同时带点撒娇和调侃",
+    "原因": "用户之前回避了点外卖的请求，转而开玩笑，对方觉得被敷衍，于是用'不舍得就算啦'和'这种男人'来施压",
+    "情绪态度": "半开玩笑半认真，略带失望和试探，态度有点小情绪",
+    "社交意图": "情感维护，化解对方的小情绪，保持暧昧氛围",
+    "沟通策略": "用幽默自嘲化解'这种男人'的标签，不正面辩解，轻松接住",
+    "回复": "哪种？帅得让你没辙那种"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "回复用自夸接梗而非自嘲，虽延续了暧昧玩笑，却没回应对方对外卖请求被敷衍的不满。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2303,
+      "attempts": 1,
+      "promptChars": 616,
+      "inputTokens": 371,
+      "cachedTokens": 128,
+      "outputTokens": 134,
+      "reasoningTokens": 0,
+      "costUsd": 0.000117234,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3118,
+        "attempts": 1,
+        "promptChars": 1015,
+        "inputTokens": 781,
+        "cachedTokens": 0,
+        "outputTokens": 107,
+        "reasoningTokens": 0,
+        "costUsd": 0.002632,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

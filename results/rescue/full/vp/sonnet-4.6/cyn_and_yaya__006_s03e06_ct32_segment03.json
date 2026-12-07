@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/006_s03e06_ct32_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row3",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "believes Yaya places unrealistic and overly romanticized expectations on sex",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya is the one placing excessive pressure on the sexual relationship by treating it as a dealbreaker if it is not perfect"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Cyn's criticism of Yaya's unrealistic expectations, though it emphasizes perfection over romantic idealization."
+    },
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row9",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "thinks Cyn needs to stop avoiding and just take action",
+          "attitude": "impatient and demanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn should simply go ahead and do it without overthinking"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Yaya's push for Cyn to act, though it frames the obstacle as overthinking rather than avoidance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7002,
+      "attempts": 1,
+      "promptChars": 3327,
+      "inputTokens": 1029,
+      "cachedTokens": 0,
+      "outputTokens": 391,
+      "reasoningTokens": 0,
+      "costUsd": 0.008952,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5182,
+        "attempts": 1,
+        "promptChars": 2168,
+        "inputTokens": 614,
+        "cachedTokens": 0,
+        "outputTokens": 222,
+        "reasoningTokens": 0,
+        "costUsd": 0.003448,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

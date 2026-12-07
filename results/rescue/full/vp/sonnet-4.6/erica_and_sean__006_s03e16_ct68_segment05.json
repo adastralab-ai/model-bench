@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/006_s03e16_ct68_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row1",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "cannot fully trust his current actions",
+          "attitude": "distrustful and vigilant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "Sean cannot be trusted and his movements and communications must be constantly monitored and questioned"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Erica's distrust and vigilance, but overstates both with absolute distrust and constant monitoring."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes he is dismissing her legitimate anxiety",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "Sean is dismissive of her concerns and is silently mocking or belittling her by rolling his eyes"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Erica's sense that Sean dismisses her concerns, though mocking is a stronger inference."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row10",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she is intentionally trying to hurt him",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "Erica is deliberately and repeatedly reopening a painful wound by continuing to bring up his infidelity, causing him ongoing harm"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Sean's belief that Erica is intentionally hurting him by revisiting the infidelity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7926,
+      "attempts": 1,
+      "promptChars": 4558,
+      "inputTokens": 1362,
+      "cachedTokens": 0,
+      "outputTokens": 488,
+      "reasoningTokens": 0,
+      "costUsd": 0.011406,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5573,
+        "attempts": 1,
+        "promptChars": 2874,
+        "inputTokens": 794,
+        "cachedTokens": 0,
+        "outputTokens": 305,
+        "reasoningTokens": 0,
+        "costUsd": 0.004638,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

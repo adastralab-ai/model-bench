@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/003_s04e14_ct20_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row3",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle was being evasive and unclear about his needs",
+          "attitude": "mildly impatient with Kyle's lack of direct response"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he was noncommittal and did not clearly say whether it was time to go home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle's lack of a clear answer, though noncommittal is milder than evasive."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row4",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle forces Mondo into an unwanted parental or managing role",
+          "attitude": "resentful and disappointed by Kyle's emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he was upset, shut down, and not listening, making Mondo feel like the adult calling the shots"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Kyle's withdrawal puts Mondo back in the unwanted role of calling the shots."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle intentionally ruined a rare euphoric moment",
+          "attitude": "angry and blaming toward Kyle for shifting the energy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he is killing the mood and ruining the euphoric good time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the blame for ruining the euphoric moment but omits the implied intent."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row11",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle's silence is an active refusal rather than genuine listening",
+          "attitude": "dismissive and provoked"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction for Mondo's view that Kyle's silence is an active refusal."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row16",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo doesn't understand the severe contrast between his joy and the draining hearing environment",
+          "attitude": "defensive but yearning to be understood"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he had a different agenda and wanted to go home to my hearing friends"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies the conflict over leaving but misses Kyle's view that Mondo doesn't understand the contrast between his joy and the draining hearing environment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11570,
+      "attempts": 1,
+      "promptChars": 9774,
+      "inputTokens": 2932,
+      "cachedTokens": 128,
+      "outputTokens": 2403,
+      "reasoningTokens": 1999,
+      "costUsd": 0.003725568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6486,
+        "attempts": 1,
+        "promptChars": 4881,
+        "inputTokens": 1345,
+        "cachedTokens": 0,
+        "outputTokens": 491,
+        "reasoningTokens": 0,
+        "costUsd": 0.008271,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

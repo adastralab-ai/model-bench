@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/006_s04e11_ct47_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row9",
+      "gold": {
+        "emotion": "feels suddenly weighed down by grief and exasperated by the triviality of their conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels dismissive and frustrated, seeing the argument as trivial",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures exasperation at the trivial argument but misses the grief behind it."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row12",
+      "gold": {
+        "emotion": "feels profound grief and a painful awareness of mortality",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels grief-stricken and reflective",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures grief and reflection, though it leaves the awareness of mortality implicit."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row13",
+      "gold": {
+        "emotion": "feels completely overwhelmed by accumulated loss and sadness",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels sorrowful and lonely over lost friends",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures sorrow over losing friends; loneliness is less central than the cumulative grief."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row14",
+      "gold": {
+        "emotion": "feels deep compassion and a desire to comfort her partner",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels supportive and tender, encouraging his tears",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Tender support and encouragement closely match her compassion and wish to comfort him."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row17",
+      "gold": {
+        "emotion": "feels slightly corrected but understands the need to give space",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and slightly embarrassed",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-consciousness fits feeling corrected, but the prediction misses her recognition that he needs space."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6721,
+      "attempts": 2,
+      "promptChars": 7878,
+      "inputTokens": 2399,
+      "cachedTokens": 128,
+      "outputTokens": 394,
+      "reasoningTokens": 0,
+      "costUsd": 0.001154868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6916,
+        "attempts": 1,
+        "promptChars": 3601,
+        "inputTokens": 991,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005672,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

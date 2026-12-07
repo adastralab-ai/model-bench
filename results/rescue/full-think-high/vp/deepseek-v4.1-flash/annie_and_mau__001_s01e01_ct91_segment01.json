@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/001_s01e01_ct91_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row1",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "wants her to anticipate his needs without him having to explicitly ask",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she should anticipate his needs and do what he wants without him having to ask"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Mau's expectation that Annie anticipate his needs without being asked."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row3",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "perceives his relationship expectations as rooted in a desire for maternal care",
+          "attitude": "analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "what he wants sounds like a maternal, mother-infant kind of bond"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The mother-infant comparison conveys Annie's reading of Mau's desire for maternal care."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row5",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "treats her insight as an unoriginal cliché",
+          "attitude": "dismissive and superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Therapist",
+          "viewpoint": "her comment about the parallel being profound is obvious and not profound at all"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the dismissal of the parallel as obvious, but targets the therapist rather than Annie, who drew it."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row13",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "finds his pedantic corrections obvious and frustrating",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he keeps correcting her wording and cannot see that 'devastating' might be meaningful"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Annie's objection to Mau's repeated corrections, though her frustration is left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9024,
+      "attempts": 1,
+      "promptChars": 6654,
+      "inputTokens": 1998,
+      "cachedTokens": 128,
+      "outputTokens": 1522,
+      "reasoningTokens": 1183,
+      "costUsd": 0.002388168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10689,
+        "attempts": 1,
+        "promptChars": 3891,
+        "inputTokens": 1078,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

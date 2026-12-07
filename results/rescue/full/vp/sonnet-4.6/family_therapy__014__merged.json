@@ -1,0 +1,183 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/014/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/014/merged__row26",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "views him as having strong creative talents",
+          "attitude": "encouraging and proud"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he has always had a genuine talent for reading, writing, and especially poetry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Jane's view of Joe's creative talent, especially in poetry."
+    },
+    {
+      "id": "family_therapy/014/merged__row37",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he is failing his responsibilities",
+          "attitude": "frustrated with his decline in school and lack of effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he is increasingly difficult to manage, refuses to go to school, ignores her efforts, and his academic performance has seriously deteriorated"
+        },
+        {
+          "source": "Jane",
+          "target": "Bill",
+          "viewpoint": "he is not present or involved in dealing with Joe's morning struggles — she is the only one who has to handle it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Joe's school attendance and grade decline, though it adds a stronger claim about Bill's lack of involvement."
+    },
+    {
+      "id": "family_therapy/014/merged__row61",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "we shared a unique, playful, and close bond",
+          "attitude": "deep affection and pride"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe has always shared a special, playful bond with him as a 'daddy's boy'"
+        },
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "she was an amused, affectionate observer of their father-son goofiness, calling them 'the two goofballs'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Bill's view of his special, playful bond with Joe; the added view of Jane is not in the gold."
+    },
+    {
+      "id": "family_therapy/014/merged__row87",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "Joe is the primary source of concern and the reason they are failing to cope",
+          "attitude": "deeply worried, protective, and desperate for a solution"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he is the central concern and the reason the family is in therapy; she and Bill are at a loss about how to help him"
+        },
+        {
+          "source": "Jane",
+          "target": "Therapist",
+          "viewpoint": "the therapist asked a good question but needs clarification on whether the focus is Joe alone or the whole family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joe as the primary concern and the parents' uncertainty about how to help; the therapist pairing is extra."
+    },
+    {
+      "id": "family_therapy/014/merged__row103",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "he hasn't gotten up on his own in a long time",
+          "attitude": "disappointed by his current avoidance but deeply hopeful for a change"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "his getting up independently would make her very happy; she sees his inability to get up on his own as a persistent and significant problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the longstanding problem and Jane's hope for change, though 'inability' is stronger than what she says."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16688,
+      "attempts": 1,
+      "promptChars": 8779,
+      "inputTokens": 2503,
+      "cachedTokens": 0,
+      "outputTokens": 922,
+      "reasoningTokens": 0,
+      "costUsd": 0.021339,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9167,
+        "attempts": 1,
+        "promptChars": 5024,
+        "inputTokens": 1317,
+        "cachedTokens": 0,
+        "outputTokens": 449,
+        "reasoningTokens": 0,
+        "costUsd": 0.007781,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

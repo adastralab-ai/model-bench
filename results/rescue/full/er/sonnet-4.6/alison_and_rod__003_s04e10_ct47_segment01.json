@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/003_s04e10_ct47_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row30",
+      "gold": {
+        "emotion": "feels aware of their toxic dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and wearily self-aware",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures awareness, but misses that she's noticing their unhealthy dynamic and adds resignation."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row50",
+      "gold": {
+        "emotion": "feels a deep sense of loss and resentment over her lost identity",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and grieving lost identity",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both resentment and grief over her lost identity."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row54",
+      "gold": {
+        "emotion": "feels worn down by accumulated stress",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels burdened and quietly sorrowful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling burdened is close to feeling worn down, though sorrow shifts the emphasis away from accumulated stress."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row86",
+      "gold": {
+        "emotion": "feels unsafe and shuts down to survive the threats",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally cornered and self-protective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling threatened and needing to protect himself, but leaves the shutdown implicit."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row90",
+      "gold": {
+        "emotion": "feels lonely, empty, and disappointed in the marriage",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lost, unfulfilled, and deflated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures emptiness and discouragement, but misses loneliness and disappointment in the marriage."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11545,
+      "attempts": 1,
+      "promptChars": 5881,
+      "inputTokens": 1844,
+      "cachedTokens": 0,
+      "outputTokens": 660,
+      "reasoningTokens": 0,
+      "costUsd": 0.015432,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6782,
+        "attempts": 1,
+        "promptChars": 3386,
+        "inputTokens": 960,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.00562,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

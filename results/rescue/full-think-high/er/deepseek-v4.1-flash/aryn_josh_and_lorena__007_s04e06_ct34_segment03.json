@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row10",
+      "gold": {
+        "emotion": "feels overwhelmed by the sudden rush of emotion and slightly ashamed of it",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the overwhelm and the self-judgment behind her shame."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row16",
+      "gold": {
+        "emotion": "feels trapped, helpless, and resentful of her own compliance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels stuck and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Stuck captures feeling trapped, but inadequacy misses her helplessness and resentment about giving in."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row25",
+      "gold": {
+        "emotion": "feels confident in their shared history and capability",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels matter-of-fact and slightly defensive",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Matter-of-fact delivery is compatible with confidence, but defensiveness misses his trust in their experience."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row27",
+      "gold": {
+        "emotion": "feels genuinely confused or resistant to her struggle, seeking to understand her baseline",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels curious and mildly challenging",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Curiosity and mild challenge capture his wish to understand and some resistance, though not his confusion."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row30",
+      "gold": {
+        "emotion": "feels exhausted by the effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and guilty",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability fits admitting difficulty, but guilt misses the exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6130,
+      "attempts": 1,
+      "promptChars": 6709,
+      "inputTokens": 2009,
+      "cachedTokens": 128,
+      "outputTokens": 1158,
+      "reasoningTokens": 793,
+      "costUsd": 0.001954668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7567,
+        "attempts": 1,
+        "promptChars": 3436,
+        "inputTokens": 958,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.005786,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

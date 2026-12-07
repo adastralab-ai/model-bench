@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/007_s01e08_ct09_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row1",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is already moving on without him",
+          "attitude": "dismayed by her detachment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she had already been looking at places, which he finds weird"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures what prompted Alan's reaction but leaves implicit his sense that Evelyn is moving on without him."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row6",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she dismisses all of his hard work and dedication",
+          "attitude": "resentful of her perceived apathy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she does not care about his efforts to meet her expectations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her perceived indifference to his efforts, though it narrows those efforts to meeting her expectations."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is oblivious to his efforts to improve her life",
+          "attitude": "disappointed by her lack of recognition"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she has never recognized that he is trying to make her life better"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Alan's view that Evelyn has not recognized his efforts to improve her life."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row15",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has kept his true feelings hidden from her",
+          "attitude": "confused by his lack of communication"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has never expressed that he felt that way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's view that Alan had not shared those feelings with her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4988,
+      "attempts": 1,
+      "promptChars": 5489,
+      "inputTokens": 1657,
+      "cachedTokens": 128,
+      "outputTokens": 864,
+      "reasoningTokens": 527,
+      "costUsd": 0.001496268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13057,
+        "attempts": 1,
+        "promptChars": 3356,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.005822,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

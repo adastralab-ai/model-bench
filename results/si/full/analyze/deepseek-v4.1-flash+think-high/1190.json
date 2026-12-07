@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1190,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "希望我方主动过去，确认见面诚意",
+    "原因": "我方反复让她过来，并强调时间赶，她觉得被推脱",
+    "情绪态度": "不耐烦、失望、质疑诚意",
+    "社交意图": "化解冲突并如约见面",
+    "沟通策略": "直接答应过去，安抚情绪，停止争辩",
+    "回复": "好，我过去，别生气"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方对见面诚意的质疑，但没结合她主动推算到达时间、随后又说“算了”的反差，点出想见面却防御性后退的拉扯；回复虽答应过去，却只说“别生气”，没有承接她的顾虑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3372,
+      "attempts": 1,
+      "promptChars": 893,
+      "inputTokens": 574,
+      "cachedTokens": 256,
+      "outputTokens": 324,
+      "reasoningTokens": 239,
+      "costUsd": 0.000242868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9268,
+        "attempts": 1,
+        "promptChars": 1249,
+        "inputTokens": 959,
+        "cachedTokens": 0,
+        "outputTokens": 212,
+        "reasoningTokens": 73,
+        "costUsd": 0.004038,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

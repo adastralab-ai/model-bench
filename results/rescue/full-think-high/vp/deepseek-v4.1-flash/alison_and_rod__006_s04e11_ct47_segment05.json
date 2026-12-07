@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/006_s04e11_ct47_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row3",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "believes he did not try hard enough to walk the dog",
+          "attitude": "critical and correcting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he should keep walking the dog until she goes instead of giving up early"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Giving up too early captures Alison's criticism that Rod did not try hard enough."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row5",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "views his behavior regarding the dog as lazy",
+          "attitude": "blaming and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is lazy and not making enough effort with the dog"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Alison's view that Rod was lazy about walking the dog."
+    },
+    {
+      "id": "alison_and_rod/006_s04e11_ct47_segment05__row9",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes their argument is utterly pointless in the face of real tragedy",
+          "attitude": "dismissive of their conflict"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is making a big deal out of a trivial dog issue when more serious things matter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast with more serious matters, but blames Alison more directly than Rod's dismissal of their shared argument."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8822,
+      "attempts": 1,
+      "promptChars": 5728,
+      "inputTokens": 1740,
+      "cachedTokens": 128,
+      "outputTokens": 1452,
+      "reasoningTokens": 1185,
+      "costUsd": 0.002226768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10359,
+        "attempts": 1,
+        "promptChars": 2954,
+        "inputTokens": 824,
+        "cachedTokens": 0,
+        "outputTokens": 303,
+        "reasoningTokens": 0,
+        "costUsd": 0.004678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

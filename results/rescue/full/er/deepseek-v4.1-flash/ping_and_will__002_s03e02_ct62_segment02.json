@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/002_s03e02_ct62_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row10",
+      "gold": {
+        "emotion": "feels intensely pressured and unfairly burdened with fixing the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and impatient",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the burden, but impatience is not the same as feeling pressured to fix things alone."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row12",
+      "gold": {
+        "emotion": "feels betrayed by his lack of communication",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and shut out",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling resentful and shut out is close, though it misses the sense of betrayal."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row20",
+      "gold": {
+        "emotion": "feels mildly amused and relieved by the metaphor",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels wry and resigned",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Wryness captures some amusement, but resignation misses the relief."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row24",
+      "gold": {
+        "emotion": "feels deep empathy for her underlying vulnerability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and understanding",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Understanding is close to empathy, though the prediction does not connect it to her vulnerability."
+    },
+    {
+      "id": "ping_and_will/002_s03e02_ct62_segment02__row26",
+      "gold": {
+        "emotion": "feels sadness and grief over how infrequent their genuine connection is",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wistful and disappointed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Wistfulness captures the sadness and longing, though disappointment misses the sense of loss."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2879,
+      "attempts": 1,
+      "promptChars": 6265,
+      "inputTokens": 1877,
+      "cachedTokens": 128,
+      "outputTokens": 360,
+      "reasoningTokens": 0,
+      "costUsd": 0.000957468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5029,
+        "attempts": 1,
+        "promptChars": 3165,
+        "inputTokens": 881,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005422,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

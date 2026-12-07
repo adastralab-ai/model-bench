@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/001_s03e10_ct12_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row17",
+      "gold": {
+        "emotion": "feels exasperated by his mental gymnastics",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and frustrated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures her frustration at being misread, but not quite her exasperation at his reasoning."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row19",
+      "gold": {
+        "emotion": "feels defensive and unwilling to be exposed on specifics",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and irritated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his defensiveness, but substitutes irritation for his reluctance to discuss specifics."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row24",
+      "gold": {
+        "emotion": "feels the lingering trauma of being gaslit",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels invalidated and hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and invalidation fit, but miss the lingering self-doubt from being gaslit."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row27",
+      "gold": {
+        "emotion": "feels completely detached from the impact of his actions on her",
+        "intensity": 2
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly ashamed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 2
+      },
+      "note": "Defensiveness and shame do not capture his detachment from the impact on her."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row49",
+      "gold": {
+        "emotion": "feels unfairly blamed, stubbornly clinging to his justification",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and indignant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Defensive indignation closely captures feeling unfairly blamed and standing by his justification."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6289,
+      "attempts": 1,
+      "promptChars": 7160,
+      "inputTokens": 2083,
+      "cachedTokens": 128,
+      "outputTokens": 1151,
+      "reasoningTokens": 800,
+      "costUsd": 0.001968468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10328,
+        "attempts": 1,
+        "promptChars": 3264,
+        "inputTokens": 905,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.00558,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

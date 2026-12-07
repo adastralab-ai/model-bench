@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/008_s04e08_ct05_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row9",
+      "gold": {
+        "emotion": "feels profoundly empty, isolated, and disconnected from her own agency",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and disconnected",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures disconnection but misses the emptiness, isolation, and loss of agency."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row11",
+      "gold": {
+        "emotion": "feels relieved and optimistic about her own side of the polycule dynamics",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels proud but conflicted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Pride is present, but the prediction misses the central relief and optimism."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row13",
+      "gold": {
+        "emotion": "feels caught off guard and slightly embarrassed by her own distraction",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels caught off guard and apologetic",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures being caught off guard; apologetic is close to, but distinct from, embarrassed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4776,
+      "attempts": 1,
+      "promptChars": 6039,
+      "inputTokens": 1736,
+      "cachedTokens": 128,
+      "outputTokens": 734,
+      "reasoningTokens": 495,
+      "costUsd": 0.001363968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7363,
+        "attempts": 1,
+        "promptChars": 3171,
+        "inputTokens": 847,
+        "cachedTokens": 0,
+        "outputTokens": 248,
+        "reasoningTokens": 0,
+        "costUsd": 0.004174,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

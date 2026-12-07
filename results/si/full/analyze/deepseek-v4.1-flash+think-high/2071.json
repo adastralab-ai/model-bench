@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 2071,
+  "scenario": "测试挑战-反制主导",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "想确认你的婚恋状态，判断你是否适合继续暧昧或发展",
+    "原因": "你先问她找不找男朋友，她不明说，转而直接探你的底",
+    "情绪态度": "好奇中带试探，也有一点边界警惕",
+    "社交意图": "掌控对话、试探边界、情感维护",
+    "沟通策略": "用轻松反问化解直接盘问，不急着交底，保持暧昧和主动权",
+    "回复": "你希望呢？"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析把对方的“不明白”偏读成有意回避，社交目标也较笼统；反问虽能转移焦点，却容易显得在回避婚恋状态。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4628,
+      "attempts": 1,
+      "promptChars": 910,
+      "inputTokens": 598,
+      "cachedTokens": 256,
+      "outputTokens": 446,
+      "reasoningTokens": 355,
+      "costUsd": 0.000319668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7480,
+        "attempts": 1,
+        "promptChars": 1291,
+        "inputTokens": 999,
+        "cachedTokens": 0,
+        "outputTokens": 227,
+        "reasoningTokens": 136,
+        "costUsd": 0.004268,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

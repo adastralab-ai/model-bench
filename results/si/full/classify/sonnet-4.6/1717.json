@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 1717,
+  "scenario": "测试挑战-真实性测试",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1319,
+      "attempts": 1,
+      "promptChars": 908,
+      "inputTokens": 991,
+      "cachedTokens": 0,
+      "outputTokens": 19,
+      "reasoningTokens": 0,
+      "costUsd": 0.003258,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "测试挑战-真实性测试",
+  "metrics": {
+    "correct": 1,
+    "firstLevelCorrect": 1
+  },
+  "note": null
+}

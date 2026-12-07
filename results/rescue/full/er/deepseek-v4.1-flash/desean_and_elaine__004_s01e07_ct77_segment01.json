@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row9",
+      "gold": {
+        "emotion": "feels unsafe trusting words when actions feel like physical blows",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and disbelieving, insisting his apologies ring hollow",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures hurt and distrust, but misses how unsafe it feels to trust his words."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": {
+        "emotion": "feels unfairly cornered by impossible logic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unfairly constrained and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unfairly constrained and frustrated closely matches feeling cornered by impossible logic."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": {
+        "emotion": "feels a profound sense of failure and hopelessness regarding his marriage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels inadequate and resigned about meeting her needs",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Inadequacy and resignation capture failure and hopelessness, though the prediction is narrower in scope."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row16",
+      "gold": {
+        "emotion": "feels intense shame and worthlessness, contemplating leaving to avoid causing more pain",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels inadequate and ashamed, wanting to withdraw",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures shame, feeling inadequate, and wanting to withdraw."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2893,
+      "attempts": 1,
+      "promptChars": 8102,
+      "inputTokens": 2316,
+      "cachedTokens": 128,
+      "outputTokens": 340,
+      "reasoningTokens": 0,
+      "costUsd": 0.001065168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4830,
+        "attempts": 1,
+        "promptChars": 3903,
+        "inputTokens": 1046,
+        "cachedTokens": 0,
+        "outputTokens": 311,
+        "reasoningTokens": 0,
+        "costUsd": 0.0057235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

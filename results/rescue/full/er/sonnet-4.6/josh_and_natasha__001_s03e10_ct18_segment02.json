@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/001_s03e10_ct18_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row19",
+      "gold": {
+        "emotion": "feels unfairly accused",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and caught off guard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness is close, though it misses his sense of being unfairly accused."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row24",
+      "gold": {
+        "emotion": "feels deeply insecure, hurt, and dismissed",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt, self-doubting, and emotionally wounded",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures hurt and insecurity but misses feeling dismissed."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by sadness and self-criticism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and emotionally raw",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures overwhelm but does not identify sadness or self-criticism."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row34",
+      "gold": {
+        "emotion": "feels like an imposter struggling with her true identity",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insecure and quietly ashamed of losing herself",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures insecurity about her identity, though losing herself differs from feeling like an imposter."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row38",
+      "gold": {
+        "emotion": "feels profound love mixed with helplessness about her pain",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels genuinely confused and helplessly caring",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures affection and helplessness, but foregrounds confusion rather than love."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11850,
+      "attempts": 1,
+      "promptChars": 7178,
+      "inputTokens": 2148,
+      "cachedTokens": 0,
+      "outputTokens": 660,
+      "reasoningTokens": 0,
+      "costUsd": 0.016344,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5574,
+        "attempts": 1,
+        "promptChars": 4287,
+        "inputTokens": 1161,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.006531,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

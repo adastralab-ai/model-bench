@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row3",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is aware of my suffering",
+          "attitude": "assumes shared understanding of the burden"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew is aware of and affected by Gianni's pain about not being able to travel home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Matthew knows Gianni is suffering, with a little extra context."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row7",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he always pins the blame on me",
+          "attitude": "dismissive of the accusation as a repeating pattern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is framing Matthew as the reason he stays, effectively making Matthew responsible for Gianni's situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the blame but misses that Matthew sees it as a recurring pattern."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row13",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is willing to risk our relationship",
+          "attitude": "distrustful of his commitment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is choosing to stay despite having the option to leave, which Matthew acknowledges as a willing sacrifice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 0,
+        "total": 2
+      },
+      "note": "Reverses the point: Matthew sees Gianni as willing to risk the relationship, not as choosing to stay."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row20",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he uses ultimatums to control me",
+          "attitude": "resentful of perceived manipulation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew uses ultimatums ('if you go, we're done') that pressure and trap Gianni into staying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's view that Matthew uses ultimatums to control whether he leaves."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row36",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is vulnerable and physically fragile",
+          "attitude": "protective but resentful of the tether it creates"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's repeated hospitalizations made him too vulnerable to leave, and Gianni fears Matthew would suffer or something bad would happen if Gianni went away"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's physical vulnerability and Gianni's fear of leaving him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13178,
+      "attempts": 1,
+      "promptChars": 8395,
+      "inputTokens": 2558,
+      "cachedTokens": 0,
+      "outputTokens": 820,
+      "reasoningTokens": 0,
+      "costUsd": 0.019974,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6450,
+        "attempts": 1,
+        "promptChars": 4293,
+        "inputTokens": 1194,
+        "cachedTokens": 0,
+        "outputTokens": 481,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

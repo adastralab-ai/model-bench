@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/005_s02e05_ct74_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "believes there is a real possibility he might not stay in the relationship long-term",
+          "attitude": "apprehensive and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "their relationship could end and he could leave"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Tashira's view that Dru might not stay in the relationship."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row3",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "fears investing effort into the relationship only for him to eventually abandon her family",
+          "attitude": "fearful and self-protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he might leave after she invests effort, leaving her son without a stepdad and hurt"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her fear that Dru might leave after she invests in the relationship, hurting her son."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4312,
+      "attempts": 1,
+      "promptChars": 2884,
+      "inputTokens": 871,
+      "cachedTokens": 128,
+      "outputTokens": 615,
+      "reasoningTokens": 421,
+      "costUsd": 0.000961668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5105,
+        "attempts": 1,
+        "promptChars": 2372,
+        "inputTokens": 659,
+        "cachedTokens": 0,
+        "outputTokens": 217,
+        "reasoningTokens": 0,
+        "costUsd": 0.003488,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

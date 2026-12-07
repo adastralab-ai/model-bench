@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/003_s03e12_ct01_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row1",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine repeatedly crosses established boundaries without communication",
+          "attitude": "distrustful and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she crosses boundaries by seeing a lover without communicating and does not honor agreements"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the boundary crossing and lack of communication, but leaves the repeated pattern implicit."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine makes the home environment frightening when triggered",
+          "attitude": "fearful and cautious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is likely to create conflict at home, so Nadine keeps interactions extremely brief to avoid her reaction"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Nadine's caution and anticipation of Christine's reaction, though it softens her fear at home."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row18",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine secretly hates being polyamorous and punishes her for it through disproportionate reactions",
+          "attitude": "frustrated and constrained"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she responds disproportionately, dislikes the process, does not want to be open or poly, and hates the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the disproportionate reactions and aversion to polyamory, but leaves the link between them implicit."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row27",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine fundamentally prioritizes her own desires over Christine's needs or their shared agreements",
+          "attitude": "resentful and defeated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she violates their agreements, does what she wants, and makes Christine constantly acquiesce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Nadine doing what she wants despite their agreements and Christine having to acquiesce conveys the same pattern of priorities."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row40",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is a spiritually enriching partner who opened her eyes to the world and belongs in her life forever",
+          "attitude": "deeply loving and reverent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she brings richness and deep spiritual connection into Christine’s life and is deeply valued as a life partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the spiritual enrichment and lasting commitment, but omits how Nadine changed Christine's way of seeing the world."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6475,
+      "attempts": 1,
+      "promptChars": 8420,
+      "inputTokens": 2446,
+      "cachedTokens": 128,
+      "outputTokens": 1093,
+      "reasoningTokens": 623,
+      "costUsd": 0.002007768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13110,
+        "attempts": 1,
+        "promptChars": 5870,
+        "inputTokens": 1477,
+        "cachedTokens": 0,
+        "outputTokens": 496,
+        "reasoningTokens": 0,
+        "costUsd": 0.008651,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

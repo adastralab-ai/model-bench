@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/001_s03e01_ct77_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row13",
+      "gold": {
+        "emotion": "feels residual hurt from childhood exclusion",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and alienated recalling childhood bullying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the lingering hurt of childhood exclusion."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row22",
+      "gold": {
+        "emotion": "feels self-protective about his past choices",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels reflective and slightly self-conscious about his accent",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Self-consciousness is related, but misses his self-protective stance toward past choices."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row25",
+      "gold": {
+        "emotion": "feels deeply insecure, judged, and reactive",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels judged and angry, then guilty",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling judged and reacting with anger, but substitutes guilt for insecurity."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row30",
+      "gold": {
+        "emotion": "feels ashamed but defensive",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and cornered",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures defensiveness, but feeling cornered does not capture shame."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row34",
+      "gold": {
+        "emotion": "feels intensely inadequate and terrified of being judged as a mother",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels criticized and inadequate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures inadequacy and perceived criticism, but misses the fear of being judged as a mother."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3201,
+      "attempts": 1,
+      "promptChars": 6995,
+      "inputTokens": 2069,
+      "cachedTokens": 128,
+      "outputTokens": 358,
+      "reasoningTokens": 0,
+      "costUsd": 0.001012668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6710,
+        "attempts": 1,
+        "promptChars": 4076,
+        "inputTokens": 1093,
+        "cachedTokens": 0,
+        "outputTokens": 359,
+        "reasoningTokens": 0,
+        "costUsd": 0.006321,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

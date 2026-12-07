@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/003_s03e02_ct78_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row10",
+      "gold": {
+        "emotion": "feels profound guilt and helplessness regarding his inability to connect with her pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels helpless and guilty",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both guilt and helplessness."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row14",
+      "gold": {
+        "emotion": "feels entirely overwhelmed by grief and the compounded trauma of the abortion and addiction",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and pained",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures overwhelm and pain, though grief is less explicit."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row15",
+      "gold": {
+        "emotion": "feels overwhelmed by the magnitude of the unspoken history",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels distressed and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Distress overlaps with overwhelm, but frustration shifts the emphasis."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row17",
+      "gold": {
+        "emotion": "feels profound grief, leading into emotional numbness",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry and emotionally deadened",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures emotional numbness but emphasizes anger rather than grief."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row23",
+      "gold": {
+        "emotion": "feels desperate isolation and a profound need for comfort",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels desperate and lonely",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures desperate isolation but leaves the need for comfort implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6260,
+      "attempts": 1,
+      "promptChars": 8508,
+      "inputTokens": 2468,
+      "cachedTokens": 128,
+      "outputTokens": 1226,
+      "reasoningTokens": 839,
+      "costUsd": 0.002173968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9370,
+        "attempts": 1,
+        "promptChars": 3952,
+        "inputTokens": 1083,
+        "cachedTokens": 0,
+        "outputTokens": 346,
+        "reasoningTokens": 0,
+        "costUsd": 0.006166,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

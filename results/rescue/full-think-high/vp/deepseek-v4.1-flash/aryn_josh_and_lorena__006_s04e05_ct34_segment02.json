@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/006_s04e05_ct34_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row2",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes his past trauma explains his current behavior",
+          "attitude": "empathic and forgiving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "his reactions make more sense now that she knows his fire story"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The fire story is a concrete reference to the past trauma that helps her understand his reactions."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row21",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "recognizes his overreactions to blame are rooted in deep past trauma",
+          "attitude": "empathic and patient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "he tends to orient around blame and full accountability, and his sudden intense reactions feel old and rooted in his history"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Links his intense reactions around blame to his past, though it leaves the trauma implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row22",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "experiences him as unreachable and completely rejecting when he is triggered",
+          "attitude": "frustrated but seeking connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "when he is angry, hurt, or feeling betrayed, he withdraws, rejects her apologies, and leaves her feeling helpless"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "His withdrawal and rejection of her apologies capture how unreachable he feels to her in those moments."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row23",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "experiences his withdrawal as a complete collapse of the relationship in those moments",
+          "attitude": "daunted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "the situation with him seems unsalvageable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the sense of collapse but leaves implicit that his withdrawal makes the relationship feel unsalvageable in the moment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8551,
+      "attempts": 1,
+      "promptChars": 7512,
+      "inputTokens": 2161,
+      "cachedTokens": 128,
+      "outputTokens": 1636,
+      "reasoningTokens": 1263,
+      "costUsd": 0.002573868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11535,
+        "attempts": 1,
+        "promptChars": 3975,
+        "inputTokens": 1084,
+        "cachedTokens": 0,
+        "outputTokens": 406,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

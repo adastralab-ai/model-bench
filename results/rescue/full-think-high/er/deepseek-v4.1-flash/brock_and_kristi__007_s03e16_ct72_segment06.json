@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/007_s03e16_ct72_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row14",
+      "gold": {
+        "emotion": "feels a deep empathic restraint preventing him from inflicting pain",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and protective, afraid of hurting Kristi",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his reluctance to cause Kristi pain."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row18",
+      "gold": {
+        "emotion": "feels a profound, almost transgressive sense of self-possession and radical autonomy",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels empowered and wistful, owning her experience",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Empowerment and ownership capture her autonomy; wistfulness is less supported."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row22",
+      "gold": {
+        "emotion": "feels perpetually punished and trapped by her past actions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels accused and resentful, fearing endless blame",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Endless blame captures ongoing punishment, though resentment is less central than entrapment."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row30",
+      "gold": {
+        "emotion": "feels humiliated by past rejections of his needs compared to her unilateral rule-breaking",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels powerless and resentful, dismissed by Kristi",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures powerlessness and dismissal but misses the humiliation of the double standard."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row34",
+      "gold": {
+        "emotion": "feels desperate, constrained by his own morality, and panicked that his 'difference' is actually a prison",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels trapped and angry, wanting to defend himself",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling trapped but frames it as anger and defensiveness rather than panic and desperation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6139,
+      "attempts": 1,
+      "promptChars": 6860,
+      "inputTokens": 2088,
+      "cachedTokens": 128,
+      "outputTokens": 1151,
+      "reasoningTokens": 749,
+      "costUsd": 0.001969968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10120,
+        "attempts": 1,
+        "promptChars": 3788,
+        "inputTokens": 1060,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/009_s02e07_ct70_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row4",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "views partner's actions as a welcome positive change",
+          "attitude": "appreciative and pleasantly surprised"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the week was genuinely great and full of pleasant surprises, worth sharing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures pleasant surprise but targets the therapist and misses Matthew's actions as the reason for it."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row18",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "recognizes partner's thoughtfulness in anticipating a chore",
+          "attitude": "grateful and highly appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is thoughtful and reliably attentive to small domestic routines, which is endearing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures appreciation for Matthew's thoughtfulness, though it generalizes from one anticipated chore to reliable attentiveness."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row27",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "thinks partner minimizes the scale of his effort",
+          "attitude": "critical and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "it is comically understated and slightly ironic that he frames significant relationship effort as merely 'little things'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Matthew's view that Gianni downplays significant effort by calling it little things."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row35",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "sees partner's preferences as unreasonable",
+          "attitude": "exasperated but compliant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is stubborn about his preferences (e.g., no AC) and Matthew accommodates him by tolerating discomfort rather than fighting it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's frustration and accommodation, though stubbornness is not quite the same as seeing the preference itself as unreasonable."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row56",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes he is making significant compromises",
+          "attitude": "burdened but trying"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is making real concessions and accommodations for Gianni and wants Gianni to recognize that effort"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the meaningful compromises Matthew is making, but adds an unstated desire for recognition."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13444,
+      "attempts": 1,
+      "promptChars": 7267,
+      "inputTokens": 2200,
+      "cachedTokens": 0,
+      "outputTokens": 807,
+      "reasoningTokens": 0,
+      "costUsd": 0.018705,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7179,
+        "attempts": 1,
+        "promptChars": 4319,
+        "inputTokens": 1181,
+        "cachedTokens": 0,
+        "outputTokens": 497,
+        "reasoningTokens": 0,
+        "costUsd": 0.007921,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

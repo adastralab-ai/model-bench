@@ -1,0 +1,128 @@
+{
+  "caseId": "r51",
+  "model": "deepseek-v4.1-flash+think",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "repeat": 0,
+  "preview": [
+    {
+      "isOk": true,
+      "output": {
+        "title": "夜聊搭子",
+        "finding": {
+          "body": "凌晨三点多，本来最容易拿一句“睡了”结束对话。你问一句，TA没敷衍收场，先回了句“年轻人”，又反过来问你“怎么还不睡”，这份关心是互相的。\n你们一个“年轻人”一个“老年人”地互相打趣，谁都没觉得需要客气。这种松弛感不是刚认识的同事会有的，说明平时相处已经攒下了可以随口接梗的底子。",
+          "conclusion": "这层同事关系比普通同事多了一份熟络，深夜随便聊几句也不别扭，暂时也止步于此。",
+          "evidence": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "durationMs": 3877,
+      "inputTokens": 1903,
+      "outputTokens": 504,
+      "reasoningTokens": 343,
+      "costUsd": 0.000343242,
+      "provider": "DeepSeek",
+      "finishReason": "stop",
+      "error": null,
+      "rawText": null
+    }
+  ],
+  "annotation": {
+    "isOk": true,
+    "output": {
+      "annotations": []
+    },
+    "durationMs": 2379,
+    "inputTokens": 1108,
+    "outputTokens": 252,
+    "reasoningTokens": 245,
+    "costUsd": 0.000185688,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "failedStage": null,
+  "failure": null,
+  "analysis": {
+    "isOk": true,
+    "output": {
+      "portrait": {
+        "verdict": "凌晨三点还互相催睡、互相打趣，是熟络但不越界的同事日常",
+        "tags": [
+          "深夜闲聊",
+          "随口互怼",
+          "有来有回"
+        ]
+      },
+      "perspectives": {
+        "me": {
+          "title": "你先递话，也顺手接梗",
+          "body": "你用「还不睡」开口，关心里带着自己人的随意，还主动报了洗澡、吹头发这些琐碎细节。被叫「年轻人」后马上回敬「老年人」，不冷场也不刻意，把话头稳稳续了下去。"
+        },
+        "ta": {
+          "title": "TA不客套，反问里有关心",
+          "body": "TA没用一句「睡了」把天聊死，先甩个「年轻人」接住你的玩笑，又反过来问你「怎么还不睡」。话不长，但接得住也抛得回，语气松，说明和你聊天不用端着。"
+        }
+      },
+      "keyFacts": [
+        "小林是用户的同事",
+        "这次对话发生在凌晨，距离上班只剩约三个小时"
+      ]
+    },
+    "durationMs": 4613,
+    "inputTokens": 3332,
+    "outputTokens": 665,
+    "reasoningTokens": 414,
+    "costUsd": 0.000484848,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "report": {
+    "portrait": {
+      "title": "夜聊搭子",
+      "verdict": "凌晨三点还互相催睡、互相打趣，是熟络但不越界的同事日常",
+      "tags": [
+        "深夜闲聊",
+        "随口互怼",
+        "有来有回"
+      ]
+    },
+    "finding": {
+      "headline": "",
+      "body": "凌晨三点多，本来最容易拿一句“睡了”结束对话。你问一句，TA没敷衍收场，先回了句“年轻人”，又反过来问你“怎么还不睡”，这份关心是互相的。\n你们一个“年轻人”一个“老年人”地互相打趣，谁都没觉得需要客气。这种松弛感不是刚认识的同事会有的，说明平时相处已经攒下了可以随口接梗的底子。",
+      "conclusion": "这层同事关系比普通同事多了一份熟络，深夜随便聊几句也不别扭，暂时也止步于此。",
+      "evidence": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "perspectives": {
+      "me": {
+        "title": "你先递话，也顺手接梗",
+        "body": "你用「还不睡」开口，关心里带着自己人的随意，还主动报了洗澡、吹头发这些琐碎细节。被叫「年轻人」后马上回敬「老年人」，不冷场也不刻意，把话头稳稳续了下去。"
+      },
+      "ta": {
+        "title": "TA不客套，反问里有关心",
+        "body": "TA没用一句「睡了」把天聊死，先甩个「年轻人」接住你的玩笑，又反过来问你「怎么还不睡」。话不长，但接得住也抛得回，语气松，说明和你聊天不用端着。"
+      }
+    },
+    "full": null,
+    "keyFacts": [
+      "小林是用户的同事",
+      "这次对话发生在凌晨，距离上班只剩约三个小时"
+    ]
+  },
+  "wallMs": 8492
+}

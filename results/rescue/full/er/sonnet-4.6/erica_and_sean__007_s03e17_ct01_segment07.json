@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row8",
+      "gold": {
+        "emotion": "feels unsettled by the parallel",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels unsettled and quietly alarmed by the parallel",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her unease about the parallel."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row10",
+      "gold": {
+        "emotion": "feels deep unresolved grief and a sense of abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deep grief and unresolved pain over his mother's absence",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the unresolved grief, but leaves the sense of abandonment implicit."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": {
+        "emotion": "feels a painful overlap between his wife's choices and his mother's abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and bewildered by Erica's prioritization of work over family",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his distress about Erica's choices but misses how they echo his mother's abandonment."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row17",
+      "gold": {
+        "emotion": "feels empathetic towards him but defensive and confused about how to balance success and family",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels empathetic toward Sean but defensively confused about her own identity and worth",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures empathy, defensiveness, and confusion, but frames the confusion more broadly than the tension between success and family."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14828,
+      "attempts": 1,
+      "promptChars": 6728,
+      "inputTokens": 1934,
+      "cachedTokens": 0,
+      "outputTokens": 632,
+      "reasoningTokens": 0,
+      "costUsd": 0.015282,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5728,
+        "attempts": 1,
+        "promptChars": 3498,
+        "inputTokens": 932,
+        "cachedTokens": 0,
+        "outputTokens": 303,
+        "reasoningTokens": 0,
+        "costUsd": 0.004894,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

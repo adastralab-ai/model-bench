@@ -1,0 +1,105 @@
+{
+  "task": "rpp",
+  "sampleId": "michael_and_michal/010_s02e08_ct27_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "010_s02e08_ct27_segment05__row31",
+      "gold": "attack_attack",
+      "prediction": [
+        "attack_attack",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "010_s02e08_ct27_segment05__row32",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "attack_attack",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "010_s02e08_ct27_segment05__row41",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5748,
+      "attempts": 1,
+      "promptChars": 10285,
+      "inputTokens": 2941,
+      "cachedTokens": 0,
+      "outputTokens": 206,
+      "reasoningTokens": 0,
+      "costUsd": 0.01404525,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6039,
+      "attempts": 1,
+      "promptChars": 10558,
+      "inputTokens": 3028,
+      "cachedTokens": 2844,
+      "outputTokens": 206,
+      "reasoningTokens": 0,
+      "costUsd": 0.0045597,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6419,
+      "attempts": 1,
+      "promptChars": 13252,
+      "inputTokens": 3817,
+      "cachedTokens": 2931,
+      "outputTokens": 210,
+      "reasoningTokens": 0,
+      "costUsd": 0.0072783,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

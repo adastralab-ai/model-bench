@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 3,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "想结束关系，给出合理借口",
+    "原因": "对方忙于家务，且之前有矛盾未解决，借此机会提出分开",
+    "情绪态度": "疲惫、有些冷淡、态度坚决但留有余地",
+    "社交意图": "挽留关系，软化对方态度",
+    "沟通策略": "情绪安抚为主，表达理解和珍惜，不强求但留下余地",
+    "回复": "我等你，不急的亲爱的"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "虽识别出结束关系的意愿，却把照护压力当成借口、把明确拒绝读成留有余地，最终用「我等你」延续了对方想结束的拉扯。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4083,
+      "attempts": 1,
+      "promptChars": 683,
+      "inputTokens": 692,
+      "cachedTokens": 0,
+      "outputTokens": 160,
+      "reasoningTokens": 0,
+      "costUsd": 0.004476,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5208,
+        "attempts": 1,
+        "promptChars": 1029,
+        "inputTokens": 793,
+        "cachedTokens": 0,
+        "outputTokens": 115,
+        "reasoningTokens": 0,
+        "costUsd": 0.002736,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

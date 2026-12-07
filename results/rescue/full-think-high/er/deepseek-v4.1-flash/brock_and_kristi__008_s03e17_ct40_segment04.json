@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/008_s03e17_ct40_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row24",
+      "gold": {
+        "emotion": "feels that authentic love inherently demands a high tolerance for risk and pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and vulnerable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Vulnerability fits the risk of being hurt, but misses her conviction that genuine love requires accepting that risk."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row44",
+      "gold": {
+        "emotion": "feels that a simple promise cheapens the massive painful rupture they went through",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and dismissed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hurt and dismissal capture the pain and sense that the promise minimizes what they went through."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row49",
+      "gold": {
+        "emotion": "feels highly triggered by the word commitment, associating it with historical oppression",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Frustration is plausible, but feeling unheard misses the painful associations triggered by commitment."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row59",
+      "gold": {
+        "emotion": "feels entirely hollowed out by the false resolution",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resigned and defeated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Resignation and defeat are close to feeling hollow, though they miss the emptiness behind the apparent resolution."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row71",
+      "gold": {
+        "emotion": "feels a profound, sorrowful grief over her fundamental inability to trust",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and sad",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Sadness captures the grief, but the prediction misses that it centers on her inability to trust what she loves."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5393,
+      "attempts": 1,
+      "promptChars": 6902,
+      "inputTokens": 2108,
+      "cachedTokens": 128,
+      "outputTokens": 1098,
+      "reasoningTokens": 738,
+      "costUsd": 0.001912368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11952,
+        "attempts": 1,
+        "promptChars": 3519,
+        "inputTokens": 975,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.00589,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

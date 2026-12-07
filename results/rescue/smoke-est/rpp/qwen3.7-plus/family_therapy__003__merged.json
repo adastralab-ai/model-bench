@@ -1,0 +1,1841 @@
+{
+  "task": "rpp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "qwen3.7-plus",
+  "modelId": "qwen/qwen3.7-plus",
+  "items": [
+    {
+      "id": "merged__row1",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row3",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "mutual_disengagement",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row5",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row7",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row9",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row11",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row12",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row14",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row16",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row19",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row21",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row23",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row24",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row26",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row28",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row32",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row34",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row36",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row38",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row39",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row41",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row42",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row44",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row45",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row50",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row55",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row57",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row58",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row60",
+      "gold": "mixed_transition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row61",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row62",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row64",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row66",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row68",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row70",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row71",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row73",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row75",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row76",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row78",
+      "gold": "mixed_transition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row79",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row81",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row83",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row85",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row87",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row89",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row91",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row93",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row95",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row97",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row99",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row101",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row103",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row104",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row106",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row108",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row110",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row112",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3927,
+      "attempts": 1,
+      "promptChars": 4450,
+      "inputTokens": 994,
+      "cachedTokens": 0,
+      "outputTokens": 105,
+      "reasoningTokens": 0,
+      "costUsd": 0.00045248,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3912,
+      "attempts": 1,
+      "promptChars": 5156,
+      "inputTokens": 1188,
+      "cachedTokens": 0,
+      "outputTokens": 98,
+      "reasoningTokens": 0,
+      "costUsd": 0.0005056,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6799,
+      "attempts": 1,
+      "promptChars": 5776,
+      "inputTokens": 1369,
+      "cachedTokens": 512,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.000424768,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3481,
+      "attempts": 1,
+      "promptChars": 6283,
+      "inputTokens": 1527,
+      "cachedTokens": 1152,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000310208,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4450,
+      "attempts": 1,
+      "promptChars": 6883,
+      "inputTokens": 1706,
+      "cachedTokens": 1152,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000395648,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4590,
+      "attempts": 1,
+      "promptChars": 7467,
+      "inputTokens": 1883,
+      "cachedTokens": 1152,
+      "outputTokens": 141,
+      "reasoningTokens": 0,
+      "costUsd": 0.000488128,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4524,
+      "attempts": 1,
+      "promptChars": 7636,
+      "inputTokens": 1944,
+      "cachedTokens": 1664,
+      "outputTokens": 117,
+      "reasoningTokens": 0,
+      "costUsd": 0.000345856,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4896,
+      "attempts": 1,
+      "promptChars": 8056,
+      "inputTokens": 2088,
+      "cachedTokens": 1664,
+      "outputTokens": 136,
+      "reasoningTokens": 0,
+      "costUsd": 0.000416256,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5088,
+      "attempts": 1,
+      "promptChars": 8669,
+      "inputTokens": 2271,
+      "cachedTokens": 1664,
+      "outputTokens": 117,
+      "reasoningTokens": 0,
+      "costUsd": 0.000450496,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3582,
+      "attempts": 1,
+      "promptChars": 9578,
+      "inputTokens": 2559,
+      "cachedTokens": 1664,
+      "outputTokens": 105,
+      "reasoningTokens": 0,
+      "costUsd": 0.000527296,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5646,
+      "attempts": 1,
+      "promptChars": 10194,
+      "inputTokens": 2755,
+      "cachedTokens": 2304,
+      "outputTokens": 124,
+      "reasoningTokens": 0,
+      "costUsd": 0.000450496,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3994,
+      "attempts": 1,
+      "promptChars": 10964,
+      "inputTokens": 2980,
+      "cachedTokens": 0,
+      "outputTokens": 102,
+      "reasoningTokens": 0,
+      "costUsd": 0.00108416,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4391,
+      "attempts": 1,
+      "promptChars": 11148,
+      "inputTokens": 3044,
+      "cachedTokens": 2304,
+      "outputTokens": 93,
+      "reasoningTokens": 0,
+      "costUsd": 0.000503296,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3661,
+      "attempts": 1,
+      "promptChars": 11879,
+      "inputTokens": 3260,
+      "cachedTokens": 2816,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.000464384,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3273,
+      "attempts": 1,
+      "promptChars": 12459,
+      "inputTokens": 3432,
+      "cachedTokens": 2816,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000493824,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4407,
+      "attempts": 1,
+      "promptChars": 13219,
+      "inputTokens": 3654,
+      "cachedTokens": 2816,
+      "outputTokens": 117,
+      "reasoningTokens": 0,
+      "costUsd": 0.000598144,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3904,
+      "attempts": 1,
+      "promptChars": 13708,
+      "inputTokens": 3808,
+      "cachedTokens": 2304,
+      "outputTokens": 133,
+      "reasoningTokens": 0,
+      "costUsd": 0.000798976,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4729,
+      "attempts": 1,
+      "promptChars": 14570,
+      "inputTokens": 4052,
+      "cachedTokens": 3456,
+      "outputTokens": 138,
+      "reasoningTokens": 0,
+      "costUsd": 0.000588544,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4121,
+      "attempts": 1,
+      "promptChars": 15019,
+      "inputTokens": 4206,
+      "cachedTokens": 3456,
+      "outputTokens": 139,
+      "reasoningTokens": 0,
+      "costUsd": 0.000639104,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4277,
+      "attempts": 1,
+      "promptChars": 15661,
+      "inputTokens": 4408,
+      "cachedTokens": 3968,
+      "outputTokens": 142,
+      "reasoningTokens": 0,
+      "costUsd": 0.000576512,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3823,
+      "attempts": 1,
+      "promptChars": 15901,
+      "inputTokens": 4485,
+      "cachedTokens": 3968,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.000576832,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5131,
+      "attempts": 1,
+      "promptChars": 16481,
+      "inputTokens": 4658,
+      "cachedTokens": 3968,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000619392,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4091,
+      "attempts": 1,
+      "promptChars": 16761,
+      "inputTokens": 4744,
+      "cachedTokens": 3968,
+      "outputTokens": 126,
+      "reasoningTokens": 0,
+      "costUsd": 0.000663552,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4660,
+      "attempts": 1,
+      "promptChars": 17314,
+      "inputTokens": 4917,
+      "cachedTokens": 3968,
+      "outputTokens": 130,
+      "reasoningTokens": 0,
+      "costUsd": 0.000724032,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4225,
+      "attempts": 1,
+      "promptChars": 17664,
+      "inputTokens": 5013,
+      "cachedTokens": 3968,
+      "outputTokens": 131,
+      "reasoningTokens": 0,
+      "costUsd": 0.000756032,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4782,
+      "attempts": 1,
+      "promptChars": 19444,
+      "inputTokens": 5553,
+      "cachedTokens": 4608,
+      "outputTokens": 144,
+      "reasoningTokens": 0,
+      "costUsd": 0.000781632,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4196,
+      "attempts": 1,
+      "promptChars": 21391,
+      "inputTokens": 6135,
+      "cachedTokens": 5120,
+      "outputTokens": 121,
+      "reasoningTokens": 0,
+      "costUsd": 0.00080736,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5100,
+      "attempts": 1,
+      "promptChars": 22344,
+      "inputTokens": 6406,
+      "cachedTokens": 5760,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.0007264,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4456,
+      "attempts": 1,
+      "promptChars": 22647,
+      "inputTokens": 6494,
+      "cachedTokens": 5120,
+      "outputTokens": 100,
+      "reasoningTokens": 0,
+      "costUsd": 0.00089536,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4265,
+      "attempts": 1,
+      "promptChars": 23134,
+      "inputTokens": 6656,
+      "cachedTokens": 6272,
+      "outputTokens": 151,
+      "reasoningTokens": 0,
+      "costUsd": 0.000717568,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4687,
+      "attempts": 1,
+      "promptChars": 23550,
+      "inputTokens": 6769,
+      "cachedTokens": 5760,
+      "outputTokens": 166,
+      "reasoningTokens": 0,
+      "costUsd": 0.000904,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4486,
+      "attempts": 1,
+      "promptChars": 23986,
+      "inputTokens": 6882,
+      "cachedTokens": 6272,
+      "outputTokens": 144,
+      "reasoningTokens": 0,
+      "costUsd": 0.000780928,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4365,
+      "attempts": 1,
+      "promptChars": 24505,
+      "inputTokens": 7056,
+      "cachedTokens": 6272,
+      "outputTokens": 155,
+      "reasoningTokens": 0,
+      "costUsd": 0.000850688,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4102,
+      "attempts": 1,
+      "promptChars": 25096,
+      "inputTokens": 7242,
+      "cachedTokens": 6912,
+      "outputTokens": 141,
+      "reasoningTokens": 0,
+      "costUsd": 0.000728448,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3648,
+      "attempts": 1,
+      "promptChars": 25890,
+      "inputTokens": 7468,
+      "cachedTokens": 6912,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.000776448,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4398,
+      "attempts": 1,
+      "promptChars": 26544,
+      "inputTokens": 7664,
+      "cachedTokens": 6272,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.000986368,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6423,
+      "attempts": 1,
+      "promptChars": 26952,
+      "inputTokens": 7769,
+      "cachedTokens": 6272,
+      "outputTokens": 155,
+      "reasoningTokens": 0,
+      "costUsd": 0.001078848,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4175,
+      "attempts": 1,
+      "promptChars": 27578,
+      "inputTokens": 7967,
+      "cachedTokens": 6272,
+      "outputTokens": 105,
+      "reasoningTokens": 0,
+      "costUsd": 0.001078208,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5223,
+      "attempts": 1,
+      "promptChars": 28051,
+      "inputTokens": 8128,
+      "cachedTokens": 6272,
+      "outputTokens": 166,
+      "reasoningTokens": 0,
+      "costUsd": 0.001207808,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5179,
+      "attempts": 1,
+      "promptChars": 28219,
+      "inputTokens": 8191,
+      "cachedTokens": 6272,
+      "outputTokens": 143,
+      "reasoningTokens": 0,
+      "costUsd": 0.001198528,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4753,
+      "attempts": 1,
+      "promptChars": 28682,
+      "inputTokens": 8339,
+      "cachedTokens": 6272,
+      "outputTokens": 164,
+      "reasoningTokens": 0,
+      "costUsd": 0.001272768,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5131,
+      "attempts": 1,
+      "promptChars": 28943,
+      "inputTokens": 8428,
+      "cachedTokens": 6272,
+      "outputTokens": 161,
+      "reasoningTokens": 0,
+      "costUsd": 0.001297408,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5345,
+      "attempts": 1,
+      "promptChars": 29573,
+      "inputTokens": 8614,
+      "cachedTokens": 8064,
+      "outputTokens": 169,
+      "reasoningTokens": 0,
+      "costUsd": 0.000908416,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4956,
+      "attempts": 1,
+      "promptChars": 30225,
+      "inputTokens": 8811,
+      "cachedTokens": 8064,
+      "outputTokens": 158,
+      "reasoningTokens": 0,
+      "costUsd": 0.000957376,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4274,
+      "attempts": 1,
+      "promptChars": 30942,
+      "inputTokens": 9015,
+      "cachedTokens": 8064,
+      "outputTokens": 127,
+      "reasoningTokens": 0,
+      "costUsd": 0.000982976,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3840,
+      "attempts": 1,
+      "promptChars": 31590,
+      "inputTokens": 9204,
+      "cachedTokens": 8576,
+      "outputTokens": 136,
+      "reasoningTokens": 0,
+      "costUsd": 0.000923904,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3870,
+      "attempts": 1,
+      "promptChars": 32766,
+      "inputTokens": 9505,
+      "cachedTokens": 8576,
+      "outputTokens": 124,
+      "reasoningTokens": 0,
+      "costUsd": 0.001004864,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3628,
+      "attempts": 1,
+      "promptChars": 33209,
+      "inputTokens": 9653,
+      "cachedTokens": 9216,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000874304,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3593,
+      "attempts": 1,
+      "promptChars": 33596,
+      "inputTokens": 9788,
+      "cachedTokens": 9216,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000917504,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4093,
+      "attempts": 1,
+      "promptChars": 34112,
+      "inputTokens": 9957,
+      "cachedTokens": 9216,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.000971584,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3927,
+      "attempts": 1,
+      "promptChars": 34464,
+      "inputTokens": 10086,
+      "cachedTokens": 9728,
+      "outputTokens": 97,
+      "reasoningTokens": 0,
+      "costUsd": 0.000861312,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4171,
+      "attempts": 1,
+      "promptChars": 34884,
+      "inputTokens": 10229,
+      "cachedTokens": 9216,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.001058624,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4391,
+      "attempts": 1,
+      "promptChars": 35406,
+      "inputTokens": 10398,
+      "cachedTokens": 9728,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.000993152,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5148,
+      "attempts": 1,
+      "promptChars": 35752,
+      "inputTokens": 10527,
+      "cachedTokens": 9728,
+      "outputTokens": 153,
+      "reasoningTokens": 0,
+      "costUsd": 0.001074112,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5060,
+      "attempts": 1,
+      "promptChars": 35924,
+      "inputTokens": 10591,
+      "cachedTokens": 10368,
+      "outputTokens": 126,
+      "reasoningTokens": 0,
+      "costUsd": 0.000896192,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3993,
+      "attempts": 1,
+      "promptChars": 36390,
+      "inputTokens": 10746,
+      "cachedTokens": 9728,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.001092992,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3755,
+      "attempts": 1,
+      "promptChars": 36828,
+      "inputTokens": 10899,
+      "cachedTokens": 10368,
+      "outputTokens": 130,
+      "reasoningTokens": 0,
+      "costUsd": 0.000999872,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3798,
+      "attempts": 1,
+      "promptChars": 37255,
+      "inputTokens": 11048,
+      "cachedTokens": 10368,
+      "outputTokens": 104,
+      "reasoningTokens": 0,
+      "costUsd": 0.001014272,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3948,
+      "attempts": 1,
+      "promptChars": 37797,
+      "inputTokens": 11213,
+      "cachedTokens": 10368,
+      "outputTokens": 128,
+      "reasoningTokens": 0,
+      "costUsd": 0.001097792,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

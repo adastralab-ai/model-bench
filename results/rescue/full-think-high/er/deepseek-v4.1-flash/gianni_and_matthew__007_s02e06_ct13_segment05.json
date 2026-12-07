@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/007_s02e06_ct13_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row13",
+      "gold": {
+        "emotion": "feels shock and dread reliving the arrival at the scene",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels shocked and shaken",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the shock; being shaken conveys distress but not the specific dread."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row16",
+      "gold": {
+        "emotion": "feels actively traumatized and trapped by physical reminders",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels haunted and stuck",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Haunted and stuck closely match feeling traumatized and trapped."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row22",
+      "gold": {
+        "emotion": "feels guilty but honest about his urge to flee",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and helpless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt, but helplessness misses the candid acknowledgment of wanting to flee."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row28",
+      "gold": {
+        "emotion": "feels emotionally numb and overwhelmed by the demand to process",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally detached and self-critical",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Detachment is close to numbness, but self-criticism is not the same as feeling overwhelmed."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row35",
+      "gold": {
+        "emotion": "feels warmly reassured of his partner's love despite the trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels moved and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling moved captures some warmth, but misses the reassurance of knowing his partner cares."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7646,
+      "attempts": 1,
+      "promptChars": 6494,
+      "inputTokens": 1959,
+      "cachedTokens": 128,
+      "outputTokens": 1194,
+      "reasoningTokens": 836,
+      "costUsd": 0.001982868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6395,
+        "attempts": 1,
+        "promptChars": 3268,
+        "inputTokens": 919,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005578,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

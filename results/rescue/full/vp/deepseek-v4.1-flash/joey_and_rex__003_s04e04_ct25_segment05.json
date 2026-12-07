@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/003_s04e04_ct25_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row23",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes her burden is heavier than his",
+          "attitude": "protective and sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she is the one he feels sad for, not himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his greater sympathy for Joey and implies that he sees her burden as heavier."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row25",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "wants him to be an active partner in forming their boundaries",
+          "attitude": "seeking solidarity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "she wants him to be honest about his feelings so their decisions are shared and her mom has less power"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's wish for Rex to share his feelings and take an active role in their decisions."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row28",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "desires a complete physical and emotional relationship with her",
+          "attitude": "longing but thwarted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he wants her physically, body and all"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures physical desire but omits the emotional dimension of the relationship in the gold view."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row32",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "experiences her as physically closed off and rejecting of his touch",
+          "attitude": "pained and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she repeatedly rejects his physical touch by flicking his hand away"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Repeatedly flicking his hand away captures his experience of her as rejecting his touch."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row35",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes he has stayed loyal despite severe deprivation",
+          "attitude": "committed but feeling unacknowledged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he has stayed with her for years despite no sex, which he frames as a big sacrifice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that he stayed committed through years without sex."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2501,
+      "attempts": 1,
+      "promptChars": 7427,
+      "inputTokens": 2273,
+      "cachedTokens": 128,
+      "outputTokens": 414,
+      "reasoningTokens": 0,
+      "costUsd": 0.001141068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6783,
+        "attempts": 1,
+        "promptChars": 4033,
+        "inputTokens": 1169,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.007651,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

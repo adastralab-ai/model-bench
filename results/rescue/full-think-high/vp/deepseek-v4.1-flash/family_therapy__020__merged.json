@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/020/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/020/merged__row1",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "believes her distress is temporary and situational",
+          "attitude": "minimizing her emotional pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she is upset because two friends left the hospital and will feel better in a few days"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the situational cause and George's belief that the distress will pass soon."
+    },
+    {
+      "id": "family_therapy/020/merged__row7",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "wants to comfort and protect her",
+          "attitude": "paternal affection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she is distressed and needs comforting; he wants to hold and reassure her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his wish to hold and reassure Sonia, though the protective nuance is less explicit."
+    },
+    {
+      "id": "family_therapy/020/merged__row9",
+      "gold": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "appreciates his supportive stance",
+          "attitude": "warmth and gratitude"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "she likes what he said and sees it as closer to what he needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her appreciation of George's response but assumes the need she mentions is his."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8927,
+      "attempts": 1,
+      "promptChars": 4831,
+      "inputTokens": 1372,
+      "cachedTokens": 128,
+      "outputTokens": 1644,
+      "reasoningTokens": 1432,
+      "costUsd": 0.002346768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6275,
+        "attempts": 1,
+        "promptChars": 2795,
+        "inputTokens": 750,
+        "cachedTokens": 0,
+        "outputTokens": 269,
+        "reasoningTokens": 0,
+        "costUsd": 0.00419,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

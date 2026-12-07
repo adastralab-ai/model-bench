@@ -1,0 +1,353 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "003_s01e02_ct81_segment02__row8",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row9",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row10",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row11",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row19",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row23",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row24",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row25",
+      "gold": "mixed_transition",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row34",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "003_s01e02_ct81_segment02__row35",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5819,
+      "attempts": 1,
+      "promptChars": 5481,
+      "inputTokens": 1445,
+      "cachedTokens": 768,
+      "outputTokens": 128,
+      "reasoningTokens": 0,
+      "costUsd": 0.001566645,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4531,
+      "attempts": 1,
+      "promptChars": 5682,
+      "inputTokens": 1513,
+      "cachedTokens": 1280,
+      "outputTokens": 195,
+      "reasoningTokens": 0,
+      "costUsd": 0.00125685,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2954,
+      "attempts": 1,
+      "promptChars": 6008,
+      "inputTokens": 1614,
+      "cachedTokens": 1280,
+      "outputTokens": 133,
+      "reasoningTokens": 0,
+      "costUsd": 0.001135725,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3718,
+      "attempts": 1,
+      "promptChars": 6342,
+      "inputTokens": 1716,
+      "cachedTokens": 1280,
+      "outputTokens": 137,
+      "reasoningTokens": 0,
+      "costUsd": 0.001298175,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4162,
+      "attempts": 1,
+      "promptChars": 6599,
+      "inputTokens": 1794,
+      "cachedTokens": 1536,
+      "outputTokens": 207,
+      "reasoningTokens": 0,
+      "costUsd": 0.001362015,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3441,
+      "attempts": 1,
+      "promptChars": 8254,
+      "inputTokens": 2325,
+      "cachedTokens": 1536,
+      "outputTokens": 150,
+      "reasoningTokens": 0,
+      "costUsd": 0.001875015,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3723,
+      "attempts": 1,
+      "promptChars": 9284,
+      "inputTokens": 2651,
+      "cachedTokens": 2048,
+      "outputTokens": 176,
+      "reasoningTokens": 0,
+      "costUsd": 0.001757595,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3439,
+      "attempts": 1,
+      "promptChars": 9475,
+      "inputTokens": 2717,
+      "cachedTokens": 2304,
+      "outputTokens": 146,
+      "reasoningTokens": 0,
+      "costUsd": 0.001376835,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6452,
+      "attempts": 1,
+      "promptChars": 9756,
+      "inputTokens": 2809,
+      "cachedTokens": 2560,
+      "outputTokens": 255,
+      "reasoningTokens": 0,
+      "costUsd": 0.00162735,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3830,
+      "attempts": 1,
+      "promptChars": 12222,
+      "inputTokens": 3628,
+      "cachedTokens": 2560,
+      "outputTokens": 213,
+      "reasoningTokens": 0,
+      "costUsd": 0.002614875,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5531,
+      "attempts": 1,
+      "promptChars": 12531,
+      "inputTokens": 3723,
+      "cachedTokens": 3328,
+      "outputTokens": 228,
+      "reasoningTokens": 0,
+      "costUsd": 0.001774695,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

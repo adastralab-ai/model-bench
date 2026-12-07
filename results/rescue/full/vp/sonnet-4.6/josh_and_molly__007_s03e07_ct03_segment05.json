@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/007_s03e07_ct03_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row1",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is unnecessarily indecisive about simple tasks",
+          "attitude": "frustrated and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Molly is explaining her family organization effort to, presenting herself as proactive and inclusive in managing the household"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses Molly's frustration with Josh's indecision."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row12",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he avoids conflict through silence rather than taking responsibility",
+          "attitude": "disappointed and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "Josh was ambivalent and too afraid to say no or ask for more time, so he simply avoided making a choice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh avoiding a difficult conversation by not choosing, though the responsibility critique is implicit."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row19",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is so immovable that extreme destruction felt like the only way to get his attention",
+          "attitude": "desperate and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "Josh does not feel the pressure to change or do personal work, and Molly's affairs have been her desperate way of screaming at him to do so"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Molly's sense that Josh feels little need to change and that the affairs were a desperate way to get through to him."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row23",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is stubbornly fixated on the past and ignoring their recent progress",
+          "attitude": "dismissive of her critique"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "the therapist was visibly pressuring Molly to stay quiet while focusing attention on Josh to explore his inner state, which Josh noticed from the start"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses Josh's view that Molly dwells on the past and overlooks their progress."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row28",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is arrogant and entirely disconnected from the reality of his own lack of effort",
+          "attitude": "furious and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "Josh is sitting with a dismissive attitude as if Molly is being ridiculous, and he has not genuinely done the personal work he claims to have done"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's dismissiveness and lack of effort, but softens the claim that he is oblivious to it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15988,
+      "attempts": 1,
+      "promptChars": 10829,
+      "inputTokens": 3093,
+      "cachedTokens": 0,
+      "outputTokens": 872,
+      "reasoningTokens": 0,
+      "costUsd": 0.022359,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7749,
+        "attempts": 1,
+        "promptChars": 5394,
+        "inputTokens": 1420,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0084485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

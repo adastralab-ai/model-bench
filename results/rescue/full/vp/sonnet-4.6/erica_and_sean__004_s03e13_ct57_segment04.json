@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/004_s03e13_ct57_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row5",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes Sean wants her to suppress her feelings to maintain a good time",
+          "attitude": "resentful of being silenced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he tried to redirect her away from self-doubt and toward enjoying their time together, telling her she was interfering with that"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Sean prioritizing a good time, but frames it as redirection rather than pressure to suppress her feelings."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row17",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes her persistent anger prevents them from repairing the relationship",
+          "attitude": "critical and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her anger is a core problem in their relationship and communication, and expressing it is counterproductive to their healing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures anger as a barrier to repair, though it emphasizes its expression rather than its persistence."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row27",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes Erica uses him as a punching bag for her external stress",
+          "attitude": "resentful and victimized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she attacks and dismisses him in conversations and takes out her daily frustrations on him as a target"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Taking out daily frustrations on him closely matches using him as a punching bag for outside stress."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row41",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes Erica inherently is an angry person who uses him",
+          "attitude": "martyred and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is an inherently angry person who uses him as her punching bag"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his view that she is inherently angry and his sense that she uses him as a punching bag."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row54",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes her failure to understand her own anger is his only real problem",
+          "attitude": "inflexible and superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she needs to better understand and manage her anger toward him in order to be helpful to their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his wish for her to understand her anger, but misses that he frames her lack of understanding as his only real problem."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13453,
+      "attempts": 1,
+      "promptChars": 8138,
+      "inputTokens": 2441,
+      "cachedTokens": 0,
+      "outputTokens": 831,
+      "reasoningTokens": 0,
+      "costUsd": 0.019788,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8445,
+        "attempts": 1,
+        "promptChars": 4656,
+        "inputTokens": 1262,
+        "cachedTokens": 0,
+        "outputTokens": 496,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

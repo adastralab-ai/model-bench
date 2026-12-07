@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/005_s03e14_ct06_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row4",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "She is overly critical of how I do things.",
+          "attitude": "defensive and slightly annoyed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she thought her way of handling it was the best way and judged that he wasn't doing it that way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her judging how he handled it, but not his view that she is overly critical."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row10",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "She uses abusive and unfair language against me.",
+          "attitude": "angry and vindicated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she accuses him of screwing them over because he is too cheap"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the harsh accusation but leaves implicit that Brock sees the language as abusive and unfair."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "Being with her is a painful and exhausting cycle.",
+          "attitude": "defeated and questioning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she gets into a fight dynamic with him that he questions why he keeps entertaining"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his questioning of the recurring fight dynamic, but not how painful and exhausting it feels."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row22",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "Her intense communication style forces me to withdraw to protect myself.",
+          "attitude": "firm and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she talks to him in a way he dislikes, escalates things, and makes fights more intense than necessary"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the escalation and intensity but misses that he withdraws to protect himself."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row33",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "He asks questions that are designed to hurt him and trap me.",
+          "attitude": "frustrated and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he constantly asks hypotheticals that put her in a difficult position"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that the hypotheticals put her in a bind, but misses her view that they are designed to trap her and hurt him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11027,
+      "attempts": 1,
+      "promptChars": 7644,
+      "inputTokens": 2365,
+      "cachedTokens": 128,
+      "outputTokens": 2034,
+      "reasoningTokens": 1594,
+      "costUsd": 0.003112668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13770,
+        "attempts": 1,
+        "promptChars": 4371,
+        "inputTokens": 1233,
+        "cachedTokens": 0,
+        "outputTokens": 494,
+        "reasoningTokens": 0,
+        "costUsd": 0.008021,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

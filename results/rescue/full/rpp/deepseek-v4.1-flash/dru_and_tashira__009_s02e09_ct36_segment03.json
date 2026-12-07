@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "009_s02e09_ct36_segment03__row16",
+      "gold": "repair_softening",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2965,
+      "attempts": 1,
+      "promptChars": 8222,
+      "inputTokens": 2241,
+      "cachedTokens": 768,
+      "outputTokens": 110,
+      "reasoningTokens": 0,
+      "costUsd": 0.000578508,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

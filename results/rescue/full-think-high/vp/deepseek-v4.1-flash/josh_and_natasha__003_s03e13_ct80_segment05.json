@@ -1,0 +1,156 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "wants deeper emotional intimacy and sharing",
+          "attitude": "longing for connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "he wants intimate one-on-one sharing with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's desire for intimate, one-on-one sharing with Natasha."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row3",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she is closed off to emotional processing",
+          "attitude": "frustrated and slightly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is not very open to that kind of conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's view that Natasha is not very open to emotional conversations."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row6",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes she avoids deep conversations with him at home",
+          "attitude": "guarded"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Natasha's recognition that she avoids deep conversations with Josh at home."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row16",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "projects catastrophic outcomes onto normal conflicts with him",
+          "attitude": "overly guarded and fearful"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Natasha's tendency to treat ordinary conflicts with Josh as catastrophic."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row22",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "feels uncertain about the security of their engagement",
+          "attitude": "anxious about the future"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "she hopes to marry him but sees marriage as an uncertain 'if' rather than a definite 'when'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Natasha's uncertainty about their engagement through her framing of marriage as an 'if,' not a 'when.'"
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13900,
+      "attempts": 1,
+      "promptChars": 6983,
+      "inputTokens": 2094,
+      "cachedTokens": 128,
+      "outputTokens": 2911,
+      "reasoningTokens": 2543,
+      "costUsd": 0.004083768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7324,
+        "attempts": 1,
+        "promptChars": 3894,
+        "inputTokens": 1087,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.007486,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

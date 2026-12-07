@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/015/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/015/merged__row1",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "envisions him participating normally",
+          "attitude": "positive"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Missing Joe's view of Bill participating normally."
+    },
+    {
+      "id": "family_therapy/015/merged__row9",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "admires her and wishes her relief from exhaustion",
+          "attitude": "fond"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "she is always up before him and would look rested, smiling, and affectionate"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Bill imagining Jane rested and affectionate, but leaves his admiration implicit."
+    },
+    {
+      "id": "family_therapy/015/merged__row31",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "Jane works hard and does all the housework",
+          "attitude": "appreciative and feeling it is unfair to her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "she works all day and then unfairly has to do all the housework herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Jane's workload and Bill's view that it is unfair to her."
+    },
+    {
+      "id": "family_therapy/015/merged__row56",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe needs to attend school consistently",
+          "attitude": "encouraging and establishing practical expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "he would be getting up to go to school every day, not just the day after the miracle"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Going to school every day captures Bill's expectation of consistent attendance."
+    },
+    {
+      "id": "family_therapy/015/merged__row66",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "sees his dad as moping around the house all the time",
+          "attitude": "bothered and weighed down by his dad's sadness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "he mopes around the house all the time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Joe's view that Bill mopes around the house all the time."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2334,
+      "attempts": 1,
+      "promptChars": 7699,
+      "inputTokens": 2164,
+      "cachedTokens": 128,
+      "outputTokens": 332,
+      "reasoningTokens": 0,
+      "costUsd": 0.001009968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5705,
+        "attempts": 1,
+        "promptChars": 4275,
+        "inputTokens": 1143,
+        "cachedTokens": 0,
+        "outputTokens": 408,
+        "reasoningTokens": 0,
+        "costUsd": 0.006936,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/006_s03e15_ct40_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row13",
+      "gold": {
+        "emotion": "feels deeply rejected and confused by his boundaries",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt, confused, and rejected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both rejection and confusion."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row18",
+      "gold": {
+        "emotion": "feels profoundly sad and unwanted",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels sad and frustrated, rejected",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Sadness and rejection capture feeling sad and unwanted."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row24",
+      "gold": {
+        "emotion": "feels urgent need to clarify his pure intentions and dispel the rejection narrative",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious to explain and afraid of losing autonomy",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the need to explain, but misses his aim to reassure her that this is not rejection."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row31",
+      "gold": {
+        "emotion": "feels like her entire reality and importance is under threat",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels invalidated and defensively angry",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Invalidation fits, but defensive anger misses the sense that her perspective and importance are under threat."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row36",
+      "gold": {
+        "emotion": "feels exposed and deeply fearful that her desire for closeness is unrequited",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels rejected and fearful about the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures fear of rejection but misses the vulnerability of wanting closeness that may not be mutual."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6400,
+      "attempts": 1,
+      "promptChars": 9249,
+      "inputTokens": 2747,
+      "cachedTokens": 128,
+      "outputTokens": 1240,
+      "reasoningTokens": 831,
+      "costUsd": 0.002274468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8833,
+        "attempts": 1,
+        "promptChars": 4075,
+        "inputTokens": 1127,
+        "cachedTokens": 0,
+        "outputTokens": 341,
+        "reasoningTokens": 0,
+        "costUsd": 0.006226,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

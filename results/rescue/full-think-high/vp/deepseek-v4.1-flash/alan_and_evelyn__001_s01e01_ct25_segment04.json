@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/001_s01e01_ct25_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row2",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is perpetually dissatisfied and impossible to please",
+          "attitude": "blaming and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is never happy and always finds something to complain about"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's view that Evelyn is never satisfied and always finds fault."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row6",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he misrepresents the root of the problem to avoid his own flaws",
+          "attitude": "guarded and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he frames my unhappiness as the problem and dismisses my reasons as crazy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the misframing but misses the motive of deflecting attention from his own flaws."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row7",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is deeply inconsistent and unreliable",
+          "attitude": "disappointed and mistrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has a pattern of saying one thing and then doing another"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The recurring mismatch between words and actions closely matches the judgment that he is unreliable."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row8",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he fundamentally lacks integrity in their relationship",
+          "attitude": "condemnatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is inconsistent with me, saying one thing and then doing another"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the relationship-specific pattern, though it is softer than a judgment about his integrity."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row9",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is unwilling to put in the effort and is fundamentally lost",
+          "attitude": "resigned and doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he does not want to try to change or make things better and does not know what he wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his unwillingness to make an effort and his uncertainty about what he wants."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6653,
+      "attempts": 1,
+      "promptChars": 6765,
+      "inputTokens": 2087,
+      "cachedTokens": 128,
+      "outputTokens": 1322,
+      "reasoningTokens": 882,
+      "costUsd": 0.002174868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12134,
+        "attempts": 1,
+        "promptChars": 4092,
+        "inputTokens": 1161,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.007651,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

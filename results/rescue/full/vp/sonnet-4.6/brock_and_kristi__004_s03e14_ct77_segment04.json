@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/004_s03e14_ct77_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row1",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she didn't truly choose him",
+          "attitude": "feels like a backup option"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Therapist",
+          "viewpoint": "he feels he was not genuinely chosen by Kristi but was merely a fallback option, and he is generally a distrustful person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures Brock's feeling that he was a backup, but labels the therapist rather than Kristi as the target."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row7",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he was always her primary choice",
+          "attitude": "wants him to see her loyalty"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is wrong to feel unchosen — she has actively and consistently chosen him and continues to do so every day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies the pairing and captures Kristi's consistent choice of Brock."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row20",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is deeply valued",
+          "attitude": "wants him to feel secure in her love"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she deeply loves him and their relationship, and she wants him to trust and believe in that love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Kristi's deep love for Brock and her wish for him to believe it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9554,
+      "attempts": 1,
+      "promptChars": 4420,
+      "inputTokens": 1345,
+      "cachedTokens": 0,
+      "outputTokens": 532,
+      "reasoningTokens": 0,
+      "costUsd": 0.012015,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5197,
+        "attempts": 1,
+        "promptChars": 3117,
+        "inputTokens": 882,
+        "cachedTokens": 0,
+        "outputTokens": 309,
+        "reasoningTokens": 0,
+        "costUsd": 0.004854,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

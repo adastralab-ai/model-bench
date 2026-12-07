@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row9",
+      "gold": {
+        "emotion": "feels profound love, longing, and grief regarding his father",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels moved, grieving, and loving toward his dad",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures love and grief, but leaves the longing implicit."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row12",
+      "gold": {
+        "emotion": "feels defensive of his current stance while acknowledging past pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justified",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his defensiveness and sense of justification, but omits his acknowledgment of past pain."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row14",
+      "gold": {
+        "emotion": "feels intellectually engaged but emotionally cautious",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels analytical and uneasy about being cast as his mother",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Analytical and uneasy closely matches engaged and cautious, despite the pronoun error."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row22",
+      "gold": {
+        "emotion": "feels highly aversive and resistant to being cast as the damaging figure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels shocked, uncomfortable, and avoidant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Shock, discomfort, and wanting to push the thought away capture her aversion and resistance."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row23",
+      "gold": {
+        "emotion": "feels daunted but fundamentally enlightened by the sudden insight into his own psychology",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels stunned, overwhelmed, and daunted by new messy insight",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the sudden insight and feeling daunted, but emphasizes overwhelm over illumination."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6105,
+      "attempts": 1,
+      "promptChars": 9358,
+      "inputTokens": 2622,
+      "cachedTokens": 128,
+      "outputTokens": 1120,
+      "reasoningTokens": 727,
+      "costUsd": 0.002092968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10038,
+        "attempts": 1,
+        "promptChars": 5292,
+        "inputTokens": 1383,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.007146,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/005_s04e11_ct32_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row6",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "considers their physical relationship entirely halted",
+          "attitude": "detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Therapist",
+          "viewpoint": "the therapist's question is valid and worth answering honestly — confirming that he and Alison have not been intimate for a while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the halt in intimacy, but incorrectly frames the viewpoint as being about the therapist."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row18",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "sees her as verbally abusive and dismissive of the impact",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is verbally aggressive and does not retain the emotional impact of her outbursts the way he does, leaving him feeling hurt and bruised"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the verbal aggression and lasting hurt, though forgetting the impact is not quite the same as dismissing it."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row21",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes her volatility originates outside of his actions",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she was already upset before coming home last night and he was not the cause of her emotional trigger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rod's belief that something other than his actions had already upset Alison."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row22",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "acknowledges she unloads her outside frustrations onto him",
+          "attitude": "apologetic but desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has become her emotional dumping ground, a role she finds sad but acknowledges she has placed him in"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches Alison's regretful admission that she unloads her frustrations onto Rod."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row24",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "sees him as equally responsible for a toxic complementary cycle",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he shuts down or withdraws in a way that turns her off, and his dynamic is equally dysfunctional — both of their patterns are broken and not working together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alison's view that Rod's behavior turns her off and that both partners contribute to the dysfunctional cycle."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14817,
+      "attempts": 1,
+      "promptChars": 7671,
+      "inputTokens": 2350,
+      "cachedTokens": 0,
+      "outputTokens": 833,
+      "reasoningTokens": 0,
+      "costUsd": 0.019545,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8236,
+        "attempts": 1,
+        "promptChars": 4386,
+        "inputTokens": 1213,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.007901,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

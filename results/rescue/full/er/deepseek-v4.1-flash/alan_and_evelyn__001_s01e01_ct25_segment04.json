@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/001_s01e01_ct25_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row6",
+      "gold": {
+        "emotion": "feels mischaracterized and a need to justify her reactions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and determined to justify herself",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her need to defend and justify herself, but leaves out feeling mischaracterized."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row8",
+      "gold": {
+        "emotion": "feels deeply let down by his character",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and pointedly critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resentment partly overlaps, but criticism misses the central feeling of being let down by who he is."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row9",
+      "gold": {
+        "emotion": "feels a sad resignation about his lack of commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeless and disappointed in him",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hopelessness and disappointment are close to sad resignation, though the focus on his lack of commitment is missing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2619,
+      "attempts": 1,
+      "promptChars": 4160,
+      "inputTokens": 1260,
+      "cachedTokens": 128,
+      "outputTokens": 241,
+      "reasoningTokens": 0,
+      "costUsd": 0.000629568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4431,
+        "attempts": 1,
+        "promptChars": 2324,
+        "inputTokens": 651,
+        "cachedTokens": 0,
+        "outputTokens": 249,
+        "reasoningTokens": 0,
+        "costUsd": 0.003792,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

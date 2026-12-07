@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/007_s03e07_ct03_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row11",
+      "gold": {
+        "emotion": "feels the weight of past grief and unresolved conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and resentful, using the third-child issue as evidence of Josh's indecisiveness",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Picks up on unresolved conflict but substitutes blame and resentment for the weight of past grief."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row16",
+      "gold": {
+        "emotion": "feels defensive and triggered by any suggestion she is asking too much",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels deeply wronged and desperate, on the verge of an ultimatum",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling wronged partly captures her defensiveness, but misses that she feels accused of asking too much."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by the therapy dynamic always favoring his sensitivity over her needs",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unheard and bitterly exasperated by repeated cycles of the same pattern",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anger at repeatedly feeling unheard, but misses how therapy prioritizes Josh's sensitivity over her needs."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row24",
+      "gold": {
+        "emotion": "feels a desperate need to shatter his illusion that things are fine",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels compelled to shock and be heard, raw and defiant",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the urgent need to shock him into listening, but not specifically to challenge his belief that things are fine."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row28",
+      "gold": {
+        "emotion": "feels entirely dismissed and furious at his posture and tone",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels enraged and invalidated by Josh's dismissive body language and deflection",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Closely matches her fury and sense of being dismissed by Josh's demeanor."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16127,
+      "attempts": 1,
+      "promptChars": 10737,
+      "inputTokens": 3006,
+      "cachedTokens": 0,
+      "outputTokens": 753,
+      "reasoningTokens": 0,
+      "costUsd": 0.020313,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6939,
+        "attempts": 1,
+        "promptChars": 3904,
+        "inputTokens": 1057,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.006511,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

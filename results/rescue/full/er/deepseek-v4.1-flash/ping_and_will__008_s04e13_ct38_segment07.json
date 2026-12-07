@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row14",
+      "gold": {
+        "emotion": "feels misunderstood, recalling a lighthearted moment that went wrong",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels relaxed and playful, slightly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Playfulness fits the memory, and defensiveness hints at feeling misunderstood, but relaxed misses his current emotion."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row22",
+      "gold": {
+        "emotion": "feels irritated and protective of her standard for intimacy",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels irritated and dismissed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures irritation, but feeling dismissed is not quite the same as defending what she wants from intimacy."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row29",
+      "gold": {
+        "emotion": "feels a deep sense of rejection and sadness over emotional distance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels rejected and wistful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Rejection and wistfulness capture her sadness and longing for closeness."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row36",
+      "gold": {
+        "emotion": "feels completely depleted and at the edge of giving up",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels exhausted and hopeless",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Exhaustion and hopelessness closely match feeling depleted and on the verge of giving up."
+    },
+    {
+      "id": "ping_and_will/008_s04e13_ct38_segment07__row39",
+      "gold": {
+        "emotion": "feels dread and clarity about the pain of their cycle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and self-aware",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-awareness captures her growing clarity, but resignation misses her dread about the cycle continuing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2105,
+      "attempts": 1,
+      "promptChars": 8490,
+      "inputTokens": 2465,
+      "cachedTokens": 128,
+      "outputTokens": 386,
+      "reasoningTokens": 0,
+      "costUsd": 0.001165068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6699,
+        "attempts": 1,
+        "promptChars": 4237,
+        "inputTokens": 1141,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.006591,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

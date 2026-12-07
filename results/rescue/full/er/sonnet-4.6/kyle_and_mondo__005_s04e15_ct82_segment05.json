@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/005_s04e15_ct82_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row9",
+      "gold": {
+        "emotion": "feels deeply triggered, viewing his current partner as repeating his core attachment injury",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply longing and sorrowful about unmet need for unconditional love",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures longing and hurt but misses how Kyle's conditional love reopens an old attachment wound."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row12",
+      "gold": {
+        "emotion": "feels his actions were not malicious and wishes to be understood as having good intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and eager to justify himself",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Self-justification is close to wanting to be understood, though it misses the emphasis on nonmalicious intent."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row15",
+      "gold": {
+        "emotion": "feels marginalized and hyper-aware of racial dynamics that his partner ignores",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels compelled and tense about raising a painful racial truth",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the discomfort of naming race but misses feeling marginalized by dynamics his partner overlooks."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row18",
+      "gold": {
+        "emotion": "feels a profound overlap between adult relational rejection and childhood trauma",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels invisible, rejected, and deeply wounded — echoing childhood pain",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Accurately connects feeling unseen and rejected by his partner with resurfacing childhood pain."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row22",
+      "gold": {
+        "emotion": "feels a shift toward collaboration rather than defense",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels mildly caught off guard and quietly conceding",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Quiet concession suggests less defensiveness but doesn't fully capture openness to working together."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14014,
+      "attempts": 1,
+      "promptChars": 10013,
+      "inputTokens": 2886,
+      "cachedTokens": 0,
+      "outputTokens": 723,
+      "reasoningTokens": 0,
+      "costUsd": 0.019503,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7532,
+        "attempts": 1,
+        "promptChars": 4618,
+        "inputTokens": 1209,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.006841,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

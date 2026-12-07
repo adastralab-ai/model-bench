@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/006_s03e07_ct41_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is intentionally emotionally unavailable",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is disconnected from almost all emotions and never taps into emotional connection"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures emotional unavailability but leaves out that India sees it as intentional."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row14",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is emotionally free",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she can act freely with her emotions, which he admires"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches India's emotional freedom and Dale's admiration for it."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row19",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he avoids processing his own racial trauma",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he and she may not share the same Black experience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures a perceived difference in Black experience, but not the claim that Dale avoids processing racial trauma."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row22",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "she is an outsider to the Black experience",
+          "attitude": "careful but direct"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "she is a white woman, so India must dress things up for her to understand"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Conveys the therapist's outsider status through India's perceived need to reframe her experience."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row36",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "he wants her to be a safe space for vulnerability",
+          "attitude": "yearning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she has not been vulnerable enough; he has yearned for her to be more vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Dale's yearning for vulnerability, but wanting India to open up differs from wanting her to provide a safe space for vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10260,
+      "attempts": 1,
+      "promptChars": 7477,
+      "inputTokens": 2192,
+      "cachedTokens": 128,
+      "outputTokens": 1882,
+      "reasoningTokens": 1471,
+      "costUsd": 0.002878368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14737,
+        "attempts": 1,
+        "promptChars": 4155,
+        "inputTokens": 1149,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.007591,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

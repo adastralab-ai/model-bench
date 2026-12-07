@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/005/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/005/merged__row29",
+      "gold": {
+        "emotion": "feels defensive and frustrated by perceived blame",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels blamed and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defensiveness and perceived blame, but leaves frustration implicit."
+    },
+    {
+      "id": "family_therapy/005/merged__row44",
+      "gold": {
+        "emotion": "feels disconnected and longing for emotional access",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and disconnected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures disconnection, but hurt does not convey the longing to reconnect."
+    },
+    {
+      "id": "family_therapy/005/merged__row57",
+      "gold": {
+        "emotion": "feels frustrated, unheard, and resentful",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and feeling unheard, but misses resentment."
+    },
+    {
+      "id": "family_therapy/005/merged__row67",
+      "gold": {
+        "emotion": "feels misunderstood and anxious to clarify his intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and irritated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness suggests feeling misunderstood, but irritation misses the anxiety to clarify."
+    },
+    {
+      "id": "family_therapy/005/merged__row89",
+      "gold": {
+        "emotion": "feels relieved and appreciative of the structure provided",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels grateful and softened",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Gratitude matches appreciation; feeling softened only loosely captures relief."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5392,
+      "attempts": 1,
+      "promptChars": 7404,
+      "inputTokens": 2113,
+      "cachedTokens": 128,
+      "outputTokens": 869,
+      "reasoningTokens": 565,
+      "costUsd": 0.001639068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5730,
+        "attempts": 1,
+        "promptChars": 3069,
+        "inputTokens": 816,
+        "cachedTokens": 0,
+        "outputTokens": 308,
+        "reasoningTokens": 0,
+        "costUsd": 0.004712,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

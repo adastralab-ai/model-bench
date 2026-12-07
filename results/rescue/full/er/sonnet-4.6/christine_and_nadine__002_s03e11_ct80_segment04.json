@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/002_s03e11_ct80_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row15",
+      "gold": {
+        "emotion": "feels clear insight about the connection between anxiety and physical pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and mildly unsettled connecting past anxiety to physical symptoms",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the retrospective insight, but adds unease."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row19",
+      "gold": {
+        "emotion": "feels defiant but uses humor to deflect pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels burdened and defiant recounting layered trauma and family control",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defiance and pain, but misses the humor used to deflect it."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row30",
+      "gold": {
+        "emotion": "feels amused but recognizes the underlying rejection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels wryly resigned and lightly amused recounting failed attempts to change her identity",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the wry amusement, but frames the underlying rejection more as resignation."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row33",
+      "gold": {
+        "emotion": "feels incapable of managing her own somatic distress",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and helpless running out of coping resources",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Helplessness as coping tools run out closely matches feeling unable to manage the distress."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row38",
+      "gold": {
+        "emotion": "feels cornered, exhausted, and hopelessly stuck",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed, trapped, and deeply confused about her relationship and future",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling cornered and overwhelmed, but emphasizes confusion over exhaustion and hopelessness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13183,
+      "attempts": 1,
+      "promptChars": 8564,
+      "inputTokens": 2442,
+      "cachedTokens": 0,
+      "outputTokens": 701,
+      "reasoningTokens": 0,
+      "costUsd": 0.017841,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5518,
+        "attempts": 1,
+        "promptChars": 4178,
+        "inputTokens": 1101,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.006411,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

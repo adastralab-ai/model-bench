@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row17",
+      "gold": {
+        "emotion": "feels deprived and unhappy with the living arrangement",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on his objection but misses how deprived and unhappy he feels about the arrangement."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row22",
+      "gold": {
+        "emotion": "feels lonely and misses a warm family dynamic",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unloved and concerned for the kids",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unloved is close to his loneliness, though concern for the kids does not capture his longing for family warmth."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row31",
+      "gold": {
+        "emotion": "feels completely stuck and clueless about how to reach her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels helpless and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Helplessness captures feeling stuck, but inadequacy shifts the focus from not knowing how to reach her to self-judgment."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row40",
+      "gold": {
+        "emotion": "feels invisible and desperately wants to be acknowledged",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels invisible and unappreciated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling invisible and unappreciated closely captures his sense of going unacknowledged."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row48",
+      "gold": {
+        "emotion": "feels unfairly singled out and criticized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and unfairly blamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unfairly blamed closely matches feeling singled out and criticized."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2806,
+      "attempts": 1,
+      "promptChars": 6480,
+      "inputTokens": 1976,
+      "cachedTokens": 128,
+      "outputTokens": 396,
+      "reasoningTokens": 0,
+      "costUsd": 0.001030368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6919,
+        "attempts": 1,
+        "promptChars": 3378,
+        "inputTokens": 960,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 0,
+        "costUsd": 0.00583,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

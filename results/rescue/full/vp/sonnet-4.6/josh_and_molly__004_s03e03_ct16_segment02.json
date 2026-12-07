@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/004_s03e03_ct16_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she felt suffocated by the boundaries of their marriage",
+          "attitude": "worried and acutely aware of her discontent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was feeling very trapped and confined by the parameters of their marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's view that Molly felt trapped by the boundaries of their marriage."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row12",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was deeply untrusting and constantly interrogating her",
+          "attitude": "annoyed and feeling unfairly scrutinized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he became very untrusting and constantly questioned her after a former yoga student visited, even though nothing was happening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Molly's view that Josh became distrustful and questioned her constantly."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row17",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she blatantly ignored his explicit requests for reassurance",
+          "attitude": "resentful and confronting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she refused to stop contact with the former student despite his repeated requests"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her refusal and identifies the specific request, but leaves its reassurance purpose implicit."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row23",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "their relationship would have been different if he had expressed himself",
+          "attitude": "yearning for more openness from him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was unable to express himself, and that failure contributed significantly to their problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Faithfully restates Molly's belief that Josh's difficulty expressing himself contributed to their problems."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row24",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she wants him to share whatever he is feeling instead of staying closed off",
+          "attitude": "pleading for emotional communication"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he does not open up or communicate his feelings to her, and she desperately wants him to talk to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Molly's wish for Josh to open up about his feelings rather than stay closed off."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11410,
+      "attempts": 1,
+      "promptChars": 9010,
+      "inputTokens": 2653,
+      "cachedTokens": 0,
+      "outputTokens": 749,
+      "reasoningTokens": 0,
+      "costUsd": 0.019194,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6980,
+        "attempts": 1,
+        "promptChars": 4358,
+        "inputTokens": 1184,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

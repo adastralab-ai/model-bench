@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/015/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/015/merged__row1",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "envisions him participating normally",
+          "attitude": "positive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Therapist",
+          "viewpoint": "the family would ideally be spending mornings together positively, eating breakfast and talking about their day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the positive morning routine but names the therapist instead of Bill as the target."
+    },
+    {
+      "id": "family_therapy/015/merged__row9",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "admires her and wishes her relief from exhaustion",
+          "attitude": "fond"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "Jane is currently tired and not well-rested, but in the miracle scenario she would be smiling, rested, and affectionate"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Bill's wish for Jane to be rested and affectionate, though his admiration is less explicit."
+    },
+    {
+      "id": "family_therapy/015/merged__row31",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "Jane works hard and does all the housework",
+          "attitude": "appreciative and feeling it is unfair to her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "Jane currently bears an unfair burden by working all day and then handling all the housework alone, and she deserves more help and consideration"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Jane's workload, the unfairness of handling it alone, and Bill's wish to help."
+    },
+    {
+      "id": "family_therapy/015/merged__row56",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe needs to attend school consistently",
+          "attitude": "encouraging and establishing practical expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe getting up for school every day consistently, not just once, would be the real sign of lasting change"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Bill's expectation that Joe get up for school consistently, not just once."
+    },
+    {
+      "id": "family_therapy/015/merged__row66",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "sees his dad as moping around the house all the time",
+          "attitude": "bothered and weighed down by his dad's sadness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "Bill currently mopes around the house all the time, and Joe would need to see that stop to know things have improved"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joe's view that Bill mopes around the house and that seeing this stop would signal improvement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13843,
+      "attempts": 1,
+      "promptChars": 7699,
+      "inputTokens": 2175,
+      "cachedTokens": 0,
+      "outputTokens": 694,
+      "reasoningTokens": 0,
+      "costUsd": 0.016935,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7779,
+        "attempts": 1,
+        "promptChars": 4658,
+        "inputTokens": 1215,
+        "cachedTokens": 0,
+        "outputTokens": 437,
+        "reasoningTokens": 0,
+        "costUsd": 0.007406,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

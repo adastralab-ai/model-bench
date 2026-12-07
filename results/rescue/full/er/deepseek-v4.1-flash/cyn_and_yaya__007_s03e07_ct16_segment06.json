@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/007_s03e07_ct16_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row16",
+      "gold": {
+        "emotion": "feels deeply relaxed and soothed by the memory",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels calm and warmly nostalgic",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Calm matches feeling soothed; nostalgia adds a slightly different emphasis."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row22",
+      "gold": {
+        "emotion": "feels satisfied with her own effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels proud and genuinely present",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Pride is close to satisfaction with her effort; being present is what she feels good about."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row26",
+      "gold": {
+        "emotion": "feels empathetic and wants to alleviate Cyn's self-blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels concerned and slightly critical",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Concern captures some empathy, but criticism misses her reassuring intent."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row31",
+      "gold": {
+        "emotion": "feels a sobering realization about her lifelong pattern",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels disconnected and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Resignation shares the somber tone but misses the realization about a lifelong pattern."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row45",
+      "gold": {
+        "emotion": "feels deeply connected, happy, and slightly shy",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels playful and warmly engaged",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Warm engagement captures connection and enjoyment, but playfulness misses the shyness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2623,
+      "attempts": 1,
+      "promptChars": 6684,
+      "inputTokens": 2073,
+      "cachedTokens": 128,
+      "outputTokens": 352,
+      "reasoningTokens": 0,
+      "costUsd": 0.001006668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6555,
+        "attempts": 1,
+        "promptChars": 3111,
+        "inputTokens": 894,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.005438,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

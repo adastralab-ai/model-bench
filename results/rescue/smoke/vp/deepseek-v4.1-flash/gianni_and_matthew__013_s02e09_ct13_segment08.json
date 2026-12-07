@@ -1,0 +1,166 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row5",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have been highly effective",
+          "attitude": "appreciative and crediting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapist helped him learn and connect the dots about his drinking and drug use"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Matthew credits the therapist with a specific insight, conveying the broader point that therapy was effective."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row12",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his partner's stability directly improves his own mental state",
+          "attitude": "interdependent and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "seeing Matthew in a good place makes him feel good too"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures how Matthew's well-being improves Gianni's own mood."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he loves his partner more deeply now that past anger is resolved",
+          "attitude": "deeply devoted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he feels even more in love with him than before"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's deeper love for Matthew but omits its connection to his anger subsiding."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row22",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he lacks experience in long-term serious relationships",
+          "attitude": "doubtful of his partner's staying power"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "this is his first real significant relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling this Gianni's first significant relationship conveys his lack of prior serious relationship experience."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row24",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he has already proven his commitment by staying through the worst times",
+          "attitude": "frustrated by the lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his fear that Gianni will leave is unfounded because Gianni stayed through an unacceptable relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Gianni's reason for challenging Matthew's fear: staying through the bad times demonstrated commitment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2978,
+      "attempts": 1,
+      "promptChars": 9105,
+      "inputTokens": 2596,
+      "outputTokens": 408,
+      "reasoningTokens": 0,
+      "costUsd": 0.00050736,
+      "isCostKnown": true,
+      "provider": "River",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8154,
+        "attempts": 1,
+        "promptChars": 4590,
+        "inputTokens": 1243,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.031864,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

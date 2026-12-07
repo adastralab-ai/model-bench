@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/002_s02e01_ct38_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he prefers her to suppress negative emotions to keep the peace",
+          "attitude": "resentful and somewhat disconnected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he only considers things to be fine when she suppresses her emotions and pretends everything is OK"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru sees things as fine when Tashira hides her feelings."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row4",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she fails to communicate issues clearly in the moment",
+          "attitude": "critical and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is a poor communicator, especially when something is bothering her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's criticism of how Tashira communicates when something bothers her."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row7",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she unjustly deflects his gentle reminders by bringing up unrelated grievances",
+          "attitude": "aggrieved and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she deflects and retaliates with unrelated complaints rather than addressing the issue at hand"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the deflection through unrelated complaints but omits that Dru sees his reminders as gentle."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row12",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are actually hostile dismissals, not genuine repair",
+          "attitude": "resentful and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are not genuine — they are dismissive silences meant to shut him down rather than real acknowledgments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's view that the apologies are meant to shut him down rather than make amends."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row43",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is the one who wanted this traditional family structure, which leaves her burdened",
+          "attitude": "resentful and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he pushed her into a domestic housewife role that fulfills his desires for family life but was not what she wanted for herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures whose desired family role it was, but makes Dru's agency more explicit and underplays Tashira's workload."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13566,
+      "attempts": 1,
+      "promptChars": 7569,
+      "inputTokens": 2356,
+      "cachedTokens": 0,
+      "outputTokens": 870,
+      "reasoningTokens": 0,
+      "costUsd": 0.020118,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6443,
+        "attempts": 1,
+        "promptChars": 4822,
+        "inputTokens": 1338,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

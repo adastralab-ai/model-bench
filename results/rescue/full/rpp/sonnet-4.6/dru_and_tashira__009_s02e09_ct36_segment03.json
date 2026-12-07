@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "009_s02e09_ct36_segment03__row16",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5604,
+      "attempts": 1,
+      "promptChars": 8222,
+      "inputTokens": 2322,
+      "cachedTokens": 0,
+      "outputTokens": 196,
+      "reasoningTokens": 0,
+      "costUsd": 0.01157175,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

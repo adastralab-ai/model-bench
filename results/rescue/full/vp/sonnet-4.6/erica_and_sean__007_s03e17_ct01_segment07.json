@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row1",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she dismisses his contributions",
+          "attitude": "resentful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she asks for a lot of help but treats him as though he provides none, making him feel seen only as someone who is lacking"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Sean feels Erica dismisses the help he provides."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "sees her prioritizing an uncaring career over her family",
+          "attitude": "critical and deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she irrationally prioritizes work over what truly matters, choosing a job that does not genuinely care about her wellbeing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Sean's criticism that Erica prioritizes an uncaring job, but leaves family implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6434,
+      "attempts": 1,
+      "promptChars": 3538,
+      "inputTokens": 994,
+      "cachedTokens": 0,
+      "outputTokens": 362,
+      "reasoningTokens": 0,
+      "costUsd": 0.008412,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4308,
+        "attempts": 1,
+        "promptChars": 2417,
+        "inputTokens": 658,
+        "cachedTokens": 0,
+        "outputTokens": 212,
+        "reasoningTokens": 0,
+        "costUsd": 0.003436,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

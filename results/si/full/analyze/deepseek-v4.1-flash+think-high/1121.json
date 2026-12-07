@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1121,
+  "scenario": "测试挑战-诚意测试",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "试探你是否真心，并暗示关系可以更进一步",
+    "原因": "你说稀罕她却说白搭，她纠正只要真稀罕就能属于你",
+    "情绪态度": "俏皮暧昧，带期待和一点挑战",
+    "社交意图": "推进关系并试探边界",
+    "沟通策略": "接住暧昧，用轻松反问把主动权抛回",
+    "回复": "我挺真稀罕，你敢接吗？"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因只依据最后一轮，没串起前面“想你了，你信吗”的试探；回复虽接住了暧昧，但“挺真稀罕”略拗口，“你敢接吗”也把表态变成了反挑战。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2921,
+      "attempts": 1,
+      "promptChars": 754,
+      "inputTokens": 497,
+      "cachedTokens": 256,
+      "outputTokens": 339,
+      "reasoningTokens": 244,
+      "costUsd": 0.000240318,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5257,
+        "attempts": 1,
+        "promptChars": 1107,
+        "inputTokens": 865,
+        "cachedTokens": 0,
+        "outputTokens": 193,
+        "reasoningTokens": 86,
+        "costUsd": 0.00366,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

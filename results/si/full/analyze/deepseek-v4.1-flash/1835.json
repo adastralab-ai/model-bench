@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1835,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用'结束再说'拖延，不想直接拒绝也不想立刻答应，保持模糊态度",
+    "原因": "对方确实在打麻将，也可能对用户连续追问和'单身吗'的试探感到压力，用麻将当借口缓冲",
+    "情绪态度": "轻松但回避，略带敷衍，不想被逼太紧",
+    "社交意图": "情感维护，保持联系不施压，留出余地",
+    "沟通策略": "以退为进，轻松收尾不纠缠，表达理解并留个软钩子",
+    "回复": "好，打完告诉我"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "回避有据，但“轻松”和“敷衍”难以从短句确认；回复虽自然，却把后续交给对方，“告诉我”也略带催促意味。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2430,
+      "attempts": 1,
+      "promptChars": 625,
+      "inputTokens": 385,
+      "cachedTokens": 128,
+      "outputTokens": 124,
+      "reasoningTokens": 0,
+      "costUsd": 0.000113334,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6572,
+        "attempts": 1,
+        "promptChars": 1022,
+        "inputTokens": 786,
+        "cachedTokens": 0,
+        "outputTokens": 150,
+        "reasoningTokens": 60,
+        "costUsd": 0.003072,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

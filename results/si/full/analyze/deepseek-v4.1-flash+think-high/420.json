@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 420,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "关心你吃饭，调侃约会对象不管饭，顺便好奇你在哪",
+    "原因": "你说饿且坚持是约会，对方用玩笑表达关注和轻微吃醋",
+    "情绪态度": "轻松调侃，带关心和试探",
+    "社交意图": "情感维护、试探边界、掌控对话",
+    "沟通策略": "回应关心，模糊位置，化解调侃",
+    "回复": "在附近，这就去吃"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了关心和调侃，但没看出对方在接着玩‘聚会还是约会’的梗，吃醋和掌控对话的推断也缺乏依据，回复只接了关心，没接住玩笑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5401,
+      "attempts": 1,
+      "promptChars": 696,
+      "inputTokens": 468,
+      "cachedTokens": 128,
+      "outputTokens": 789,
+      "reasoningTokens": 697,
+      "costUsd": 0.000524784,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5351,
+        "attempts": 1,
+        "promptChars": 1035,
+        "inputTokens": 812,
+        "cachedTokens": 0,
+        "outputTokens": 201,
+        "reasoningTokens": 95,
+        "costUsd": 0.003634,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

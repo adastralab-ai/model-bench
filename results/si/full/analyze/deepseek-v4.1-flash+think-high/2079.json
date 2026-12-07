@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 2079,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "不想明确答应见面，先敷衍拖延",
+    "原因": "你反复追问施压，对方有事且和姐妹在一起",
+    "情绪态度": "有些不耐烦，想回避",
+    "社交意图": "自我保护，停止施压",
+    "沟通策略": "收住追问，给对方空间",
+    "回复": "好，你先忙，空了说"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方回避承诺和可能的不耐烦，但没点明对方可能既不想答应、又不愿直接拒绝的两难；回复自然地收住了追问，但主要是被动收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3309,
+      "attempts": 1,
+      "promptChars": 902,
+      "inputTokens": 613,
+      "cachedTokens": 256,
+      "outputTokens": 379,
+      "reasoningTokens": 301,
+      "costUsd": 0.000281718,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5882,
+        "attempts": 1,
+        "promptChars": 1236,
+        "inputTokens": 965,
+        "cachedTokens": 0,
+        "outputTokens": 145,
+        "reasoningTokens": 45,
+        "costUsd": 0.00338,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

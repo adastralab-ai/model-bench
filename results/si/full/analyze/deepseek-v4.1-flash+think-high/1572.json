@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1572,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "婉拒继续热聊，降低你的期待",
+    "原因": "你表达“聊天最重要”让她有压力，且她此前已多次冷淡回应、想结束话题",
+    "情绪态度": "冷淡、防备、略带敷衍",
+    "社交意图": "情感维护、化解尴尬、试探轻松推进",
+    "沟通策略": "自嘲减压，不追问不施压，给对方台阶",
+    "回复": "没事，我话多。"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析结合了此前的简短回应和当下的热情表态，但未进一步识别对方可能是在避免直接拒绝的同时给自己留出空间；回复自然减压，却没有明确接住对方想暂缓聊天的信号。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4139,
+      "attempts": 1,
+      "promptChars": 763,
+      "inputTokens": 504,
+      "cachedTokens": 256,
+      "outputTokens": 478,
+      "reasoningTokens": 392,
+      "costUsd": 0.000324768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5884,
+        "attempts": 1,
+        "promptChars": 1133,
+        "inputTokens": 858,
+        "cachedTokens": 0,
+        "outputTokens": 122,
+        "reasoningTokens": 0,
+        "costUsd": 0.002936,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

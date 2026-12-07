@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/010/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/010/merged__row19",
+      "gold": {
+        "emotion": "feels a complex mix of dependency ('I need you') and defensive rejection ('get out of my life')",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "reflective and slightly uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Captures some ambivalence but misses the tension between needing someone and pushing them away."
+    },
+    {
+      "id": "family_therapy/010/merged__row25",
+      "gold": {
+        "emotion": "feels unsure and put on the spot",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "skeptical and mildly resistant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Reads the response as resistance rather than uncertainty about being put on the spot."
+    },
+    {
+      "id": "family_therapy/010/merged__row31",
+      "gold": {
+        "emotion": "feels uncertain but trying to be honest",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "hesitant and put on the spot",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Hesitation captures uncertainty, but misses the effort to answer honestly."
+    },
+    {
+      "id": "family_therapy/010/merged__row36",
+      "gold": {
+        "emotion": "feels exposed but in agreement",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "defensive and flustered",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling flustered overlaps with feeling exposed, but defensiveness misses the agreement."
+    },
+    {
+      "id": "family_therapy/010/merged__row45",
+      "gold": {
+        "emotion": "feels considered and takes the question seriously",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "uncertain and tentative",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures the halting delivery but mistakes careful consideration for uncertainty."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7487,
+      "attempts": 1,
+      "promptChars": 9221,
+      "inputTokens": 2462,
+      "cachedTokens": 128,
+      "outputTokens": 1415,
+      "reasoningTokens": 1117,
+      "costUsd": 0.002398968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5485,
+        "attempts": 1,
+        "promptChars": 3494,
+        "inputTokens": 912,
+        "cachedTokens": 0,
+        "outputTokens": 287,
+        "reasoningTokens": 0,
+        "costUsd": 0.004694,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

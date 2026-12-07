@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/004_s01e04_ct78_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row12",
+      "gold": {
+        "emotion": "feels unfairly accused and misunderstood",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling misunderstood and defensive, but leaves the unfair accusation implicit."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row21",
+      "gold": {
+        "emotion": "feels resistant to introspection",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels caught off guard and mildly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness overlaps with resistance to self-examination, but surprise is not central."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row27",
+      "gold": {
+        "emotion": "feels defensive about her pride and neediness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels accused and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Picks up on defensiveness but misses her concern about seeming needy."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row28",
+      "gold": {
+        "emotion": "feels alienated, untrusted, and hopeless about progress",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels falsely accused and frustrated with the relationship",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling untrusted, but general frustration misses the alienation and hopelessness about progress."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row31",
+      "gold": {
+        "emotion": "feels trapped by her perfectionistic standards",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and unfairly singled out",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the unfairness of being faulted, but misses feeling trapped by standards that leave no room for mistakes."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11787,
+      "attempts": 1,
+      "promptChars": 7162,
+      "inputTokens": 2150,
+      "cachedTokens": 0,
+      "outputTokens": 672,
+      "reasoningTokens": 0,
+      "costUsd": 0.01653,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7235,
+        "attempts": 1,
+        "promptChars": 3764,
+        "inputTokens": 1045,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.006371,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

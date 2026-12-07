@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/004_s02e03_ct27_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row5",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is a source of severe frustration despite being physically present",
+          "attitude": "highly resentful and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his presence at home brought her initial happiness but her frustration with him remains unchanged and she still feels like she wants to kill him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her intense frustration and hostility despite his presence at home."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row8",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is completely ignorant of his actual responsibilities and constraints",
+          "attitude": "defensive and frustrated by her lack of understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she does not understand what his work involves or what he is capable of doing while working"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her lack of understanding of both his work and its constraints."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row11",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his professional and personal existence holds no value",
+          "attitude": "deeply degrading and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is completely lazy, contributes nothing of value, and his existence is worthless compared to her productivity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her degrading judgment that neither his contribution nor his existence has value."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row17",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his constant defensiveness prevents any real change",
+          "attitude": "dismissive and hopeless about his capacity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his repeated disagreements and claims of not being seen will not lead to any real change"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the repeated defensiveness and lack of change, though it is weaker than saying the defensiveness prevents change."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row23",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she overestimates her contribution and underestimates his",
+          "attitude": "competitive and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "he believes he probably contributes more to the family than she does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his belief that he contributes more, but not his view that she misjudges both contributions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12219,
+      "attempts": 1,
+      "promptChars": 8469,
+      "inputTokens": 2492,
+      "cachedTokens": 0,
+      "outputTokens": 772,
+      "reasoningTokens": 0,
+      "costUsd": 0.019056,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9356,
+        "attempts": 1,
+        "promptChars": 4756,
+        "inputTokens": 1260,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

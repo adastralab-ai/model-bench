@@ -1,0 +1,179 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/024/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/024/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he immediately brings work negativity into the home",
+          "attitude": "frustrated and drained by his energy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he comes home and launches into his own news without resolving their argument, which irritates her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Tracy's irritation and Charles's immediate shift to his own news, but emphasizes the unresolved argument rather than the negativity he brings home from work."
+    },
+    {
+      "id": "family_therapy/024/merged__row8",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "mom yells frequently and gets into intense moods",
+          "attitude": "critical and weary of the volatility"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "dad entirely disengages and shuts down during fights",
+          "attitude": "frustrated by his emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "her mom is mean"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "her dad shuts down and just keeps going"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Charles shutting down, but calling Tracy mean misses her frequent yelling and intense moods."
+    },
+    {
+      "id": "family_therapy/024/merged__row18",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "focuses only on her nagging tone rather than the content of her words",
+          "attitude": "dismissive of the content due to the delivery"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she sounds like she is nagging; he blocks out her words and only hears her tone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Charles's focus on what he hears as a nagging tone while tuning out Tracy's words."
+    },
+    {
+      "id": "family_therapy/024/merged__row26",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "sees him placate her mother just to end the argument",
+          "attitude": "recognizes his avoidance strategy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he shuts down and just passively agrees with everything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his withdrawal and passive agreement, but leaves implicit that he agrees to end the argument."
+    },
+    {
+      "id": "family_therapy/024/merged__row32",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "believes they must function better as a team to effectively parent their children",
+          "attitude": "desires collaboration and unity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "she and Charles are not working effectively as a team"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the teamwork problem but omits Tracy's specific concern about parenting their daughters effectively."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12311,
+      "attempts": 1,
+      "promptChars": 8789,
+      "inputTokens": 2413,
+      "cachedTokens": 128,
+      "outputTokens": 2426,
+      "reasoningTokens": 2038,
+      "costUsd": 0.003597468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12356,
+        "attempts": 1,
+        "promptChars": 5103,
+        "inputTokens": 1297,
+        "cachedTokens": 0,
+        "outputTokens": 445,
+        "reasoningTokens": 0,
+        "costUsd": 0.007691,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

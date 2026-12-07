@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/007_s03e18_ct36_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row10",
+      "gold": {
+        "emotion": "feels hesitant but deeply connected to the insight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels wistful and yearning, reaching toward something not yet attained",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Yearning suggests emotional investment, but misses her hesitancy and connection to the insight."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row13",
+      "gold": {
+        "emotion": "feels determined to cultivate self-acceptance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels earnest and quietly determined, burdened by self-worth struggles",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her determination and the self-worth theme, but emphasizes the struggle over cultivating self-acceptance."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row18",
+      "gold": {
+        "emotion": "feels lighthearted and affectionate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels playfully affectionate and warmly hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Playful affection closely matches lighthearted affection; the added hope is secondary."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row28",
+      "gold": {
+        "emotion": "feels a strong sense of responsibility toward his children",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels deeply motivated and quietly anxious about being a good father and partner",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "His motivation to be a good father conveys responsibility, though the prediction adds anxiety."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by intergenerational pressure and a deep desire to heal",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally moved and pained, confronting his parents' legacy with a fierce desire to do better",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the pain tied to his parents' legacy and his desire to do better, but not the sense of being overwhelmed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13881,
+      "attempts": 1,
+      "promptChars": 6096,
+      "inputTokens": 1837,
+      "cachedTokens": 0,
+      "outputTokens": 719,
+      "reasoningTokens": 0,
+      "costUsd": 0.016296,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5224,
+        "attempts": 1,
+        "promptChars": 3683,
+        "inputTokens": 997,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.005834,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

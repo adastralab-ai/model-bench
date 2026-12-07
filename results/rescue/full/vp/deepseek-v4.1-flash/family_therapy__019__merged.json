@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/019/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/019/merged__row9",
+      "gold": [
+        {
+          "source": "Rosa",
+          "target": "Earl",
+          "viewpoint": "frustrated by his denial when caught with obvious evidence",
+          "attitude": "irritated, exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rosa",
+          "target": "Earl",
+          "viewpoint": "he tries to cover up and deny things even when caught, which is very irritating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rosa's irritation at Earl's denial and cover-up even when caught."
+    },
+    {
+      "id": "family_therapy/019/merged__row11",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Rosa",
+          "viewpoint": "expects her to handle the primary discipline and only call him when she fails",
+          "attitude": "detached, delegating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Rosa",
+          "viewpoint": "she is the one in charge of discipline and should tell him when she can't handle it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Father's expectation that Rosa handle discipline and let him know when she cannot."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2161,
+      "attempts": 1,
+      "promptChars": 4567,
+      "inputTokens": 1261,
+      "cachedTokens": 128,
+      "outputTokens": 167,
+      "reasoningTokens": 0,
+      "costUsd": 0.000541068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4038,
+        "attempts": 1,
+        "promptChars": 2660,
+        "inputTokens": 687,
+        "cachedTokens": 0,
+        "outputTokens": 186,
+        "reasoningTokens": 0,
+        "costUsd": 0.003234,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

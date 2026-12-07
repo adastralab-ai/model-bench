@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row9",
+      "gold": {
+        "emotion": "feels paralyzed by the thought of conflict",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-aware and mildly embarrassed while recognizing her freeze response",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 1
+      },
+      "note": "Recognizes the freeze response but substitutes embarrassment for feeling paralyzed by conflict."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row12",
+      "gold": {
+        "emotion": "feels distress and lingering pain from past toxicity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exposed and bracing herself while disclosing painful past trauma",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures distress around painful memories but emphasizes vulnerability in disclosing them over the lingering pain itself."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row16",
+      "gold": {
+        "emotion": "feels overwhelmed by the carryover of past trauma",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels weary and resigned about her trauma-driven overreaction to conflict",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the ongoing burden of trauma but describes resignation rather than feeling overwhelmed."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row22",
+      "gold": {
+        "emotion": "feels uncertain and insecure about the future of the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful but quietly anxious about the fragility of her relationship",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Anxiety about the relationship's fragility closely matches insecurity about its future, though the prediction adds hope."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row24",
+      "gold": {
+        "emotion": "feels intensely terrified of the relationship failing",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply frightened by the prospect of losing the relationship",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Matches the fear that the relationship could end."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13069,
+      "attempts": 1,
+      "promptChars": 6963,
+      "inputTokens": 2129,
+      "cachedTokens": 0,
+      "outputTokens": 703,
+      "reasoningTokens": 0,
+      "costUsd": 0.016932,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7179,
+        "attempts": 1,
+        "promptChars": 3660,
+        "inputTokens": 995,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.00568,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

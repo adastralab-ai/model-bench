@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row37",
+      "gold": {
+        "emotion": "feels lonely and singled out by the pressure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels isolated and overlooked within the family",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the loneliness, but being overlooked differs from being singled out by pressure."
+    },
+    {
+      "id": "family_therapy/003/merged__row52",
+      "gold": {
+        "emotion": "feels lingering resentment about favoritism shown to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels overlooked and quietly resentful of being overshadowed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the resentment of being overshadowed by her favored brother."
+    },
+    {
+      "id": "family_therapy/003/merged__row67",
+      "gold": {
+        "emotion": "feels empathetic toward Nick's limitations but frustrated by the resulting difficulty",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sympathetic but quietly burdened and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her empathy, but resignation is not quite the frustration she feels."
+    },
+    {
+      "id": "family_therapy/003/merged__row82",
+      "gold": {
+        "emotion": "feels deeply conflicted and anxious about how a split would damage her daughter",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels torn and anxiously conflicted about the family's future",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the anxious conflict but misses her specific worry about how a split would affect her daughter."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": {
+        "emotion": "feels hopeful and relieved about her son's prospects",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful and relieved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both hope and relief."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14709,
+      "attempts": 1,
+      "promptChars": 7738,
+      "inputTokens": 2173,
+      "cachedTokens": null,
+      "outputTokens": 648,
+      "reasoningTokens": 0,
+      "costUsd": 0.016239,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4480,
+        "attempts": 1,
+        "promptChars": 3972,
+        "inputTokens": 1001,
+        "cachedTokens": 0,
+        "outputTokens": 310,
+        "reasoningTokens": 0,
+        "costUsd": 0.005102,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

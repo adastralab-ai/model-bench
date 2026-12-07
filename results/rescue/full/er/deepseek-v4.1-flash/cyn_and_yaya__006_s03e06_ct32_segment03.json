@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/006_s03e06_ct32_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row10",
+      "gold": {
+        "emotion": "feels pressured but willing to concede to stop the confrontation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and compliant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures reluctant concession but leaves the pressure and desire to end the confrontation implicit."
+    },
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by logistical responsibilities and uses them as a shield",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels practical and slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the practical focus and defensiveness but misses feeling overwhelmed by the responsibilities."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1964,
+      "attempts": 1,
+      "promptChars": 3108,
+      "inputTokens": 952,
+      "cachedTokens": 128,
+      "outputTokens": 177,
+      "reasoningTokens": 0,
+      "costUsd": 0.000460368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3174,
+        "attempts": 1,
+        "promptChars": 1749,
+        "inputTokens": 481,
+        "cachedTokens": 0,
+        "outputTokens": 170,
+        "reasoningTokens": 0,
+        "costUsd": 0.002662,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

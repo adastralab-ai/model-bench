@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 2019,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1457,
+      "attempts": 1,
+      "promptChars": 1015,
+      "inputTokens": 668,
+      "cachedTokens": 512,
+      "outputTokens": 11,
+      "reasoningTokens": 0,
+      "costUsd": 0.000031536,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "拒绝疏远-拒绝",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 0
+  },
+  "note": null
+}

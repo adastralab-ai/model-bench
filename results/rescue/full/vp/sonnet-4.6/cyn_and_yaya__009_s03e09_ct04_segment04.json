@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/009_s03e09_ct04_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row6",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "She said something hurtful and was over-communicating.",
+          "attitude": "firm, slightly critical of the behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "what Cyn said was hurtful, and Cyn kept pushing for conversations that Yaya felt were not hers to have"
+        },
+        {
+          "source": "Yaya",
+          "target": "Therapist",
+          "viewpoint": "the therapist (Orna) correctly advised that the conversation needed to happen within Cyn herself, not with Yaya"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the hurtful remark and the repeated push to talk; the therapist pairing is extra."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Despite my fears, she is the one I want.",
+          "attitude": "committed, loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya was not ready or willing to hear Cyn directly, so Cyn had to process her feelings through writing instead; despite all her fears and self-doubt, Yaya is ultimately what Cyn wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Clearly captures that Cyn wants Yaya despite her fears; the writing adds context."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row11",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "We should be proud of how we handled this setback.",
+          "attitude": "supportive, collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "the couple, including Cyn, should be proud of their progress; the recent setback only took them back a couple of steps and is not cause for despair"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures shared pride and a manageable setback, but frames the pride around overall progress rather than how they handled this setback."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row16",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "She stayed despite my difficult emotions.",
+          "attitude": "appreciative, humbled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya is loyal and resilient — she did not walk away despite all the emotional weight Cyn feels she has put her through, and Cyn is grateful and happy Yaya is still present"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Cyn's appreciation that Yaya stayed despite the emotional strain."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row18",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "We are a real couple again, not just roommates.",
+          "attitude": "proud, connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "the therapy experience rekindled a genuine romantic relationship between them, moving them beyond merely coexisting as roommates"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that they feel like a couple again, not just roommates."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 18856,
+      "attempts": 1,
+      "promptChars": 10617,
+      "inputTokens": 3406,
+      "cachedTokens": 0,
+      "outputTokens": 966,
+      "reasoningTokens": 0,
+      "costUsd": 0.024708,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6516,
+        "attempts": 1,
+        "promptChars": 5156,
+        "inputTokens": 1428,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

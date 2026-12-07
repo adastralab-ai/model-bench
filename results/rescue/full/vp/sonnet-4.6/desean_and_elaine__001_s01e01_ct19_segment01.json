@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/001_s01e01_ct19_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row2",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he used to be a grounding and calming presence for her",
+          "attitude": "fondness for his past role in her life"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was a calming, grounding presence who balanced her intensity, and their differences were initially complementary and beneficial"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his calming, grounding role early in the relationship."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids genuine engagement by pacifying her",
+          "attitude": "resentful and critical of his emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids real engagement by placating her, and wrongly assumes she will yell or scream rather than have a genuine conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures her view that he placates her to avoid genuine conversation."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row13",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he imposes unfair communication restrictions on her",
+          "attitude": "resentful of his strict boundaries"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he has imposed a restrictive rule that she is not allowed to call him at work, forcing her to communicate only by text"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Identifies the work-hours calling restriction and her having to text instead."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row22",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is completely unreasonable and demanding of his time",
+          "attitude": "highly critical and exhausted by her behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she calls excessively and about unimportant matters, and expects him to answer every single time regardless of his work obligations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures why he sees her demands on his time as unreasonable."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row27",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she acts like a relentless interrogator who refuses to trust him",
+          "attitude": "exhausted and resentful of her lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she greets him with interrogation and accusations rather than accepting a reasonable explanation, and refuses to give him the benefit of the doubt that he was simply busy at work"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the interrogation and her refusal to give him the benefit of the doubt."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14745,
+      "attempts": 1,
+      "promptChars": 7179,
+      "inputTokens": 2256,
+      "cachedTokens": 0,
+      "outputTokens": 893,
+      "reasoningTokens": 0,
+      "costUsd": 0.020163,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6229,
+        "attempts": 1,
+        "promptChars": 4968,
+        "inputTokens": 1358,
+        "cachedTokens": 0,
+        "outputTokens": 471,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

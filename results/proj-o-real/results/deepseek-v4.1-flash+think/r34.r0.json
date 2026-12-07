@@ -1,0 +1,129 @@
+{
+  "caseId": "r34",
+  "model": "deepseek-v4.1-flash+think",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "repeat": 0,
+  "preview": [
+    {
+      "isOk": true,
+      "output": {
+        "title": "顺手同步的日常",
+        "finding": {
+          "body": "你说「吃饱我背书去了 古德白」，她回一句「欧克」；隔了一个多小时，她把自己图书馆的桌面拍给你，还配上「岁月静好」。这些都不是非发不可的消息，但你们都在很自然地把自己的状态发给对方。\n开头那些关于土豆、伏地魔的胡扯也一样，接得轻松随意，不费力。",
+          "conclusion": "这种不用找话题也能接住彼此的默契，比刻意制造暧昧更值得珍惜。",
+          "evidence": [
+            5,
+            7,
+            9,
+            10
+          ]
+        }
+      },
+      "durationMs": 4028,
+      "inputTokens": 1994,
+      "outputTokens": 520,
+      "reasoningTokens": 383,
+      "costUsd": 0.000347676,
+      "provider": "DeepSeek",
+      "finishReason": "stop",
+      "error": null,
+      "rawText": null
+    }
+  ],
+  "annotation": {
+    "isOk": true,
+    "output": {
+      "annotations": [
+        {
+          "messageIndex": 10,
+          "annotation": "主动分享日常"
+        }
+      ]
+    },
+    "durationMs": 4262,
+    "inputTokens": 1941,
+    "outputTokens": 604,
+    "reasoningTokens": 581,
+    "costUsd": 0.000427758,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "failedStage": null,
+  "failure": null,
+  "analysis": {
+    "isOk": true,
+    "output": {
+      "portrait": {
+        "verdict": "你在背书、她在图书馆，各忙各的，却都顺手把当下的状态发给对方。",
+        "tags": [
+          "接梗自然",
+          "状态同步",
+          "各忙各的"
+        ]
+      },
+      "perspectives": {
+        "me": {
+          "title": "你负责抛梗也负责报备",
+          "body": "你先拿伏地魔调侃她的土豆，接着一句「吃饱我背书去了 古德白」把自己接下来的安排交代清楚。话题由你打开，也由你收尾，节奏轻快不拖沓。"
+        },
+        "ta": {
+          "title": "她安静地把生活递过来",
+          "body": "开头她跟着胡扯「就是个土豆」，你走了只回「欧克」。一个多小时后，她主动拍下图书馆桌面，配一句「岁月静好」，不催你回，也没让对话断掉。"
+        }
+      },
+      "keyFacts": [
+        "小林在备考英语六级",
+        "11月20日晚她在图书馆自习，主动发了桌面照片"
+      ]
+    },
+    "durationMs": 5352,
+    "inputTokens": 3506,
+    "outputTokens": 883,
+    "reasoningTokens": 685,
+    "costUsd": 0.000641748,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "report": {
+    "portrait": {
+      "title": "顺手同步的日常",
+      "verdict": "你在背书、她在图书馆，各忙各的，却都顺手把当下的状态发给对方。",
+      "tags": [
+        "接梗自然",
+        "状态同步",
+        "各忙各的"
+      ]
+    },
+    "finding": {
+      "headline": "",
+      "body": "你说「吃饱我背书去了 古德白」，她回一句「欧克」；隔了一个多小时，她把自己图书馆的桌面拍给你，还配上「岁月静好」。这些都不是非发不可的消息，但你们都在很自然地把自己的状态发给对方。\n开头那些关于土豆、伏地魔的胡扯也一样，接得轻松随意，不费力。",
+      "conclusion": "这种不用找话题也能接住彼此的默契，比刻意制造暧昧更值得珍惜。",
+      "evidence": [
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    "perspectives": {
+      "me": {
+        "title": "你负责抛梗也负责报备",
+        "body": "你先拿伏地魔调侃她的土豆，接着一句「吃饱我背书去了 古德白」把自己接下来的安排交代清楚。话题由你打开，也由你收尾，节奏轻快不拖沓。"
+      },
+      "ta": {
+        "title": "她安静地把生活递过来",
+        "body": "开头她跟着胡扯「就是个土豆」，你走了只回「欧克」。一个多小时后，她主动拍下图书馆桌面，配一句「岁月静好」，不催你回，也没让对话断掉。"
+      }
+    },
+    "full": null,
+    "keyFacts": [
+      "小林在备考英语六级",
+      "11月20日晚她在图书馆自习，主动发了桌面照片"
+    ]
+  },
+  "wallMs": 9615
+}

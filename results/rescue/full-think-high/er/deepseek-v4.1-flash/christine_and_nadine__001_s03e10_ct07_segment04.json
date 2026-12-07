@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row16",
+      "gold": {
+        "emotion": "feels comfortable and bonded over their shared coping style",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels validated and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Validation loosely fits the comfort, but misses the sense of connection through shared humor."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row20",
+      "gold": {
+        "emotion": "feels immense gratitude for the safety Christine provided",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and moved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Being moved partly fits, but the central feeling is gratitude for the safety Christine provided."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row25",
+      "gold": {
+        "emotion": "feels deep feelings of inadequacy and rejection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels devastated and inadequate",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures inadequacy and the hurt of rejection, though rejection is implicit."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row35",
+      "gold": {
+        "emotion": "feels a strong sense of moral duty and purpose",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels responsible and purposeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Responsibility and purpose closely capture her sense of moral duty."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row39",
+      "gold": {
+        "emotion": "feels overwhelmed by doubt regarding the future of the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Confusion and anxiety capture the worried doubt, but leave its focus on the relationship's future unstated."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7447,
+      "attempts": 1,
+      "promptChars": 7349,
+      "inputTokens": 2138,
+      "cachedTokens": 128,
+      "outputTokens": 1311,
+      "reasoningTokens": 945,
+      "costUsd": 0.002176968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7160,
+        "attempts": 1,
+        "promptChars": 3738,
+        "inputTokens": 984,
+        "cachedTokens": 0,
+        "outputTokens": 371,
+        "reasoningTokens": 0,
+        "costUsd": 0.005678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

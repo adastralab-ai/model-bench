@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/008_s01e09_ct36_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row4",
+      "gold": {
+        "emotion": "feels a lingering echo of his past desperation and hopelessness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels weary and resigned, recalling near-breakup",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resignation captures the lingering hopelessness, but misses the desperation."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row5",
+      "gold": {
+        "emotion": "feels determined and clear-headed about his commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels urgent and earnest, asserting importance",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Earnest urgency partly conveys resolve, but misses his clarity about the commitment."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row6",
+      "gold": {
+        "emotion": "feels protective and deeply connected to her",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reassured and committed, emphasizing trust",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Commitment suggests connection, but feeling reassured misses his protective stance toward her."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row7",
+      "gold": {
+        "emotion": "feels secure, hopeful, and unbreakable",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hopeful and secure, optimistic about the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Hope and security closely capture his confidence in the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2631,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1900,
+      "cachedTokens": 128,
+      "outputTokens": 339,
+      "reasoningTokens": 0,
+      "costUsd": 0.000939168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6401,
+        "attempts": 1,
+        "promptChars": 3097,
+        "inputTokens": 868,
+        "cachedTokens": 0,
+        "outputTokens": 303,
+        "reasoningTokens": 0,
+        "costUsd": 0.004766,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

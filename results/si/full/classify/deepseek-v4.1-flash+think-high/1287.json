@@ -1,0 +1,33 @@
+{
+  "task": "classify",
+  "id": 1287,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3509,
+      "attempts": 1,
+      "promptChars": 931,
+      "inputTokens": 636,
+      "cachedTokens": 384,
+      "outputTokens": 287,
+      "reasoningTokens": 275,
+      "costUsd": 0.000211152,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null,
+  "prediction": "拒绝疏远-拒绝",
+  "metrics": {
+    "correct": 0,
+    "firstLevelCorrect": 0
+  },
+  "note": null
+}

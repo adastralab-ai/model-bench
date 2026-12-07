@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/004_s03e04_ct09_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row17",
+      "gold": {
+        "emotion": "feels reduced to a service role in the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and indignant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Indignation fits feeling reduced to a service role, though the prediction leaves that hurt implicit."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row24",
+      "gold": {
+        "emotion": "feels disconnected from her own vulnerable feelings",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and struggling to articulate",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Struggling to articulate partly fits, but difficulty expressing feelings is not the same as feeling disconnected from them."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row30",
+      "gold": {
+        "emotion": "feels protective of her narrative and resistant to the psychological link",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness captures her resistance to the proposed link; confusion is less central."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row37",
+      "gold": {
+        "emotion": "feels intensely small, abused, and neglected",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful recalling humiliation",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and humiliation capture much of the vulnerability, though resentment misses the sense of being small and neglected."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row49",
+      "gold": {
+        "emotion": "feels clarity about the codependent nature of their pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and self-questioning",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "The prediction focuses on uncertainty rather than the annotated clarity about their enabling pattern."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5334,
+      "attempts": 1,
+      "promptChars": 6635,
+      "inputTokens": 2006,
+      "cachedTokens": 128,
+      "outputTokens": 371,
+      "reasoningTokens": 0,
+      "costUsd": 0.001009368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5291,
+        "attempts": 1,
+        "promptChars": 3366,
+        "inputTokens": 949,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.005688,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

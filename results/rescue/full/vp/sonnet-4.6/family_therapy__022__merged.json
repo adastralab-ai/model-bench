@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/022/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/022/merged__row2",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "views their marriage as a negative example",
+          "attitude": "disillusioned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Therapist",
+          "viewpoint": "witnessing her parents' arguing makes marriage seem undesirable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the marriage as a negative example, but targets the therapist instead of Tracy."
+    },
+    {
+      "id": "family_therapy/022/merged__row9",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "feels completely micromanaged",
+          "attitude": "suffocated and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he over-controls and worries too much about how she should be raised, making her feel like the problem"
+        },
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she over-controls and worries too much about how Anna should be raised, making her feel like the problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Anna feeling micromanaged by Tracy; adds Charles as a target."
+    },
+    {
+      "id": "family_therapy/022/merged__row19",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "feels he provides financially but leaves her alone with the emotional and disciplinary parenting",
+          "attitude": "longing for partnership"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he provides financially but does not have her back emotionally or as a co-parent"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between financial provision and a lack of emotional and parenting support."
+    },
+    {
+      "id": "family_therapy/022/merged__row26",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "believes they fundamentally want the same positive outcome",
+          "attitude": "collaborative and warm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he and she share similar goals of wanting happiness for each other and the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Tracy's belief that she and Charles want the same positive outcome."
+    },
+    {
+      "id": "family_therapy/022/merged__row40",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "acknowledges that her physiological state makes her unapproachable to him",
+          "attitude": "accountable and empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "her own combative emotional approach makes her unapproachable to Charles and she needs to learn to express feelings rather than react with anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures how Tracy's anger makes her unapproachable to Charles, but labels the therapist as the target and omits the physical cues."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16188,
+      "attempts": 1,
+      "promptChars": 8862,
+      "inputTokens": 2415,
+      "cachedTokens": 0,
+      "outputTokens": 819,
+      "reasoningTokens": 0,
+      "costUsd": 0.01953,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7237,
+        "attempts": 1,
+        "promptChars": 5089,
+        "inputTokens": 1300,
+        "cachedTokens": 0,
+        "outputTokens": 433,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

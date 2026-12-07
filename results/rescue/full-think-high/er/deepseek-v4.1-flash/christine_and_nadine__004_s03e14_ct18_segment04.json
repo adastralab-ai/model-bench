@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row13",
+      "gold": {
+        "emotion": "feels trapped by financial logistics amidst heartbreak",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels furious, disappointed, and financially trapped",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling financially trapped, but emphasizes anger and disappointment over heartbreak."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row19",
+      "gold": {
+        "emotion": "feels rejected and misunderstood by her father",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels rejected and hurt by her father's cutoff",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt of rejection but misses feeling misunderstood by her father."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row24",
+      "gold": {
+        "emotion": "feels profound grief and cognitive dissonance over her father's complete personality shift",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels heartbroken and nostalgic over lost father-love",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures grief over lost affection but misses her struggle to reconcile her father's past and present behavior."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row28",
+      "gold": {
+        "emotion": "feels the impossible weight of the bind she was placed in",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels torn and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling torn captures the bind, but resignation suggests acceptance rather than feeling stuck with no good choice."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": {
+        "emotion": "feels regret for her harshness and a renewed sense of connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels remorseful and empathetic, softening her blame",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Remorse captures regret, and empathy and softened blame convey renewed connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8443,
+      "attempts": 1,
+      "promptChars": 8250,
+      "inputTokens": 2436,
+      "cachedTokens": 2302,
+      "outputTokens": 1412,
+      "reasoningTokens": 1027,
+      "costUsd": 0.001748412,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10778,
+        "attempts": 1,
+        "promptChars": 4002,
+        "inputTokens": 1060,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

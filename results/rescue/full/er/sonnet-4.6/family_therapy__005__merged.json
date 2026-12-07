@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/005/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/005/merged__row29",
+      "gold": {
+        "emotion": "feels defensive and frustrated by perceived blame",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and accusatory",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defensiveness, but being accusatory differs from feeling frustrated at being blamed."
+    },
+    {
+      "id": "family_therapy/005/merged__row44",
+      "gold": {
+        "emotion": "feels disconnected and longing for emotional access",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally shut out",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling shut out captures the disconnection, but misses the longing to reconnect."
+    },
+    {
+      "id": "family_therapy/005/merged__row57",
+      "gold": {
+        "emotion": "feels frustrated, unheard, and resentful",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures frustration and feeling unheard, but leaves out resentment."
+    },
+    {
+      "id": "family_therapy/005/merged__row67",
+      "gold": {
+        "emotion": "feels misunderstood and anxious to clarify his intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, but defensiveness misses the anxiety to clarify his intent."
+    },
+    {
+      "id": "family_therapy/005/merged__row89",
+      "gold": {
+        "emotion": "feels relieved and appreciative of the structure provided",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and quietly grateful",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Relief and gratitude closely match relief and appreciation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11150,
+      "attempts": 1,
+      "promptChars": 7404,
+      "inputTokens": 2052,
+      "cachedTokens": 0,
+      "outputTokens": 577,
+      "reasoningTokens": 0,
+      "costUsd": 0.014811,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4650,
+        "attempts": 1,
+        "promptChars": 3093,
+        "inputTokens": 820,
+        "cachedTokens": 0,
+        "outputTokens": 310,
+        "reasoningTokens": 0,
+        "costUsd": 0.00474,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

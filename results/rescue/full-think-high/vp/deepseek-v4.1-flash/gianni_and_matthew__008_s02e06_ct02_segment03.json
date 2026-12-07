@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/008_s02e06_ct02_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row3",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was unreachable and I needed him desperately",
+          "attitude": "yearning for his attention and care"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is the person whose attention I was trying to get by having him called and come to the ER"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Gianni seeking Matthew's attention, but misses how unreachable Matthew felt and how desperately Gianni needed him."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row9",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "I failed to be a proper partner to him",
+          "attitude": "guilt over his inability to provide care"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he was the one I was there to stand by, though others saw me as giving him no support"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the lack of support but frames it as others' judgment rather than Matthew's sense that he failed as a partner."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row15",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was inappropriate and useless in a crisis",
+          "attitude": "lingering resentment regarding his behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he showed up intoxicated"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies the behavior behind the criticism but misses Gianni's judgment that Matthew acted inappropriately and was no help in the crisis."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12765,
+      "attempts": 1,
+      "promptChars": 4435,
+      "inputTokens": 1332,
+      "cachedTokens": 128,
+      "outputTokens": 2258,
+      "reasoningTokens": 1994,
+      "costUsd": 0.003071568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12178,
+        "attempts": 1,
+        "promptChars": 2873,
+        "inputTokens": 803,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 61,
+        "costUsd": 0.005516,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

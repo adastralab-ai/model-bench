@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/002_s04e10_ct25_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row8",
+      "gold": {
+        "emotion": "feels deeply moved, sobered, and aware of the damage in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels humbled and remorseful, almost overwhelmed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Humbled and remorseful is close to feeling moved and sobered by the hurt."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row12",
+      "gold": {
+        "emotion": "feels cautiously hopeful that her insight will create room for him",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautious and slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Caution matches, but defensiveness misses his hope that there will be more room for him."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row15",
+      "gold": {
+        "emotion": "feels exposed and immediately unsafe, aborting her vulnerability to protect herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted, needy, and quickly defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "The conflict and quick defensiveness capture her retreat from vulnerability, though feeling unsafe is left implicit."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row16",
+      "gold": {
+        "emotion": "feels caught but safely held by the therapist's boundary",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels silenced and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Resentful and silenced misread a boundary that leaves her feeling caught but safe."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row19",
+      "gold": {
+        "emotion": "feels appreciative and warmly responsive to his openness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels observant and cautiously hopeful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Hopefulness captures the positive response but misses her warmth and appreciation for his openness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6208,
+      "attempts": 1,
+      "promptChars": 7455,
+      "inputTokens": 2211,
+      "cachedTokens": 128,
+      "outputTokens": 1107,
+      "reasoningTokens": 706,
+      "costUsd": 0.001954068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11425,
+        "attempts": 1,
+        "promptChars": 3505,
+        "inputTokens": 975,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.00573,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

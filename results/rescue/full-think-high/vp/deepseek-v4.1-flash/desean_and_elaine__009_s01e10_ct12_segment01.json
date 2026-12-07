@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/009_s01e10_ct12_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row2",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he engaged in behavior that caused instability",
+          "attitude": "disturbed by his recent actions"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he did something that left her feeling off kilter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Feeling off kilter directly captures the instability his actions caused."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he crossed marital boundaries with another person",
+          "attitude": "distrustful and quietly angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he had inappropriate conversations with someone via text or email"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the conversations Elaine sees as crossing a boundary, without explicitly naming the marital boundary."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row12",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he expects a quick resolution",
+          "attitude": "skeptical of his ability to do deep repair work"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "his apology alone is not enough to make everything good"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Elaine's rejection of a quick fix but leaves Desean's expectation of one implicit."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row18",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is overreacting because nothing physical happened",
+          "attitude": "dismissive of her emotional pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "her reaction is unwarranted because nothing actually happened"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his dismissal of her reaction but does not specify that he means nothing physical happened."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row27",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids the difficult emotional work",
+          "attitude": "disappointed by his lack of effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "his impatience shows he does not want to do the necessary work to move through the issue"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Elaine's view that his impatience signals unwillingness to do the work needed to move forward."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8997,
+      "attempts": 1,
+      "promptChars": 7286,
+      "inputTokens": 2220,
+      "cachedTokens": 128,
+      "outputTokens": 2009,
+      "reasoningTokens": 1582,
+      "costUsd": 0.003039168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13208,
+        "attempts": 1,
+        "promptChars": 4127,
+        "inputTokens": 1161,
+        "cachedTokens": 0,
+        "outputTokens": 488,
+        "reasoningTokens": 0,
+        "costUsd": 0.007781,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

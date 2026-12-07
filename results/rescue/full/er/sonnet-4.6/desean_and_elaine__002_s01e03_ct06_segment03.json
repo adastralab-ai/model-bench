@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/002_s01e03_ct06_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row19",
+      "gold": {
+        "emotion": "feels overwhelmed and worn down by conflict",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and worn down by partner's anger",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling worn down by conflict, though exasperation differs slightly from overwhelm."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row28",
+      "gold": {
+        "emotion": "feels exhausted and wants to give up",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defeated and emotionally drained",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Emotionally drained captures exhaustion, and defeated conveys wanting to give up."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row36",
+      "gold": {
+        "emotion": "feels profoundly weary and hurt by the idea that he is intentionally punishing her",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt, overwhelmed, and indignant",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures hurt and distress, but misses the weariness and the hurt of being deliberately punished."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row40",
+      "gold": {
+        "emotion": "feels misunderstood and wants to mitigate her pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and pained at being misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, but centers his own pain rather than his wish to ease hers."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row45",
+      "gold": {
+        "emotion": "feels unimportant and unworthy of his effort",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Resignation and resentment are related reactions, but miss the core feeling of not being worth his effort."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16422,
+      "attempts": 1,
+      "promptChars": 6639,
+      "inputTokens": 2041,
+      "cachedTokens": 0,
+      "outputTokens": 830,
+      "reasoningTokens": 0,
+      "costUsd": 0.018573,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6968,
+        "attempts": 1,
+        "promptChars": 3306,
+        "inputTokens": 940,
+        "cachedTokens": 0,
+        "outputTokens": 389,
+        "reasoningTokens": 0,
+        "costUsd": 0.00577,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/008_s02e08_ct74_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row13",
+      "gold": {
+        "emotion": "feels vulnerable connecting her past isolation to her present defensiveness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and self-aware, slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures reflection on her defensiveness but misses the vulnerability of linking it to past isolation."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row17",
+      "gold": {
+        "emotion": "feels exhausted by the effort required to suppress her automatic protective responses",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Self-criticism is related, but misses the exhaustion of managing automatic protective reactions."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row20",
+      "gold": {
+        "emotion": "feels impatient and exhausted by having to constantly prove his reliability",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels impatient and mildly frustrated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Gets the impatience right, but frustration doesn't fully capture feeling worn down by having to prove himself."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row28",
+      "gold": {
+        "emotion": "feels exposed and vulnerable admitting her deep-seated fear of hoping for a future",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels fearful and uncertain",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the fear and uncertainty, but misses how exposed she feels admitting she's afraid to hope."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row38",
+      "gold": {
+        "emotion": "feels deep shame and fear of being unlovable because of her trauma baggage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels insecure and anxious about being abandoned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures fear he'll leave, but misses the shame and fear that her past makes her unlovable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4000,
+      "attempts": 1,
+      "promptChars": 7898,
+      "inputTokens": 2295,
+      "cachedTokens": 128,
+      "outputTokens": 387,
+      "reasoningTokens": 0,
+      "costUsd": 0.001115268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7936,
+        "attempts": 1,
+        "promptChars": 3808,
+        "inputTokens": 1039,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.006496,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

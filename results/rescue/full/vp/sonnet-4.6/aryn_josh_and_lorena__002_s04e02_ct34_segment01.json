@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/002_s04e02_ct34_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row2",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "believed he wanted to spend more time with her",
+          "attitude": "disappointed by his lack of enthusiasm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "Josh would want more time with her since she spends a lot of time away in Las Vegas"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Aryn's assumption that Josh wanted more time with her."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row8",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "wants her to approach him as a teammate",
+          "attitude": "longing for more collaborative decision-making"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "Aryn made a major decision that impacts him without consulting him or treating him as a team partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's wish to be consulted as a teammate, but frames it as a complaint about what Aryn did."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row11",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "views his actions as directly contradicting his stated desires",
+          "attitude": "mistrustful of his consistency"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "Josh's reaction was contradictory to everything he had previously told her about wanting more time with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Aryn's view that Josh's reaction contradicted his stated desire for more time together."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row28",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he prioritizes Aryn and uses her as a backup",
+          "attitude": "feeling devalued by his structuring of time"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "her relationship time with Josh is contingent on Aryn being absent and unavailable"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "Aryn's consistent presence would fundamentally change the nature of Lorena's partnership with Josh in ways she has no reference for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the backup dynamic through how time is allocated, though the added view of Aryn is unsupported."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row40",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he fundamentally disrespects her time compared to Aryn's",
+          "attitude": "feeling neglected and subordinate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "Josh feels like a secondary partner whose time is not respected and can be rearranged without his consent"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Names the right pair and recognizes the secondary-status theme, but wrongly assigns that feeling to Josh rather than Lorena."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14317,
+      "attempts": 1,
+      "promptChars": 7897,
+      "inputTokens": 2399,
+      "cachedTokens": 0,
+      "outputTokens": 861,
+      "reasoningTokens": 0,
+      "costUsd": 0.020112,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7478,
+        "attempts": 1,
+        "promptChars": 4759,
+        "inputTokens": 1317,
+        "cachedTokens": 0,
+        "outputTokens": 501,
+        "reasoningTokens": 0,
+        "costUsd": 0.008301,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

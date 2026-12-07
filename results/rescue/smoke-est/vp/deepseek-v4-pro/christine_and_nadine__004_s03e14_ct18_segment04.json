@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "the relationship has been a source of unacknowledged frustration",
+          "attitude": "dissatisfied but taking personal responsibility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Therapist",
+          "viewpoint": "she has been lying to herself and was frustrated with the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Nadine's unacknowledged frustration but Mistakes the therapist, who hears the disclosure, for Christine, its target."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row9",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "is no longer sure if she is romantically in love with her",
+          "attitude": "distanced, uncertain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Therapist",
+          "viewpoint": "she is unsure if she is in love with Christine and has not felt that way in a while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures Nadine's romantic uncertainty, but the target is Christine, not the therapist."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row12",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine utilized their relationship structure as a cowardly way out",
+          "attitude": "deeply distrustful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she used polyamory as a vehicle to leave her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Christine's belief that Nadine used polyamory to leave, though it omits the judgment that this was cowardly."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row33",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine seeks out familiar pain because it registers as love",
+          "attitude": "empathic, de-escalated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is comfortable with that dynamic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies the right pair and the sense of comfort, but misses that Nadine seeks familiar pain because she experiences it as love."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is not a heartless villain, just a struggling human being",
+          "attitude": "forgiving, compassionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is just a person, not heartless or out to get her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Christine's compassionate shift from seeing Nadine as heartless or malicious to seeing her as human."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5014,
+      "attempts": 1,
+      "promptChars": 9812,
+      "inputTokens": 2874,
+      "cachedTokens": null,
+      "outputTokens": 551,
+      "reasoningTokens": 0,
+      "costUsd": 0.0032866,
+      "isCostKnown": true,
+      "provider": "Relace",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7852,
+        "attempts": 1,
+        "promptChars": 4586,
+        "inputTokens": 1246,
+        "cachedTokens": 0,
+        "outputTokens": 511,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

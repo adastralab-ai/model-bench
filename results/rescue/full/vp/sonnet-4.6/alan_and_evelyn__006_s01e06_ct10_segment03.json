@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/006_s01e06_ct10_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row7",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "we are fundamentally incompatible as individuals",
+          "attitude": "resigned to their differences"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "their identities as individuals may no longer be compatible for a marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures incompatibility as individuals, but is more tentative than the gold."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is impossible to please and always finds fault",
+          "attitude": "blaming and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is never happy and there is always something wrong with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that she is never satisfied, though it is less clear that she habitually finds fault."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row12",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he makes unilateral decisions disguised as joint ones",
+          "attitude": "distrustful and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he made a joint purchase decision unilaterally and excluded her, framing it as shared while acting alone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the unilateral decision and how he presented it as shared."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row13",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and lies about his intentions",
+          "attitude": "critical and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he consistently says one thing and does the opposite, and this is a recurring pattern in their marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the recurring mismatch between words and actions, but leaves selfishness and deliberate deception implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9661,
+      "attempts": 1,
+      "promptChars": 7236,
+      "inputTokens": 2131,
+      "cachedTokens": 0,
+      "outputTokens": 651,
+      "reasoningTokens": 0,
+      "costUsd": 0.016158,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10767,
+        "attempts": 1,
+        "promptChars": 4377,
+        "inputTokens": 1178,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

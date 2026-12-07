@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1090,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "微醺中调侃装傻，试探用户是否真要红包",
+    "原因": "前文用户要红包，对方先说没有又说你要就有，随后反问要什么",
+    "情绪态度": "轻松、暧昧、带玩笑",
+    "社交意图": "掌控对话，试探边界，维持暧昧",
+    "沟通策略": "幽默点明对方承诺，不直接讨要",
+    "回复": "要你说话算话"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析串起了对方先拒绝、再松口、后反问的线索，却把试探主要理解为确认对方是否真想要红包，没看到对方可能既想延续互动又在回避承诺，而“说话算话”也略带催促感。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6193,
+      "attempts": 1,
+      "promptChars": 761,
+      "inputTokens": 507,
+      "cachedTokens": 256,
+      "outputTokens": 404,
+      "reasoningTokens": 311,
+      "costUsd": 0.000280818,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8926,
+        "attempts": 1,
+        "promptChars": 1124,
+        "inputTokens": 875,
+        "cachedTokens": 0,
+        "outputTokens": 250,
+        "reasoningTokens": 138,
+        "costUsd": 0.00425,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

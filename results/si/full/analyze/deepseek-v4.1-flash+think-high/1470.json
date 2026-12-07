@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1470,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "用玩笑婉拒见面，避免直接冲突",
+    "原因": "用户连续调侃越界并主动提出见面，对方用“请不起”保持距离",
+    "情绪态度": "轻松调侃中带着防御和边界感",
+    "社交意图": "情感维护、试探边界",
+    "沟通策略": "顺势幽默退一步，降低压迫感",
+    "回复": "那我免费，管饭就行"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "分析抓住了对方用玩笑化解尴尬、维持距离的用意，但对方已明确说“不约”，此时不宜再试探；“免费，管饭就行”是在换条件继续邀约，并没有退一步。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3097,
+      "attempts": 1,
+      "promptChars": 685,
+      "inputTokens": 446,
+      "cachedTokens": 256,
+      "outputTokens": 267,
+      "reasoningTokens": 179,
+      "costUsd": 0.000189468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6200,
+        "attempts": 1,
+        "promptChars": 1019,
+        "inputTokens": 767,
+        "cachedTokens": 0,
+        "outputTokens": 233,
+        "reasoningTokens": 129,
+        "costUsd": 0.003864,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

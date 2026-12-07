@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/007_s02e07_ct45_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row2",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is brushing off her experience",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is unsupportive and brushes off her feelings, and he doesn't believe her because he sees her dad in a wonderful light"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru brushes off her experience and adds context from the turn."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row7",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she might think he is avoiding her dad",
+          "attitude": "concerned about her judgment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he is afraid she will feel disconnected from him and doesn't want her to feel that way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures his concern about her reaction, but misses his specific worry that she thinks he is avoiding her dad."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row21",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he gets to live a carefree life while she carries the emotional burden",
+          "attitude": "resentful of the inequity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is not letting in the hurt of what happened to him and is just living the fun life while leaving her to deal with it alone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between Dru living carefree and Tashira carrying the emotional burden alone."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2500,
+      "attempts": 1,
+      "promptChars": 5907,
+      "inputTokens": 1729,
+      "cachedTokens": 128,
+      "outputTokens": 318,
+      "reasoningTokens": 0,
+      "costUsd": 0.000862668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5698,
+        "attempts": 1,
+        "promptChars": 3346,
+        "inputTokens": 934,
+        "cachedTokens": 0,
+        "outputTokens": 308,
+        "reasoningTokens": 0,
+        "costUsd": 0.004948,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

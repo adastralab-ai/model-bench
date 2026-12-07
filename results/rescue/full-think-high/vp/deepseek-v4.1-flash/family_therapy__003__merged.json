@@ -1,0 +1,183 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is isolated and lacks male support figures",
+          "attitude": "sympathetic concern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he may feel lonely and only has Nick close to him"
+        },
+        {
+          "source": "Maria",
+          "target": "Jack",
+          "viewpoint": "he is useless and not helpful to Joel"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joel's loneliness and lack of close support beyond Nick; the extra comment about Jack is supported by the turn."
+    },
+    {
+      "id": "family_therapy/003/merged__row10",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was full of anger which blocked connection",
+          "attitude": "observational regret"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he tried to engage Joel through football and cars"
+        },
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was too angry then to go out or share interests"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Joel's anger blocked connection; the extra detail about Nick's efforts is supported by the turn."
+    },
+    {
+      "id": "family_therapy/003/merged__row33",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "believes she places an inappropriate and heavy burden on him to act as the man of the house",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she needs to be looked after by him"
+        },
+        {
+          "source": "Joel",
+          "target": "his granddad and uncle",
+          "viewpoint": "they are role models he is expected to emulate"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies the expectation that Joel look after Maria but misses his view that she places an unfair and heavy burden on him."
+    },
+    {
+      "id": "family_therapy/003/merged__row69",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel hasn't learned how to communicate properly within the family",
+          "attitude": "sympathetic but troubled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he has not learned how to communicate within the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "The communication difficulty is accurately paraphrased but attributed to Nick rather than Joel."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he has the capacity to overcome his struggles",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is depressed but can get out of it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Maria's belief that Joel can overcome his depression."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 38079,
+      "attempts": 1,
+      "promptChars": 9043,
+      "inputTokens": 2556,
+      "cachedTokens": 128,
+      "outputTokens": 6763,
+      "reasoningTokens": 6357,
+      "costUsd": 0.008844768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10948,
+        "attempts": 1,
+        "promptChars": 4379,
+        "inputTokens": 1169,
+        "cachedTokens": 0,
+        "outputTokens": 441,
+        "reasoningTokens": 0,
+        "costUsd": 0.007331,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

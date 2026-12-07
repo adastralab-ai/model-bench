@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row17",
+      "gold": {
+        "emotion": "feels deprived and unhappy with the living arrangement",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels dissatisfied and uneasy",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Dissatisfaction captures his unhappiness, but unease misses the sense of deprivation."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row22",
+      "gold": {
+        "emotion": "feels lonely and misses a warm family dynamic",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels sad and disconnected",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Sadness and disconnection closely convey loneliness, though they leave out his longing for family warmth."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row31",
+      "gold": {
+        "emotion": "feels completely stuck and clueless about how to reach her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and inadequate",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Confusion fits not knowing how to reach her; inadequacy adds self-judgment rather than conveying that he feels stuck."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row40",
+      "gold": {
+        "emotion": "feels invisible and desperately wants to be acknowledged",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unseen and exasperated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unseen captures the core emotion, but exasperation is not the same as wanting acknowledgment."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row48",
+      "gold": {
+        "emotion": "feels unfairly singled out and criticized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness fits her reaction to criticism, though the prediction misses that she feels unfairly singled out."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5095,
+      "attempts": 1,
+      "promptChars": 6480,
+      "inputTokens": 2000,
+      "cachedTokens": 128,
+      "outputTokens": 1013,
+      "reasoningTokens": 632,
+      "costUsd": 0.001777968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7333,
+        "attempts": 1,
+        "promptChars": 3353,
+        "inputTokens": 953,
+        "cachedTokens": 0,
+        "outputTokens": 396,
+        "reasoningTokens": 0,
+        "costUsd": 0.005866,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

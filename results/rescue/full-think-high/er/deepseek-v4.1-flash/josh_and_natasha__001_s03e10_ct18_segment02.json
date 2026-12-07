@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/001_s03e10_ct18_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row19",
+      "gold": {
+        "emotion": "feels unfairly accused",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels wrongly accused and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Wrongly accused is a direct match; defensiveness is consistent with it."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row24",
+      "gold": {
+        "emotion": "feels deeply insecure, hurt, and dismissed",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and self-blaming",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Shame and self-blame capture some insecurity but miss the hurt of feeling dismissed."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by sadness and self-criticism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and tearful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Overwhelm and tearfulness capture the sadness but miss the self-criticism."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row34",
+      "gold": {
+        "emotion": "feels like an imposter struggling with her true identity",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insecure and self-doubting",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-doubt is close but misses her specific fear that her confident self isn't authentic."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row38",
+      "gold": {
+        "emotion": "feels profound love mixed with helplessness about her pain",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels caring but confused and helpless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Caring and helplessness are close; confusion is secondary to his love and concern for her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5912,
+      "attempts": 1,
+      "promptChars": 7178,
+      "inputTokens": 2153,
+      "cachedTokens": 128,
+      "outputTokens": 953,
+      "reasoningTokens": 573,
+      "costUsd": 0.001751868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7267,
+        "attempts": 1,
+        "promptChars": 4230,
+        "inputTokens": 1153,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.006621,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/002_s03e03_ct75_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row1",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "believes Yaya is fully aware of her past doubts",
+          "attitude": "challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she knows I questioned our relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Cyn's belief that Yaya knows about her past relationship doubts."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row5",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "views Yaya as an impenetrable wall that cannot be emotionally moved",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she never gives me a reaction and cannot be provoked"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Cyn's view that Yaya stays unmoved even when provoked."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row19",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "feels Yaya fails to pay adequate emotional attention to her",
+          "attitude": "hurt and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is not paying attention"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lack of attention but leaves its emotional nature implicit."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row28",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "perceives Cyn as highly explosive, dangerous, and emotionally attacking during conflicts",
+          "attitude": "fearful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she is explosive and goes for the jugular when angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's view that Cyn becomes explosive and attacks where it hurts."
+    },
+    {
+      "id": "cyn_and_yaya/002_s03e03_ct75_segment02__row35",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "sees Yaya as overly composed and unfeeling on the outside",
+          "attitude": "frustrated and disconnected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she does not show her feelings and is very composed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's outward composure and lack of visible emotion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7277,
+      "attempts": 1,
+      "promptChars": 6149,
+      "inputTokens": 1912,
+      "cachedTokens": 128,
+      "outputTokens": 1423,
+      "reasoningTokens": 1018,
+      "costUsd": 0.002243568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7516,
+        "attempts": 1,
+        "promptChars": 3644,
+        "inputTokens": 1082,
+        "cachedTokens": 0,
+        "outputTokens": 462,
+        "reasoningTokens": 0,
+        "costUsd": 0.0073235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

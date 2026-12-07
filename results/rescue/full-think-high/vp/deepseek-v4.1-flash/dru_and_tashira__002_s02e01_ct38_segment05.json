@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/002_s02e01_ct38_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he prefers her to suppress negative emotions to keep the peace",
+          "attitude": "resentful and somewhat disconnected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is only okay when she suppresses her emotions and pretends everything is fine"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru is content when Tashira hides her emotions and acts as though everything is fine."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row4",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she fails to communicate issues clearly in the moment",
+          "attitude": "critical and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is a poor communicator, especially when something is bothering her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Dru's criticism of her communication when something bothers her, but omits the in-the-moment nuance."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row7",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she unjustly deflects his gentle reminders by bringing up unrelated grievances",
+          "attitude": "aggrieved and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she criticizes him over laundry and chores, throwing it in his face"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the laundry grievance and accusatory tone, but misses that Dru sees it as deflecting his reminders."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row12",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are actually hostile dismissals, not genuine repair",
+          "attitude": "resentful and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her apologies are insincere and hostile, like a silent demand to be left alone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Dru's view that her apologies are hostile dismissals rather than genuine attempts to make amends."
+    },
+    {
+      "id": "dru_and_tashira/002_s02e01_ct38_segment05__row43",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is the one who wanted this traditional family structure, which leaves her burdened",
+          "attitude": "resentful and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he has always wanted a family and wife, and his expectations feel heavy while she does everything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru wanted this family arrangement and Tashira feels burdened by the responsibilities it leaves her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8131,
+      "attempts": 1,
+      "promptChars": 7569,
+      "inputTokens": 2296,
+      "cachedTokens": 128,
+      "outputTokens": 1423,
+      "reasoningTokens": 964,
+      "costUsd": 0.002358768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13240,
+        "attempts": 1,
+        "promptChars": 4710,
+        "inputTokens": 1321,
+        "cachedTokens": 0,
+        "outputTokens": 503,
+        "reasoningTokens": 0,
+        "costUsd": 0.008331,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

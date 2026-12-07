@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1508,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方看不清用户照片，略感失望敷衍",
+    "原因": "用户只有一张模糊头像，对方想看清楚但未能如愿",
+    "情绪态度": "略微冷淡失落，有点扫兴",
+    "社交意图": "重新激活对话，把焦点转回对方",
+    "沟通策略": "幽默反将，引导对方展示自己",
+    "回复": "那你也发一张呗[/偷笑]"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "分析抓住了没看到清楚照片后的扫兴，却没识别“随便吧”可能是在含糊地结束照片话题，而对方已经明确拒绝发照，再用玩笑索照容易让人感到被催促。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11235,
+      "attempts": 1,
+      "promptChars": 820,
+      "inputTokens": 835,
+      "cachedTokens": 0,
+      "outputTokens": 505,
+      "reasoningTokens": 0,
+      "costUsd": 0.01008,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6309,
+        "attempts": 1,
+        "promptChars": 1168,
+        "inputTokens": 898,
+        "cachedTokens": 0,
+        "outputTokens": 198,
+        "reasoningTokens": 97,
+        "costUsd": 0.003776,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

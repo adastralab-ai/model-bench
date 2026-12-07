@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/009_s02e08_ct09_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row16",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "her fears are exaggerated to the point of comedy",
+          "attitude": "teasing but fond"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is too fearful and avoidant — places like New York are dangerously scary and cannot be visited"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that Michael sees her as overly fearful, but treats the New York example too literally and misses the teasing exaggeration."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row35",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is unreliable and forces her to manage things",
+          "attitude": "critical and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is unreliable and cannot be counted on to follow through on tasks"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her distrust of his follow-through but omits that she feels forced to manage things herself."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row39",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is untrustworthy with responsibilities",
+          "attitude": "critical and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has proven himself untrustworthy when it comes to getting things done"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches her view that he has proven untrustworthy with responsibilities."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row45",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he completely organizes his thoughts around her rather than himself",
+          "attitude": "surprised and somewhat softened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he focuses entirely on her rather than reflecting on his own life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches her view that he thinks entirely about her rather than his own life."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row50",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he manages things out of pure love, not because she is a burden",
+          "attitude": "protective and rationalizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is genuinely loving and devoted — he accommodates her not out of obligation but because he truly wants her to be happy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that he accommodates her out of genuine love and wants her to be happy, not out of obligation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13425,
+      "attempts": 1,
+      "promptChars": 8872,
+      "inputTokens": 2639,
+      "cachedTokens": 0,
+      "outputTokens": 826,
+      "reasoningTokens": 0,
+      "costUsd": 0.020307,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7996,
+        "attempts": 1,
+        "promptChars": 4449,
+        "inputTokens": 1216,
+        "cachedTokens": 0,
+        "outputTokens": 489,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/004_s04e04_ct45_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row20",
+      "gold": {
+        "emotion": "feels a deep well of accumulated hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels heavy and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Heaviness fits, but reflection does not capture the accumulated hurt."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row31",
+      "gold": {
+        "emotion": "feels uncomfortable with his own sadness and tries to shift it to her",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels sad and selfless toward Joey",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes sadness directed toward Joey but mistakes deflection for selflessness."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row37",
+      "gold": {
+        "emotion": "feels a strong physical longing",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels desiring and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures desire, though it does not specify physical longing."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row41",
+      "gold": {
+        "emotion": "feels intense fear and physical aversion to sex",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels fearful and physically distressed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the fear and bodily distress underlying the aversion."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row49",
+      "gold": {
+        "emotion": "feels the heavy logic of her own bodily shutdown as a defense mechanism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resigned and defeated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Resignation conveys some heaviness but misses the sense of bodily shutdown as protection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2231,
+      "attempts": 1,
+      "promptChars": 6248,
+      "inputTokens": 1910,
+      "cachedTokens": 128,
+      "outputTokens": 342,
+      "reasoningTokens": 0,
+      "costUsd": 0.000945768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6278,
+        "attempts": 1,
+        "promptChars": 3181,
+        "inputTokens": 914,
+        "cachedTokens": 0,
+        "outputTokens": 358,
+        "reasoningTokens": 0,
+        "costUsd": 0.005408,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

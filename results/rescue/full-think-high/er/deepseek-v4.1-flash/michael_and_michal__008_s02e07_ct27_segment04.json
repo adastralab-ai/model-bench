@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/008_s02e07_ct27_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row8",
+      "gold": {
+        "emotion": "feels fearful of the consequences of dropping her guard",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "anxious and uncertain",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Anxiety captures the fear, but misses that it is about what might happen if she drops her guard."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row12",
+      "gold": {
+        "emotion": "feels somewhat detached while recalling stressful family history",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "reflective and sad",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Reflection fits the act of recalling, but sadness misses her emotional detachment."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row13",
+      "gold": {
+        "emotion": "feels protective and respectful of her parents' struggle and work ethic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "protective and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Protectiveness matches directly, but defensiveness misses her respect for her parents' efforts."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row19",
+      "gold": {
+        "emotion": "feels reluctant to let go of her protective anxiety because it feels factually justified",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "resistant and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resistance captures her reluctance, but misses the anxiety she sees as justified."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6064,
+      "attempts": 1,
+      "promptChars": 5759,
+      "inputTokens": 1691,
+      "cachedTokens": 128,
+      "outputTokens": 962,
+      "reasoningTokens": 648,
+      "costUsd": 0.001624068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10246,
+        "attempts": 1,
+        "promptChars": 3027,
+        "inputTokens": 821,
+        "cachedTokens": 0,
+        "outputTokens": 312,
+        "reasoningTokens": 0,
+        "costUsd": 0.004762,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

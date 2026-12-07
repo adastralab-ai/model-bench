@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/002_s04e01_ct75_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row13",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Believes Alexes reaches a breaking point during fights where he completely checks out",
+          "attitude": "understanding but concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "his conscious self reaches a breaking point and he won't remember the rest of the night"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes reaching a breaking point and checking out, as shown by the memory loss."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row21",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Thinks Casimar unjustly defends his hurtful family and fails to see the toxicity",
+          "attitude": "frustrated and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he still defends his abusive family even when they hurt him, which is a main catalyst of our issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Casimar defending his family despite the harm, but leaves his failure to recognize the toxicity implicit."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row24",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Feels Casimar doesn't see the true danger or burden in their family situations",
+          "attitude": "defensive and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he only sees the logo while she is the one holding together a bottle about to explode with her hand bleeding"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The metaphor captures the danger Casimar misses and the burden Alexes carries, though the family context is implicit."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row30",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Values Alexes deeply as a best friend but cannot handle the anger and fighting",
+          "attitude": "loving but desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is his best friend and she wants it to work despite fearing the intense fighting, yelling, drinking, and name calling"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Despite inconsistent pronouns, captures Casimar's deep friendship with Alexes and desire to make it work despite fearing the fights."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3154,
+      "attempts": 1,
+      "promptChars": 6982,
+      "inputTokens": 2026,
+      "cachedTokens": 128,
+      "outputTokens": 375,
+      "reasoningTokens": 0,
+      "costUsd": 0.001020168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8601,
+        "attempts": 1,
+        "promptChars": 4273,
+        "inputTokens": 1148,
+        "cachedTokens": 0,
+        "outputTokens": 410,
+        "reasoningTokens": 0,
+        "costUsd": 0.0069685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

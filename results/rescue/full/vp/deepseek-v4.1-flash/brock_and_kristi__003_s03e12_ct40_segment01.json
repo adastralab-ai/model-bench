@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row1",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she knowingly crossed a clear and explicit boundary",
+          "attitude": "blaming and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she knew his red line and violated it by being with the other man"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Kristi knew the boundary and crossed it."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row11",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she deeply betrayed him, yet he remained attached",
+          "attitude": "angry but loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "he was angry at her yet still loved her, which confused him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the anger and enduring love, but leaves the betrayal implicit."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row15",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she was trying to control him and restrict his freedom",
+          "attitude": "resentful and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she got uncomfortable and made him feel controlled again"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his feeling controlled again without attributing a deliberate effort to restrict him."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row25",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he was trapped in an inauthentic version of love and needed her extreme action to wake up",
+          "attitude": "provocative but deeply caring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she freed him from an old way of loving that wasn't real love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her belief that she freed him from an inauthentic kind of love, but not that her extreme action was necessary."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row27",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she fully validates the reality of his boundary and her conscious violation of it",
+          "attitude": "accountable and clear-eyed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he was right that she knew his red line all along"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her acknowledgment that she knew his boundary, but omits her admission that she knowingly crossed it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2215,
+      "attempts": 1,
+      "promptChars": 7829,
+      "inputTokens": 2291,
+      "cachedTokens": 128,
+      "outputTokens": 432,
+      "reasoningTokens": 0,
+      "costUsd": 0.001168068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8489,
+        "attempts": 1,
+        "promptChars": 4600,
+        "inputTokens": 1304,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/003_s03e04_ct91_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row1",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes she needs to contribute more in the mornings",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "Therapist",
+          "viewpoint": "India needs to step up more in the mornings now that she has returned to work and is gone every evening, leaving him with a narrow window to manage responsibilities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures Dale's expectation of more morning help, but India is the target, not the therapist."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row4",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "sees him as a harsh, unyielding critic",
+          "attitude": "defensive and hostile"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "Dale's consistent energy toward her is one of criticism and he habitually criticizes her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing and captures the persistent criticism, though it softens its harshness."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row7",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "sees him as keeping score in a self-serving way",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "Dale uses his morning parenting tasks as leverage to claim victimhood and take sole credit for childcare whenever he is upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures self-serving scorekeeping but adds claims of victimhood and sole credit. Dale, not the therapist, is the target."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row19",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes her work schedule is objectively unreasonable",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "India works an excessive amount — six days a week — which is too much and problematic for the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Dale's view that India's six-day work schedule is excessive."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row30",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "experiences his words as a demand to sacrifice her career",
+          "attitude": "pressured"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "Dale's repeated emphasis on her six-day work schedule creates unfair pressure on her to choose between her career and being home, and feels like a relentless grind against her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the pressure to choose between work and home, but Dale is the target, not the therapist."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13963,
+      "attempts": 1,
+      "promptChars": 8020,
+      "inputTokens": 2324,
+      "cachedTokens": 0,
+      "outputTokens": 831,
+      "reasoningTokens": 0,
+      "costUsd": 0.019437,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6606,
+        "attempts": 1,
+        "promptChars": 4677,
+        "inputTokens": 1276,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

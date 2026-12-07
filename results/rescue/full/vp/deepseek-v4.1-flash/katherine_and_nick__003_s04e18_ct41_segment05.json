@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/003_s04e18_ct41_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row8",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "recognizes that his actions broke her trust",
+          "attitude": "understanding of her anger"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she was really angry at me over a breach of trust"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her anger and the breach of trust, but leaves Nick's ownership of the breach implicit."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row15",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "believes he deliberately hid his behavior out of guilt",
+          "attitude": "distrustful and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he knew what he was doing was wrong because he hid it from me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Katherine's inference that Nick hid the behavior because he knew it was wrong."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row18",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "feels his secrecy invalidates the therapeutic work they've done",
+          "attitude": "deeply disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he still didn't tell me despite all our work on trust"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Connects his secrecy to their work on trust, but leaves implicit how much it undermined that work."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row30",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "sees her as capable of giving him the non-judgmental space he desperately needs",
+          "attitude": "deeply appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she listened without saying anything and gave me room to talk, which I was grateful for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her listening and his gratitude, but omits that this is the kind of space he needs."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row36",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "sees that they are successfully breaking their negative cycles together",
+          "attitude": "feeling much closer and bonded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "we have been stuck in patterns but are opening up and becoming much closer"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures their shared progress out of old patterns and their growing closeness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3140,
+      "attempts": 1,
+      "promptChars": 8136,
+      "inputTokens": 2376,
+      "cachedTokens": 128,
+      "outputTokens": 418,
+      "reasoningTokens": 0,
+      "costUsd": 0.001176768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7971,
+        "attempts": 1,
+        "promptChars": 4669,
+        "inputTokens": 1268,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

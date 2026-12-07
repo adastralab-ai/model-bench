@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/004_s03e04_ct09_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row3",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn was being unreasonable and demanding",
+          "attitude": "frustration and resentment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "she unreasonably complained about laundry while going out and leaving childcare to Yaya"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's view that Cyn's laundry complaint was unreasonable and demanding."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "laundry is Yaya's established responsibility",
+          "attitude": "entitled and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is the one who normally handles the laundry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies Yaya as the usual laundry handler, though habit is slightly weaker than responsibility."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row17",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn treats her like hired help rather than a partner",
+          "attitude": "resentful and disrespected"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Yaya's view that Cyn treats her like hired help rather than a partner."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row20",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn's behavior was immature and demanding",
+          "attitude": "judgmental and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "her reaction was a childish tantrum"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling the reaction a childish tantrum closely captures Yaya's judgment that it was immature and demanding."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row44",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "I am being a monster and treating her terribly",
+          "attitude": "guilt and self-condemnation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she now labels my reactions as tantrums"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Matches the annotated pair but focuses on Yaya's label rather than Cyn's admission that she treats Yaya badly."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 25944,
+      "attempts": 1,
+      "promptChars": 7365,
+      "inputTokens": 2305,
+      "cachedTokens": 128,
+      "outputTokens": 5368,
+      "reasoningTokens": 4979,
+      "costUsd": 0.007095468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12991,
+        "attempts": 1,
+        "promptChars": 3947,
+        "inputTokens": 1163,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.007756,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

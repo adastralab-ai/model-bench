@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/007_s03e18_ct36_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row10",
+      "gold": {
+        "emotion": "feels hesitant but deeply connected to the insight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels tentative and vulnerable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Tentativeness matches the hesitation, but vulnerability misses her connection to the insight."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row13",
+      "gold": {
+        "emotion": "feels determined to cultivate self-acceptance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and self-compassionate",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Self-compassion is close to self-acceptance, though the prediction misses her resolve to cultivate it."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row18",
+      "gold": {
+        "emotion": "feels lighthearted and affectionate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels playful and affectionate",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Playful is a close synonym for lighthearted, and affection matches exactly."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row28",
+      "gold": {
+        "emotion": "feels a strong sense of responsibility toward his children",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels earnest and responsible",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his sense of responsibility; it just leaves his children implicit."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by intergenerational pressure and a deep desire to heal",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels reflective and determined",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Determination captures his desire to do better but misses feeling overwhelmed by family patterns."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6451,
+      "attempts": 1,
+      "promptChars": 6096,
+      "inputTokens": 1856,
+      "cachedTokens": 128,
+      "outputTokens": 1023,
+      "reasoningTokens": 673,
+      "costUsd": 0.001746768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5421,
+        "attempts": 1,
+        "promptChars": 3474,
+        "inputTokens": 957,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.005634,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

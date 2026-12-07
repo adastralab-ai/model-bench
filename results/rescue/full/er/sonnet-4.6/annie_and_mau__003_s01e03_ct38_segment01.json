@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/003_s01e03_ct38_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row10",
+      "gold": {
+        "emotion": "feels unbothered by her emotional intensity and focused on logical flaws",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels dismissive and mildly contemptuous toward Annie's argument",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Dismissiveness fits his rejection of the argument, but contempt misses his unbothered, analytical stance."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row12",
+      "gold": {
+        "emotion": "feels annoyed at having to repeat his disclaimer",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and impatient",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Impatience closely matches annoyance at having to repeat himself."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row15",
+      "gold": {
+        "emotion": "feels completely blameless and absolved of responsibility for her feelings",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels cornered and resistant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resistance fits his denial of responsibility, but feeling cornered misses his sense of blamelessness."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row20",
+      "gold": {
+        "emotion": "feels misunderstood and genuinely believes he is already doing what is asked",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and stubbornly self-justified",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, though self-justification misses his sincere belief that he already does what is asked."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row29",
+      "gold": {
+        "emotion": "feels extremely defiant, threatened, and entirely shut down to the intervention",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels deeply indignant and morally offended",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Indignation could accompany his refusal, but moral offense misses the threat, defiance, and shutdown."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11649,
+      "attempts": 1,
+      "promptChars": 6932,
+      "inputTokens": 2135,
+      "cachedTokens": 0,
+      "outputTokens": 679,
+      "reasoningTokens": 0,
+      "costUsd": 0.01659,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7193,
+        "attempts": 1,
+        "promptChars": 3287,
+        "inputTokens": 916,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.005612,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

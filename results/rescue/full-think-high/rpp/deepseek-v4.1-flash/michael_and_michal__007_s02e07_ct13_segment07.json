@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "michael_and_michal/007_s02e07_ct13_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "007_s02e07_ct13_segment07__row11",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9889,
+      "attempts": 1,
+      "promptChars": 6648,
+      "inputTokens": 1759,
+      "cachedTokens": 640,
+      "outputTokens": 1681,
+      "reasoningTokens": 1584,
+      "costUsd": 0.00235674,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/001_s01e01_ct82_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row12",
+      "gold": {
+        "emotion": "feels profound fear of losing her identity right after securing it",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and quietly fearful about identity instability",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Captures her fear of losing her newly established identity."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row17",
+      "gold": {
+        "emotion": "feels exposed but understood in her panic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels invalidated and quietly hurt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Hurt loosely reflects vulnerability, but invalidation misses feeling understood while exposed."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row21",
+      "gold": {
+        "emotion": "feels exhausted recalling the fight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and quietly wounded by Sarah's characterization",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Hurt is related to the conflict but misses her exhaustion in recalling it."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row27",
+      "gold": {
+        "emotion": "feels utterly abandoned and betrayed by the person she needed most",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels deeply betrayed and desperate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures betrayal, but desperation does not quite convey abandonment."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row36",
+      "gold": {
+        "emotion": "feels defensive and firm on her boundary regarding the baby",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels firm and defensively justified",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both her defensiveness and her resolve to hold the boundary."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15978,
+      "attempts": 1,
+      "promptChars": 7328,
+      "inputTokens": 2106,
+      "cachedTokens": 0,
+      "outputTokens": 713,
+      "reasoningTokens": 0,
+      "costUsd": 0.017013,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6840,
+        "attempts": 1,
+        "promptChars": 3549,
+        "inputTokens": 970,
+        "cachedTokens": 0,
+        "outputTokens": 357,
+        "reasoningTokens": 0,
+        "costUsd": 0.00551,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

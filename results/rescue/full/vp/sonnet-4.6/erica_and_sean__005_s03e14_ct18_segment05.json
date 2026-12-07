@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/005_s03e14_ct18_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row9",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she does not prioritize him",
+          "attitude": "feels hurt and sidelined"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she does not make him a priority in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly matches Sean's belief that Erica does not prioritize him."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row10",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes his feeling of not being a priority is a misunderstanding of her deeply ingrained self-reliance",
+          "attitude": "defensive but analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he misinterprets her self-focused independence as not prioritizing him, but it stems from long-standing habit of only being accountable to herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's view that Sean misreads her long-standing self-reliance."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row49",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "sees her as guarded and withholding of her vulnerability",
+          "attitude": "wants greater intimacy and openness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she does not voluntarily open up or confide in him emotionally; she only lets him in when she breaks down, not by choice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's view that Erica is guarded and does not voluntarily confide in him."
+    },
+    {
+      "id": "erica_and_sean/005_s03e14_ct18_segment05__row51",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "values her vulnerability highly",
+          "attitude": "encouraging and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her sharing has helped him understand what she is going through much better"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures why Sean values her vulnerability, though it states the benefit rather than the appreciation itself."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9921,
+      "attempts": 1,
+      "promptChars": 5887,
+      "inputTokens": 1801,
+      "cachedTokens": 0,
+      "outputTokens": 625,
+      "reasoningTokens": 0,
+      "costUsd": 0.014778,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6337,
+        "attempts": 1,
+        "promptChars": 3712,
+        "inputTokens": 1016,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.005882,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

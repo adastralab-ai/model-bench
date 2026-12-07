@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/003_s04e10_ct47_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row9",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he articulated their core reason for coming well",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he gave an impressively well-prepared and articulate explanation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her admiration for his explanation but omits that he articulated their reason for coming."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row35",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is the loud and escalating one",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she tends to be more vocal and outspoken during arguments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he sees her as more vocal, but softens the criticism that she escalates arguments."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row39",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has fundamentally changed for the worse",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he has revealed a different, unfamiliar side of himself in recent years that she did not see when they first met"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the unfamiliar change but not her judgment that he has changed for the worse."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row83",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she constantly threatens to leave",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she repeatedly threatens divorce, implying she is volatile or uses divorce as a recurring weapon in arguments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Repeated divorce threats match the gold view; calling them a weapon adds an inference."
+    },
+    {
+      "id": "alison_and_rod/003_s04e10_ct47_segment01__row90",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is unable to provide the emotional connection she needs",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he fails to provide what she needs and leaves her feeling emotionally unfulfilled"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely captures that she looks to him for emotional connection and does not get it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12672,
+      "attempts": 1,
+      "promptChars": 7002,
+      "inputTokens": 2215,
+      "cachedTokens": 0,
+      "outputTokens": 794,
+      "reasoningTokens": 0,
+      "costUsd": 0.018555,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7416,
+        "attempts": 1,
+        "promptChars": 3904,
+        "inputTokens": 1101,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.007521,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

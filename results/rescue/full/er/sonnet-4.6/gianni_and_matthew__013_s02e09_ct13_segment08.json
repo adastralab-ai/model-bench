@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row12",
+      "gold": {
+        "emotion": "feels emotionally stabilized by his partner's well-being",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warmly uplifted and mutually connected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the positive effect of connection, but emphasizes uplift rather than feeling steadied by his partner's well-being."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row15",
+      "gold": {
+        "emotion": "feels definitively ready to move forward",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and emotionally liberated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures release from past anger, but misses his resolve to close that chapter and move forward."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row20",
+      "gold": {
+        "emotion": "feels underlying anxiety about the longevity and resilience of the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels quietly apprehensive and uncertain about the future",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures underlying anxiety about the future, though it is less specific about whether the relationship can withstand future challenges."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row24",
+      "gold": {
+        "emotion": "feels unfairly doubted given his track record of staying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and puzzled by Matthew's doubt",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures his defensive response to being doubted, but misses why the doubt feels unfair: he has stayed through worse."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row34",
+      "gold": {
+        "emotion": "feels relieved by the diffusion of tension through humor",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels lightly encouraging and playfully supportive",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Recognizes the playful tone but describes encouragement rather than relief as the tension eases."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12339,
+      "attempts": 1,
+      "promptChars": 7884,
+      "inputTokens": 2310,
+      "cachedTokens": 0,
+      "outputTokens": 692,
+      "reasoningTokens": 0,
+      "costUsd": 0.01731,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5803,
+        "attempts": 1,
+        "promptChars": 3627,
+        "inputTokens": 985,
+        "cachedTokens": 0,
+        "outputTokens": 400,
+        "reasoningTokens": 0,
+        "costUsd": 0.00597,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/007_s03e16_ct72_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row4",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she is unwilling or unable to promise fidelity",
+          "attitude": "feels distrustful and highly vulnerable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she does not feel comfortable committing to not cheating on him again"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's belief that Kristi is reluctant to promise fidelity."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row11",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she lacks the necessary guardrails to prevent her from destroying him again",
+          "attitude": "views her as inherently dangerous to his emotional safety"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she will hurt him or fail to put up guardrails if he tells her something will destroy him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's fear that Kristi won't put safeguards in place to avoid hurting him again."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row16",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "wants him to understand her affair was disconnected from him entirely",
+          "attitude": "feels frustrated by his inability to see outside his own injury"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he assumes her actions were about him when maybe it wasn't about him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kristi's point that the affair may not have been about Brock, though the gold states it more firmly."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row23",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "believes he is weaponizing his injury to establish control over her",
+          "attitude": "feels resentful of his perceived dominance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he just wants to control the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the perceived desire for control but omits that Kristi sees Brock as using his hurt to gain it."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row31",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she can compartmentalize him effortlessly whenever it suits her needs",
+          "attitude": "feels highly guarded and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she holds the power and he is left at her mercy to decide when he gets what he needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Brock's sense of powerlessness but shifts the focus from Kristi shelving him for her own needs to her deciding when his needs are met."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6063,
+      "attempts": 2,
+      "promptChars": 8446,
+      "inputTokens": 2501,
+      "cachedTokens": 128,
+      "outputTokens": 463,
+      "reasoningTokens": 0,
+      "costUsd": 0.001268268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7301,
+        "attempts": 1,
+        "promptChars": 4518,
+        "inputTokens": 1249,
+        "cachedTokens": 0,
+        "outputTokens": 504,
+        "reasoningTokens": 0,
+        "costUsd": 0.008161,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

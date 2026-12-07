@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/001_s03e01_ct77_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row7",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "the relationship has been consistently difficult and dramatic",
+          "attitude": "frustrated but seeking change"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "their relationship has underlying issues and is a dramatic, unnecessarily stressful and hard relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the recurring drama and difficulty in the relationship."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row20",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he consciously altered himself to fit in, unlike his family",
+          "attitude": "scrutinizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he no longer has his family's native accent, which she finds very interesting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the accent contrast but misses the gold inference that he deliberately changed to fit in."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row25",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is overconfident and uses it to shrink her",
+          "attitude": "resentful and diminished"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is very self-confident and self-loving but makes her feel insecure, small, and judged by his comments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his confidence and how his comments diminish her, but is less explicit about him using that confidence against her."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row33",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is rigid in her hurtful beliefs when angry",
+          "attitude": "despairing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is impossible to convince that she did not mean what she said"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her unwillingness to reconsider what she meant, but leaves out the anger context."
+    },
+    {
+      "id": "dale_and_india/001_s03e01_ct77_segment03__row34",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he uses his prior experience to highlight her inexperience",
+          "attitude": "threatened and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he dismisses her feelings and, because he has parented before, makes her feel criticized and inadequate in everything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Links his parenting experience to her feeling inadequate, but is less explicit about him highlighting her inexperience."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 17204,
+      "attempts": 1,
+      "promptChars": 8043,
+      "inputTokens": 2402,
+      "cachedTokens": 128,
+      "outputTokens": 3571,
+      "reasoningTokens": 3131,
+      "costUsd": 0.004968168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12367,
+        "attempts": 1,
+        "promptChars": 5048,
+        "inputTokens": 1345,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.008081,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

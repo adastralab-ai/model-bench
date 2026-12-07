@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1225,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "拒绝被安排去东山，保持见面主动权",
+    "原因": "用户连续邀约并指定地点，对方虽同意见面但不愿被动赴约",
+    "情绪态度": "抗拒、防御，带点调侃",
+    "社交意图": "维护关系并试探边界，不强行推进",
+    "沟通策略": "轻松化解，尊重拒绝，给出台阶和选择",
+    "回复": "好，不勉强，你定地点"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方不排斥见面、但不愿被安排的区别，不过“调侃”的依据较弱，而“你定地点”虽让出了选择权，却仍默认要继续约见。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3623,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 467,
+      "cachedTokens": 256,
+      "outputTokens": 398,
+      "reasoningTokens": 302,
+      "costUsd": 0.000271218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7235,
+        "attempts": 1,
+        "promptChars": 1057,
+        "inputTokens": 804,
+        "cachedTokens": 0,
+        "outputTokens": 232,
+        "reasoningTokens": 116,
+        "costUsd": 0.003928,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

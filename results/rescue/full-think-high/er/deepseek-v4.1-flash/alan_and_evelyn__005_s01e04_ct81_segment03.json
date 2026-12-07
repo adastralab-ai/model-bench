@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/005_s01e04_ct81_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row5",
+      "gold": {
+        "emotion": "feels overwhelmed by a sudden wave of grief, betrayal, and confusion",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "confused and hurt, resentful toward his father",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 1
+      },
+      "note": "Captures confusion and the hurt of betrayal, but emphasizes resentment over grief."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row7",
+      "gold": {
+        "emotion": "feels embarrassed by his own emotional display and attempts to shut it down",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "embarrassed and emotionally overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Nails the embarrassment about getting emotional, though it omits his effort to suppress it."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row9",
+      "gold": {
+        "emotion": "feels immense sorrow, cognitive dissonance, and heartbreak regarding his parents' marriage and his father's hypocrisy",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "wistful and sad, conflicted about his father",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 1
+      },
+      "note": "Sadness and conflict fit, though wistfulness misses the heartbreak tied to his father's hypocrisy."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row12",
+      "gold": {
+        "emotion": "feels a desperate need to differentiate his own character from his father's betrayal",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "defensive and wounded, pleading to be trusted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "The plea to be trusted fits, but misses his need to show he is not like his father."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row13",
+      "gold": {
+        "emotion": "feels absolute certainty and a strong desire to protect their bond from that specific trauma",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "earnest and fearful, defensive about trust",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Earnestness fits, but fear and defensiveness miss his certainty and resolve to protect the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4976,
+      "attempts": 1,
+      "promptChars": 6306,
+      "inputTokens": 1941,
+      "cachedTokens": 128,
+      "outputTokens": 761,
+      "reasoningTokens": 371,
+      "costUsd": 0.001457868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10579,
+        "attempts": 1,
+        "promptChars": 3722,
+        "inputTokens": 1017,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005834,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

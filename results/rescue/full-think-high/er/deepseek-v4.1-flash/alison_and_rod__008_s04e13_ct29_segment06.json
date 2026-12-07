@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/008_s04e13_ct29_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row23",
+      "gold": {
+        "emotion": "feels burdened by pressure and stung by her delivery",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels pressured and jabbed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both the pressure and the sting of her delivery."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row30",
+      "gold": {
+        "emotion": "feels desperate to control how she is perceived",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling misunderstood and defensive captures her urge to correct how she's perceived, though not the need to control that perception."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row45",
+      "gold": {
+        "emotion": "feels focused on practical problems",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels worried but determined",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Determination fits her drive to act, but worry misses her practical focus."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row57",
+      "gold": {
+        "emotion": "feels a need to defend himself against her mounting anger",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and flustered",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his defensiveness, but not that it is a response to her mounting anger."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row68",
+      "gold": {
+        "emotion": "feels deeply alienated and unwilling to engage with his interpretations",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and condescended",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her frustration at being talked down to, but misses her alienation and unwillingness to engage."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6064,
+      "attempts": 1,
+      "promptChars": 6132,
+      "inputTokens": 1901,
+      "cachedTokens": 128,
+      "outputTokens": 1109,
+      "reasoningTokens": 682,
+      "costUsd": 0.001863468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10588,
+        "attempts": 1,
+        "promptChars": 3352,
+        "inputTokens": 946,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.005672,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

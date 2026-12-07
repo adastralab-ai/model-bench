@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/002_s04e10_ct25_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row2",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she frequently escalates conflicts to the point of threatening divorce",
+          "attitude": "critical and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she frequently threatens divorce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the repeated divorce threats; the conflict escalation is implicit."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row6",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he consistently deflects blame onto her rather than taking responsibility",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he always points fingers and blames her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the pattern of shifting blame onto her."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row8",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "they are mutually caught in a profoundly hurtful dynamic",
+          "attitude": "sorrowful but clear-sighted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "they hurt each other and needed more help than she realized"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the mutual hurt, though it is less explicit about how deeply entrenched the pattern is."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row15",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "expressing a direct need to him feels too risky or pointless",
+          "attitude": "guarded and self-protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she cannot do this alone and needs him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures her initial expression of need but misses her withdrawal and reluctance to voice it."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row19",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is capable of being open and vulnerable, which she values",
+          "attitude": "warm and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he was feeling it last week and then let his guard down"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies the moment he opened up but leaves implicit that she values his vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3417,
+      "attempts": 1,
+      "promptChars": 7253,
+      "inputTokens": 2171,
+      "cachedTokens": 128,
+      "outputTokens": 400,
+      "reasoningTokens": 0,
+      "costUsd": 0.001093668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6169,
+        "attempts": 1,
+        "promptChars": 3909,
+        "inputTokens": 1118,
+        "cachedTokens": 0,
+        "outputTokens": 466,
+        "reasoningTokens": 0,
+        "costUsd": 0.0074535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

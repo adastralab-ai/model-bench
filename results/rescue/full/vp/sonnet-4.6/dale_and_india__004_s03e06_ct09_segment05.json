@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/004_s03e06_ct09_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row1",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she makes her opinion known when upset",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she has a strong opinion and makes it known when she is upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that India makes her opinion known when upset."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row9",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he unfairly holds the past against her",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he repeatedly uses the christening incident against her to portray her as an angry, combative person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures India's view that Dale unfairly keeps using the incident against her."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row11",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she misinterprets his concern for the environment as not being on her side",
+          "attitude": "frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she persistently sought justification for her behavior and refused to accept that he was not taking sides against her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the disagreement about taking sides but misses that India read Dale's concern about disrupting the gathering as disloyalty."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row12",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he uses harsh labels to shut her down",
+          "attitude": "angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he used to dismiss her by labeling her emotionally immature"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the specific harsh label and captures its dismissive use."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10184,
+      "attempts": 1,
+      "promptChars": 6822,
+      "inputTokens": 1965,
+      "cachedTokens": 0,
+      "outputTokens": 604,
+      "reasoningTokens": 0,
+      "costUsd": 0.014955,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6085,
+        "attempts": 1,
+        "promptChars": 3856,
+        "inputTokens": 1053,
+        "cachedTokens": 0,
+        "outputTokens": 447,
+        "reasoningTokens": 68,
+        "costUsd": 0.007101,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

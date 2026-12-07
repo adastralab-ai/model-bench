@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "001_s03e10_ct07_segment04__row5",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1690,
+      "attempts": 1,
+      "promptChars": 4881,
+      "inputTokens": 1197,
+      "cachedTokens": 768,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.000260508,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

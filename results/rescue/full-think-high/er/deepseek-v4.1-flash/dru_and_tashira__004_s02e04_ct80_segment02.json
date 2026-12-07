@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/004_s02e04_ct80_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row10",
+      "gold": {
+        "emotion": "feels remorseful and insightful about her own defensive mechanisms",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and exposed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-criticism overlaps with remorse, but feeling exposed misses her insight into why she pushes people away."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row14",
+      "gold": {
+        "emotion": "feels vulnerable and slightly ashamed of finding emotional expression difficult",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels embarrassed and vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Embarrassment and vulnerability closely capture his shame about how hard it is to express hurt."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row18",
+      "gold": {
+        "emotion": "feels a profound realization about his own emotional blockages",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and self-aware",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-awareness captures the realization, though vulnerability is what he's reflecting on rather than the main feeling."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row22",
+      "gold": {
+        "emotion": "feels ashamed and fears appearing weak or emasculated",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and resistant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Shame matches directly, but resistance is less specific than fear of seeming weak."
+    },
+    {
+      "id": "dru_and_tashira/004_s02e04_ct80_segment02__row26",
+      "gold": {
+        "emotion": "feels connected and satisfied with the positive resolution",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and self-conscious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Relief overlaps with satisfaction about the resolution, but self-consciousness misses the sense of connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6141,
+      "attempts": 1,
+      "promptChars": 7103,
+      "inputTokens": 2179,
+      "cachedTokens": 128,
+      "outputTokens": 1176,
+      "reasoningTokens": 808,
+      "costUsd": 0.002027268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12101,
+        "attempts": 1,
+        "promptChars": 4153,
+        "inputTokens": 1150,
+        "cachedTokens": 0,
+        "outputTokens": 389,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

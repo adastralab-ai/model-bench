@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/001_s04e01_ct41_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row35",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he does not express his emotions enough",
+          "attitude": "frustrated and unsatisfied"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he does not communicate or express his emotions enough"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Joey's view that Rex does not express his emotions enough."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row37",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "his calm exterior hides repressed emotion that will inevitably explode",
+          "attitude": "anxious and untrusting of his calm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is repressing his emotions and will eventually have an emotional explosion"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the repression and expected outburst, but leaves out Rex's outward calm."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row39",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "arguments with her escalate quickly to the threat of breaking up",
+          "attitude": "fearful and highly accommodating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "arguments with her feel so threatening that he always backs down to avoid a breakup"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the perceived breakup threat and why Rex caves, but does not emphasize how quickly arguments escalate."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row41",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she forces her way and invalidates his opinions",
+          "attitude": "resentful and feeling erased"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she always demands her own way and dismisses his opinions as unimportant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rex's view that Joey insists on her way and dismisses his opinions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9464,
+      "attempts": 1,
+      "promptChars": 6286,
+      "inputTokens": 1874,
+      "cachedTokens": 0,
+      "outputTokens": 605,
+      "reasoningTokens": 0,
+      "costUsd": 0.014697,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6734,
+        "attempts": 1,
+        "promptChars": 3484,
+        "inputTokens": 987,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.005874,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

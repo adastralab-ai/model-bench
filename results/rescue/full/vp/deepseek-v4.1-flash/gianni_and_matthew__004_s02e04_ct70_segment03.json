@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/004_s02e04_ct70_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row2",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is responsible for his departure from a highly desired career path",
+          "attitude": "Blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is to blame for Gianni leaving his dream job"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Gianni blaming Matthew for leaving his dream job."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row4",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Was overly dependent, catastrophizing, and unsupportive of the long separation",
+          "attitude": "Frustrated but historically acquiescent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was fearful and discouraging, repeatedly warning the trip would ruin them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the catastrophizing and lack of support, but leaves the dependence implicit."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row7",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "is softening or denying his real regret",
+          "attitude": "challenging and insistent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he does regret it and has said so many times"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Matthew's insistence that Gianni regrets it, but leaves out that Gianni is now downplaying it."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is avoiding true accountability by eagerly accepting the comforting narrative",
+          "attitude": "Skeptical and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his current good situation may not last"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Picks up the skepticism but misses the criticism that Matthew is accepting a comforting story instead of taking responsibility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2249,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1886,
+      "cachedTokens": 128,
+      "outputTokens": 342,
+      "reasoningTokens": 0,
+      "costUsd": 0.000938568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5572,
+        "attempts": 1,
+        "promptChars": 3466,
+        "inputTokens": 983,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.005946,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/007/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/007/merged__row4",
+      "gold": [
+        {
+          "source": "Pat",
+          "target": "Jess",
+          "viewpoint": "Jess's anorexia is the primary problem that needs addressing",
+          "attitude": "highly concerned"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Pat's view that Jess's anorexia is the main problem."
+    },
+    {
+      "id": "family_therapy/007/merged__row24",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she did the best she could as a mother despite her drinking",
+          "attitude": "defensive and desperate for understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she is unfairly blaming Susie when Susie genuinely tried her best to help Jess despite her own drinking problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Susie's belief that she did her best despite drinking, but adds an explicit judgment that Jess's blame is unfair."
+    },
+    {
+      "id": "family_therapy/007/merged__row74",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "Jess's failure to eat will instantly trigger a full relapse",
+          "attitude": "catastrophizing and deeply fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "Jess refusing food at mealtimes is alarming and will inevitably spiral back into the terrible pattern of not eating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Susie's fear that not eating at one meal will set off a full relapse."
+    },
+    {
+      "id": "family_therapy/007/merged__row108",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "wants her to stop dwelling on the past",
+          "attitude": "frustrated by the blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "Jess is dwelling on her mother's drinking excessively and needs to stop harping on about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Susie's wish for Jess to stop dwelling on the past, though it narrows the topic to her drinking."
+    },
+    {
+      "id": "family_therapy/007/merged__row127",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "wants to change the dynamic to stop causing her worry",
+          "attitude": "deeply protective but remorseful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "Jess is her vulnerable little girl who needed protecting, but over-protecting her backfired by making her more anxious and worsening things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures how Susie's protectiveness increased Jess's worry, but omits her wish to change that dynamic."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14233,
+      "attempts": 1,
+      "promptChars": 8845,
+      "inputTokens": 2606,
+      "cachedTokens": 0,
+      "outputTokens": 785,
+      "reasoningTokens": 0,
+      "costUsd": 0.019593,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9075,
+        "attempts": 1,
+        "promptChars": 4383,
+        "inputTokens": 1158,
+        "cachedTokens": 0,
+        "outputTokens": 446,
+        "reasoningTokens": 0,
+        "costUsd": 0.0073535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

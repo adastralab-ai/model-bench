@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/010_s02e07_ct91_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row1",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "appreciates his recent efforts to connect",
+          "attitude": "fond and loving"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Gianni's appreciation of Matthew's efforts to connect."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row6",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels his efforts are a required response to Gianni's demands rather than a natural flow",
+          "attitude": "defensive and conditionally compliant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has made clear that Matthew needs to step up and make it worth his while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's expectation that Matthew step up, but leaves the contrast with spontaneous effort implicit."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row12",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "views Gianni's preferences as rigid, requiring his own generous accommodation",
+          "attitude": "accommodating but slightly martyred"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he absolutely refuses to have the AC on and hates it, so Matthew accommodates by being hot"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The AC example directly captures Gianni's rigidity and Matthew's willingness to put up with discomfort."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row24",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "wants Gianni to see the personal cost of his compromises",
+          "attitude": "seeking validation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Matthew is bending/accommodating for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the accommodation but misses Matthew's wish for Gianni to recognize what it costs him."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row39",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "fears Matthew's lack of drive is secretly about losing attraction to him",
+          "attitude": "anxious and doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he may want to be with somebody else and may not find Gianni attractive enough"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's fear that Matthew may not find him attractive, but does not tie it to Matthew's lack of drive."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3646,
+      "attempts": 1,
+      "promptChars": 7462,
+      "inputTokens": 2190,
+      "cachedTokens": 128,
+      "outputTokens": 412,
+      "reasoningTokens": 0,
+      "costUsd": 0.001113768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9031,
+        "attempts": 1,
+        "promptChars": 4130,
+        "inputTokens": 1153,
+        "cachedTokens": 0,
+        "outputTokens": 493,
+        "reasoningTokens": 0,
+        "costUsd": 0.007811,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/006_s01e09_ct84_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row4",
+      "gold": {
+        "emotion": "feels exposed sharing a complicated past boundary detail",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels slightly vulnerable and cautious revealing a sensitive detail",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Vulnerability about sharing a sensitive detail closely matches feeling exposed."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row5",
+      "gold": {
+        "emotion": "feels overwhelmed by the memory of her own naivete and intense infatuation",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels nostalgically excited yet slightly self-conscious about the irony",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Remembered excitement and self-consciousness partly capture the infatuation and hindsight about her naivete."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row6",
+      "gold": {
+        "emotion": "feels empathetic and securely connected to her story",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly amused and gently teasing",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Gentle teasing suggests rapport but misses the empathy and secure connection."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row7",
+      "gold": {
+        "emotion": "feels profoundly connected to the core essence of her partner",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels warmly nostalgic and earnestly defensive about the purity of her feelings",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Warmth and sincerity partly fit, but nostalgia and defensiveness miss the deep sense of connection."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row8",
+      "gold": {
+        "emotion": "feels devoted and determined to maintain their deep connection",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels quietly determined and emotionally earnest",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 1
+      },
+      "note": "Determination and earnestness fit well, though devotion to preserving the bond is implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12972,
+      "attempts": 1,
+      "promptChars": 6569,
+      "inputTokens": 2079,
+      "cachedTokens": 0,
+      "outputTokens": 699,
+      "reasoningTokens": 0,
+      "costUsd": 0.016722,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7828,
+        "attempts": 1,
+        "promptChars": 3371,
+        "inputTokens": 951,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.005742,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

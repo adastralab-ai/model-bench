@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/005_s03e07_ct85_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row9",
+      "gold": {
+        "emotion": "feels deeply drained by the effort of processing emotions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels drained and avoidant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 2
+      },
+      "note": "Captures the core feeling of being drained; avoidance is secondary."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row10",
+      "gold": {
+        "emotion": "feels avoidant as a protective measure against exhaustion",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and self-protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-protection but misses the choice to avoid processing feelings because it is exhausting."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row12",
+      "gold": {
+        "emotion": "feels protective of his partner, hesitating to overwhelm her",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels conflicted and cautious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his hesitation but misses that he is trying not to overwhelm his partner."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row15",
+      "gold": {
+        "emotion": "feels emotionally detached in those moments",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels detached and minimizing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Directly captures emotional detachment; minimizing is an extra inference."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row21",
+      "gold": {
+        "emotion": "feels a deep sense of longing and desire for closeness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wistful and vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Wistfulness conveys longing, but the desire for closeness is left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5172,
+      "attempts": 1,
+      "promptChars": 6603,
+      "inputTokens": 2036,
+      "cachedTokens": 128,
+      "outputTokens": 871,
+      "reasoningTokens": 516,
+      "costUsd": 0.001618368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6470,
+        "attempts": 1,
+        "promptChars": 3254,
+        "inputTokens": 917,
+        "cachedTokens": 0,
+        "outputTokens": 359,
+        "reasoningTokens": 0,
+        "costUsd": 0.005424,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

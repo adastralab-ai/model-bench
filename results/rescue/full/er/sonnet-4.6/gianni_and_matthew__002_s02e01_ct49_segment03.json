@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/002_s02e01_ct49_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row9",
+      "gold": {
+        "emotion": "feels shaken recalling the near-death physical consequences",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frightened and vulnerable recounting near-death experience",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Fear and vulnerability closely capture feeling shaken by the near-death experience."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row11",
+      "gold": {
+        "emotion": "feels extreme disappointment in his past self",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and defeated by his own compulsion",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Shame captures the self-directed disappointment, though defeat shifts the emphasis toward helplessness."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row17",
+      "gold": {
+        "emotion": "feels profound grief and longing for alcohol as a coping mechanism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and grieving the loss of his coping mechanism",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures grief over losing alcohol as a coping mechanism, but misses the longing for it."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row19",
+      "gold": {
+        "emotion": "feels the painful emptiness and vulnerability of sobriety",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels a quiet, hollow grief and loss",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Hollow grief captures the emptiness, but leaves vulnerability unstated."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row22",
+      "gold": {
+        "emotion": "feels validated in his hope and proud of his commitment through the dark times",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels proud and emotionally invested in the relationship's survival",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures pride and commitment, but misses the feeling that his hope was vindicated."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15501,
+      "attempts": 1,
+      "promptChars": 6511,
+      "inputTokens": 1927,
+      "cachedTokens": 0,
+      "outputTokens": 719,
+      "reasoningTokens": 0,
+      "costUsd": 0.016566,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6499,
+        "attempts": 1,
+        "promptChars": 3605,
+        "inputTokens": 993,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005726,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

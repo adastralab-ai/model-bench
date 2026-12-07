@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/002_s03e11_ct72_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row1",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as consistently rejecting his intimate efforts",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she consistently rejects his attempts at sexual and intimate connection"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Josh's view that Natasha consistently rejects his attempts at intimacy."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she is withholding communication about what she wants",
+          "attitude": "frustrated and baffled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she withholds communication about her preferences despite being asked, leaving him feeling undesired and unable to improve the situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Josh's belief that Natasha does not share her preferences even when asked."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row5",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "sees his approach as driven solely by his own immediate desire",
+          "attitude": "distanced and unaroused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "his desire drives their interactions in a way that does not naturally arouse her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Josh's desire drives his approach and Natasha feels unaroused, but softens the emphasis on his desire being the sole driver."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row7",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "suspects she is intentionally trying to diminish his personality",
+          "attitude": "angry and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she may be intentionally minimizing and suppressing him, making him feel small and unlike his naturally confident self"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's suspicion that Natasha may be intentionally diminishing him."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row8",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as flipping the script to make herself the victim of his valid frustration",
+          "attitude": "resentful and bitter"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she makes him feel that his frustration is oppressing her, forcing him to suppress his own feelings to manage hers, and she refuses to answer even direct questions about her preferences"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the reversal Josh perceives: his frustration becomes about her distress, and he feels he must set his own feelings aside."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11914,
+      "attempts": 1,
+      "promptChars": 7596,
+      "inputTokens": 2174,
+      "cachedTokens": 0,
+      "outputTokens": 777,
+      "reasoningTokens": 0,
+      "costUsd": 0.018177,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7240,
+        "attempts": 1,
+        "promptChars": 5183,
+        "inputTokens": 1345,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.008221,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

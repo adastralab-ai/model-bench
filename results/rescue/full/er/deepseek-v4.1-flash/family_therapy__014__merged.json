@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/014/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/014/merged__row34",
+      "gold": {
+        "emotion": "feels highly anxious and deeply upset",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels worried and upset about son's decline",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Worry and upset capture Jane's anxiety and distress about Joe."
+    },
+    {
+      "id": "family_therapy/014/merged__row54",
+      "gold": {
+        "emotion": "feels sad recognizing the loss of his past interests and vitality",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sad and concerned about son losing himself",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Sadness about Joe losing himself closely captures the loss of his interests and vitality."
+    },
+    {
+      "id": "family_therapy/014/merged__row66",
+      "gold": {
+        "emotion": "feels profound discouragement and personal failure regarding unemployment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels discouraged and down about unemployment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures discouragement about unemployment but misses the sense of personal failure."
+    },
+    {
+      "id": "family_therapy/014/merged__row87",
+      "gold": {
+        "emotion": "feels helpless and deeply anxious about her son's condition",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels uncertain and anxious about family's helplessness",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures anxiety and the family's helplessness, though it shifts the focus away from Joe's condition."
+    },
+    {
+      "id": "family_therapy/014/merged__row109",
+      "gold": {
+        "emotion": "feels slightly more safe to share his thoughts",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels hesitant and guarded about opening up",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness misses Joe's growing sense of safety in sharing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2480,
+      "attempts": 1,
+      "promptChars": 6604,
+      "inputTokens": 1909,
+      "cachedTokens": 128,
+      "outputTokens": 319,
+      "reasoningTokens": 0,
+      "costUsd": 0.000917868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5482,
+        "attempts": 1,
+        "promptChars": 3452,
+        "inputTokens": 901,
+        "cachedTokens": 0,
+        "outputTokens": 316,
+        "reasoningTokens": 0,
+        "costUsd": 0.004962,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

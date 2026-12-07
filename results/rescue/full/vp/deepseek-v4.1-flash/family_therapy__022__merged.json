@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/022/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/022/merged__row2",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "views their marriage as a negative example",
+          "attitude": "disillusioned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Therapist",
+          "viewpoint": "talking about her parents' arguing makes her never want to get married"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the marriage as a negative example but names the therapist instead of Tracy."
+    },
+    {
+      "id": "family_therapy/022/merged__row9",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "feels completely micromanaged",
+          "attitude": "suffocated and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he worries too much and argues over how she should be raised"
+        },
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she worries too much and argues over how she should be raised"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Includes the gold pairing with Tracy, plus an extra pairing with Charles. Captures excessive worry but understates how micromanaged Anna feels."
+    },
+    {
+      "id": "family_therapy/022/merged__row19",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "feels he provides financially but leaves her alone with the emotional and disciplinary parenting",
+          "attitude": "longing for partnership"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he works and provides for the family but she needs to know he has her back"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between financial provision and wanting support, without specifying the emotional and disciplinary parenting burden."
+    },
+    {
+      "id": "family_therapy/022/merged__row26",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "believes they fundamentally want the same positive outcome",
+          "attitude": "collaborative and warm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "their objectives and wishes for the family are similar"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Charles and nearly exactly restates their shared goals."
+    },
+    {
+      "id": "family_therapy/022/merged__row40",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "acknowledges that her physiological state makes her unapproachable to him",
+          "attitude": "accountable and empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "she becomes combative and unapproachable when angry and needs to learn to control her emotions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures that anger makes Tracy unapproachable, but names the therapist rather than Charles and omits the physical escalation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2741,
+      "attempts": 1,
+      "promptChars": 8862,
+      "inputTokens": 2448,
+      "cachedTokens": 128,
+      "outputTokens": 413,
+      "reasoningTokens": 0,
+      "costUsd": 0.001192368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6923,
+        "attempts": 1,
+        "promptChars": 4928,
+        "inputTokens": 1274,
+        "cachedTokens": 0,
+        "outputTokens": 443,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

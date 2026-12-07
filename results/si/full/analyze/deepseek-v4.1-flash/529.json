@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 529,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用'不告诉你'保持神秘感和距离，测试用户是否过于急切",
+    "原因": "用户连续追问加班、吃饭等私人问题，还开玩笑说'怕我来找你'，让对方感到被过度关注，用回避来降温",
+    "情绪态度": "略带防备、敷衍，用'呵呵'和'不告诉你'表达不想深入",
+    "社交意图": "情感维护、自我保护，避免显得太主动或给对方错误期待",
+    "沟通策略": "轻松化解，不再追问私人问题，用自嘲或转移话题降低对方防备",
+    "回复": "哈哈那我不问了，聊点别的"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了回避和保持距离的信号，但“测试对方是否急切”缺乏依据，未考虑玩笑式回避的可能，回复也只提出换话题，没有接上具体话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1691,
+      "attempts": 1,
+      "promptChars": 685,
+      "inputTokens": 426,
+      "cachedTokens": 256,
+      "outputTokens": 133,
+      "reasoningTokens": 0,
+      "costUsd": 0.000106068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3215,
+        "attempts": 1,
+        "promptChars": 1115,
+        "inputTokens": 863,
+        "cachedTokens": 0,
+        "outputTokens": 115,
+        "reasoningTokens": 0,
+        "costUsd": 0.002876,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

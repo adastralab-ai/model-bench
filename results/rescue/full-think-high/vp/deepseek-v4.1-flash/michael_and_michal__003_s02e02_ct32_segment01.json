@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/003_s02e02_ct32_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is entirely passive and refuses to take the first step in intimacy",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he never initiates affection or takes the first step; she has to carry the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his failure to take the first step in intimacy; carrying the whole relationship is slightly broader."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row9",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is a potential source of anger and criticism, making engagement feel risky",
+          "attitude": "fearful and avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is often angry or upset with him and expects him to initiate sex/affection"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the concern about her anger but treats it as frequent rather than feared and misses why engagement feels risky."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row14",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she frequently shoots down his attempts to converse",
+          "attitude": "discouraged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she shoots down or dismisses his attempts to start conversations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures his view that she dismisses his attempts to start conversations."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row27",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she constantly unloads negativity on him the moment he arrives",
+          "attitude": "overwhelmed and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she always tells him about something terrible that happened and is negative/complaining when he comes home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the recurring negativity and that it happens when he comes home."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8197,
+      "attempts": 1,
+      "promptChars": 6019,
+      "inputTokens": 1784,
+      "cachedTokens": 128,
+      "outputTokens": 1812,
+      "reasoningTokens": 1439,
+      "costUsd": 0.002671968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10807,
+        "attempts": 1,
+        "promptChars": 4121,
+        "inputTokens": 1109,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.006721,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

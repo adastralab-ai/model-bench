@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/008_s01e09_ct36_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believed initially that she needed the therapy more than he did",
+          "attitude": "somewhat dismissive of his own role"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is the one who needs this therapy more than he does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures who he thought needed therapy more, but omits that this was his initial view."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row2",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "used to think she was the sole source of their relational problems",
+          "attitude": "blaming but now reflecting critically on that blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is the one with all the problems and he has no major issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his one-sided blame but does not mark it as a past belief."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row3",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "has released his previous feelings of resentment toward her",
+          "attitude": "forgiving and open"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "he came in carrying resentment and ill will toward her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies his prior resentment but misses the main point: he has let it go."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row6",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "wants her to feel completely safe and supported by him",
+          "attitude": "protective and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needed to trust him and feel that he has her back"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures trust and support, though it frames them as her need rather than his wish to reassure her."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row7",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes their relational bond is now indestructible",
+          "attitude": "deeply committed and trusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "their relationship is unbreakable and nothing can come between them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his belief that their bond is unbreakable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2751,
+      "attempts": 1,
+      "promptChars": 6533,
+      "inputTokens": 1960,
+      "cachedTokens": 128,
+      "outputTokens": 434,
+      "reasoningTokens": 0,
+      "costUsd": 0.001071168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6941,
+        "attempts": 1,
+        "promptChars": 4240,
+        "inputTokens": 1209,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.007871,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

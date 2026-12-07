@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1225,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "拒绝邀请但留有余地",
+    "原因": "对方愿意见面但不想主动赴约，可能希望用户来龙岩或另约地点",
+    "情绪态度": "有些抗拒但并非完全排斥，带点小任性",
+    "社交意图": "推进见面，保持对话主动权",
+    "沟通策略": "顺势引导，反将一军让对方提议",
+    "回复": "那你说去哪？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 0,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "抓住了对方不排斥见面但拒绝这次邀约，却无据推测对方想换地点、把抗拒解读为任性，并在明确被拒后继续追问，容易增加压力。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4115,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 723,
+      "cachedTokens": 0,
+      "outputTokens": 145,
+      "reasoningTokens": 0,
+      "costUsd": 0.004344,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6454,
+        "attempts": 1,
+        "promptChars": 1049,
+        "inputTokens": 802,
+        "cachedTokens": 0,
+        "outputTokens": 215,
+        "reasoningTokens": 118,
+        "costUsd": 0.003754,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

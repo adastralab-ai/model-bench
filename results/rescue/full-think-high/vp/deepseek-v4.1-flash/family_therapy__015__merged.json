@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/015/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/015/merged__row1",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "envisions him participating normally",
+          "attitude": "positive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill and Jane",
+          "viewpoint": "they would be up together sharing a positive breakfast routine and talking about their plans"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The shared breakfast routine captures Bill participating normally, though the prediction also includes Jane."
+    },
+    {
+      "id": "family_therapy/015/merged__row9",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "admires her and wishes her relief from exhaustion",
+          "attitude": "fond"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "she is always up before him and would be smiling, rested, and affectionate"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Imagining Jane rested captures Bill's wish for her relief, but his admiration is less explicit."
+    },
+    {
+      "id": "family_therapy/015/merged__row31",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "Jane works hard and does all the housework",
+          "attitude": "appreciative and feeling it is unfair to her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "she works all day and then has to deal with all the housework herself, which is unfair"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Jane's full workday, her sole responsibility for the housework, and Bill's sense that this is unfair."
+    },
+    {
+      "id": "family_therapy/015/merged__row56",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe needs to attend school consistently",
+          "attitude": "encouraging and establishing practical expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "he would get up and go to school every day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Going to school every day captures the expectation of consistent attendance, though the need is implicit."
+    },
+    {
+      "id": "family_therapy/015/merged__row66",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "sees his dad as moping around the house all the time",
+          "attitude": "bothered and weighed down by his dad's sadness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "he mopes around the house all the time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Joe's view that Bill mopes around the house all the time."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8390,
+      "attempts": 1,
+      "promptChars": 7699,
+      "inputTokens": 2188,
+      "cachedTokens": 128,
+      "outputTokens": 1733,
+      "reasoningTokens": 1378,
+      "costUsd": 0.002698368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10256,
+        "attempts": 1,
+        "promptChars": 4399,
+        "inputTokens": 1171,
+        "cachedTokens": 0,
+        "outputTokens": 433,
+        "reasoningTokens": 0,
+        "costUsd": 0.007256,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

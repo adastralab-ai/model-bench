@@ -1,0 +1,1841 @@
+{
+  "task": "rpp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "merged__row1",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row3",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row5",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cross_generational_coalition",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row7",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "escalation_conflict",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row9",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row11",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row12",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row14",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row16",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row19",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row21",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row23",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row24",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row26",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row28",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mutual_disengagement",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row32",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "mutual_disengagement",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row34",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row36",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row38",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row39",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row41",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row42",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row44",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row45",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row50",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row55",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row57",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row58",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row60",
+      "gold": "mixed_transition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row61",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row62",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row64",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row66",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row68",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row70",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row71",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row73",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row75",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "mutual_disengagement",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row76",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row78",
+      "gold": "mixed_transition",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row79",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row81",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row83",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row85",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row87",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row89",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row91",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row93",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row95",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row97",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row99",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row101",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row103",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row104",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row106",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row108",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row110",
+      "gold": "repair_softening",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row112",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2317,
+      "attempts": 1,
+      "promptChars": 4450,
+      "inputTokens": 1001,
+      "cachedTokens": 768,
+      "outputTokens": 77,
+      "reasoningTokens": 0,
+      "costUsd": 0.000166908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2718,
+      "attempts": 1,
+      "promptChars": 5156,
+      "inputTokens": 1189,
+      "cachedTokens": 1024,
+      "outputTokens": 89,
+      "reasoningTokens": 0,
+      "costUsd": 0.000162444,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7049,
+      "attempts": 1,
+      "promptChars": 5776,
+      "inputTokens": 1362,
+      "cachedTokens": 1152,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.000188712,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2300,
+      "attempts": 1,
+      "promptChars": 6283,
+      "inputTokens": 1513,
+      "cachedTokens": 1280,
+      "outputTokens": 84,
+      "reasoningTokens": 0,
+      "costUsd": 0.00017838,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2656,
+      "attempts": 1,
+      "promptChars": 6883,
+      "inputTokens": 1682,
+      "cachedTokens": 1536,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.000163416,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3073,
+      "attempts": 1,
+      "promptChars": 7467,
+      "inputTokens": 1846,
+      "cachedTokens": 1664,
+      "outputTokens": 102,
+      "reasoningTokens": 0,
+      "costUsd": 0.000186984,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2669,
+      "attempts": 1,
+      "promptChars": 7636,
+      "inputTokens": 1900,
+      "cachedTokens": 1664,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000189984,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2452,
+      "attempts": 1,
+      "promptChars": 8056,
+      "inputTokens": 2031,
+      "cachedTokens": 1792,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000195252,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2614,
+      "attempts": 1,
+      "promptChars": 8669,
+      "inputTokens": 2200,
+      "cachedTokens": 2048,
+      "outputTokens": 90,
+      "reasoningTokens": 0,
+      "costUsd": 0.000165888,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1855,
+      "attempts": 1,
+      "promptChars": 9578,
+      "inputTokens": 2468,
+      "cachedTokens": 2304,
+      "outputTokens": 83,
+      "reasoningTokens": 0,
+      "costUsd": 0.000162624,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2956,
+      "attempts": 1,
+      "promptChars": 10194,
+      "inputTokens": 2652,
+      "cachedTokens": 2432,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000201792,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2054,
+      "attempts": 1,
+      "promptChars": 10964,
+      "inputTokens": 2866,
+      "cachedTokens": 2688,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.000200328,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2850,
+      "attempts": 1,
+      "promptChars": 11148,
+      "inputTokens": 2923,
+      "cachedTokens": 2688,
+      "outputTokens": 88,
+      "reasoningTokens": 0,
+      "costUsd": 0.000192228,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2992,
+      "attempts": 1,
+      "promptChars": 11879,
+      "inputTokens": 3124,
+      "cachedTokens": 2944,
+      "outputTokens": 89,
+      "reasoningTokens": 0,
+      "costUsd": 0.000178464,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3518,
+      "attempts": 1,
+      "promptChars": 12459,
+      "inputTokens": 3283,
+      "cachedTokens": 3072,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.000192132,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2317,
+      "attempts": 1,
+      "promptChars": 13219,
+      "inputTokens": 3494,
+      "cachedTokens": 3328,
+      "outputTokens": 84,
+      "reasoningTokens": 0,
+      "costUsd": 0.000170568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5934,
+      "attempts": 1,
+      "promptChars": 13708,
+      "inputTokens": 3633,
+      "cachedTokens": 3456,
+      "outputTokens": 84,
+      "reasoningTokens": 0,
+      "costUsd": 0.000174636,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5132,
+      "attempts": 1,
+      "promptChars": 14570,
+      "inputTokens": 3865,
+      "cachedTokens": 3712,
+      "outputTokens": 89,
+      "reasoningTokens": 0,
+      "costUsd": 0.000174972,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2474,
+      "attempts": 1,
+      "promptChars": 15019,
+      "inputTokens": 4005,
+      "cachedTokens": 3840,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.00019134,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 52116,
+      "attempts": 1,
+      "promptChars": 15661,
+      "inputTokens": 4192,
+      "cachedTokens": 3968,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000200208,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2629,
+      "attempts": 1,
+      "promptChars": 15901,
+      "inputTokens": 4263,
+      "cachedTokens": 4096,
+      "outputTokens": 98,
+      "reasoningTokens": 0,
+      "costUsd": 0.000192276,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4049,
+      "attempts": 1,
+      "promptChars": 16481,
+      "inputTokens": 4423,
+      "cachedTokens": 4224,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.000218244,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3197,
+      "attempts": 1,
+      "promptChars": 16761,
+      "inputTokens": 4502,
+      "cachedTokens": 4352,
+      "outputTokens": 102,
+      "reasoningTokens": 0,
+      "costUsd": 0.000193512,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2763,
+      "attempts": 1,
+      "promptChars": 17314,
+      "inputTokens": 4663,
+      "cachedTokens": 4480,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.00021138,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3159,
+      "attempts": 1,
+      "promptChars": 17664,
+      "inputTokens": 4753,
+      "cachedTokens": 4608,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.000181548,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3322,
+      "attempts": 1,
+      "promptChars": 19444,
+      "inputTokens": 5267,
+      "cachedTokens": 5120,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.00018762,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2928,
+      "attempts": 1,
+      "promptChars": 21391,
+      "inputTokens": 5821,
+      "cachedTokens": 5632,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000203292,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2945,
+      "attempts": 1,
+      "promptChars": 22344,
+      "inputTokens": 6080,
+      "cachedTokens": 5888,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.000211728,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2931,
+      "attempts": 1,
+      "promptChars": 22647,
+      "inputTokens": 6161,
+      "cachedTokens": 6016,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000200796,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2283,
+      "attempts": 1,
+      "promptChars": 23134,
+      "inputTokens": 6310,
+      "cachedTokens": 6144,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.000210264,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2954,
+      "attempts": 1,
+      "promptChars": 23550,
+      "inputTokens": 6416,
+      "cachedTokens": 6272,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.000222432,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3824,
+      "attempts": 1,
+      "promptChars": 23986,
+      "inputTokens": 6523,
+      "cachedTokens": 6272,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000222132,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3606,
+      "attempts": 1,
+      "promptChars": 24505,
+      "inputTokens": 6685,
+      "cachedTokens": 6528,
+      "outputTokens": 93,
+      "reasoningTokens": 0,
+      "costUsd": 0.000197868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3756,
+      "attempts": 1,
+      "promptChars": 25096,
+      "inputTokens": 6858,
+      "cachedTokens": 6656,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000213336,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3977,
+      "attempts": 1,
+      "promptChars": 25890,
+      "inputTokens": 7071,
+      "cachedTokens": 6912,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.000212772,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2412,
+      "attempts": 1,
+      "promptChars": 26544,
+      "inputTokens": 7255,
+      "cachedTokens": 7040,
+      "outputTokens": 96,
+      "reasoningTokens": 0,
+      "costUsd": 0.00022194,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3673,
+      "attempts": 1,
+      "promptChars": 26952,
+      "inputTokens": 7353,
+      "cachedTokens": 7168,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000207708,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2657,
+      "attempts": 1,
+      "promptChars": 27578,
+      "inputTokens": 7539,
+      "cachedTokens": 7296,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.000247476,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3196,
+      "attempts": 1,
+      "promptChars": 28051,
+      "inputTokens": 7687,
+      "cachedTokens": 7552,
+      "outputTokens": 91,
+      "reasoningTokens": 0,
+      "costUsd": 0.000195012,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3264,
+      "attempts": 1,
+      "promptChars": 28219,
+      "inputTokens": 7743,
+      "cachedTokens": 7552,
+      "outputTokens": 104,
+      "reasoningTokens": 0,
+      "costUsd": 0.000227412,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3422,
+      "attempts": 1,
+      "promptChars": 28682,
+      "inputTokens": 7877,
+      "cachedTokens": 7680,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.00023598,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4638,
+      "attempts": 1,
+      "promptChars": 28943,
+      "inputTokens": 7962,
+      "cachedTokens": 7808,
+      "outputTokens": 100,
+      "reasoningTokens": 0,
+      "costUsd": 0.000213048,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4025,
+      "attempts": 1,
+      "promptChars": 29573,
+      "inputTokens": 8134,
+      "cachedTokens": 7936,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.000237816,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3987,
+      "attempts": 1,
+      "promptChars": 30225,
+      "inputTokens": 8319,
+      "cachedTokens": 8064,
+      "outputTokens": 105,
+      "reasoningTokens": 0,
+      "costUsd": 0.000250884,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3000,
+      "attempts": 1,
+      "promptChars": 30942,
+      "inputTokens": 8509,
+      "cachedTokens": 8320,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.00021702,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4329,
+      "attempts": 1,
+      "promptChars": 31590,
+      "inputTokens": 8687,
+      "cachedTokens": 8448,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000235188,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2890,
+      "attempts": 1,
+      "promptChars": 32766,
+      "inputTokens": 8975,
+      "cachedTokens": 8832,
+      "outputTokens": 90,
+      "reasoningTokens": 0,
+      "costUsd": 0.000203892,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3764,
+      "attempts": 1,
+      "promptChars": 33209,
+      "inputTokens": 9110,
+      "cachedTokens": 8960,
+      "outputTokens": 92,
+      "reasoningTokens": 0,
+      "costUsd": 0.00020916,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3260,
+      "attempts": 1,
+      "promptChars": 33596,
+      "inputTokens": 9231,
+      "cachedTokens": 9088,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000218628,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3296,
+      "attempts": 1,
+      "promptChars": 34112,
+      "inputTokens": 9388,
+      "cachedTokens": 9216,
+      "outputTokens": 89,
+      "reasoningTokens": 0,
+      "costUsd": 0.000213696,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3417,
+      "attempts": 1,
+      "promptChars": 34464,
+      "inputTokens": 9503,
+      "cachedTokens": 9344,
+      "outputTokens": 87,
+      "reasoningTokens": 0,
+      "costUsd": 0.000208164,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2653,
+      "attempts": 1,
+      "promptChars": 34884,
+      "inputTokens": 9632,
+      "cachedTokens": 9472,
+      "outputTokens": 90,
+      "reasoningTokens": 0,
+      "costUsd": 0.000212832,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3755,
+      "attempts": 1,
+      "promptChars": 35406,
+      "inputTokens": 9784,
+      "cachedTokens": 9600,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000234,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3788,
+      "attempts": 1,
+      "promptChars": 35752,
+      "inputTokens": 9897,
+      "cachedTokens": 9728,
+      "outputTokens": 94,
+      "reasoningTokens": 0,
+      "costUsd": 0.000221868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4291,
+      "attempts": 1,
+      "promptChars": 35924,
+      "inputTokens": 9953,
+      "cachedTokens": 9728,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.000249468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3969,
+      "attempts": 1,
+      "promptChars": 36390,
+      "inputTokens": 10092,
+      "cachedTokens": 9856,
+      "outputTokens": 100,
+      "reasoningTokens": 0,
+      "costUsd": 0.000249936,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3190,
+      "attempts": 1,
+      "promptChars": 36828,
+      "inputTokens": 10229,
+      "cachedTokens": 9984,
+      "outputTokens": 87,
+      "reasoningTokens": 0,
+      "costUsd": 0.000237804,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3638,
+      "attempts": 1,
+      "promptChars": 37255,
+      "inputTokens": 10362,
+      "cachedTokens": 10112,
+      "outputTokens": 97,
+      "reasoningTokens": 0,
+      "costUsd": 0.000252072,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2763,
+      "attempts": 1,
+      "promptChars": 37797,
+      "inputTokens": 10511,
+      "cachedTokens": 10368,
+      "outputTokens": 86,
+      "reasoningTokens": 0,
+      "costUsd": 0.000208308,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

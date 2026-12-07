@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/025/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/025/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he was able to listen and understand her",
+          "attitude": "appreciative and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Therapist",
+          "viewpoint": "the therapist's guidance helped her make meaningful progress in communication with her husband"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes improved communication but credits the therapist instead of identifying Tracy's appreciation that Charles listened and understood."
+    },
+    {
+      "id": "family_therapy/025/merged__row18",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "her mother's boundaries are just arbitrary tools of dominance",
+          "attitude": "hostile and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "Tracy is controlling and tries to dominate Anna"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Anna's view that Tracy seeks to dominate her, without specifying that Anna sees the boundaries as arbitrary."
+    },
+    {
+      "id": "family_therapy/025/merged__row34",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he and Tracy are only struggling because of her",
+          "attitude": "guilty and burdensome"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "Anna feels she is a burden and the cause of her parents' problems, including being in counseling"
+        },
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "Anna feels she is a burden and the cause of her parents' problems, including being in counseling"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Recovers the gold pairing and Anna's belief that she causes her parents' struggles; adds Tracy as an extra target."
+    },
+    {
+      "id": "family_therapy/025/merged__row54",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "perceives her mother as primarily lashing out rather than trying to know her",
+          "attitude": "hurt but desiring closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "Tracy lashes out at Anna instead of spending quality time with her, and they lack the close relationship Anna has with her father"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between Tracy lashing out and Anna wanting more time and closeness with her."
+    },
+    {
+      "id": "family_therapy/025/merged__row72",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "believes she unfairly placed all the blame on him for the communication breakdown",
+          "attitude": "hurt but willing to repair"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "Tracy unfairly placed the full blame on Charles for the conflict, which hurt him, though he believes they can move forward together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Charles's sense that Tracy unfairly blamed him alone, his hurt, and his willingness to repair things."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15080,
+      "attempts": 1,
+      "promptChars": 9957,
+      "inputTokens": 2633,
+      "cachedTokens": 0,
+      "outputTokens": 799,
+      "reasoningTokens": 0,
+      "costUsd": 0.019884,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8672,
+        "attempts": 1,
+        "promptChars": 5114,
+        "inputTokens": 1308,
+        "cachedTokens": 0,
+        "outputTokens": 449,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/008_s03e18_ct85_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row1",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he opened up about sensitive topics",
+          "attitude": "respectful of his vulnerability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he was open and vulnerable when discussing his employment and feelings about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean opening up about a sensitive topic."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row5",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is putting in genuine effort to be honest",
+          "attitude": "appreciative and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is being honest about her underlying issues and their communication is more patient"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's honest engagement with her underlying issues."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row9",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "they are now capable of deeper, real dialogue",
+          "attitude": "hopeful and engaged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "they are having a real dialogue about resentments, not just her being mad"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the deeper dialogue through the concrete example of discussing resentments."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row11",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "his boundary matters before she speaks about him",
+          "attitude": "respectful and cautious"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Misses that Erica checks with Sean before speaking about him."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row13",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he withholds his true loving feelings from people",
+          "attitude": "encouraging him to be more open"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he had a nice sentiment but did not say it directly to his son; he should have told him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unspoken affection and encouragement to share it, but not the broader pattern."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15853,
+      "attempts": 1,
+      "promptChars": 8152,
+      "inputTokens": 2398,
+      "cachedTokens": 128,
+      "outputTokens": 3083,
+      "reasoningTokens": 2662,
+      "costUsd": 0.004381368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6116,
+        "attempts": 1,
+        "promptChars": 4183,
+        "inputTokens": 1160,
+        "cachedTokens": 0,
+        "outputTokens": 453,
+        "reasoningTokens": 0,
+        "costUsd": 0.0074285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

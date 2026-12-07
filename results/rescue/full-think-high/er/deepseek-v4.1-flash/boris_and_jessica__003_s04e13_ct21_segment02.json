@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/003_s04e13_ct21_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row30",
+      "gold": {
+        "emotion": "feels unsafe and anticipates conflict based on past patterns",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels worn down and defeated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures the toll of repeated conflict but misses feeling unsafe and expecting it to recur."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row37",
+      "gold": {
+        "emotion": "feels desperate for her to truly see and validate his reality",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels frustrated and misunderstood",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling misunderstood closely matches the need to be seen, though it misses the plea for validation."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row38",
+      "gold": {
+        "emotion": "feels helpless and desperate to alleviate his suffering",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels desperate and guilty",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures desperation, but guilt replaces helplessness and the focus on relieving his pain is missing."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row39",
+      "gold": {
+        "emotion": "feels overwhelmed by the inability to fix the situation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels helpless and discouraged",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Helplessness fits being unable to fix the situation; discouragement is less precise than feeling overwhelmed."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row40",
+      "gold": {
+        "emotion": "feels profound guilt and inadequacy as a supportive partner",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels guilty and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Guilt and inadequacy match both core emotions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6850,
+      "attempts": 1,
+      "promptChars": 6992,
+      "inputTokens": 2057,
+      "cachedTokens": 128,
+      "outputTokens": 1254,
+      "reasoningTokens": 908,
+      "costUsd": 0.002084268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9646,
+        "attempts": 1,
+        "promptChars": 3408,
+        "inputTokens": 942,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005684,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

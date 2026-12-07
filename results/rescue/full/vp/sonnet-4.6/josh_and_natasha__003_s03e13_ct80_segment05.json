@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "wants deeper emotional intimacy and sharing",
+          "attitude": "longing for connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "he wants to share his therapy insights with her privately and intimately"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's desire for private emotional sharing with Natasha."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row3",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she is closed off to emotional processing",
+          "attitude": "frustrated and slightly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is not open to having intimate emotional conversations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's view that Natasha isn't open to these conversations."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row6",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes she avoids deep conversations with him at home",
+          "attitude": "guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Natasha",
+          "viewpoint": "she acknowledges she avoids difficult conversations at home, falling back into a routine of avoidance"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures her avoidance at home, but the gold target is Josh, not Natasha herself."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row16",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "projects catastrophic outcomes onto normal conflicts with him",
+          "attitude": "overly guarded and fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Natasha",
+          "viewpoint": "she treats any conflict as catastrophic due to years of past traumatic conflict"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures her tendency to catastrophize conflict, but misses Josh as the target."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row22",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "feels uncertain about the security of their engagement",
+          "attitude": "anxious about the future"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "their future marriage is uncertain and conditional, not a guaranteed outcome"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the uncertainty about marriage, though it is less explicit about Natasha's personal anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12240,
+      "attempts": 1,
+      "promptChars": 6983,
+      "inputTokens": 2121,
+      "cachedTokens": 0,
+      "outputTokens": 751,
+      "reasoningTokens": 0,
+      "costUsd": 0.017628,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7528,
+        "attempts": 1,
+        "promptChars": 4213,
+        "inputTokens": 1147,
+        "cachedTokens": 0,
+        "outputTokens": 566,
+        "reasoningTokens": 95,
+        "costUsd": 0.008526,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

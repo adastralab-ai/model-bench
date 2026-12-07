@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 12,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "想被重视，获得一点回应和关注",
+    "原因": "你一直简短回复并说要睡，她好奇又怕被冷落",
+    "情绪态度": "半撒娇半失落，带试探",
+    "社交意图": "情感维护，同时守住休息边界",
+    "沟通策略": "安抚情绪，简短承诺，结束对话",
+    "回复": "晚安，明天好好聊。"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "回复用晚安接住了对方的失落，但“明天好好聊”在用户尚未表明愿意继续深入交流时作了承诺，没有给含蓄回应留出余地。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2759,
+      "attempts": 1,
+      "promptChars": 912,
+      "inputTokens": 600,
+      "cachedTokens": 384,
+      "outputTokens": 326,
+      "reasoningTokens": 251,
+      "costUsd": 0.000229152,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10500,
+        "attempts": 1,
+        "promptChars": 1256,
+        "inputTokens": 978,
+        "cachedTokens": 0,
+        "outputTokens": 193,
+        "reasoningTokens": 101,
+        "costUsd": 0.003886,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

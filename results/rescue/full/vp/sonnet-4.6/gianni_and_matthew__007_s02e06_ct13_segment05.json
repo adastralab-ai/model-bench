@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/007_s02e06_ct13_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row5",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he does not fully grasp my emotional experience",
+          "attitude": "longing to be understood"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew never gave closure on past issues, leaving Gianni with unresolved feelings he keeps returning to"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing, but lack of closure is different from feeling that Matthew does not understand what Gianni went through."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row26",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "his desire to leave was justified",
+          "attitude": "forgiving and unresentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is not blameworthy for wanting to leave the difficult situation, as Matthew would have done the same"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Matthew does not blame Gianni for wanting to leave."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row32",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he suffered immensely through my actions",
+          "attitude": "sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni's experience of the situation was likely even worse than Matthew's own, which was already very bad"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's recognition of Gianni's suffering, but does not explicitly connect it to Matthew's actions."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row34",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "staying when he could have left demonstrated profound strength",
+          "attitude": "admiring and deeply appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is strong for staying in the situation rather than escaping it, which Matthew himself would not have been able to do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Matthew's admiration for the strength Gianni showed by staying."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row35",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he endured trauma out of deep care for me",
+          "attitude": "loved and grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni deeply cares about Matthew, as evidenced by enduring so much for his sake"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately connects what Gianni endured with how deeply he cares about Matthew."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13569,
+      "attempts": 1,
+      "promptChars": 7294,
+      "inputTokens": 2189,
+      "cachedTokens": 0,
+      "outputTokens": 840,
+      "reasoningTokens": 0,
+      "costUsd": 0.019167,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8186,
+        "attempts": 1,
+        "promptChars": 4151,
+        "inputTokens": 1152,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

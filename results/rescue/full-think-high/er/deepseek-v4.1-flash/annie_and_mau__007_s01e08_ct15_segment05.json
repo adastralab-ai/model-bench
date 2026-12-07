@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/007_s01e08_ct15_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row17",
+      "gold": {
+        "emotion": "feels a stark sense of disconnection from her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels disconnected and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Directly captures the disconnection; resignation is an added nuance."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row25",
+      "gold": {
+        "emotion": "feels an overwhelming wave of hopelessness and surrender",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and fed up",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Being fed up suggests giving up, but hurt and frustration miss the central hopelessness."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row33",
+      "gold": {
+        "emotion": "feels wrongly accused and lashes out in frustration",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry and defensive",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Defensive anger closely captures the frustration of feeling wrongly accused."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row41",
+      "gold": {
+        "emotion": "feels the painful, unvarnished truth of her rejection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels rejected and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures rejection and his resigned acknowledgment of it."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row50",
+      "gold": {
+        "emotion": "feels a paradoxical mix of love and an absolute refusal to be treated poorly",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and ambivalent",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures mixed feelings and upset, but misses both the love and the firm refusal to accept mistreatment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9060,
+      "attempts": 1,
+      "promptChars": 8356,
+      "inputTokens": 2539,
+      "cachedTokens": 128,
+      "outputTokens": 1716,
+      "reasoningTokens": 1306,
+      "costUsd": 0.002783268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9995,
+        "attempts": 1,
+        "promptChars": 3254,
+        "inputTokens": 921,
+        "cachedTokens": 0,
+        "outputTokens": 357,
+        "reasoningTokens": 0,
+        "costUsd": 0.005412,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

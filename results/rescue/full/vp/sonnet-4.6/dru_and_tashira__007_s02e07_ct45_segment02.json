@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/007_s02e07_ct45_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row2",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is brushing off her experience",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he was unsupportive and dismissive after the session, and does not believe her because he idealizes her dad"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Dru brushes off her experience, with added context from the turn."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row7",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she might think he is avoiding her dad",
+          "attitude": "concerned about her judgment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he is worried she feels abandoned or unsupported by him regarding her father, and he wants her to know he is listening and trying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures his concern about her perception but misses that she might think he is avoiding her dad."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row21",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he gets to live a carefree life while she carries the emotional burden",
+          "attitude": "resentful of the inequity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he minimizes what happened, moves on as if it didn't matter, and leaves her to cope with the pain alone while he lives unburdened"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between his carefree life and her carrying the pain alone."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10090,
+      "attempts": 1,
+      "promptChars": 5907,
+      "inputTokens": 1796,
+      "cachedTokens": 0,
+      "outputTokens": 602,
+      "reasoningTokens": 0,
+      "costUsd": 0.014418,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5502,
+        "attempts": 1,
+        "promptChars": 3380,
+        "inputTokens": 942,
+        "cachedTokens": 0,
+        "outputTokens": 303,
+        "reasoningTokens": 0,
+        "costUsd": 0.004914,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

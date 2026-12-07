@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "lauren_and_sarah/003_s01e04_ct07_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row5",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "perceives Lauren as merely accommodating rather than genuinely desiring",
+          "attitude": "unfulfilled and slightly rejecting of mere compliance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she says yes but is not actually into it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the distinction between agreeing and genuinely wanting it."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row9",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "experiences Sarah as overly critical of her efforts",
+          "attitude": "hurt and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "she continually blames me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Repeated blame conveys the perceived criticism, though it does not specify criticism of Lauren's efforts."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row25",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "saw Lauren become open and solution-oriented",
+          "attitude": "appreciative and pleasantly surprised"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she was no longer defensive and became open to a solution, even considering dating men"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lauren's shift from defensiveness to openness and problem-solving."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row33",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "sees Lauren as incapable of meeting her current energetic state",
+          "attitude": "frustrated but recognizing her partner's limit"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she cannot match or roll with my energy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches Sarah's sense that Lauren cannot meet her energy in the moment."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row36",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "wants Lauren to match her spontaneous, energetic desire",
+          "attitude": "longing and requesting mutual passion"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she is not as excited to have sex with me as I am with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the mismatch in sexual excitement but leaves Sarah's wish for mutual desire implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9231,
+      "attempts": 1,
+      "promptChars": 8219,
+      "inputTokens": 2434,
+      "cachedTokens": 128,
+      "outputTokens": 1751,
+      "reasoningTokens": 1354,
+      "costUsd": 0.002793768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7701,
+        "attempts": 1,
+        "promptChars": 4149,
+        "inputTokens": 1148,
+        "cachedTokens": 0,
+        "outputTokens": 464,
+        "reasoningTokens": 0,
+        "costUsd": 0.0075085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

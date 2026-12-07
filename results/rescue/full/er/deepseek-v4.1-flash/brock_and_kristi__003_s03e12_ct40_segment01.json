@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row10",
+      "gold": {
+        "emotion": "feels pained remembering the breach",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels detached and resigned while recounting painful events",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the painful memory but substitutes detachment and resignation for felt hurt."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row13",
+      "gold": {
+        "emotion": "feels empowered and autonomous despite guilt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted, guilty yet empowered",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both the guilt and the sense of empowerment."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row16",
+      "gold": {
+        "emotion": "feels exhausted but compliant",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels subdued and cautiously relieved",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Subdued fits the weary tone, but cautious relief is not the same as going along with the plan."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row25",
+      "gold": {
+        "emotion": "feels oddly grateful for the rupture and deeply convicted about its meaning",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reflective and bittersweetly grateful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Bittersweet gratitude is close, but reflection misses her conviction about what the rupture meant."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row28",
+      "gold": {
+        "emotion": "feels paradoxically proud of having forced the system to change despite the damage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels proud and self-assured",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the pride but misses the paradox of feeling proud despite the damage."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2432,
+      "attempts": 1,
+      "promptChars": 7657,
+      "inputTokens": 2244,
+      "cachedTokens": 128,
+      "outputTokens": 368,
+      "reasoningTokens": 0,
+      "costUsd": 0.001077168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5511,
+        "attempts": 1,
+        "promptChars": 3572,
+        "inputTokens": 998,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005746,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/009_s03e18_ct78_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "unsafe to trust",
+          "attitude": "guarded and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "he does not trust her, causing part of him to emotionally withdraw and run from the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his distrust of Kristi and his protective withdrawal."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row16",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "demanding and withholding",
+          "attitude": "resentful of the ultimatum"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he issued a coercive ultimatum — commit his way or he withholds his heart — which she views as a violation of her integrity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the demand for commitment and the threat to withhold emotional openness."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row19",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "playing cruel games",
+          "attitude": "accusing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his behavior — demanding commitment then rejecting it when she complied — was cruel"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Identifies the behavior Kristi considers cruel."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row26",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "capable of abandoning him easily",
+          "attitude": "fearful of her independence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she demonstrated she has the power to move on and forget about him, which felt threatening and destabilizing to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Brock's fear that Kristi can move on and leave him behind."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row41",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "soulmate and partner",
+          "attitude": "deeply loving and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she loves him deeply and permanently, commits to caring for him and doing the slow work of repair, even though she cannot promise him freedom from pain or fear"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Her enduring love and commitment to care and repair convey the soulmate and partner view."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14814,
+      "attempts": 1,
+      "promptChars": 8568,
+      "inputTokens": 2602,
+      "cachedTokens": 0,
+      "outputTokens": 874,
+      "reasoningTokens": 0,
+      "costUsd": 0.020916,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7548,
+        "attempts": 1,
+        "promptChars": 4667,
+        "inputTokens": 1298,
+        "cachedTokens": 0,
+        "outputTokens": 463,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

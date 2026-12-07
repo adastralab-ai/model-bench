@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/010_s04e16_ct57_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row14",
+      "gold": {
+        "emotion": "feels overshadowed by her energy but acknowledges his own complicity in stepping back",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and self-diminished",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling overshadowed but misses his recognition that he chose to step back."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row21",
+      "gold": {
+        "emotion": "feels a genuine desire to accommodate him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cooperative and slightly chastened",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Cooperation fits her willingness to accommodate him; feeling chastened is unsupported."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row27",
+      "gold": {
+        "emotion": "feels disoriented and baffled by the sudden anger",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and helpless",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Confusion closely captures his bafflement at her sudden anger."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row31",
+      "gold": {
+        "emotion": "desires a shared burden of vulnerability rather than carrying it alone",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-focused and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Resentment hints at frustration with the imbalance, but self-focus misses her wish for mutual vulnerability."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row37",
+      "gold": {
+        "emotion": "feels deeply reconnected and attracted to his assertiveness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pleased and warmly approving",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her warmth toward him but misses the renewed connection and attraction as he speaks up."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2908,
+      "attempts": 1,
+      "promptChars": 7326,
+      "inputTokens": 2248,
+      "cachedTokens": 128,
+      "outputTokens": 381,
+      "reasoningTokens": 0,
+      "costUsd": 0.001093968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6953,
+        "attempts": 1,
+        "promptChars": 3511,
+        "inputTokens": 978,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005656,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

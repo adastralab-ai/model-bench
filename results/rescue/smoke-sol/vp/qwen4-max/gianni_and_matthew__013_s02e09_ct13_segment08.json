@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row5",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have been highly effective",
+          "attitude": "appreciative and crediting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "she has been genuinely helpful and taught him things that helped him understand his substance use"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's appreciation for how therapy helped him understand his substance use."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row12",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his partner's stability directly improves his own mental state",
+          "attitude": "interdependent and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is in a good place now and doing well, which makes Gianni feel good too"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the direct positive effect of Matthew doing well on Gianni's own mood."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he loves his partner more deeply now that past anger is resolved",
+          "attitude": "deeply devoted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he loves him even more than before and believes their relationship is worth it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's deepened love but omits its connection to his past anger subsiding."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row22",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he lacks experience in long-term serious relationships",
+          "attitude": "doubtful of his partner's staying power"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is inexperienced in relationships, this being his first real significant one, so he may not endure future hardships"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's limited experience in serious relationships and Matthew's doubts about his staying power."
+    },
+    {
+      "id": "gianni_and_matthew/013_s02e09_ct13_segment08__row24",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he has already proven his commitment by staying through the worst times",
+          "attitude": "frustrated by the lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his fear that Gianni will leave is unfounded since Gianni stayed through an unacceptable relationship last year"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's view that staying through last year's difficulties already demonstrated his commitment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6352,
+      "attempts": 1,
+      "promptChars": 9105,
+      "inputTokens": 2723,
+      "cachedTokens": null,
+      "outputTokens": 490,
+      "reasoningTokens": 0,
+      "costUsd": 0.002509425,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8500,
+        "attempts": 1,
+        "promptChars": 4734,
+        "inputTokens": 1271,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.007996,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

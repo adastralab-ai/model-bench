@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 84,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方在表达失落和试探，想确认自己在你心里的位置，同时用退让的话保护自尊。",
+    "原因": "你提到昨天下班迟、手机关机，让对方感到被冷落，于是用“我又不是你谁”来掩饰在意和不安。",
+    "情绪态度": "委屈、失落、带点赌气和自我防御，但仍在乎这段关系。",
+    "社交意图": "情感维护，安抚对方情绪并拉近距离。",
+    "沟通策略": "情绪处理，先接住对方的委屈，用温和肯定化解其自我否定。",
+    "回复": "别这么说，我在意你"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方既想确认自己被在意、又以退让保护自尊的矛盾，但策略偏重安抚，回复中的“别这么说”也未直接承接委屈或邀请对方继续表达。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1868,
+      "attempts": 1,
+      "promptChars": 669,
+      "inputTokens": 421,
+      "cachedTokens": 128,
+      "outputTokens": 135,
+      "reasoningTokens": 0,
+      "costUsd": 0.000125334,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4243,
+        "attempts": 1,
+        "promptChars": 1100,
+        "inputTokens": 842,
+        "cachedTokens": 0,
+        "outputTokens": 121,
+        "reasoningTokens": 0,
+        "costUsd": 0.002894,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

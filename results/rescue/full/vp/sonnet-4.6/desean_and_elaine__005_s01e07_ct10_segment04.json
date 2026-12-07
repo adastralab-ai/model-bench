@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/005_s01e07_ct10_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes she is being unreasonable about his obligations",
+          "attitude": "frustrated and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is unreasonably jealous and controlling about him attending a coworker's funeral, making him feel he cannot do anything that involves anyone else"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he sees her objections as unreasonable, but adds stronger labels of jealousy and control."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "views his actions as proof that she is at the bottom of his priority list",
+          "attitude": "resentful and challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is selectively motivated — unwilling to get up early for her but willing to do so for someone at work, which signals misplaced priorities and raises suspicion about his true relationship with that person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that she feels deprioritized, though it does not convey how low she believes she ranks."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row17",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "believes he repeatedly commits offenses he claims to regret",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he repeatedly apologizes for hurtful behavior but then does the exact same thing again, making his apologies meaningless"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures that he repeats the behavior he claims to regret."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row28",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes he is causing her pain by failing to fix things",
+          "attitude": "guilty and retreating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "her needs are impossible for him to meet as a husband, making him feel inadequate and inclined to withdraw rather than continue failing her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures inadequacy and withdrawal, but frames her needs as impossible rather than emphasizing his fear that his failures hurt her."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row38",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "cannot separate his present actions from a long history of disappointments",
+          "attitude": "grievance-holding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he has a long history of breaking his word, and she cannot move past it because every instance is vividly catalogued in her memory"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely captures how a long history of broken promises shapes her view of him now."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 17062,
+      "attempts": 1,
+      "promptChars": 9061,
+      "inputTokens": 2748,
+      "cachedTokens": 0,
+      "outputTokens": 942,
+      "reasoningTokens": 0,
+      "costUsd": 0.022374,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8142,
+        "attempts": 1,
+        "promptChars": 5554,
+        "inputTokens": 1499,
+        "cachedTokens": 0,
+        "outputTokens": 494,
+        "reasoningTokens": 0,
+        "costUsd": 0.008686,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

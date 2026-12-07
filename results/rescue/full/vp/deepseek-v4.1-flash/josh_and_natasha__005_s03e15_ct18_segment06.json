@@ -1,0 +1,125 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/005_s03e15_ct18_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row3",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "relates past loneliness to current feelings in the relationship implicitly",
+          "attitude": "defensive yet insightful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "His mother",
+          "viewpoint": "she was adversarial and kept him from his father"
+        },
+        {
+          "source": "Josh",
+          "target": "His father",
+          "viewpoint": "he was a loving, heroic father who made sure to stay in his life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures the family history but misses Josh's implicit link between past loneliness and his relationship with Natasha."
+    },
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes his emotional reactions toward her are warranted",
+          "attitude": "justified and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "his feelings in their relationship are justified"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's belief that his feelings in the relationship are justified."
+    },
+    {
+      "id": "josh_and_natasha/005_s03e15_ct18_segment06__row12",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "sees him as projecting his difficult relationship with his mother onto her",
+          "attitude": "analytical but defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he may see a parallel with his father and make her a parallel to his mother"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Natasha's view that Josh may cast her in the role of his mother."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2276,
+      "attempts": 1,
+      "promptChars": 5658,
+      "inputTokens": 1584,
+      "cachedTokens": 128,
+      "outputTokens": 277,
+      "reasoningTokens": 0,
+      "costUsd": 0.000769968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5336,
+        "attempts": 1,
+        "promptChars": 4057,
+        "inputTokens": 1066,
+        "cachedTokens": 0,
+        "outputTokens": 301,
+        "reasoningTokens": 0,
+        "costUsd": 0.0056735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

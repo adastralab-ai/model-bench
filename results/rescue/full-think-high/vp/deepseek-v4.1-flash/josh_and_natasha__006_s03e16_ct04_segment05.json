@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/006_s03e16_ct04_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she is not following through on intimacy commitments",
+          "attitude": "frustrated but attempting to be patient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she was not committing to the intimacy and closeness she said she would commit to, and her process is not what he assumed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Josh's concern that Natasha isn't following through on intimacy commitments."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row15",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he dismisses the positive things happening as unimportant",
+          "attitude": "defensive and disappointed in his reaction"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he treats developments in their relationship as ordinary and no big deal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling the developments ordinary and no big deal captures his downplaying of positive changes."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row21",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he expects constant progress and will deem the relationship a failure otherwise",
+          "attitude": "fearful of his expectations"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he is never satisfied and may dismiss all her effort as failure unless she makes weekly progress"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her fear about needing weekly progress, but frames the failure as her effort rather than the relationship."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row31",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her progress is independently important and shouldn't be undercut by his feelings",
+          "attitude": "respectful and accountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "what she went through is important and valid, and his own feelings should not diminish it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Natasha's experience matters in its own right and Josh's feelings shouldn't diminish it."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row34",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "receives his repair and loves him in return",
+          "attitude": "loving and receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "she loves him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her love for Josh but leaves out her acceptance of his repair."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 22154,
+      "attempts": 1,
+      "promptChars": 8927,
+      "inputTokens": 2580,
+      "cachedTokens": 128,
+      "outputTokens": 4599,
+      "reasoningTokens": 4161,
+      "costUsd": 0.006255168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8051,
+        "attempts": 1,
+        "promptChars": 4975,
+        "inputTokens": 1314,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

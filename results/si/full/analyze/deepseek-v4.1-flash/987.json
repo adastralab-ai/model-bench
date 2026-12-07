@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 987,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "表达对男生不靠谱的失望，暗示自己更看重实际行动而非甜言蜜语",
+    "原因": "用户前面夸赞和试探较多，对方借机表明态度，划出对空话的反感边界",
+    "情绪态度": "理性、略带防备，对画饼式追求持否定态度",
+    "社交意图": "试探边界，观察用户是否属于只会说好话的类型",
+    "沟通策略": "认同其观点并简短表态，避免继续空泛夸赞，展现务实态度",
+    "回复": "认同，行动比嘴甜靠谱"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方反感空话的态度，却没结合她说自己很少聊天、眼下更看重挣钱，识别出她可能在委婉给暧昧降温；回复也只是附和，未自然转开话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2435,
+      "attempts": 1,
+      "promptChars": 813,
+      "inputTokens": 508,
+      "cachedTokens": 256,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.000111768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10224,
+        "attempts": 1,
+        "promptChars": 1199,
+        "inputTokens": 931,
+        "cachedTokens": 0,
+        "outputTokens": 220,
+        "reasoningTokens": 93,
+        "costUsd": 0.004062,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/006_s04e18_ct36_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row8",
+      "gold": {
+        "emotion": "feels deeply recognized and moved by the therapist's insight",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels touched and warmly amused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling moved, but adds amusement and misses the sense of being understood."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row10",
+      "gold": {
+        "emotion": "feels profound tenderness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels affectionate and engaged",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Affection is close to tenderness, though engagement is not central."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row16",
+      "gold": {
+        "emotion": "feels profound gratitude mixed with the sorrow of past loneliness",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels wistful and tenderly sad",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the sorrow but misses the gratitude."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row18",
+      "gold": {
+        "emotion": "feels overwhelmed by affection, using humor to diffuse the vulnerability",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels moved and affectionately amused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures affection and humor, but misses how humor softens the vulnerability."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row20",
+      "gold": {
+        "emotion": "feels warmly accepting of the sentiment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels playful and slightly self-conscious",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Picks up the playful tone but misses the warm acceptance of the sentiment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4995,
+      "attempts": 1,
+      "promptChars": 6363,
+      "inputTokens": 1964,
+      "cachedTokens": 128,
+      "outputTokens": 867,
+      "reasoningTokens": 492,
+      "costUsd": 0.001591968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6336,
+        "attempts": 1,
+        "promptChars": 3285,
+        "inputTokens": 924,
+        "cachedTokens": 0,
+        "outputTokens": 357,
+        "reasoningTokens": 0,
+        "costUsd": 0.005418,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

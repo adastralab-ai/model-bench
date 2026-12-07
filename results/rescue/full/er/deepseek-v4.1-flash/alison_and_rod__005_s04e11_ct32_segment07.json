@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/005_s04e11_ct32_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row11",
+      "gold": {
+        "emotion": "feels the gravity of their estrangement",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels flustered and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Flustered captures some distress, but defensiveness misses the weight of their estrangement."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row18",
+      "gold": {
+        "emotion": "feels hurt by past interactions and protective of himself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt; self-justifying is close to, but not quite the same as, self-protective."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row21",
+      "gold": {
+        "emotion": "feels unfairly blamed for her moods",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels blamed and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling blamed and defensive closely conveys his sense that the blame is unfair."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row23",
+      "gold": {
+        "emotion": "feels vindicated but aggravated by the paradox",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and accusatory",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resentment overlaps with aggravation, but the prediction misses his sense of vindication."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row26",
+      "gold": {
+        "emotion": "feels deeply weary of the cycle but relieved to have it named",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and concerned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resignation partly captures her weariness, but concern misses her relief at naming the cycle."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3162,
+      "attempts": 1,
+      "promptChars": 6676,
+      "inputTokens": 2014,
+      "cachedTokens": 128,
+      "outputTokens": 389,
+      "reasoningTokens": 0,
+      "costUsd": 0.001033368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5918,
+        "attempts": 1,
+        "promptChars": 3221,
+        "inputTokens": 919,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005668,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

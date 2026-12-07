@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "alan_and_evelyn/008_s01e09_ct04_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "008_s01e09_ct04_segment01__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "constructive_alignment",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4723,
+      "attempts": 1,
+      "promptChars": 6877,
+      "inputTokens": 1896,
+      "cachedTokens": 0,
+      "outputTokens": 144,
+      "reasoningTokens": 0,
+      "costUsd": 0.0091965,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

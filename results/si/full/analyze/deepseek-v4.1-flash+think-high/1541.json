@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1541,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "保持行踪神秘，带点调情和边界感",
+    "原因": "用户追问具体市场让对方觉得问得太清楚，于是故意不说又用偷笑缓和",
+    "情绪态度": "轻松俏皮，略有防备但不冷淡",
+    "社交意图": "情感维护、试探边界、推进关系",
+    "沟通策略": "不追问，幽默接梗，保留神秘感",
+    "回复": "行，那偶遇全凭缘分"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析捕捉到了玩笑与防备并存，但把不透露地点偏解为故意保持神秘，回复虽停止追问，却仍提到偶遇，可能延续对方对行踪被关注的顾虑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4062,
+      "attempts": 1,
+      "promptChars": 869,
+      "inputTokens": 565,
+      "cachedTokens": 256,
+      "outputTokens": 401,
+      "reasoningTokens": 304,
+      "costUsd": 0.000287718,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5605,
+        "attempts": 1,
+        "promptChars": 1239,
+        "inputTokens": 937,
+        "cachedTokens": 0,
+        "outputTokens": 109,
+        "reasoningTokens": 0,
+        "costUsd": 0.002964,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

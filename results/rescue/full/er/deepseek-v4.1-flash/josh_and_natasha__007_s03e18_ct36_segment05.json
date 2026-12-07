@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/007_s03e18_ct36_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row10",
+      "gold": {
+        "emotion": "feels hesitant but deeply connected to the insight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "hopeful but tentative",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Tentativeness captures hesitation, but hopefulness misses her connection to the insight."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row13",
+      "gold": {
+        "emotion": "feels determined to cultivate self-acceptance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "reflective and self-compassionate",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Self-compassion is close to self-acceptance, but reflection misses her determination to cultivate it."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row18",
+      "gold": {
+        "emotion": "feels lighthearted and affectionate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "playful and affectionate",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Playful closely matches lighthearted, and affectionate is exact."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row28",
+      "gold": {
+        "emotion": "feels a strong sense of responsibility toward his children",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "earnest and concerned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Earnest concern fits, but misses his sense of responsibility toward his children."
+    },
+    {
+      "id": "josh_and_natasha/007_s03e18_ct36_segment05__row30",
+      "gold": {
+        "emotion": "feels overwhelmed by intergenerational pressure and a deep desire to heal",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "motivated but self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Motivation captures his desire to do better, but self-criticism misses feeling overwhelmed by family patterns."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2475,
+      "attempts": 1,
+      "promptChars": 6096,
+      "inputTokens": 1832,
+      "cachedTokens": 128,
+      "outputTokens": 370,
+      "reasoningTokens": 0,
+      "costUsd": 0.000955968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6620,
+        "attempts": 1,
+        "promptChars": 3441,
+        "inputTokens": 953,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005656,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/013_s02e09_ct13_segment08",
+  "scenario": "couple",
+  "model": "glm-5.4",
+  "modelId": "z-ai/glm-5.4",
+  "items": [
+    {
+      "id": "013_s02e09_ct13_segment08__row29",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "013_s02e09_ct13_segment08__row30",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4751,
+      "attempts": 1,
+      "promptChars": 12475,
+      "inputTokens": 3314,
+      "cachedTokens": 0,
+      "outputTokens": 151,
+      "reasoningTokens": 26,
+      "costUsd": 0.005304,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2902,
+      "attempts": 1,
+      "promptChars": 12757,
+      "inputTokens": 3400,
+      "cachedTokens": 0,
+      "outputTokens": 127,
+      "reasoningTokens": 13,
+      "costUsd": 0.0053188,
+      "isCostKnown": true,
+      "provider": "Z.AI",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

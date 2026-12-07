@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 289,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "回应用户的邀请，但态度模糊，既没拒绝也没答应",
+    "原因": "对方对见面有些犹豫，用\"没有特别喜欢的\"来回避直接表态",
+    "情绪态度": "暧昧中带着一丝期待，在试探用户的诚意",
+    "社交意图": "推进关系，促成见面",
+    "沟通策略": "轻松幽默地化解模糊态度，顺势推进约见",
+    "回复": "那我随便整几个，过来吧"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 0,
+    "社交意图": 5,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "分析抓住了对方尚未答应赴约，却无依据地把对方对劝酒的警惕解读为暧昧期待，回复也没有化解顾虑，而是直接催对方过来。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4372,
+      "attempts": 1,
+      "promptChars": 705,
+      "inputTokens": 718,
+      "cachedTokens": 0,
+      "outputTokens": 169,
+      "reasoningTokens": 0,
+      "costUsd": 0.004689,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5438,
+        "attempts": 1,
+        "promptChars": 1076,
+        "inputTokens": 832,
+        "cachedTokens": 0,
+        "outputTokens": 96,
+        "reasoningTokens": 0,
+        "costUsd": 0.002624,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

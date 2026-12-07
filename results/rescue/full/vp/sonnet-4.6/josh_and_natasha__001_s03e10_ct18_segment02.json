@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/001_s03e10_ct18_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row24",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as unresponsive and dismissive to his vulnerability",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "her minimal response to his honest vulnerability was hurtful and dismissive, causing him to spiral into self-blame"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his hurt at her dismissive response, but overstates its role in causing his self-blame."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row32",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes that he is also hurting",
+          "attitude": "sympathetic but paralyzed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he is also suffering and she feels she must protect him from her own pain by suppressing her feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Recognizes that Josh is also hurting; the need to protect him is inferred rather than stated."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row34",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "views him as genuinely confident and highly intelligent",
+          "attitude": "admiring but intimidated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "he is super confident and super intelligent, and being with him initially boosted her self-image but now makes her feel inferior and like a sidekick"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Matches her view of him as highly confident and intelligent, but adds a sidekick comparison not stated in this turn."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row37",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as possessing many amazing qualities",
+          "attitude": "appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she has many amazing qualities that he clearly sees, making her self-doubt incomprehensible to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that he sees many amazing qualities in her and is puzzled by her self-doubt."
+    },
+    {
+      "id": "josh_and_natasha/001_s03e10_ct18_segment02__row38",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she improved his life exponentially",
+          "attitude": "deeply grateful and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she has made his life exponentially better, her feelings of inadequacy are puzzling to him, and he wishes he could help her overcome them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly matches his belief that she made his life exponentially better and captures his wish to help."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13766,
+      "attempts": 1,
+      "promptChars": 9255,
+      "inputTokens": 2738,
+      "cachedTokens": 0,
+      "outputTokens": 811,
+      "reasoningTokens": 0,
+      "costUsd": 0.020379,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7366,
+        "attempts": 1,
+        "promptChars": 5339,
+        "inputTokens": 1430,
+        "cachedTokens": 0,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.0084935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row1",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she knowingly crossed a clear and explicit boundary",
+          "attitude": "blaming and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she knowingly crossed his clearly stated red line by being with the other man, which he warned would deeply damage him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Kristi knowingly crossed a boundary Brock had made explicit."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row11",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she deeply betrayed him, yet he remained attached",
+          "attitude": "angry but loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she made him furious yet he was confused to still feel love for her after her betrayal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Brock's anger at the betrayal and his continued love for Kristi."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row15",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she was trying to control him and restrict his freedom",
+          "attitude": "resentful and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she made him feel controlled again by becoming uncomfortable and shutting down the open marriage, reigniting his anger and desire to divorce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Brock feeling controlled again, but stops short of attributing an intent to restrict his freedom."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row25",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he was trapped in an inauthentic version of love and needed her extreme action to wake up",
+          "attitude": "provocative but deeply caring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she believes she inadvertently liberated him from a shallow, duty-based form of love that was not genuine love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures freeing Brock from inauthentic love, but omits the idea that her extreme action was needed to wake him up."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row27",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she fully validates the reality of his boundary and her conscious violation of it",
+          "attitude": "accountable and clear-eyed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "she acknowledges she deliberately crossed his known red line and that what she did was the worst possible thing she could have done to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Kristi acknowledging Brock's boundary and taking responsibility for knowingly crossing it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15757,
+      "attempts": 1,
+      "promptChars": 7829,
+      "inputTokens": 2370,
+      "cachedTokens": 0,
+      "outputTokens": 874,
+      "reasoningTokens": 0,
+      "costUsd": 0.02022,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7519,
+        "attempts": 1,
+        "promptChars": 4902,
+        "inputTokens": 1352,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

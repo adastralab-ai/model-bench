@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/006_s03e16_ct68_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row9",
+      "gold": {
+        "emotion": "feels deep regret, shame, and fear about what he almost lost",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deep remorse and raw pain",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures regret and pain but leaves shame and fear of loss implicit."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row11",
+      "gold": {
+        "emotion": "feels misunderstood and unfairly blamed",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and confused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness fits, but confusion misses the sense of being misunderstood and unfairly blamed."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row14",
+      "gold": {
+        "emotion": "feels perpetually inadequate and punished",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wounded and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling wounded fits the sense of being punished, but resentment misses the recurring sense of inadequacy."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row18",
+      "gold": {
+        "emotion": "feels heavy shame and self-disgust",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels shame and self-disgust",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Directly matches shame and self-disgust."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row23",
+      "gold": {
+        "emotion": "feels slightly awkward but open",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guarded and emotionally exposed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Emotional exposure suggests discomfort, but being guarded conflicts with his openness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13046,
+      "attempts": 1,
+      "promptChars": 6605,
+      "inputTokens": 1986,
+      "cachedTokens": 0,
+      "outputTokens": 742,
+      "reasoningTokens": 0,
+      "costUsd": 0.017088,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5851,
+        "attempts": 1,
+        "promptChars": 3196,
+        "inputTokens": 904,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.005438,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

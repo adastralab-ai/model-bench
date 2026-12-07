@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/002_s02e02_ct01_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row20",
+      "gold": {
+        "emotion": "feels intimidated, anxious, and deeply afraid of doing the wrong thing",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and emotionally guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anxiety, but guardedness misses the specific fear of doing something wrong."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row24",
+      "gold": {
+        "emotion": "feels consistently discouraged and shut down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels dismissed and quietly resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling dismissed fits being shut down, though resentment differs from discouragement."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row33",
+      "gold": {
+        "emotion": "feels hopeful that a small shift could change the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels longing and emotionally starved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Longing for warmth is related, but the prediction misses hope that a small change could help."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row39",
+      "gold": {
+        "emotion": "feels desperate for him to share the mental load",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels surprised and cautiously open",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Openness captures her receptiveness, but surprise misses her urgent wish for him to share the mental load."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row46",
+      "gold": {
+        "emotion": "feels connected, hopeful, and amused",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and playfully hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Playful hope captures hope and amusement, but relief does not quite capture connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11331,
+      "attempts": 1,
+      "promptChars": 7496,
+      "inputTokens": 2201,
+      "cachedTokens": 0,
+      "outputTokens": 623,
+      "reasoningTokens": 0,
+      "costUsd": 0.015948,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5613,
+        "attempts": 1,
+        "promptChars": 3475,
+        "inputTokens": 965,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.00573,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

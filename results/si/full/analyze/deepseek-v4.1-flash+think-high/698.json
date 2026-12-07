@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 698,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "明确拒绝见面并划清边界",
+    "原因": "你连续追问邀约让她感到被施压",
+    "情绪态度": "不耐烦、坚决、略带反感",
+    "社交意图": "自我保护、边界管理",
+    "沟通策略": "及时止损，尊重拒绝并留出空间",
+    "回复": "好，不打扰了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方因反复被邀约而坚定拒绝的不耐烦，但未具体说明改提见面时间、揣测对方害怕如何加剧压力；回复尊重拒绝，但只是结束话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3343,
+      "attempts": 1,
+      "promptChars": 834,
+      "inputTokens": 553,
+      "cachedTokens": 256,
+      "outputTokens": 162,
+      "reasoningTokens": 98,
+      "costUsd": 0.000142518,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9522,
+        "attempts": 1,
+        "promptChars": 1147,
+        "inputTokens": 881,
+        "cachedTokens": 0,
+        "outputTokens": 186,
+        "reasoningTokens": 88,
+        "costUsd": 0.003622,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row3",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he deserves space with his other partner",
+          "attitude": "supportive but hesitant about her own space"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Lorena",
+          "viewpoint": "her presence makes me hold back affection and time with Josh, and I am partly okay with being differential"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Names Lorena rather than Josh and describes holding back without capturing that Josh deserves space with Lorena."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row7",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he was present but felt emotionally distant or divided",
+          "attitude": "longing and sad"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "I missed him more by the end of the day even after an amazing day together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her longing despite their time together, but leaves Josh's perceived emotional distance implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row16",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he expects her to conform to his vision of the relationship",
+          "attitude": "pressured and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "his ideas of what is right make me feel stuck and unable to stand up for myself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the pressure to conform to Josh's ideas, though it emphasizes how that pressure affects Aryn."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row26",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "they are successfully executing their relationship model",
+          "attitude": "affirming but expecting alignment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she and I are doing a good job living out the polyamorous experience I imagined"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Josh's view that he and Aryn are successfully living out the relationship model he envisioned."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row28",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "his other relationship has grown beyond what she anticipated or feels comfortable with",
+          "attitude": "overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "his relationship with Lorena is more significant than I signed up for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Aryn's view that Josh's relationship with Lorena is more significant than she was prepared for."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10094,
+      "attempts": 1,
+      "promptChars": 8042,
+      "inputTokens": 2379,
+      "cachedTokens": 128,
+      "outputTokens": 2020,
+      "reasoningTokens": 1577,
+      "costUsd": 0.003100068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9106,
+        "attempts": 1,
+        "promptChars": 4525,
+        "inputTokens": 1256,
+        "cachedTokens": 0,
+        "outputTokens": 499,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

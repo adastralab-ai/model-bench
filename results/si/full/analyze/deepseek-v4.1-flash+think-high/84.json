@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 84,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "对方因被冷落而失落，用嘴硬和自嘲试探自己在你心里的位置。",
+    "原因": "你昨天下班迟且手机关机，对方关心后觉得没被重视，于是用“我又不是你谁”自我保护。",
+    "情绪态度": "委屈、酸涩、嘴硬，带一点赌气和试探。",
+    "社交意图": "情感维护，安抚情绪，给对方安全感，化解冲突。",
+    "沟通策略": "不争辩，先接住情绪，再否定对方的自我贬低，表达在意。",
+    "回复": "你对我很重要，别乱想"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "回复表达了在意，但“别乱想”容易让对方觉得自己的委屈被轻描淡写，没做到先接住情绪，也没给对方留下继续聊的空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3699,
+      "attempts": 1,
+      "promptChars": 669,
+      "inputTokens": 445,
+      "cachedTokens": 256,
+      "outputTokens": 450,
+      "reasoningTokens": 317,
+      "costUsd": 0.000299118,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4586,
+        "attempts": 1,
+        "promptChars": 1087,
+        "inputTokens": 835,
+        "cachedTokens": 0,
+        "outputTokens": 166,
+        "reasoningTokens": 76,
+        "costUsd": 0.00333,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/009_s04e15_ct47_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row22",
+      "gold": {
+        "emotion": "feels slightly bristled at the concept of being fixed",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly confused",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness captures the bristling; confusion is less evident."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row33",
+      "gold": {
+        "emotion": "feels contemplative about his upbringing",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly reflective and emotionally distant",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Quiet reflection matches contemplation, but emotional distance is not clear."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row43",
+      "gold": {
+        "emotion": "feels protective fear of passing on trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels protective and quietly pained",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures protectiveness, but pain is less precise than fear of repeating the past."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row59",
+      "gold": {
+        "emotion": "feels misunderstood and doubles down on the pattern she sees",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels mildly corrected and self-aware",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Senses a correction but misses that she feels misunderstood and reasserts her point."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row69",
+      "gold": {
+        "emotion": "feels relief and renewed fondness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels genuinely pleased and warmly reconnected",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Warm reconnection closely captures renewed fondness, though relief is implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14849,
+      "attempts": 1,
+      "promptChars": 7934,
+      "inputTokens": 2461,
+      "cachedTokens": 0,
+      "outputTokens": 715,
+      "reasoningTokens": 0,
+      "costUsd": 0.018108,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5080,
+        "attempts": 1,
+        "promptChars": 3340,
+        "inputTokens": 936,
+        "cachedTokens": 0,
+        "outputTokens": 362,
+        "reasoningTokens": 0,
+        "costUsd": 0.005492,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

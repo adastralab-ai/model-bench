@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/005_s04e14_ct21_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row19",
+      "gold": {
+        "emotion": "feels intimidated by the toll of the therapy process itself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels doubtful and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Doubt captures her fear they cannot cope, but resignation misses how daunting therapy feels."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row28",
+      "gold": {
+        "emotion": "feels amused by his stubbornness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels proud and defiantly amused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Defiant amusement captures his humor about his own stubbornness; pride is extra."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row34",
+      "gold": {
+        "emotion": "feels profound relief from isolation",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels moved and grateful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Gratitude fits his response to being heard, but misses the relief of feeling less alone."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row40",
+      "gold": {
+        "emotion": "feels profound understanding of his life narrative",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels engaged and tenderly reflective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Tender reflection fits her tone but does not capture her understanding of Boris's life story."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row43",
+      "gold": {
+        "emotion": "feels profoundly seen and accepted",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels touched and understood",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Being touched and understood closely captures the feeling of being seen and accepted."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3018,
+      "attempts": 1,
+      "promptChars": 9122,
+      "inputTokens": 2505,
+      "cachedTokens": 128,
+      "outputTokens": 371,
+      "reasoningTokens": 0,
+      "costUsd": 0.001159068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7024,
+        "attempts": 1,
+        "promptChars": 4259,
+        "inputTokens": 1114,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

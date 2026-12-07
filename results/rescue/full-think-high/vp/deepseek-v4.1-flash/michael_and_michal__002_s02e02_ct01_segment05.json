@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/002_s02e02_ct01_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "remembers a time when she eagerly anticipated his presence",
+          "attitude": "affectionate and nostalgic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he was someone she eagerly waited for and was excited to see come home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her affectionate recollection of eagerly waiting for him."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row8",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "views him as needing to earn her affection",
+          "attitude": "teasingly strict"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is looking for a check or an excuse to stay home from work and should not get any ideas"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures the teasing restrictions but misses that she expects him to earn her affection."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row21",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "agrees that his fear of her volatility is justified",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has no idea what he will get from her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her unpredictability but leaves implicit that his fear is justified."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row29",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "asserts a baseline of love that supersedes his fear of her",
+          "attitude": "protective and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "he is never afraid of her and loves her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his love and dismissal of fear without explicitly saying love outweighs fear."
+    },
+    {
+      "id": "michael_and_michal/002_s02e02_ct01_segment05__row46",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "views him as a willing partner in the new agreement",
+          "attitude": "collaborative"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses that Michal sees Michael as a willing partner in the deal."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14658,
+      "attempts": 1,
+      "promptChars": 7278,
+      "inputTokens": 2130,
+      "cachedTokens": 128,
+      "outputTokens": 2665,
+      "reasoningTokens": 2274,
+      "costUsd": 0.003799368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13571,
+        "attempts": 1,
+        "promptChars": 3898,
+        "inputTokens": 1118,
+        "cachedTokens": 0,
+        "outputTokens": 470,
+        "reasoningTokens": 0,
+        "costUsd": 0.0074935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/004_s03e04_ct09_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row3",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn was being unreasonable and demanding",
+          "attitude": "frustration and resentment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn complained about undone laundry despite being out all day while Yaya was caring for the kids, which was unfair and unreasonable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's view that Cyn's laundry complaint was unreasonable and demanding."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "laundry is Yaya's established responsibility",
+          "attitude": "entitled and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya habitually neglects or avoids doing the laundry — it is a recurring pattern of hers"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Gets the pairing and laundry topic right, but substitutes habitual neglect for an established responsibility."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row17",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn treats her like hired help rather than a partner",
+          "attitude": "resentful and disrespected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn treats Yaya as merely a housekeeper whose role is to clean, do laundry, and care for the kids, which Yaya rejects"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Yaya's objection to being treated like a housekeeper rather than a partner."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row20",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn's behavior was immature and demanding",
+          "attitude": "judgmental and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn's reaction over the laundry was a childish tantrum — immature and over-the-top"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The childish tantrum framing closely captures Yaya's view of Cyn's behavior as immature and demanding."
+    },
+    {
+      "id": "cyn_and_yaya/004_s03e04_ct09_segment03__row44",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "I am being a monster and treating her terribly",
+          "attitude": "guilt and self-condemnation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Cyn acknowledges she treats Yaya badly — like shit — and feels genuinely remorseful about it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Cyn's admission and remorse but omits her stronger self-condemnation as a monster."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14044,
+      "attempts": 1,
+      "promptChars": 7365,
+      "inputTokens": 2382,
+      "cachedTokens": 0,
+      "outputTokens": 891,
+      "reasoningTokens": 0,
+      "costUsd": 0.020511,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6870,
+        "attempts": 1,
+        "promptChars": 4301,
+        "inputTokens": 1252,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

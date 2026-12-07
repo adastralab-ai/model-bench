@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/004_s04e14_ct41_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he forces me into a parental role by not communicating",
+          "attitude": "resentful and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle is emotionally unresponsive and makes Mondo feel like the responsible adult who has to manage the relationship by calling the shots"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Kyle's lack of response puts Mondo back in the parental role."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row6",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he deliberately ruins positive moments with sullenness",
+          "attitude": "blaming and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle shut down, stopped listening, and ruined the positive mood they had built by sulking unnecessarily"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the sulking and ruined mood, but is less explicit about deliberate intent."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row24",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "your friends require me to work too hard to follow along",
+          "attitude": "exhausted and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo's suggestion to leave felt like a demand to return to dull responsibility and to prioritize hearing friends over Kyle's own enjoyment and comfort"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Kyle's reluctance to rejoin Mondo's hearing friends but misses the specific effort needed to follow their conversation."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row33",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "you will abandon me if I voice my needs",
+          "attitude": "fearful and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo would reject or abandon Kyle if Kyle expressed his needs, making it unsafe for Kyle to be vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Kyle's fear that Mondo would abandon him if he voiced his needs."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12484,
+      "attempts": 1,
+      "promptChars": 7507,
+      "inputTokens": 2191,
+      "cachedTokens": 0,
+      "outputTokens": 686,
+      "reasoningTokens": 0,
+      "costUsd": 0.016863,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6059,
+        "attempts": 1,
+        "promptChars": 4566,
+        "inputTokens": 1226,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.0070135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

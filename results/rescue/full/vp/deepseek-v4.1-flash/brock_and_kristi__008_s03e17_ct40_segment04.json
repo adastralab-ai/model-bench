@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/008_s03e17_ct40_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row2",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he unfairly dismisses her entire self and history when he is angry",
+          "attitude": "wounded and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is still so angry at her and none of what she has shared with him means anything to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his anger and her sense of being dismissed, but frames it more narrowly as dismissal of what she shared."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row6",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his fear and need for safety is actually a regressive desire for patriarchal control",
+          "attitude": "dismissive and intellectualizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wants to return to a world where men control women and is scared of her subverting that order"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his fear of her challenging the order and his desire to return to patriarchal control."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row15",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his desire for a completely safe relationship is an unrealistic illusion",
+          "attitude": "contemptuous and dismissing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wants a partnership that doesn't exist, a mirage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the partnership as an illusion but leaves out that complete safety is what makes it unrealistic."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row49",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his language echoes the patriarchal figures she is fighting against",
+          "attitude": "alienated and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he sounds like her grandpa, valuing commitment above love, compassion, and forgiveness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the echo of her grandfather's values without making the broader patriarchal association explicit."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row68",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she ceases to see him as an individual and projects the church's oppression onto his basic needs",
+          "attitude": "unseen and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she hears his opinions through the lens of church, patriarchy, and family, so they become about broader things rather than him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how church, patriarchy, and family associations displace her view of him as an individual."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3052,
+      "attempts": 1,
+      "promptChars": 8289,
+      "inputTokens": 2412,
+      "cachedTokens": 128,
+      "outputTokens": 479,
+      "reasoningTokens": 0,
+      "costUsd": 0.001260768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8990,
+        "attempts": 1,
+        "promptChars": 4950,
+        "inputTokens": 1361,
+        "cachedTokens": 0,
+        "outputTokens": 495,
+        "reasoningTokens": 0,
+        "costUsd": 0.008351,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

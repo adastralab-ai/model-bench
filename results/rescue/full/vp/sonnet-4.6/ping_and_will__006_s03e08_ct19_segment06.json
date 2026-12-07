@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/006_s03e08_ct19_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row1",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "acknowledges his recent effort to spend time",
+          "attitude": "appreciative but reserved"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is making noticeably more effort to spend time together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Ping noticing Will's increased effort to spend time together."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row4",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees his behavior as avoidant and annoying",
+          "attitude": "dismissive and irritated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is unable to be fully present and is constantly distracted, and his playful winking during intimate moments is annoying rather than connecting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his lack of presence and her irritation, though avoidance is implicit."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row8",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "interpreted her intense gaze as flirtation",
+          "attitude": "lighthearted but defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she was being flirtatious toward him at dinner, which prompted his wink as a natural, positive response"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Will reading Ping's gaze as flirtatious and winking in response."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row11",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "wanted to see him without her usual negative filter",
+          "attitude": "longing for genuine connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "that night was a breakthrough moment where she was able to look at him free of contempt, resentment, and hate for the first time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures seeing him without her usual resentment, but frames it as a breakthrough rather than a desire for connection."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row14",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "completely rejects his behavior as obnoxious, not a valid connection attempt",
+          "attitude": "critical and harsh"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "his repeated winking is obnoxious and prevents deep, meaningful connection rather than being genuinely flirtatious"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures her rejection of the winking as obnoxious rather than flirtatious or connecting."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12098,
+      "attempts": 1,
+      "promptChars": 7748,
+      "inputTokens": 2312,
+      "cachedTokens": 0,
+      "outputTokens": 777,
+      "reasoningTokens": 0,
+      "costUsd": 0.018591,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8468,
+        "attempts": 1,
+        "promptChars": 4708,
+        "inputTokens": 1265,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.007881,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

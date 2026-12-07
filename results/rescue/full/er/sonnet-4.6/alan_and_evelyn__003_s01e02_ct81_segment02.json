@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row14",
+      "gold": {
+        "emotion": "feels put on the spot and reluctant to engage directly",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously uncertain and slightly guarded",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Guarded hesitation captures the reluctance, but misses feeling put on the spot."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row18",
+      "gold": {
+        "emotion": "feels frustrated by the recurring conflict and wants to shut it down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels firm and mildly frustrated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Frustration and firmness closely match his wish to end the recurring conflict."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row28",
+      "gold": {
+        "emotion": "feels instantly overwhelmed and panicked by her confrontational response",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and internally conflicted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Defensiveness fits the reaction, but inner conflict misses the sudden panic and overwhelm."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row31",
+      "gold": {
+        "emotion": "feels deeply unimportant to him and insecure in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally dismissed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling dismissed captures the hurt of feeling unimportant, but misses relationship insecurity."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": {
+        "emotion": "feels afraid that the relationship is essentially dead and they are just roommates",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally disconnected and quietly despairing",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Disconnection and despair capture the sense of a lost relationship, though fear is more central."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11786,
+      "attempts": 1,
+      "promptChars": 6773,
+      "inputTokens": 2061,
+      "cachedTokens": 0,
+      "outputTokens": 670,
+      "reasoningTokens": 0,
+      "costUsd": 0.016233,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5072,
+        "attempts": 1,
+        "promptChars": 3332,
+        "inputTokens": 918,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005526,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

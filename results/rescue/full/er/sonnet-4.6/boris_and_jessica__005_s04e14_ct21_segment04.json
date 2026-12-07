@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/005_s04e14_ct21_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row19",
+      "gold": {
+        "emotion": "feels intimidated by the toll of the therapy process itself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly defeated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling unequal to the process, but shifts apprehension into defeat."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row28",
+      "gold": {
+        "emotion": "feels amused by his stubbornness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels bittersweet pride mixed with quiet heartbreak",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Pride in keeping the secret is related, but misses his amusement at his own stubbornness."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row34",
+      "gold": {
+        "emotion": "feels profound relief from isolation",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply relieved and emotionally moved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the central feeling of relief, though it leaves the source implicit."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row40",
+      "gold": {
+        "emotion": "feels profound understanding of his life narrative",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels empathetic and emotionally invested in Boris's pain",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Empathy is close, though the gold emphasizes understanding his whole life story rather than just his pain."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row43",
+      "gold": {
+        "emotion": "feels profoundly seen and accepted",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply touched and emotionally overwhelmed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures being moved but misses the specific feeling of being seen and accepted."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14422,
+      "attempts": 1,
+      "promptChars": 9122,
+      "inputTokens": 2498,
+      "cachedTokens": 0,
+      "outputTokens": 729,
+      "reasoningTokens": 0,
+      "costUsd": 0.018429,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7124,
+        "attempts": 1,
+        "promptChars": 4345,
+        "inputTokens": 1125,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.006601,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

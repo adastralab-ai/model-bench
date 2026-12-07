@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 84,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "试探你是否在意他，同时用退后来保护自尊",
+    "原因": "你迟回并解释关机，他感到失落，又觉得没立场介意",
+    "情绪态度": "委屈、嘴硬、故作冷淡",
+    "社交意图": "情感维护，安抚并确认关系",
+    "沟通策略": "先接住情绪，给肯定，不争辩",
+    "回复": "别这么说，我在意你。"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "回复明确表达了在意，但“别这么说”略有打断情绪之感，没有接住对方的患得患失，也未给对方继续表达的空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3923,
+      "attempts": 1,
+      "promptChars": 669,
+      "inputTokens": 445,
+      "cachedTokens": 0,
+      "outputTokens": 332,
+      "reasoningTokens": 239,
+      "costUsd": 0.00026595,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 2524,
+        "attempts": 1,
+        "promptChars": 1030,
+        "inputTokens": 783,
+        "cachedTokens": 0,
+        "outputTokens": 106,
+        "reasoningTokens": 0,
+        "costUsd": 0.002626,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

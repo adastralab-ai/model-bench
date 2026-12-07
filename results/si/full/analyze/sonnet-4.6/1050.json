@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1050,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "表达不满，暗示对方的问题重复无聊",
+    "原因": "用户多次问类似的问题，对方感到厌烦",
+    "情绪态度": "略带不耐烦，有些抵触",
+    "社交意图": "缓和气氛，化解尴尬，维持关系",
+    "沟通策略": "自嘲幽默化解，承认自己问题无聊，降低对方防御",
+    "回复": "哈哈没话找话嘛"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方的不耐烦，但没结合先前的“不聊了”和连续简短回应看出对方想结束互动，回复虽自然，却只顾自嘲解围，没有顺势收住话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3892,
+      "attempts": 1,
+      "promptChars": 692,
+      "inputTokens": 696,
+      "cachedTokens": 0,
+      "outputTokens": 152,
+      "reasoningTokens": 0,
+      "costUsd": 0.004368,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7038,
+        "attempts": 1,
+        "promptChars": 1026,
+        "inputTokens": 784,
+        "cachedTokens": 0,
+        "outputTokens": 94,
+        "reasoningTokens": 0,
+        "costUsd": 0.002508,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/002_s03e11_ct12_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "views them both as having acted poorly",
+          "attitude": "blame mixed with self-blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "both he and Kristi behaved badly toward each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Brock's view that both acted badly toward each other."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row16",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes it is her responsibility to disclose this",
+          "attitude": "insistent and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she is the only one who can raise the difficult topic, and he is unwilling to bring it up himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Brock leaves the disclosure to Kristi and refuses to raise it himself."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row23",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "perceives him as having felt threatened by her connection with the mutual friend",
+          "attitude": "understanding but analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he always perceived her close friendship with the mutual male friend as a threat to the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Kristi's view that Brock felt threatened by her connection with their mutual friend."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row24",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "feels she violated a specific and agreed-upon boundary regarding that one person",
+          "attitude": "aggrieved and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she deliberately chose the one person he explicitly asked her not to pursue, disregarding his boundary"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the specific boundary violation, but adds deliberateness and frames the boundary as a request rather than a mutual agreement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11343,
+      "attempts": 1,
+      "promptChars": 6463,
+      "inputTokens": 1982,
+      "cachedTokens": 0,
+      "outputTokens": 645,
+      "reasoningTokens": 0,
+      "costUsd": 0.015621,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6724,
+        "attempts": 1,
+        "promptChars": 3950,
+        "inputTokens": 1093,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.006711,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

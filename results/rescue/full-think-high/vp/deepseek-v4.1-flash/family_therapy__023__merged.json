@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/023/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/023/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Anna",
+          "viewpoint": "believes her daughter is acting out of control",
+          "attitude": "worried and distressed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Anna",
+          "viewpoint": "her minor daughter is out of control with alcohol and an arrest"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Tracy's view that Anna is out of control, with relevant context."
+    },
+    {
+      "id": "family_therapy/023/merged__row27",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "believes she is controlling, overly dramatic, unappreciative of his work, and hypocritical",
+          "attitude": "hostile and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she makes everything a big deal, criticizes him constantly, and does nothing at home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the overreaction and criticism, but misses hypocrisy and only indirectly conveys that Charles feels unappreciated."
+    },
+    {
+      "id": "family_therapy/023/merged__row37",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "believes her mother is overreacting to normal teenage behavior",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "she overreacts and makes a big deal out of normal teenage drinking"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Anna's view that Tracy overreacts to behavior Anna considers normal for teenagers."
+    },
+    {
+      "id": "family_therapy/023/merged__row54",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "sees him as uncooperative with household management attempts",
+          "attitude": "disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he works outside the home while she is stuck doing all the cleaning and housework"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the unequal housework burden but misses Charles's lack of cooperation with attempts to change it."
+    },
+    {
+      "id": "family_therapy/023/merged__row64",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "views her parents' conflict as the core stressor in her life",
+          "attitude": "resentful and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy and Charles",
+          "viewpoint": "their arguing and communication are so bad that they make her want to drink"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Includes Tracy but broadens the target to both parents; captures the conflict as a source of stress and an urge to drink."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13827,
+      "attempts": 1,
+      "promptChars": 9566,
+      "inputTokens": 2634,
+      "cachedTokens": 128,
+      "outputTokens": 2519,
+      "reasoningTokens": 2130,
+      "costUsd": 0.003775368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8375,
+        "attempts": 1,
+        "promptChars": 4842,
+        "inputTokens": 1251,
+        "cachedTokens": 0,
+        "outputTokens": 441,
+        "reasoningTokens": 0,
+        "costUsd": 0.007536,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

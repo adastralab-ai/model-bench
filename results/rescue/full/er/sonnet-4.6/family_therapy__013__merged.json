@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/013/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/013/merged__row10",
+      "gold": {
+        "emotion": "feels compelled to step in and correct his son's behavior",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and worried about Ben's whereabouts",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures the concern behind his response but misses his urge to intervene and correct Ben's behavior."
+    },
+    {
+      "id": "family_therapy/013/merged__row19",
+      "gold": {
+        "emotion": "feels neglected and disrespected by his absence",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally vulnerable expressing longing for connection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and longing capture the sting of neglect, but the sense of being disrespected is missing."
+    },
+    {
+      "id": "family_therapy/013/merged__row23",
+      "gold": {
+        "emotion": "feels relieved and pleasantly surprised by the peaceful interaction",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels relieved and mildly surprised by the calmer interaction",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both relief and surprise at being able to talk calmly."
+    },
+    {
+      "id": "family_therapy/013/merged__row25",
+      "gold": {
+        "emotion": "feels heard, validated, and connected to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels genuinely pleased and emotionally satisfied by being heard",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the satisfaction of being heard but leaves the renewed connection with her brother implicit."
+    },
+    {
+      "id": "family_therapy/013/merged__row29",
+      "gold": {
+        "emotion": "feels pleased and hopeful about his children's shifting dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful and emotionally moved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his hopefulness, though being moved is less specific than feeling pleased about his children's progress."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10890,
+      "attempts": 1,
+      "promptChars": 6595,
+      "inputTokens": 1882,
+      "cachedTokens": 0,
+      "outputTokens": 590,
+      "reasoningTokens": 0,
+      "costUsd": 0.014496,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5643,
+        "attempts": 1,
+        "promptChars": 3334,
+        "inputTokens": 850,
+        "cachedTokens": 0,
+        "outputTokens": 331,
+        "reasoningTokens": 0,
+        "costUsd": 0.00501,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

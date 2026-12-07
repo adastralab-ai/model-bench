@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/007_s02e06_ct13_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row13",
+      "gold": {
+        "emotion": "feels shock and dread reliving the arrival at the scene",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels shaken and horrified recalling the trauma",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Shaken and horrified closely capture the shock and dread of reliving the scene."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row16",
+      "gold": {
+        "emotion": "feels actively traumatized and trapped by physical reminders",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels haunted and unable to move on",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures lingering trauma and feeling stuck, but omits the role of daily physical reminders."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row22",
+      "gold": {
+        "emotion": "feels guilty but honest about his urge to flee",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and avoidant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Avoidance captures the urge to flee, but the prediction misses guilt and candid acknowledgment."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row28",
+      "gold": {
+        "emotion": "feels emotionally numb and overwhelmed by the demand to process",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels numb and disconnected from feelings",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures emotional numbness but misses feeling overwhelmed by the need to process."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row35",
+      "gold": {
+        "emotion": "feels warmly reassured of his partner's love despite the trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels moved and appreciative of partner's care",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures warmth in recognizing his partner's care, though appreciation is not quite reassurance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2025,
+      "attempts": 1,
+      "promptChars": 6494,
+      "inputTokens": 1935,
+      "cachedTokens": 128,
+      "outputTokens": 361,
+      "reasoningTokens": 0,
+      "costUsd": 0.000976068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6597,
+        "attempts": 1,
+        "promptChars": 3325,
+        "inputTokens": 931,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.005652,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

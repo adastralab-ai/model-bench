@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "desean_and_elaine/009_s01e10_ct12_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "009_s01e10_ct12_segment01__row25",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5200,
+      "attempts": 1,
+      "promptChars": 9491,
+      "inputTokens": 2688,
+      "cachedTokens": 0,
+      "outputTokens": 206,
+      "reasoningTokens": 0,
+      "costUsd": 0.013095,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

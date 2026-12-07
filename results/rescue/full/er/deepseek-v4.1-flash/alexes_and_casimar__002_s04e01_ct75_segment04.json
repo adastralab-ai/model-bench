@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/002_s04e01_ct75_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row21",
+      "gold": {
+        "emotion": "feels hurt by past family trauma and frustrated with partner's different approach to familial abuse",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and alienated discussing abusive family",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt from family abuse but misses frustration with the partner's response to his own family."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row24",
+      "gold": {
+        "emotion": "feels burdened, damaged, and like the only one preventing disaster",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and strained holding things together",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the burden of holding things together but misses feeling hurt and solely responsible."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row30",
+      "gold": {
+        "emotion": "feels terrified of the conflict, deeply sad, and helpless",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels afraid and helpless about the fighting",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures fear and helplessness about the fighting but leaves out sadness."
+    },
+    {
+      "id": "alexes_and_casimar/002_s04e01_ct75_segment04__row32",
+      "gold": {
+        "emotion": "feels a need for the anger as protection or validation despite partner's pain",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels conflicted and somewhat defensive about wanting anger",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes the desire for anger but frames it as defensiveness rather than a need for protection or validation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2179,
+      "attempts": 1,
+      "promptChars": 6175,
+      "inputTokens": 1794,
+      "cachedTokens": 128,
+      "outputTokens": 322,
+      "reasoningTokens": 0,
+      "costUsd": 0.000886968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6098,
+        "attempts": 1,
+        "promptChars": 3450,
+        "inputTokens": 920,
+        "cachedTokens": 0,
+        "outputTokens": 316,
+        "reasoningTokens": 0,
+        "costUsd": 0.005,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

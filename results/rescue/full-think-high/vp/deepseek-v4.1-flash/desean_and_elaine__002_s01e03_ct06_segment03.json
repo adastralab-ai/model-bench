@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/002_s01e03_ct06_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row1",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids putting any real effort into the relationship",
+          "attitude": "critical and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he wants them to live together without interacting; he treats passive TV-watching as interaction and resists any extra effort"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The TV example captures Elaine's view that Desean avoids making a real effort to connect."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row12",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she acts in ways he finds unacceptable",
+          "attitude": "disapproving and withholding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she often does or says things he dislikes, and he does not want to reward that behavior"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his disapproval of Elaine's behavior and his unwillingness to reward it."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row19",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is constantly angry and hostile",
+          "attitude": "critical and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is constantly angry and always yelling at something"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Constant anger and yelling closely match the gold description of anger and hostility."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row26",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she demands perfection and invalidates his efforts over small failures",
+          "attitude": "resentful and defeated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she treats his six days of effort as worthless if he refuses or cannot do the one thing she wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The six-day example conveys that one unmet request erases all his prior effort."
+    },
+    {
+      "id": "desean_and_elaine/002_s01e03_ct06_segment03__row45",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he finds loving her to be an unbearable chore",
+          "attitude": "hurt and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is unwilling to put time and work into the process because it is too much effort for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he finds the work too burdensome, but frames it as the process rather than loving her more broadly."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7563,
+      "attempts": 1,
+      "promptChars": 7236,
+      "inputTokens": 2183,
+      "cachedTokens": 128,
+      "outputTokens": 1345,
+      "reasoningTokens": 849,
+      "costUsd": 0.002231268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12456,
+        "attempts": 1,
+        "promptChars": 4659,
+        "inputTokens": 1286,
+        "cachedTokens": 0,
+        "outputTokens": 489,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

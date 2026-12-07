@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row9",
+      "gold": {
+        "emotion": "feels profound love, longing, and grief regarding his father",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deep grief and longing mixed with pride for his father",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Grief and longing match directly, and pride conveys much of his affection for his father."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row12",
+      "gold": {
+        "emotion": "feels defensive of his current stance while acknowledging past pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels validated and quietly resolute about his relational pain",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his sense of justification but frames it as validation and resolve rather than defensiveness."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row14",
+      "gold": {
+        "emotion": "feels intellectually engaged but emotionally cautious",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels analytically engaged but quietly unsettled by the parallel she is drawing",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Analytical engagement matches; feeling unsettled is close to, but distinct from, emotional caution."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row22",
+      "gold": {
+        "emotion": "feels highly aversive and resistant to being cast as the damaging figure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels disturbed and defensive about being compared to Josh's mother",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both her discomfort and her resistance to being cast in that role."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row23",
+      "gold": {
+        "emotion": "feels daunted but fundamentally enlightened by the sudden insight into his own psychology",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels suddenly overwhelmed and destabilized by a new self-revelation",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes the sudden insight and how daunting it feels, but emphasizes destabilization over newfound understanding."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14795,
+      "attempts": 1,
+      "promptChars": 9358,
+      "inputTokens": 2634,
+      "cachedTokens": 0,
+      "outputTokens": 780,
+      "reasoningTokens": 0,
+      "costUsd": 0.019602,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7376,
+        "attempts": 1,
+        "promptChars": 5386,
+        "inputTokens": 1395,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.007276,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/006_s01e08_ct43_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row18",
+      "gold": {
+        "emotion": "feels unfairly judged, invalidated, and angry about his condescension",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels invalidated and righteously indignant",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Invalidation and indignation capture her anger at being unfairly judged."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row32",
+      "gold": {
+        "emotion": "feels intellectual about the problem, minimizing her depth of feeling",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive but composed and deflecting",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Composed deflection partly captures his minimizing stance, but misses his intellectual detachment."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row43",
+      "gold": {
+        "emotion": "feels frustrated by her perceived dishonesty and need to villainize him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly contemptuous",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Contempt overlaps with his negative judgment, but resignation misses his frustration at feeling cast as the villain."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row47",
+      "gold": {
+        "emotion": "feels skeptical about the reality of a shared future",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and quietly longing",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Uncertainty captures some of her doubt, but longing misses her skepticism about a shared future."
+    },
+    {
+      "id": "annie_and_mau/006_s01e08_ct43_segment02__row55",
+      "gold": {
+        "emotion": "feels grounded in her complex truth of loving him but disliking him",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels sorrowful and conflicted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling conflicted captures the coexistence of love and dislike, but misses her grounded clarity about both."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14586,
+      "attempts": 1,
+      "promptChars": 6714,
+      "inputTokens": 2059,
+      "cachedTokens": 0,
+      "outputTokens": 746,
+      "reasoningTokens": 0,
+      "costUsd": 0.017367,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6366,
+        "attempts": 1,
+        "promptChars": 4065,
+        "inputTokens": 1103,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.006506,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

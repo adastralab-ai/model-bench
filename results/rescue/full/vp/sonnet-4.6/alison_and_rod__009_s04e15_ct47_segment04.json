@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/009_s04e15_ct47_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row8",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he triggers her anger with his comments",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "what Rod says to her triggers her anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Alison's view that Rod's comments trigger her anger."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row21",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she should accept him as he is rather than fix him",
+          "attitude": "respectful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he deserves to be himself and respected rather than fixed by her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures accepting and respecting Rod as he is rather than trying to fix him."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row51",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "her boldness is attractive but overwhelming",
+          "attitude": "ambivalent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is bold and loud, and her dominant personality sometimes overwhelms him, causing him to take a back seat in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures how her boldness overwhelms him but misses that he also finds it attractive."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row64",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he deflects by always talking about her flaws",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he always makes conversations about her rather than about himself, which frustrates and triggers her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the shift of focus from Rod to Alison but does not specify that he focuses on her flaws."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row69",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "his talking and owning space makes her feel closer to him",
+          "attitude": "loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is more likeable when he actually speaks up and engages, which he has not done in recent weeks"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Connects Rod speaking up with Alison liking him more, though it frames the feeling as likability rather than closeness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12406,
+      "attempts": 1,
+      "promptChars": 8563,
+      "inputTokens": 2701,
+      "cachedTokens": 0,
+      "outputTokens": 778,
+      "reasoningTokens": 0,
+      "costUsd": 0.019773,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7942,
+        "attempts": 1,
+        "promptChars": 4275,
+        "inputTokens": 1211,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.007816,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

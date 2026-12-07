@@ -1,0 +1,156 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row6",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "they had a highly active early sex life",
+          "attitude": "fond but distant recollection"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Casimar's recollection of their active early sex life."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row13",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he was highly accommodating to Casimar's sexual preferences",
+          "attitude": "feels justified in his frustration given his efforts"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses how much Alexes accommodated Casimar's sexual preferences."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row21",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes was dealing with intense trauma that made sexual requests feel impossible",
+          "attitude": "feels highly protective but also silenced by his partner's pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "she yells that she was raped and claims he was never raped, making it impossible for him to ask for sex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures why asking for sex felt impossible, but misgenders Alexes and emphasizes the yelling over his trauma."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row29",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is still deeply attracted to and connected to Alexes",
+          "attitude": "feels loving and deeply attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is wildly attracted to him and knows he loves what he sees"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the strong attraction but leaves their enduring emotional connection implicit."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row34",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is not to blame for the situation they are trapped in",
+          "attitude": "feels forgiving and understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "it is not his fault"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Alexes's view that Casimar is not to blame."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2490,
+      "attempts": 1,
+      "promptChars": 7629,
+      "inputTokens": 2293,
+      "cachedTokens": 128,
+      "outputTokens": 383,
+      "reasoningTokens": 0,
+      "costUsd": 0.001109868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6775,
+        "attempts": 1,
+        "promptChars": 4192,
+        "inputTokens": 1169,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.007681,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

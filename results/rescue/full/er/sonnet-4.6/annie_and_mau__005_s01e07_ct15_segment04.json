@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/005_s01e07_ct15_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row15",
+      "gold": {
+        "emotion": "feels restless and needs to move",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly deflected and uncertain",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Uncertainty suggests unease but misses the physical restlessness and urge to move."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row20",
+      "gold": {
+        "emotion": "feels validated that the core issue is recognized",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels validated and relieved but still frustrated and exhausted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the central feeling of validation but adds frustration and exhaustion."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row25",
+      "gold": {
+        "emotion": "feels overwhelmed and unable to handle his intellectualizing",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels irritated and preemptively defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her aversion to the summary but frames it as irritation and defensiveness rather than overwhelm."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row29",
+      "gold": {
+        "emotion": "feels unfairly accused and determined to prove his flexibility",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood, pushing back with controlled frustration",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling misunderstood and pushing back comes close, but misses his determination to prove his flexibility."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row31",
+      "gold": {
+        "emotion": "feels completely depleted and hopeless about the relationship",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels defeated and despairing",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Defeat and despair closely match her depletion and hopelessness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12406,
+      "attempts": 1,
+      "promptChars": 7643,
+      "inputTokens": 2305,
+      "cachedTokens": 0,
+      "outputTokens": 695,
+      "reasoningTokens": 0,
+      "costUsd": 0.01734,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5524,
+        "attempts": 1,
+        "promptChars": 3376,
+        "inputTokens": 932,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.005474,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

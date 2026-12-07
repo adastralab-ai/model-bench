@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/013/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/013/merged__row10",
+      "gold": {
+        "emotion": "feels compelled to step in and correct his son's behavior",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and worried",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Worry and frustration may motivate him, but the prediction misses his urge to step in and correct his son."
+    },
+    {
+      "id": "family_therapy/013/merged__row19",
+      "gold": {
+        "emotion": "feels neglected and disrespected by his absence",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and unappreciated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and feeling unappreciated are close, though the prediction is less specific about neglect and disrespect."
+    },
+    {
+      "id": "family_therapy/013/merged__row23",
+      "gold": {
+        "emotion": "feels relieved and pleasantly surprised by the peaceful interaction",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels surprised and relieved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both relief and surprise at the peaceful exchange."
+    },
+    {
+      "id": "family_therapy/013/merged__row25",
+      "gold": {
+        "emotion": "feels heard, validated, and connected to her brother",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels warm and heard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling heard captures the validation, and warmth conveys the sense of connection."
+    },
+    {
+      "id": "family_therapy/013/merged__row29",
+      "gold": {
+        "emotion": "feels pleased and hopeful about his children's shifting dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his hope but leaves out his pleasure at the improvement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2023,
+      "attempts": 1,
+      "promptChars": 6595,
+      "inputTokens": 1893,
+      "cachedTokens": 128,
+      "outputTokens": 296,
+      "reasoningTokens": 0,
+      "costUsd": 0.000885468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6574,
+        "attempts": 1,
+        "promptChars": 3169,
+        "inputTokens": 833,
+        "cachedTokens": 0,
+        "outputTokens": 323,
+        "reasoningTokens": 0,
+        "costUsd": 0.004896,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

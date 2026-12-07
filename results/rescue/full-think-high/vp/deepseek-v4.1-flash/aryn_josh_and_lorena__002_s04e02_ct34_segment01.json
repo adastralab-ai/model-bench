@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/002_s04e02_ct34_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row2",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "believed he wanted to spend more time with her",
+          "attitude": "disappointed by his lack of enthusiasm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he would want to spend more time with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Aryn's expectation that Josh would want more time with her."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row8",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "wants her to approach him as a teammate",
+          "attitude": "longing for more collaborative decision-making"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "she should have treated them as a team and discussed how her plans would impact him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's wish for Aryn to treat him as a teammate and discuss the impact with him."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row11",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "views his actions as directly contradicting his stated desires",
+          "attitude": "mistrustful of his consistency"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he is contradictory: he says he wants more time with her but his actions did not match"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contradiction Aryn sees between Josh's actions and his stated desire for more time together."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row28",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he prioritizes Aryn and uses her as a backup",
+          "attitude": "feeling devalued by his structuring of time"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "her being busy is what allows Josh and Lorena to have time together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the scheduling dependency but targets Aryn rather than Josh and leaves out Lorena's sense of being his backup."
+    },
+    {
+      "id": "aryn_josh_and_lorena/002_s04e02_ct34_segment01__row40",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes he fundamentally disrespects her time compared to Aryn's",
+          "attitude": "feeling neglected and subordinate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "he feels secondary and that his time is not respected as much as Aryn's"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "her time is prioritized and respected more than Josh's"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Includes the Lorena-to-Josh pairing but reverses whose time is devalued: Lorena means her own time, not Josh's."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10197,
+      "attempts": 1,
+      "promptChars": 7897,
+      "inputTokens": 2369,
+      "cachedTokens": 128,
+      "outputTokens": 2088,
+      "reasoningTokens": 1630,
+      "costUsd": 0.003178668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 17199,
+        "attempts": 1,
+        "promptChars": 4553,
+        "inputTokens": 1289,
+        "cachedTokens": 0,
+        "outputTokens": 572,
+        "reasoningTokens": 60,
+        "costUsd": 0.008941,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

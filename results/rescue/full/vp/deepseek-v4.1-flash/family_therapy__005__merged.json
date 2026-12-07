@@ -1,0 +1,179 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/005/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/005/merged__row4",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "he was nicer recently",
+          "attitude": "appreciative"
+        },
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she didn't complain at him constantly",
+          "attitude": "relieved"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "Nick was a bit nicer to him"
+        },
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she didn't want to be with him all the time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Both pairings are correct. Nick being nicer is captured, but Maria complaining less is misread as wanting less time together."
+    },
+    {
+      "id": "family_therapy/005/merged__row29",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "believes he constantly assigns fault to her and her son",
+          "attitude": "critical and accusatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he just really wanted to blame Joel or her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Nick blaming Joel or Maria, but not that Maria sees it as a recurring pattern."
+    },
+    {
+      "id": "family_therapy/005/merged__row45",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he has passed his communication style down to their son",
+          "attitude": "observant, mild blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "he is like a mini version of someone, a 'good boy'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Hints at a resemblance but misses that Nick passed his communication style on to Joel."
+    },
+    {
+      "id": "family_therapy/005/merged__row61",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "one good moment doesn't erase their fundamental conflicts",
+          "attitude": "guarded, realistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "there will still be occasions with problems between them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Joel's expectation of continued conflict, though it leaves the contrast with the recent good moment implicit."
+    },
+    {
+      "id": "family_therapy/005/merged__row82",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "recognizes that her instinct to protect him actually hinders his ability to relate to his father",
+          "attitude": "self-critical and reflective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Therapist",
+          "viewpoint": "she tends to try to do a perfect job but thinks that gets in the way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Targets the therapist instead of Joel and misses that Maria's protectiveness gets in the way of Joel's relationship with his father."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2947,
+      "attempts": 1,
+      "promptChars": 8147,
+      "inputTokens": 2369,
+      "cachedTokens": 128,
+      "outputTokens": 359,
+      "reasoningTokens": 0,
+      "costUsd": 0.001103868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6103,
+        "attempts": 1,
+        "promptChars": 4068,
+        "inputTokens": 1106,
+        "cachedTokens": 0,
+        "outputTokens": 447,
+        "reasoningTokens": 0,
+        "costUsd": 0.0072335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

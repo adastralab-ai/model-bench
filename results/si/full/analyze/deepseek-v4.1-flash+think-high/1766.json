@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1766,
+  "scenario": "言外之意-暗示",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "用玩笑试探你对经济条件和入赘话题的反应",
+    "原因": "你自嘲没存款、卖了房车，对方顺势调侃你当女婿",
+    "情绪态度": "轻松调侃，半真半假，带点试探",
+    "社交意图": "情感维护并试探关系边界",
+    "沟通策略": "幽默接梗，不急着承诺，把话题抛回去",
+    "回复": "彩礼能免吗？"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 10,
+    "回复": 5
+  },
+  "note": "分析抓住了玩笑里的试探，但没把前面的彩礼、房车讨论与入赘暗示充分串联起来；回复虽能接梗，却容易把关系试探拉回彩礼议价。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3258,
+      "attempts": 1,
+      "promptChars": 671,
+      "inputTokens": 444,
+      "cachedTokens": 256,
+      "outputTokens": 415,
+      "reasoningTokens": 321,
+      "costUsd": 0.000277968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11197,
+        "attempts": 1,
+        "promptChars": 1009,
+        "inputTokens": 773,
+        "cachedTokens": 0,
+        "outputTokens": 228,
+        "reasoningTokens": 110,
+        "costUsd": 0.003826,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

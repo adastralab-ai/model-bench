@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/003_s01e05_ct80_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row14",
+      "gold": {
+        "emotion": "feels protective concern witnessing her sudden distress",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels concerned and helpless watching Elaine's distress",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his concern, but adds helplessness and misses the protective quality."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row17",
+      "gold": {
+        "emotion": "feels grounded in a sad historical truth about her life",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly sorrowful and resigned about her past",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures quiet sadness about her past, though resignation differs from grounded acknowledgment."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row20",
+      "gold": {
+        "emotion": "feels profoundly understood in her core childhood wound",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels a bittersweet ache of loneliness beneath her freedom",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Identifies the loneliness at the heart of the wound, but misses her feeling understood."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row24",
+      "gold": {
+        "emotion": "feels the raw bewilderment and betrayal of being framed by her family",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply betrayed and wounded by her family's cruelty",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the betrayal and hurt, but misses her bewilderment at being framed."
+    },
+    {
+      "id": "desean_and_elaine/003_s01e05_ct80_segment01__row32",
+      "gold": {
+        "emotion": "feels burdened and exhausted by fighting against her history",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and helpless in the face of Elaine's deep-rooted pain",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his struggle with her history, but frustration and helplessness only partly match feeling burdened and worn out."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12580,
+      "attempts": 1,
+      "promptChars": 7027,
+      "inputTokens": 2118,
+      "cachedTokens": 0,
+      "outputTokens": 703,
+      "reasoningTokens": 0,
+      "costUsd": 0.016899,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5486,
+        "attempts": 1,
+        "promptChars": 3251,
+        "inputTokens": 917,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.005704,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/008_s02e07_ct27_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row8",
+      "gold": {
+        "emotion": "feels fearful of the consequences of dropping her guard",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncertain about the future",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anticipatory fear but misses that it is tied to dropping her guard."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row12",
+      "gold": {
+        "emotion": "feels somewhat detached while recalling stressful family history",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels reflective and emotionally burdened by inherited anxiety",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures reflection, but feeling burdened differs from her detached stance as she recalls the anxiety."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row13",
+      "gold": {
+        "emotion": "feels protective and respectful of her parents' struggle and work ethic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive pride mixed with self-awareness",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensive pride is close to protective respect, though the prediction misses the focus on her parents' hardship and work ethic."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row19",
+      "gold": {
+        "emotion": "feels reluctant to let go of her protective anxiety because it feels factually justified",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resistant and convinced she is right",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her resistance and sense of being justified, but leaves out the protective role of her anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10991,
+      "attempts": 1,
+      "promptChars": 5759,
+      "inputTokens": 1688,
+      "cachedTokens": 0,
+      "outputTokens": 565,
+      "reasoningTokens": 0,
+      "costUsd": 0.013539,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6425,
+        "attempts": 1,
+        "promptChars": 3136,
+        "inputTokens": 838,
+        "cachedTokens": 0,
+        "outputTokens": 323,
+        "reasoningTokens": 0,
+        "costUsd": 0.004906,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

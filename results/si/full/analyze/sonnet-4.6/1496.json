@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1496,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "把主动权交给用户，表示愿意配合",
+    "原因": "对方之前说傍晚可以，现在让用户定时间，态度有所松动",
+    "情绪态度": "较为随和，有一定配合意愿",
+    "社交意图": "推进约见面，趁机敲定具体时间",
+    "沟通策略": "顺势推进，给出具体时间，促成见面",
+    "回复": "那五点半怎么样？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 10
+  },
+  "note": "分析抓住了对方把定时间的决定交给用户，但没充分考虑此前多次邀约后对方的退缩，把有限的松动读成了较明确的配合；回复则用具体时间推进，同时保留了拒绝空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3958,
+      "attempts": 1,
+      "promptChars": 897,
+      "inputTokens": 925,
+      "cachedTokens": 0,
+      "outputTokens": 145,
+      "reasoningTokens": 0,
+      "costUsd": 0.00495,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6342,
+        "attempts": 1,
+        "promptChars": 1261,
+        "inputTokens": 956,
+        "cachedTokens": 0,
+        "outputTokens": 123,
+        "reasoningTokens": 0,
+        "costUsd": 0.003142,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

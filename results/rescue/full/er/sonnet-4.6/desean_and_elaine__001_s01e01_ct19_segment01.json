@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/001_s01e01_ct19_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row10",
+      "gold": {
+        "emotion": "feels justified in her communication style and defensive of her personality",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both her defensiveness and her belief that her way of speaking is justified."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row14",
+      "gold": {
+        "emotion": "feels misrepresented and compelled to set the record straight",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels irritated and corrective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the urge to correct her, but leaves out that he feels misrepresented."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row18",
+      "gold": {
+        "emotion": "feels exasperated that she misses the actual reason",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels challenged and wants acknowledgment",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Wanting acknowledgment is related, but misses his exasperation that she doesn't understand why."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row22",
+      "gold": {
+        "emotion": "feels overwhelmed, harassed, and suffocated by her demands",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and unheard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation fits, but feeling unheard differs from feeling overwhelmed and crowded by her demands."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row27",
+      "gold": {
+        "emotion": "feels unfairly attacked, perpetually on trial, and exhausted",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and dismissed by Elaine's lack of trust",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes his frustration at being mistrusted, but misses how unfairly accused and worn down he feels."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12066,
+      "attempts": 1,
+      "promptChars": 6453,
+      "inputTokens": 2013,
+      "cachedTokens": 0,
+      "outputTokens": 674,
+      "reasoningTokens": 0,
+      "costUsd": 0.016149,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5372,
+        "attempts": 1,
+        "promptChars": 3631,
+        "inputTokens": 1027,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.006506,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

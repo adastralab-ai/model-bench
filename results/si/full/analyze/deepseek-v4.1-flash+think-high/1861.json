@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1861,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "对方连续拒绝见面，最后用“是吗”敷衍回应，不想继续暧昧或邀约。",
+    "原因": "用户多次邀约和表达想念，对方已明确拒绝，但用户仍在推进，导致对方冷淡质疑。",
+    "情绪态度": "冷淡、疏离、略带敷衍，不愿深入。",
+    "社交意图": "自我保护，停止继续邀约，维护基本体面。",
+    "沟通策略": "边界管理，简短承认并主动退一步，不给对方压力。",
+    "回复": "嗯，不打扰你了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了连续拒绝后的冷淡，却没点出「是吗」既不回应想念也不再直接拒绝的含糊之处，而回复虽尊重边界，却偏防御性收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2915,
+      "attempts": 1,
+      "promptChars": 657,
+      "inputTokens": 435,
+      "cachedTokens": 256,
+      "outputTokens": 323,
+      "reasoningTokens": 204,
+      "costUsd": 0.000221418,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8066,
+        "attempts": 1,
+        "promptChars": 1054,
+        "inputTokens": 801,
+        "cachedTokens": 0,
+        "outputTokens": 162,
+        "reasoningTokens": 66,
+        "costUsd": 0.003222,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/001_s03e06_ct09_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row1",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes she is deliberately distancing herself",
+          "attitude": "suspicious and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she has been avoiding me for the last week or two"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Avoiding him is a close paraphrase of deliberately distancing herself."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row6",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is deliberately escaping the home to avoid him",
+          "attitude": "critical and baffled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she disappears for three-hour dog walks on consecutive days, which is a real unresolved issue"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the repeated absences and Rod's concern but omits his belief that she leaves deliberately to avoid him."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row8",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes she was judging his relationship with his mother",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she thought I was babysitting my mother"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The babysitting remark conveys the judgment Rod attributes to Alison, though it leaves that judgment implicit."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row11",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she demands communication but acts out by withdrawing",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "her disappearances while my mother is here are curious, and she preaches communication but avoids me herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rod's criticism that Alison urges communication while withdrawing herself."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row25",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he expects too much involvement with his mother",
+          "attitude": "resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he treats his mother as my obligation and expects me to be available to her, not recognizing my need for time to myself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alison's view that Rod expects too much of her time with his mother."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11517,
+      "attempts": 1,
+      "promptChars": 7490,
+      "inputTokens": 2244,
+      "cachedTokens": 128,
+      "outputTokens": 2297,
+      "reasoningTokens": 1860,
+      "costUsd": 0.003391968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9603,
+        "attempts": 1,
+        "promptChars": 4876,
+        "inputTokens": 1342,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

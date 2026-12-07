@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/006_s04e05_ct34_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row2",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes his past trauma explains his current behavior",
+          "attitude": "empathic and forgiving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "learning his fire story made everything about him suddenly make much more sense"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lorena's sense that hearing about the fire made Josh's behavior understandable."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row21",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "recognizes his overreactions to blame are rooted in deep past trauma",
+          "attitude": "empathic and patient"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "his past fire experience explains why he orients around blame and accountability in ways that feel sudden, intense, and rooted in old pain"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Connects Josh's sudden, intense reactions around blame and accountability to past trauma."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row22",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "experiences him as unreachable and completely rejecting when he is triggered",
+          "attitude": "frustrated but seeking connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "when hurt or angry, he shuts down completely and treats her apologies as meaningless, leaving her feeling like nothing she does is enough"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's shutdown and rejection of apologies, leaving Lorena unable to reach him."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row23",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "experiences his withdrawal as a complete collapse of the relationship in those moments",
+          "attitude": "daunted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "when he is in that state of anger and hurt, the situation feels unsalvageable to those around him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the sense that things are beyond repair in the moment, but frames it as a general reaction rather than Aryn's experience of the relationship collapsing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10794,
+      "attempts": 1,
+      "promptChars": 7512,
+      "inputTokens": 2167,
+      "cachedTokens": 0,
+      "outputTokens": 681,
+      "reasoningTokens": 0,
+      "costUsd": 0.016716,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6644,
+        "attempts": 1,
+        "promptChars": 4084,
+        "inputTokens": 1103,
+        "cachedTokens": 0,
+        "outputTokens": 410,
+        "reasoningTokens": 0,
+        "costUsd": 0.006856,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

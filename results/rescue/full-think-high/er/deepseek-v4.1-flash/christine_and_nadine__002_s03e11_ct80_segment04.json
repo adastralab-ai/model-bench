@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/002_s03e11_ct80_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row15",
+      "gold": {
+        "emotion": "feels clear insight about the connection between anxiety and physical pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and mildly uneasy",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Reflection fits, but unease misses her clear insight into the anxiety–pain link."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row19",
+      "gold": {
+        "emotion": "feels defiant but uses humor to deflect pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and defiant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defiance, but misses her use of humor to deflect pain."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row30",
+      "gold": {
+        "emotion": "feels amused but recognizes the underlying rejection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and defiant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Hurt reflects the underlying rejection, but defiance misses her amusement."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row33",
+      "gold": {
+        "emotion": "feels incapable of managing her own somatic distress",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Overwhelm is close to feeling unable to cope, though the prediction misses her sense of running out of tools."
+    },
+    {
+      "id": "christine_and_nadine/002_s03e11_ct80_segment04__row38",
+      "gold": {
+        "emotion": "feels cornered, exhausted, and hopelessly stuck",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and trapped",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Overwhelmed and trapped closely captures feeling exhausted, cornered, and stuck."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5969,
+      "attempts": 1,
+      "promptChars": 8564,
+      "inputTokens": 2474,
+      "cachedTokens": 128,
+      "outputTokens": 1148,
+      "reasoningTokens": 781,
+      "costUsd": 0.002082168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9889,
+        "attempts": 1,
+        "promptChars": 3938,
+        "inputTokens": 1062,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

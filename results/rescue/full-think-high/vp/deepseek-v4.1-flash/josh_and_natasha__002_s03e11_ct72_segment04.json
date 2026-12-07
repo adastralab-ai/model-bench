@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/002_s03e11_ct72_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row1",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as consistently rejecting his intimate efforts",
+          "attitude": "disappointed and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she rejects every attempt he makes to initiate sex or intimacy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her consistent rejection of both sexual and intimate efforts."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes she is withholding communication about what she wants",
+          "attitude": "frustrated and baffled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she does not discuss her sexual preferences even when he asks"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that she does not share her preferences despite his asking."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row5",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "sees his approach as driven solely by his own immediate desire",
+          "attitude": "distanced and unaroused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "his desire drives their interactions and he comes on to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that his desire drives his approach, but omits the emphasis on it being his sole, immediate motivation."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row7",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "suspects she is intentionally trying to diminish his personality",
+          "attitude": "angry and distrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she may be intentionally minimizing and suppressing him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his suspicion, rather than certainty, that she is intentionally diminishing him."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row8",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "views her as flipping the script to make herself the victim of his valid frustration",
+          "attitude": "resentful and bitter"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "she makes him feel his frustration oppresses her and avoids answering his question about how to initiate"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that she makes his frustration seem oppressive, but leaves implicit how this shifts attention from his hurt to hers."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7987,
+      "attempts": 1,
+      "promptChars": 7596,
+      "inputTokens": 2152,
+      "cachedTokens": 128,
+      "outputTokens": 1514,
+      "reasoningTokens": 1092,
+      "costUsd": 0.002424768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8118,
+        "attempts": 1,
+        "promptChars": 4934,
+        "inputTokens": 1304,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

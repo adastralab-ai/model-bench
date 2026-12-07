@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/009_s02e08_ct09_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row17",
+      "gold": {
+        "emotion": "feels disconnected from her own joy, functioning only for survival",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally depleted and resigned about life",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Depletion and resignation capture her loss of joy but miss the sense of functioning only to get by."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row28",
+      "gold": {
+        "emotion": "feels slightly embarrassed by how transparent her inherited patterns are",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels self-aware and mildly embarrassed by the obviousness of her own pattern",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her embarrassment at how obvious her pattern is."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row35",
+      "gold": {
+        "emotion": "feels defensive and shifts blame to avoid the spotlight",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and quietly frustrated with Michael's lack of follow-through",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures her defensiveness and focus on Michael's shortcomings, but misses that this deflects attention from her."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row45",
+      "gold": {
+        "emotion": "feels sudden clarity about how much space her anxiety takes up in his mind",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels flustered and slightly amused but resistant to the thought experiment",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Flustered resistance misses her sudden realization about how much of Michael's attention her anxiety takes up."
+    },
+    {
+      "id": "michael_and_michal/009_s02e08_ct09_segment02__row50",
+      "gold": {
+        "emotion": "feels a need to reframe his management as pure love rather than symptom accommodation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels touched and softly certain of Michael's love for her",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes her belief in his love but misses her need to explain his behavior as love rather than accommodation of her anxiety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14072,
+      "attempts": 1,
+      "promptChars": 7749,
+      "inputTokens": 2289,
+      "cachedTokens": 0,
+      "outputTokens": 730,
+      "reasoningTokens": 0,
+      "costUsd": 0.017817,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7407,
+        "attempts": 1,
+        "promptChars": 3960,
+        "inputTokens": 1071,
+        "cachedTokens": 0,
+        "outputTokens": 392,
+        "reasoningTokens": 0,
+        "costUsd": 0.006596,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

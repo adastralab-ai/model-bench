@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/009_s04e15_ct47_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row8",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he triggers her anger with his comments",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "when he says that to me, it makes me angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures that Rod's comments trigger Alison's anger."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row21",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she should accept him as he is rather than fix him",
+          "attitude": "respectful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "I need to respect him rather than try to fix him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures respecting and accepting Rod rather than trying to fix him."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row51",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "her boldness is attractive but overwhelming",
+          "attitude": "ambivalent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is bold and louder, and sometimes her personality overtakes me, so I put myself in the back seat"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her boldness overwhelming him, but omits that he also finds it attractive."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row64",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he deflects by always talking about her flaws",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he always makes it about me, and I want it to be about him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the deflection toward Alison without specifying that he focuses on her flaws."
+    },
+    {
+      "id": "alison_and_rod/009_s04e15_ct47_segment04__row69",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "his talking and owning space makes her feel closer to him",
+          "attitude": "loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "I like him better today because he actually talked"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her increased warmth because he spoke up, with the idea of owning space left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5109,
+      "attempts": 1,
+      "promptChars": 8563,
+      "inputTokens": 2653,
+      "cachedTokens": 128,
+      "outputTokens": 967,
+      "reasoningTokens": 573,
+      "costUsd": 0.001918668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12536,
+        "attempts": 1,
+        "promptChars": 4145,
+        "inputTokens": 1196,
+        "cachedTokens": 0,
+        "outputTokens": 466,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

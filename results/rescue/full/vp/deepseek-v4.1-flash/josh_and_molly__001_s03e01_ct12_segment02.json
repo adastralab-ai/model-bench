@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/001_s03e01_ct12_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row9",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is terrified of her reaction",
+          "attitude": "critical but observant of his avoidance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is afraid of her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his fear but does not specify that he fears her reaction."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row14",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is withholding his true pain and anger",
+          "attitude": "impatient and longing for his truth"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is not openly discussing his pain and emotions around the infidelities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his withholding of pain and emotion, though anger is not explicit."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row16",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is emotionally fragile and easily upset by him",
+          "attitude": "protective but avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she gets upset and he worries about upsetting her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his worry about upsetting her, but not the stronger claim that she is easily upset."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row25",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he might secretly want to leave her",
+          "attitude": "deeply insecure and fearful of his truth"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is angry and if he spoke his truth he might realize he doesn't want to be married to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's fear that Josh may not want to stay married to her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2013,
+      "attempts": 1,
+      "promptChars": 6607,
+      "inputTokens": 1975,
+      "cachedTokens": 128,
+      "outputTokens": 336,
+      "reasoningTokens": 0,
+      "costUsd": 0.000958068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5278,
+        "attempts": 1,
+        "promptChars": 3475,
+        "inputTokens": 973,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.005766,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

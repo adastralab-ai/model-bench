@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/007_s03e09_ct16_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "realizes she has been unfairly pouring her internal stress onto him",
+          "attitude": "apologetic and accountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have helped her realize she projects a lot onto Dale and has unresolved internal issues she was previously unaware of"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures India's realization that she projects onto Dale, but understates her accountability and names the Therapist instead of Dale as the target."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row2",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "views the projecting as a mutual flaw rather than just her fault",
+          "attitude": "supportive and forgiving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "Therapist",
+          "viewpoint": "both he and India are projecting a lot and carrying significant unresolved issues, echoing India's self-reflection shared in therapy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures Dale's view that the projection is mutual, but names the Therapist instead of India as the target."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row19",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "values her willingness to finally listen to his experience",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions were meaningful because they gave India the opportunity to hear him out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the value of India hearing Dale out, but emphasizes the sessions rather than her willingness to listen and mislabels the target."
+    },
+    {
+      "id": "dale_and_india/007_s03e09_ct16_segment08__row20",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "sees her as a safe and trustworthy partner requiring a new way of relating",
+          "attitude": "deeply trusting and secure"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "Therapist",
+          "viewpoint": "the therapy has highlighted that he needs emotional rewiring because he is now with someone (India) he can trust, implying past relationships lacked that trust"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately links Dale's trust in India to his need for emotional rewiring, but names the Therapist instead of India as the target."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11452,
+      "attempts": 1,
+      "promptChars": 5710,
+      "inputTokens": 1655,
+      "cachedTokens": 0,
+      "outputTokens": 665,
+      "reasoningTokens": 0,
+      "costUsd": 0.01494,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8841,
+        "attempts": 1,
+        "promptChars": 3826,
+        "inputTokens": 1024,
+        "cachedTokens": 0,
+        "outputTokens": 457,
+        "reasoningTokens": 36,
+        "costUsd": 0.006618,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

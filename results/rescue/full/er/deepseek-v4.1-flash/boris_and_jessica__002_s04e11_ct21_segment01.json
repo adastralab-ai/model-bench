@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/002_s04e11_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row14",
+      "gold": {
+        "emotion": "feels hesitant but determined to transition to the core issue",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels romantic and eager to share",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Eagerness to speak loosely captures his resolve, but romance describes the story, not his hesitation about shifting to the core issue."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row20",
+      "gold": {
+        "emotion": "feels profound resentment and overwhelming burden",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and overwhelmed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both his resentment and his sense of being overwhelmed by the burden."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row28",
+      "gold": {
+        "emotion": "feels determined to defend her autonomy and competence",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and unfairly judged",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her defensive stance, though it misses her resolve to assert her autonomy and competence."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row33",
+      "gold": {
+        "emotion": "feels righteous in her challenge",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels skeptical and challenging",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the challenge, though skepticism is not quite the same as feeling justified in making it."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row38",
+      "gold": {
+        "emotion": "feels confused, alienated from her own identity, and mysterious to herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and diminished",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Confusion matches, but feeling diminished does not capture how unfamiliar her role feels to her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2805,
+      "attempts": 1,
+      "promptChars": 6960,
+      "inputTokens": 1994,
+      "cachedTokens": 128,
+      "outputTokens": 373,
+      "reasoningTokens": 0,
+      "costUsd": 0.001008168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7051,
+        "attempts": 1,
+        "promptChars": 3655,
+        "inputTokens": 984,
+        "cachedTokens": 0,
+        "outputTokens": 392,
+        "reasoningTokens": 0,
+        "costUsd": 0.005888,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

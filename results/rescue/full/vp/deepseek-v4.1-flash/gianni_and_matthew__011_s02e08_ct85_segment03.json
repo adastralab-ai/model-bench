@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/011_s02e08_ct85_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row1",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has seen all my flaws over three years",
+          "attitude": "apprehensive about how he is perceived"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "knowing someone deeply over years makes him feel more vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures vulnerability from being deeply known, but misses that Gianni has seen Matthew's flaws and misidentifies the target."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row2",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "my deeper self is unappealing to him",
+          "attitude": "fearful of rejection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "being deeply known is almost less attractive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the fear that being deeply known makes Matthew less attractive, but the target is Gianni, not the therapist."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row9",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his dad's attempts at contact are pathetic and insufficient",
+          "attitude": "protective and critical of the father"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "he is trying in his own way over eight months"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Mentions the contact attempts but misses Gianni's criticism that Matthew's father does too little and assigns the wrong target."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row22",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is incredibly resilient for continuing to try despite his past",
+          "attitude": "deeply admiring and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is amazing for still doing it given all he has been through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Gianni's admiration for Matthew's persistence despite what he has been through."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row28",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he brings me moments of safety and hope",
+          "attitude": "deeply appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "he has fleeting moments where everything will be OK"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the fleeting moments of hope but misses that Matthew credits Gianni for them."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2551,
+      "attempts": 1,
+      "promptChars": 6766,
+      "inputTokens": 1991,
+      "cachedTokens": 128,
+      "outputTokens": 395,
+      "reasoningTokens": 0,
+      "costUsd": 0.001033668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8824,
+        "attempts": 1,
+        "promptChars": 4106,
+        "inputTokens": 1152,
+        "cachedTokens": 0,
+        "outputTokens": 505,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/008_s01e09_ct36_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row4",
+      "gold": {
+        "emotion": "feels a lingering echo of his past desperation and hopelessness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and vulnerable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability fits broadly, but misses the lingering desperation and hopelessness."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row5",
+      "gold": {
+        "emotion": "feels determined and clear-headed about his commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels urgent and determined",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures determination, though urgency is not the same as clarity about his commitment."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row6",
+      "gold": {
+        "emotion": "feels protective and deeply connected to her",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and reassuring",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Reassuring partly conveys protectiveness, but misses his sense of deep connection."
+    },
+    {
+      "id": "desean_and_elaine/008_s01e09_ct36_segment02__row7",
+      "gold": {
+        "emotion": "feels secure, hopeful, and unbreakable",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hopeful and reassured",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Hopeful and reassured closely capture his renewed sense of security in the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4137,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1924,
+      "cachedTokens": 128,
+      "outputTokens": 611,
+      "reasoningTokens": 324,
+      "costUsd": 0.001272768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4916,
+        "attempts": 1,
+        "promptChars": 3009,
+        "inputTokens": 852,
+        "cachedTokens": 0,
+        "outputTokens": 311,
+        "reasoningTokens": 0,
+        "costUsd": 0.004814,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1572,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想结束或降温对话，避免被继续追问私人生活",
+    "原因": "用户连续追问孩子、婚姻、是否陪娃等私人问题，对方多次只回“奥”“嗯”，已显敷衍",
+    "情绪态度": "冷淡、防备、想保持距离",
+    "社交意图": "情感维护、试探边界",
+    "沟通策略": "化解尴尬、降低压力、轻松收尾",
+    "回复": "没事，我陪你慢慢聊"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 0
+  },
+  "note": "分析抓住了对方的退意，却没兼顾对方也曾主动搭话的信号；回复又提出继续聊，与降压收尾的策略相反。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1900,
+      "attempts": 1,
+      "promptChars": 763,
+      "inputTokens": 480,
+      "cachedTokens": 256,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.000093768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5175,
+        "attempts": 1,
+        "promptChars": 1141,
+        "inputTokens": 860,
+        "cachedTokens": 0,
+        "outputTokens": 150,
+        "reasoningTokens": 65,
+        "costUsd": 0.00322,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

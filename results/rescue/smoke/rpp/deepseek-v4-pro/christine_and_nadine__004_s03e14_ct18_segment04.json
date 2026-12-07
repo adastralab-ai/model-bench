@@ -1,0 +1,57 @@
+{
+  "task": "rpp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "004_s03e14_ct18_segment04__row29",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "withdraw_withdraw",
+        "mixed_transition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e14_ct18_segment04__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "withdraw_withdraw",
+        "mixed_transition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3580,
+      "attempts": 1,
+      "promptChars": 21272,
+      "inputTokens": 6028,
+      "outputTokens": 291,
+      "reasoningTokens": 0,
+      "costUsd": 0.00589286,
+      "isCostKnown": true,
+      "provider": "Wafer",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/001_s04e01_ct41_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row19",
+      "gold": {
+        "emotion": "detached and intellectualizing the conflict",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels calm and detached, offering a rational explanation",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Detachment and rational explanation capture his intellectualizing."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row22",
+      "gold": {
+        "emotion": "feeling torn, guilty, and deeply anxious about her decision",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels torn and emotionally overwhelmed by impossible choices",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling torn and overwhelmed, but misses guilt."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row27",
+      "gold": {
+        "emotion": "feeling insecure and fearful about her commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels haunted by lingering doubt and fear about her marriage",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Doubt and fear about the marriage closely match insecurity about her commitment."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row37",
+      "gold": {
+        "emotion": "feeling anxious about impending emotional fallout",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxious and worried about Rex's emotional suppression",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her anxiety about repression but leaves the feared fallout implicit."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row41",
+      "gold": {
+        "emotion": "feeling invisible, defeated, and resentful of conceding",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and dismissed, erupting with suppressed frustration",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures resentment and feeling dismissed, but misses defeat at having to concede."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11320,
+      "attempts": 1,
+      "promptChars": 7295,
+      "inputTokens": 2142,
+      "cachedTokens": 0,
+      "outputTokens": 644,
+      "reasoningTokens": 0,
+      "costUsd": 0.016086,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5419,
+        "attempts": 1,
+        "promptChars": 3929,
+        "inputTokens": 1062,
+        "cachedTokens": 0,
+        "outputTokens": 351,
+        "reasoningTokens": 0,
+        "costUsd": 0.0061635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/006_s03e06_ct32_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row10",
+      "gold": {
+        "emotion": "feels pressured but willing to concede to stop the confrontation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels pressured and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Pressure and resignation capture the reluctant concession."
+    },
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by logistical responsibilities and uses them as a shield",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels burdened and resistant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Burden and resistance are close, but miss how she uses logistics as a shield."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4158,
+      "attempts": 1,
+      "promptChars": 3108,
+      "inputTokens": 976,
+      "cachedTokens": 128,
+      "outputTokens": 671,
+      "reasoningTokens": 505,
+      "costUsd": 0.001060368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3825,
+        "attempts": 1,
+        "promptChars": 1739,
+        "inputTokens": 481,
+        "cachedTokens": 0,
+        "outputTokens": 163,
+        "reasoningTokens": 0,
+        "costUsd": 0.002592,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1190,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "表达不满，给用户施压或台阶",
+    "原因": "用户一直找借口不愿意主动过去，对方感到被敷衍，觉得诚意不足",
+    "情绪态度": "有些委屈和赌气，但仍留有余地",
+    "社交意图": "挽回局面，表明诚意，推进见面",
+    "沟通策略": "承认对方说得有道理，消除误会，明确表态愿意去",
+    "回复": "好好好，我过去！等我！"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析看到了对方在施压和留台阶，却没点明她在试探见面诚意，也把时间紧直接认定为借口；回复虽明确愿意过去，但“好好好”容易显得敷衍。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4381,
+      "attempts": 1,
+      "promptChars": 893,
+      "inputTokens": 911,
+      "cachedTokens": 0,
+      "outputTokens": 162,
+      "reasoningTokens": 0,
+      "costUsd": 0.005163,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7802,
+        "attempts": 1,
+        "promptChars": 1270,
+        "inputTokens": 982,
+        "cachedTokens": 0,
+        "outputTokens": 217,
+        "reasoningTokens": 116,
+        "costUsd": 0.004134,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

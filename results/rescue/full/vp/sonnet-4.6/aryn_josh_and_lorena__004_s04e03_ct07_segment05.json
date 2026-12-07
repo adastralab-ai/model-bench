@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/004_s04e03_ct07_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row1",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "acknowledges his feeling of being unprioritized",
+          "attitude": "understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "Josh felt disappointed because Aryn was not prioritizing him first"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Aryn's acknowledgment that Josh felt unprioritized."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row4",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "recognizes his need to feel uniquely loved",
+          "attitude": "reparative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "Josh needs to feel loved in his own specific way, and Aryn is now actively working to meet that need"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's need to feel loved in his own way and Aryn's effort to meet that need."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "is aware that his detachment hurts her but accepts it",
+          "attitude": "callous"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "Aryn shows a lack of empathy toward him, which he finds unpleasant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 0,
+        "total": 2
+      },
+      "note": "The pair is correct, but the prediction reverses who is detached and who is hurt."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row26",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "believes her current attentiveness is driven by guilt over cheating",
+          "attitude": "distrustful of her motives"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "Aryn cheated on him, which nearly destroyed their relationship, and her current attentiveness is a direct consequence of that betrayal rather than an organic change"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly links her increased attentiveness to the cheating, though it leaves guilt implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row30",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "sees her as brave and worthy of love",
+          "attitude": "loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "Aryn is brave and lovable for openly discussing her wrongdoing in therapy, and he forgives her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's love and admiration for her bravery but adds unsupported forgiveness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12487,
+      "attempts": 1,
+      "promptChars": 6864,
+      "inputTokens": 2099,
+      "cachedTokens": 0,
+      "outputTokens": 805,
+      "reasoningTokens": 0,
+      "costUsd": 0.018372,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7303,
+        "attempts": 1,
+        "promptChars": 4252,
+        "inputTokens": 1201,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.007871,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

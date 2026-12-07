@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/006_s04e08_ct04_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row13",
+      "gold": {
+        "emotion": "feels triumphant and highly amused by his partner's bashfulness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and quietly proud",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Pride overlaps with triumph, but relief does not capture his amusement at his partner's bashfulness."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row21",
+      "gold": {
+        "emotion": "feels deep appreciation for feeling safe, followed by a pang of sadness about the contrast at home",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels wistful and longing for more connection at home",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the sadness about home but misses his appreciation for feeling safe and protected."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row26",
+      "gold": {
+        "emotion": "feels anxious about losing the connection they just found",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncertain about lasting change",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Anxiety about whether the change will last closely matches fear of losing their renewed connection."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row32",
+      "gold": {
+        "emotion": "feels profound emotional intimacy and safety",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels quietly hopeful and tender",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Tenderness partly captures the intimacy, but hopefulness misses the sense of emotional safety."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row35",
+      "gold": {
+        "emotion": "feels exposed and slightly embarrassed by his own vulnerability",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and slightly exposed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures vulnerability and exposure but leaves the embarrassment implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11435,
+      "attempts": 1,
+      "promptChars": 7228,
+      "inputTokens": 2166,
+      "cachedTokens": 0,
+      "outputTokens": 620,
+      "reasoningTokens": 0,
+      "costUsd": 0.015798,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6201,
+        "attempts": 1,
+        "promptChars": 3596,
+        "inputTokens": 1001,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.005722,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/011_s04e17_ct19_segment11",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row7",
+      "gold": {
+        "emotion": "feels attacked at a character level",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and annoyed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness fits feeling personally attacked, though the prediction misses that he feels his character is being judged."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row10",
+      "gold": {
+        "emotion": "feels exhausted and sad about their constant arguing",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and eager to appease",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 2
+      },
+      "note": "Defensiveness and eagerness to appease miss her sadness and exhaustion from repeated arguments."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row12",
+      "gold": {
+        "emotion": "feels guilt and frustration over trivial fights in the face of real tragedy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels dismissive and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and the sense that the fight is trivial, but misses his guilt about it in the face of tragedy."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row14",
+      "gold": {
+        "emotion": "feels embarrassed and foolish about their conflict priorities",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels irritated and contemptuous",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up his negative judgment of the argument but mistakes self-directed embarrassment for irritation and contempt."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6893,
+      "attempts": 1,
+      "promptChars": 5174,
+      "inputTokens": 1592,
+      "cachedTokens": 128,
+      "outputTokens": 1185,
+      "reasoningTokens": 887,
+      "costUsd": 0.001861968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10971,
+        "attempts": 1,
+        "promptChars": 2748,
+        "inputTokens": 771,
+        "cachedTokens": 0,
+        "outputTokens": 322,
+        "reasoningTokens": 0,
+        "costUsd": 0.004762,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

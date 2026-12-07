@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/012_s04e18_ct04_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row5",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "recognizes they have been inflicting pain on each other without realizing it",
+          "attitude": "regretful awareness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Therapist",
+          "viewpoint": "therapy has been genuinely transformative and eye-opening, revealing how much help she and Rod needed and how much they hurt each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Alison's realization that she and Rod hurt each other, but incorrectly targets the therapist."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row10",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "believes he places the responsibility for his own openness entirely on her behavior",
+          "attitude": "resentful and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he lets her behavior dictate his own reactions rather than taking independent responsibility, which frustrates and angers her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alison's anger that Rod makes his responses depend on her behavior, though it is less specific about his openness."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row16",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "appreciates when she drops her defenses and allows vulnerability",
+          "attitude": "warm and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she showed a rare and welcome moment of vulnerability last week by letting her guard down, which he appreciates"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Rod's appreciation for Alison letting her guard down; 'rare' is a minor unsupported addition."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8767,
+      "attempts": 1,
+      "promptChars": 5613,
+      "inputTokens": 1656,
+      "cachedTokens": 0,
+      "outputTokens": 486,
+      "reasoningTokens": 0,
+      "costUsd": 0.012258,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5800,
+        "attempts": 1,
+        "promptChars": 3238,
+        "inputTokens": 864,
+        "cachedTokens": 0,
+        "outputTokens": 315,
+        "reasoningTokens": 0,
+        "costUsd": 0.004878,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/001_s03e06_ct09_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row1",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes she is deliberately distancing herself",
+          "attitude": "suspicious and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she has been deliberately avoiding him for the last week or two"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Rod's belief that Alison is deliberately avoiding him."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row6",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is deliberately escaping the home to avoid him",
+          "attitude": "critical and baffled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "her repeated three-hour dog walks while his mother was visiting signal an unaddressed problem in their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Connects the walks to a relationship problem but misses Rod's belief that Alison left specifically to avoid him."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row8",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes she was judging his relationship with his mother",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she viewed him as merely babysitting his own mother, which made him feel judged and upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The babysitting remark captures how Rod felt Alison was judging his relationship with his mother."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row11",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she demands communication but acts out by withdrawing",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is hypocritical — she preaches communication but then disappears without explanation, especially suspiciously timed around his mother's visit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rod's criticism that Alison demands communication but withdraws instead."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row25",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he expects too much involvement with his mother",
+          "attitude": "resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he unreasonably expects her to spend all her time with his mother, not recognising her right to personal space and time for herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Alison's view that Rod expects too much involvement with his mother, though 'all her time' overstates it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14498,
+      "attempts": 1,
+      "promptChars": 7490,
+      "inputTokens": 2289,
+      "cachedTokens": 0,
+      "outputTokens": 814,
+      "reasoningTokens": 0,
+      "costUsd": 0.019077,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7668,
+        "attempts": 1,
+        "promptChars": 5011,
+        "inputTokens": 1361,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.008181,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

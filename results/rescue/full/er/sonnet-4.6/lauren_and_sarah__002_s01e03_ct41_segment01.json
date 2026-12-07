@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/002_s01e03_ct41_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row23",
+      "gold": {
+        "emotion": "feels criticized by Lauren's vulnerability and defends against it",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defensiveness, but feeling misunderstood is not quite the same as feeling criticized."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row36",
+      "gold": {
+        "emotion": "feels overwhelmed by the systemic nature of their conflict",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and resigned about a recurring pattern",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes the recurring pattern but substitutes frustration and resignation for overwhelm."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row47",
+      "gold": {
+        "emotion": "feels she was treated as a servant rather than a partner",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and burdened by unfair expectations",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the burden and unfairness, though not the specific feeling of being treated as a servant rather than a partner."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row55",
+      "gold": {
+        "emotion": "feels completely overwhelmed by demands and unable to manage everything",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels inadequate and overwhelmed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling overwhelmed and unable to keep up."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row66",
+      "gold": {
+        "emotion": "feels guilty but compelled to admit her genuine, deeply held belief about money",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reluctantly self-aware and slightly uncomfortable",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Captures discomfort with acknowledging the belief, but misses guilt and the feeling of having to admit it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12086,
+      "attempts": 1,
+      "promptChars": 6242,
+      "inputTokens": 1855,
+      "cachedTokens": 0,
+      "outputTokens": 698,
+      "reasoningTokens": 0,
+      "costUsd": 0.016035,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6762,
+        "attempts": 1,
+        "promptChars": 3556,
+        "inputTokens": 970,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.00566,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

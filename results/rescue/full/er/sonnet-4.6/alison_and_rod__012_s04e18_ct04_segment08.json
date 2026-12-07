@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/012_s04e18_ct04_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row30",
+      "gold": {
+        "emotion": "feels suddenly intimidated and vulnerable seeing the whole picture of their dynamic",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and quietly frightened by clarity",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her fear and sense of vulnerability at seeing the whole picture."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row33",
+      "gold": {
+        "emotion": "feels a deep sense of relief, safety, and reassurance about their relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hopeful and emotionally moved by a sense of resolution",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hope and resolution are close, though she feels more reassured and secure than merely hopeful."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6522,
+      "attempts": 1,
+      "promptChars": 3293,
+      "inputTokens": 978,
+      "cachedTokens": 0,
+      "outputTokens": 323,
+      "reasoningTokens": 0,
+      "costUsd": 0.007779,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4031,
+        "attempts": 1,
+        "promptChars": 1960,
+        "inputTokens": 517,
+        "cachedTokens": 0,
+        "outputTokens": 170,
+        "reasoningTokens": 0,
+        "costUsd": 0.002734,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

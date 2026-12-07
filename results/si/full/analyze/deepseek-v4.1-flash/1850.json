@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1850,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想确认自己在你眼中的形象，同时用自嘲试探你的真实看法",
+    "原因": "你夸他条件好，他既好奇又有点不自信，用中年大叔自嘲来降低期待",
+    "情绪态度": "略带尴尬、好奇，有点自我调侃的轻松感",
+    "社交意图": "情感维护，顺势拉近关系并展示好感",
+    "沟通策略": "化解自嘲，给予肯定并带点暧昧",
+    "回复": "大叔才更有魅力啊"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 10,
+    "回复": 5
+  },
+  "note": "原因只联系了夸赞与自嘲，未结合前面的单身和介绍话题；回复自然地接住了玩笑，但没有主动把话题往下带。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1909,
+      "attempts": 1,
+      "promptChars": 591,
+      "inputTokens": 360,
+      "cachedTokens": 128,
+      "outputTokens": 107,
+      "reasoningTokens": 0,
+      "costUsd": 0.000099384,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4060,
+        "attempts": 1,
+        "promptChars": 950,
+        "inputTokens": 736,
+        "cachedTokens": 0,
+        "outputTokens": 234,
+        "reasoningTokens": 147,
+        "costUsd": 0.003812,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

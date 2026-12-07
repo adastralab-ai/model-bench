@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "kyle_and_mondo/003_s04e14_ct20_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "003_s04e14_ct20_segment01__row12",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "attack_attack"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5273,
+      "attempts": 1,
+      "promptChars": 8112,
+      "inputTokens": 2187,
+      "cachedTokens": 0,
+      "outputTokens": 211,
+      "reasoningTokens": 0,
+      "costUsd": 0.0112935,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

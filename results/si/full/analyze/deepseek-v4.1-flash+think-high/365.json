@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 365,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "明确拒绝你过去陪她，保护个人边界和安全。",
+    "原因": "你连续追问住址并主动提出过去，推进过快让她感到唐突和压力。",
+    "情绪态度": "尴尬、警惕，略带调侃但态度坚决，希望保持距离。",
+    "社交意图": "自我保护与边界管理，体面退让并维护基本关系。",
+    "沟通策略": "尊重拒绝，停止施压，用轻松收尾化解尴尬。",
+    "回复": "好，尊重你，早点休息"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "社交意图混淆了对方的自我保护和用户的体面退让，回复虽尊重边界，但“尊重你”略显生硬，未达到轻松收尾的效果。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3169,
+      "attempts": 1,
+      "promptChars": 656,
+      "inputTokens": 433,
+      "cachedTokens": 256,
+      "outputTokens": 353,
+      "reasoningTokens": 239,
+      "costUsd": 0.000239118,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7888,
+        "attempts": 1,
+        "promptChars": 1028,
+        "inputTokens": 782,
+        "cachedTokens": 0,
+        "outputTokens": 191,
+        "reasoningTokens": 97,
+        "costUsd": 0.003474,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

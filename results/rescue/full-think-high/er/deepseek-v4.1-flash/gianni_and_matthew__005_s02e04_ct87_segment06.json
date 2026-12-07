@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row12",
+      "gold": {
+        "emotion": "feels genuine mutual fear about the separation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels scared and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures fear and vulnerability, but misses that the fear about separation is mutual."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row20",
+      "gold": {
+        "emotion": "feels emotionally blackmailed and angry",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pressured and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Pressure and frustration are close to feeling manipulated and angry."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row24",
+      "gold": {
+        "emotion": "feels highly stressed and trapped by the remembered threats",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and angry",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Exasperation suggests distress, but anger misses the central feeling of being trapped."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row32",
+      "gold": {
+        "emotion": "feels deep anxiety about the uncertainty of his partner's return",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels concerned and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Concern and anxiety match the core emotion."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row36",
+      "gold": {
+        "emotion": "feels crushed by the weight of caretaking responsibility and anticipatory guilt",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels guilty and conflicted",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt and conflict, but misses the burden of caregiving responsibility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5792,
+      "attempts": 1,
+      "promptChars": 6811,
+      "inputTokens": 2093,
+      "cachedTokens": 128,
+      "outputTokens": 1220,
+      "reasoningTokens": 872,
+      "costUsd": 0.002054268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9526,
+        "attempts": 1,
+        "promptChars": 3410,
+        "inputTokens": 953,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.005516,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

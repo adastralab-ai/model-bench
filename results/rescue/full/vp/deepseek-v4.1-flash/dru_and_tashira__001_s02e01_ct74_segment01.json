@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "the relationship moved faster than expected",
+          "attitude": "resigned to the chaos of their beginning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she got pregnant very early in the relationship and it has been a roller coaster"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Early pregnancy and the roller coaster capture the rushed start, though the mismatch with expectations is implicit."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row8",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his urgency overrode her need for caution",
+          "attitude": "frustrated by his sense of entitlement to be present"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his view of needing to be there was more important than them figuring out each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his urgency taking priority over getting to know each other; her need for caution is implicit."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row22",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her withdrawal creates a cold environment",
+          "attitude": "disappointed in the lack of affection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she keeps them separated and there is no love in the house when that happens"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Her keeping them apart and the resulting lack of warmth closely match the gold view."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row36",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his focus is heavily on physical affection rather than emotional attunement",
+          "attitude": "frustrated by his definition of connection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he needs affection but lacks empathy and does not listen to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between his need for affection and her desire for empathy and listening."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row48",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is just as guilty of blocking communication",
+          "attitude": "defensive and blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "it goes both ways between them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Conveys shared responsibility but leaves out that both are blocking communication."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3567,
+      "attempts": 1,
+      "promptChars": 7087,
+      "inputTokens": 2143,
+      "cachedTokens": 128,
+      "outputTokens": 422,
+      "reasoningTokens": 0,
+      "costUsd": 0.001111668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6683,
+        "attempts": 1,
+        "promptChars": 4366,
+        "inputTokens": 1232,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

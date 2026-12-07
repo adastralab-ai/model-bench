@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/007_s01e09_ct23_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row4",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "he used to view her as the sole source of their problems, but has now let go of that resentment",
+          "attitude": "accountable and softening"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is the one with the major issues and needs the therapy more than he does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his earlier blame but presents it as current and misses that he let go of his resentment."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row5",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "his admission of having 'ill will' is shockingly intense but she is receiving it",
+          "attitude": "surprised but receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he harbored ill will toward her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies the admission but misses Elaine's surprised yet receptive reaction."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row6",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needs to know absolutely that he is completely committed and has her back",
+          "attitude": "protective and deeply committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needs to trust him and listen to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his appeal for trust but omits the reassurance that he is committed and has her back."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row7",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "their relationship is now resilient enough to withstand anything",
+          "attitude": "unwavering devotion and security"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "their relationship is unbreakable and nothing can come between them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his belief that their relationship can withstand anything."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "she believes him and feels the solidity of his promise",
+          "attitude": "trusting and deeply moved"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Elaine's trust in Desean's promise."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2558,
+      "attempts": 1,
+      "promptChars": 10101,
+      "inputTokens": 2980,
+      "cachedTokens": 128,
+      "outputTokens": 405,
+      "reasoningTokens": 0,
+      "costUsd": 0.001342368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7894,
+        "attempts": 1,
+        "promptChars": 4516,
+        "inputTokens": 1279,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.007956,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

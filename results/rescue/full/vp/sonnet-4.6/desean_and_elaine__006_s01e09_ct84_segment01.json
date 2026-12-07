@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/006_s01e09_ct84_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row1",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was highly attractive and caught her attention early on",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was considered very attractive/cute by others at their workplace when they first met"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his attractiveness but attributes it to coworkers rather than showing that he caught Elaine's attention."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row3",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he elicited a powerful, undeniable visceral response in her immediately",
+          "attitude": "deeply drawn to"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "meeting him triggered an immediate, powerful gut-level attraction and emotional reaction"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Elaine's immediate, powerful visceral reaction."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row5",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was so impressive that she couldn't help but talk about him openly",
+          "attitude": "captivated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he was so great and fantastic that she enthusiastically told her then-husband about him, without fully realizing the significance of her feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how impressed Elaine was and how openly she talked about him."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row6",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she was acting purely on instinct without realizing the relational implications",
+          "attitude": "understanding and tender"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she was unaware of the full meaning of what she was saying or feeling at the time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Elaine's lack of awareness of the implications, though it leaves the instinctive quality implicit."
+    },
+    {
+      "id": "desean_and_elaine/006_s01e09_ct84_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is an essential emotional anchor and she wants to keep him close always",
+          "attitude": "devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is something she needs to keep as a constant, stable presence in her life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Elaine's need to keep Desean as a lasting, stabilizing presence."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12301,
+      "attempts": 1,
+      "promptChars": 6520,
+      "inputTokens": 2059,
+      "cachedTokens": 0,
+      "outputTokens": 781,
+      "reasoningTokens": 0,
+      "costUsd": 0.017892,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8469,
+        "attempts": 1,
+        "promptChars": 4204,
+        "inputTokens": 1186,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

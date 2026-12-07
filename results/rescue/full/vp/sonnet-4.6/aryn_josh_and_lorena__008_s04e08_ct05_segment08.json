@@ -1,0 +1,130 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/008_s04e08_ct05_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row1",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes she is continually letting him down",
+          "attitude": "guilty and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "she has let him down by failing to facilitate connection between him and her other partner"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she has let her (other partner/Aviva) down as well by not handling the situation properly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lorena feeling she let Josh down, but narrows the recurring feeling to facilitating the connection and adds an unsupported Aryn pairing."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "sees her as stuck and failing to take basic action",
+          "attitude": "critical but seeking to understand"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she is avoidant and unable to take action on straightforward relationship tasks, which is a meaningful pattern worth examining"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh seeing Lorena as stuck on a simple action, though calling her avoidant generalizes beyond this incident."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row11",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "admires his ability to reflect and pause",
+          "attitude": "appreciative and proud"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "she is proud of his capacity for deep reflection and pause, and sees it as a positive quality that will make solving relationship problems easier"
+        },
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "his conflictual, unresolved relationship with her girlfriend Laura (fire and fire together, messy breakup) is a source of difficulty for her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Aryn's pride in Josh's ability to reflect and pause. The Laura conflict is accurate context but not part of the gold viewpoint."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13101,
+      "attempts": 1,
+      "promptChars": 5488,
+      "inputTokens": 1559,
+      "cachedTokens": 0,
+      "outputTokens": 656,
+      "reasoningTokens": 0,
+      "costUsd": 0.014517,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6435,
+        "attempts": 1,
+        "promptChars": 4286,
+        "inputTokens": 1121,
+        "cachedTokens": 0,
+        "outputTokens": 338,
+        "reasoningTokens": 0,
+        "costUsd": 0.006181,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

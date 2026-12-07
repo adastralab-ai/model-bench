@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/006_s03e06_ct72_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row4",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he might be avoiding deeper issues",
+          "attitude": "suspicious of the current harmony"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction captures Molly's suspicion that Josh may be avoiding deeper issues."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row9",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he uses her past mistakes as ammunition during conflict",
+          "attitude": "resentful and defensive toward his reactions"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he may suddenly throw her past mistakes back at her and she cannot trust him to let her feel safe or forgiven"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her fear that Josh will throw past mistakes back at her, but adds a concern about forgiveness."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row15",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he weaponizes her past mistakes during unrelated conflicts",
+          "attitude": "angry and unwilling to accept his dynamic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he brings up all her past wrongs whenever they are in a difficult situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the pattern of bringing up past wrongs during conflict, though not that he uses them against her in unrelated disputes."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row26",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is being dismissive of her frustration",
+          "attitude": "vigilant and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is dismissive and rolls his eyes at her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Identifies Josh's dismissiveness and the eye roll that conveys it."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row36",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is fundamentally indifferent to his existence",
+          "attitude": "devastated by her perceived apathy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she does things without thinking about him and does not care about him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's belief that Molly's lack of consideration means she does not care about him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11330,
+      "attempts": 1,
+      "promptChars": 7187,
+      "inputTokens": 2201,
+      "cachedTokens": 128,
+      "outputTokens": 2091,
+      "reasoningTokens": 1695,
+      "costUsd": 0.003131868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7910,
+        "attempts": 1,
+        "promptChars": 4086,
+        "inputTokens": 1139,
+        "cachedTokens": 0,
+        "outputTokens": 481,
+        "reasoningTokens": 0,
+        "costUsd": 0.007656,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

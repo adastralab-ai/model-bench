@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/001_s03e01_ct12_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row9",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is terrified of her reaction",
+          "attitude": "critical but observant of his avoidance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is afraid of her and was holding back what he was about to say"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's fear and hesitation, though the gold specifically emphasizes fear of Molly's reaction."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row14",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is withholding his true pain and anger",
+          "attitude": "impatient and longing for his truth"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he has not yet openly expressed his pain and emotions around the infidelities, and she is waiting for him to do so"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unexpressed pain and emotions, though it does not single out anger or imply active withholding as clearly."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row16",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is emotionally fragile and easily upset by him",
+          "attitude": "protective but avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is emotionally fragile or volatile, and he fears upsetting her by speaking openly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's view that Molly is emotionally fragile and that speaking openly could upset her; 'volatile' is stronger than the gold."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row25",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he might secretly want to leave her",
+          "attitude": "deeply insecure and fearful of his truth"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is suppressing his true anger, and if he fully expressed it he might realize he no longer wants to be married to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Molly's fear that Josh may not want to stay married, but frames it as a possible realization rather than a secret wish."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11049,
+      "attempts": 1,
+      "promptChars": 6607,
+      "inputTokens": 2013,
+      "cachedTokens": 0,
+      "outputTokens": 656,
+      "reasoningTokens": 0,
+      "costUsd": 0.015879,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7173,
+        "attempts": 1,
+        "promptChars": 3626,
+        "inputTokens": 1006,
+        "cachedTokens": 0,
+        "outputTokens": 415,
+        "reasoningTokens": 0,
+        "costUsd": 0.006162,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

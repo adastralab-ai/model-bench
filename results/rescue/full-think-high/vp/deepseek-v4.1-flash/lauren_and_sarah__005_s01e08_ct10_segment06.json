@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "lauren_and_sarah/005_s01e08_ct10_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row5",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "believes Lauren does not treat her as precious unless there is a physical reason like pregnancy",
+          "attitude": "feels neglected and longs for different treatment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she would treat me differently if I were pregnant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the expected change with pregnancy but not the wish to be treated as precious."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row7",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "recognizes Lauren as her deepest support system",
+          "attitude": "feels deeply seen but frustrated by daily mechanics"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she is uniquely supportive and understanding, though day-to-day interactions are tricky"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Lauren's unique support and understanding alongside day-to-day friction."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row9",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "sees Lauren as oblivious to her efforts in shared spaces",
+          "attitude": "feels taken for granted and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "she is unaware of what I am doing even when she is right next to me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lauren overlooking Sarah's nearby activity, though it does not frame it as a shared household effort."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row13",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "feels Sarah's tone during arguments implies she does nothing",
+          "attitude": "feels triggered and unfairly attacked by her tone"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "her tone sets me off and makes me defensive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the defensive reaction to Sarah's tone but misses the implication that Lauren does nothing."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row15",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "believes Sarah views her as a fundamentally bad partner in those moments",
+          "attitude": "feels judged and severely inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "she sees me as a bad partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Lauren's belief that Sarah sees her as a bad partner."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12004,
+      "attempts": 1,
+      "promptChars": 8666,
+      "inputTokens": 2492,
+      "cachedTokens": 128,
+      "outputTokens": 2415,
+      "reasoningTokens": 2009,
+      "costUsd": 0.003607968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7686,
+        "attempts": 1,
+        "promptChars": 4792,
+        "inputTokens": 1283,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.007936,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

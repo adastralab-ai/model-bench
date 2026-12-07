@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/008_s02e08_ct74_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes she undermined his parenting authority",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Therapist",
+          "viewpoint": "the topic being discussed is very sketchy and unsettling, causing Dru to feel fuming anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Dru's anger but targets the therapist and misses his belief that Tashira undermined his parenting authority."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row7",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his assertion of authority feels inherently threatening or bothersome",
+          "attitude": "resistant and uncomfortable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "Dru taking a parental authority role over her son triggers a defensive, uncomfortable reaction in her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Tashira's defensive discomfort when Dru asserts parental authority."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row11",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes he needs authority for the family to work, but struggles to grant it",
+          "attitude": "intellectually accepting but emotionally resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she genuinely wants Dru to have parental authority and recognizes it is necessary for the family unit, though it remains difficult for her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both why Tashira thinks Dru needs parental authority and how hard it is for her to grant it."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row20",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her inability to trust him is a frustrating barrier that he endures",
+          "attitude": "resigned but caring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she has not yet fully realized something important, and Dru is patiently waiting for her to come around, though he wonders how long it will take"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Dru's waiting and wondering how long it will take, but leaves out that Tashira's lack of trust is the barrier."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row32",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he might eventually realize she is not worth the effort and leave",
+          "attitude": "fearful and self-doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she doubts Dru's long-term commitment to putting in the work on the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her fear that Dru may stop putting in the effort, but misses her fear that he'll decide she isn't worth it and leave."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15167,
+      "attempts": 1,
+      "promptChars": 7778,
+      "inputTokens": 2441,
+      "cachedTokens": 0,
+      "outputTokens": 871,
+      "reasoningTokens": 0,
+      "costUsd": 0.020388,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6785,
+        "attempts": 1,
+        "promptChars": 4629,
+        "inputTokens": 1294,
+        "cachedTokens": 0,
+        "outputTokens": 511,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

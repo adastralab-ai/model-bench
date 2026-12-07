@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1298,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "自嘲年龄试探你的诚意，委婉推脱",
+    "原因": "担心被嫌弃，也觉得你跑远不值得",
+    "情绪态度": "半玩笑半退缩，略不自信",
+    "社交意图": "推进见面，消除对方顾虑",
+    "沟通策略": "安抚情绪，弱化年龄，表达诚意",
+    "回复": "年龄不是距离，想见你"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因未串联前文的害羞与年龄自嘲，回复虽简洁真诚，却把年龄和路程混在一起，没接住玩笑或给对方留出轻松回应的空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2860,
+      "attempts": 1,
+      "promptChars": 675,
+      "inputTokens": 435,
+      "cachedTokens": 256,
+      "outputTokens": 385,
+      "reasoningTokens": 302,
+      "costUsd": 0.000258618,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6087,
+        "attempts": 1,
+        "promptChars": 996,
+        "inputTokens": 751,
+        "cachedTokens": 0,
+        "outputTokens": 114,
+        "reasoningTokens": 0,
+        "costUsd": 0.002642,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

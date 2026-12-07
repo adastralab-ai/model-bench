@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/005_s01e07_ct15_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row1",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "believes their compatibility is forced and effortful",
+          "attitude": "disheartened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "their relationship lacks natural compatibility and shared interests only exist through deliberate effort, leaving her uncertain what remains without that effort"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the effortful compatibility almost exactly, but names the Therapist instead of Mau as the target."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row5",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "recalls seeing their union as a mistake from the beginning but choosing it anyway",
+          "attitude": "defiant yet admitting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "marrying her felt like an obvious mistake from the start, yet he chose to go into it knowingly with eyes open"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing and an almost exact match: Mau saw the union as a mistake but chose it knowingly."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row18",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "sees him as rigidly immovable and controlling the direction of their life",
+          "attitude": "exhausted and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "Mau is an impossible, inflexible person to be with — she can never redirect him, never be in control, and is exhausted by always having to be on his terms"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures Mau's rigidity and control, but labels the Therapist rather than Mau as the target."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row26",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "thinks he can validate her by telling her she is correct to feel that way",
+          "attitude": "prescriptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her feelings and complaints are valid and correct, and she is right to feel the way she does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing and core validation, though it softens Mau's prescriptive suggestion that Annie should feel that way."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row30",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "implies she would be better off with someone simpler, dismissing their compatibility",
+          "attitude": "condescending and rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she is not the problem — she is someone who would be better suited to a simpler, less challenging relationship than the one she has with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing and an almost exact match: Mau implies Annie would be better off in a less challenging relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14777,
+      "attempts": 1,
+      "promptChars": 7978,
+      "inputTokens": 2423,
+      "cachedTokens": 0,
+      "outputTokens": 826,
+      "reasoningTokens": 0,
+      "costUsd": 0.019659,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8780,
+        "attempts": 1,
+        "promptChars": 5281,
+        "inputTokens": 1432,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0084185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

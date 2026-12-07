@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/004_s03e05_ct03_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row1",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she communicates well in therapy but poorly at home",
+          "attitude": "exasperated by the inconsistency"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she is well behaved and communicates effectively with the therapist but completely different when alone with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between effective communication in therapy and poor communication when alone."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row5",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she rejects everything he says",
+          "attitude": "resigned and bitter"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she dismisses everything he says as bullshit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Will's view that Ping rejects everything he says."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row7",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he pretends to be the calm communicator but is actually the problem",
+          "attitude": "contemptuous and blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he falsely presents himself as a peacemaker who tries to communicate but he is not"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Ping's rejection of Will's peacemaker image without explicitly saying she sees him as the problem."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row19",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she self-sabotages therapy when she feels challenged",
+          "attitude": "critical and weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "she gets triggered and blows up and fires the therapist when she hears something she doesn't like"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Concretely describes how Will thinks Ping derails therapy when challenged."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row31",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he does not truly see or understand her",
+          "attitude": "heartbroken"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he does not really see her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Ping's view that Will does not truly see or understand her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2430,
+      "attempts": 1,
+      "promptChars": 7248,
+      "inputTokens": 2127,
+      "cachedTokens": 128,
+      "outputTokens": 390,
+      "reasoningTokens": 0,
+      "costUsd": 0.001068468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7722,
+        "attempts": 1,
+        "promptChars": 4292,
+        "inputTokens": 1169,
+        "cachedTokens": 0,
+        "outputTokens": 460,
+        "reasoningTokens": 0,
+        "costUsd": 0.007521,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/004_s02e04_ct70_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row2",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is responsible for his departure from a highly desired career path",
+          "attitude": "Blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew is responsible for Gianni leaving his dream job"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Gianni blaming Matthew for leaving his dream job."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row4",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Was overly dependent, catastrophizing, and unsupportive of the long separation",
+          "attitude": "Frustrated but historically acquiescent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's fearful, insecure pressure about the five-week Japan trip caused Gianni to give up the opportunity out of fear"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's fearful, unsupportive pressure, though his dependence and catastrophizing are less explicit."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row7",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "is softening or denying his real regret",
+          "attitude": "challenging and insistent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni does regret leaving his dream job, despite Gianni's own denial"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's insistence that Gianni feels real regret despite denying it."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is avoiding true accountability by eagerly accepting the comforting narrative",
+          "attitude": "Skeptical and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's current positive feeling is superficial and unlikely to last"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Gianni's skepticism but misses the view that Matthew embraces a comforting narrative to avoid accountability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10750,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1908,
+      "cachedTokens": 0,
+      "outputTokens": 681,
+      "reasoningTokens": 0,
+      "costUsd": 0.015939,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6515,
+        "attempts": 1,
+        "promptChars": 3574,
+        "inputTokens": 1000,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.00594,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

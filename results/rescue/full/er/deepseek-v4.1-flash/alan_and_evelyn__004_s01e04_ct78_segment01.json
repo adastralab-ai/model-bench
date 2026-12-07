@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/004_s01e04_ct78_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row12",
+      "gold": {
+        "emotion": "feels unfairly accused and misunderstood",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and minimized",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness fits feeling unfairly accused, though feeling minimized is not quite the same as feeling misunderstood."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row21",
+      "gold": {
+        "emotion": "feels resistant to introspection",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels evasive and uncomfortable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Evasiveness suggests avoidance, but discomfort does not specifically capture resistance to self-reflection."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row27",
+      "gold": {
+        "emotion": "feels defensive about her pride and neediness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and put-upon",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling put-upon fits her objection to chasing him, but misses her concern about appearing needy."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row28",
+      "gold": {
+        "emotion": "feels alienated, untrusted, and hopeless about progress",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels accused and hopeless",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling distrusted and hopeless, but misses the sense of being pushed away."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row31",
+      "gold": {
+        "emotion": "feels trapped by her perfectionistic standards",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unfairly punished and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling unfairly punished fits his reaction to one lapse, though it misses feeling trapped by rigid expectations."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2460,
+      "attempts": 1,
+      "promptChars": 7162,
+      "inputTokens": 2136,
+      "cachedTokens": 128,
+      "outputTokens": 383,
+      "reasoningTokens": 0,
+      "costUsd": 0.001062768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5981,
+        "attempts": 1,
+        "promptChars": 3713,
+        "inputTokens": 1038,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

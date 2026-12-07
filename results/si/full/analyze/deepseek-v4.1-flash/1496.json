@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1496,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想确认具体时间，把决定权交回给用户，测试用户的诚意和安排能力",
+    "原因": "用户反复解释之前邀约的合理性，对方从拒绝转为松动，开始认真考虑见面",
+    "情绪态度": "态度缓和，略带试探，愿意推进但不想主动承担安排责任",
+    "社交意图": "推进关系，促成见面",
+    "沟通策略": "直接给出明确时间，展现果断和诚意，降低对方决策负担",
+    "回复": "那就六点，我来接你"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "“你定吧”表明对方愿意让用户提时间，但不足以认定是在测试诚意；直接说“我来接你”也跳过了确认六点是否方便、对方是否愿意被接。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1899,
+      "attempts": 1,
+      "promptChars": 897,
+      "inputTokens": 554,
+      "cachedTokens": 256,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.000112668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9064,
+        "attempts": 1,
+        "promptChars": 1304,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 211,
+        "reasoningTokens": 114,
+        "costUsd": 0.004082,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

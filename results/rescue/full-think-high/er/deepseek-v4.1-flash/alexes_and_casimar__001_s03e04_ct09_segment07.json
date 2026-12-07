@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row12",
+      "gold": {
+        "emotion": "feels deeply entrenched in his belief and slightly amused by the therapist's attempt to change it",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "defensive and insistent",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Insistence captures his entrenched belief but misses the slight amusement."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row17",
+      "gold": {
+        "emotion": "feels determined to prove he is right",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "defensive and determined to justify",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Determination to justify his view closely matches his drive to prove himself right."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row19",
+      "gold": {
+        "emotion": "feels a need to justify his perspective through past events",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "hesitant and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness partly captures the need to justify his view; hesitation is not central."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": {
+        "emotion": "feels vindicated by the pattern but deeply hurt by what it proves",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "defensive and cynical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Cynicism hints at a negative outlook but misses both vindication and hurt."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row27",
+      "gold": {
+        "emotion": "feels exhausted and deeply saddened by the repeated dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "resigned and bitter",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation overlaps with exhaustion, but bitterness differs from sadness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5215,
+      "attempts": 1,
+      "promptChars": 6894,
+      "inputTokens": 2059,
+      "cachedTokens": 128,
+      "outputTokens": 953,
+      "reasoningTokens": 596,
+      "costUsd": 0.001723668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9444,
+        "attempts": 1,
+        "promptChars": 3307,
+        "inputTokens": 934,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005558,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

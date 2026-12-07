@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/004_s03e05_ct03_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row13",
+      "gold": {
+        "emotion": "feels caught off guard and immediately justifies herself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and compliant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Defensiveness captures the self-justification, but compliance misses feeling caught off guard."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row17",
+      "gold": {
+        "emotion": "feels a tentative sense of progress",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels uncertain and guarded",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Uncertainty captures the tentativeness, but guardedness misses the sense of progress."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row20",
+      "gold": {
+        "emotion": "feels lost about his own role in setting her off",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and stuck",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling stuck overlaps with feeling lost, but misses his uncertainty about his own role."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row25",
+      "gold": {
+        "emotion": "feels deeply unvalued, used, and deprived of specialness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels used and unfulfilled",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling used matches directly; unfulfilled is less specific than not feeling valued or special."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row31",
+      "gold": {
+        "emotion": "feels painfully invisible to him, tapping into her core wound",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels sad and unseen",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Sad and unseen captures the pain of feeling invisible to him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3443,
+      "attempts": 1,
+      "promptChars": 7309,
+      "inputTokens": 2149,
+      "cachedTokens": 128,
+      "outputTokens": 369,
+      "reasoningTokens": 0,
+      "costUsd": 0.001049868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7332,
+        "attempts": 1,
+        "promptChars": 3259,
+        "inputTokens": 912,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.005464,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

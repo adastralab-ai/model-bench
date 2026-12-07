@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/001_s04e10_ct21_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row13",
+      "gold": {
+        "emotion": "feels guilty and overwhelmed by the consequences",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels regretful and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures overwhelm; regret is close to guilt but less self-blaming."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row23",
+      "gold": {
+        "emotion": "feels hypervigilant and trapped in her own home",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels afraid and trapped",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures fear and feeling trapped, but misses the sense of being constantly on guard."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row30",
+      "gold": {
+        "emotion": "feels invalidated and enraged by his lack of perspective",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Frustration and feeling unheard closely track anger and invalidation."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row36",
+      "gold": {
+        "emotion": "feels manipulated by her recounting",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and dismissive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Defensiveness is related, but dismissiveness does not capture feeling manipulated."
+    },
+    {
+      "id": "boris_and_jessica/001_s04e10_ct21_segment01__row40",
+      "gold": {
+        "emotion": "feels completely incompatible and hopeless",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resigned and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation reflects hopelessness, but resentment misses the sense of incompatibility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5886,
+      "attempts": 1,
+      "promptChars": 7575,
+      "inputTokens": 2235,
+      "cachedTokens": 128,
+      "outputTokens": 1022,
+      "reasoningTokens": 650,
+      "costUsd": 0.001859268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6550,
+        "attempts": 1,
+        "promptChars": 3472,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005622,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

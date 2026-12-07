@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/007_s02e07_ct13_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row7",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "believes she acts similarly to her mother toward him",
+          "attitude": "teasingly critical but accepting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she constantly tells him what to do, similarly to her mother, at least to a small degree"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the comparison to her mother, though 'constantly' overstates 'a little.'"
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row9",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "believes her behavior is manageable and acceptable",
+          "attitude": "forgiving and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she constantly tells him what to do, but he manages to tolerate it acceptably"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he can live with her behavior, though 'constantly' adds emphasis not present in this turn."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6011,
+      "attempts": 1,
+      "promptChars": 4264,
+      "inputTokens": 1253,
+      "cachedTokens": 0,
+      "outputTokens": 351,
+      "reasoningTokens": 0,
+      "costUsd": 0.009024,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4060,
+        "attempts": 1,
+        "promptChars": 2124,
+        "inputTokens": 589,
+        "cachedTokens": 0,
+        "outputTokens": 224,
+        "reasoningTokens": 0,
+        "costUsd": 0.003418,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/003_s04e14_ct20_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row3",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle was being evasive and unclear about his needs",
+          "attitude": "mildly impatient with Kyle's lack of direct response"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle was unwilling to give a clear answer about leaving and was not ready to go despite the agreed plan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle's evasive answer but assumes he wasn't ready to leave."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row4",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle forces Mondo into an unwanted parental or managing role",
+          "attitude": "resentful and disappointed by Kyle's emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle shut down emotionally and stopped listening, forcing Mondo into the unwanted role of the responsible adult calling the shots"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures how Kyle's withdrawal pushed Mondo into the unwanted managing role."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle intentionally ruined a rare euphoric moment",
+          "attitude": "angry and blaming toward Kyle for shifting the energy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle ruined the positive mood they had built by sulking or acting out, and was being unreasonably difficult during what should have been an enjoyable experience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Mondo blaming Kyle for ruining the mood, but does not clearly convey intent or the moment's rare euphoria."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row11",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle's silence is an active refusal rather than genuine listening",
+          "attitude": "dismissive and provoked"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle said or did something surprising or confusing that Mondo did not expect"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 0,
+        "total": 2
+      },
+      "note": "Generic surprise misses Mondo's interpretation of Kyle's silence as active refusal."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row16",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo doesn't understand the severe contrast between his joy and the draining hearing environment",
+          "attitude": "defensive but yearning to be understood"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "Mondo had a meaningful pre-bath-house conversation with Kyle about Kyle's selfishness and lack of fun, but then tried to cut the experience short just as Kyle was rediscovering enjoyment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Kyle's rediscovered joy and Mondo wanting to leave, but misses that Kyle felt Mondo didn't understand how draining the hearing environment was by contrast."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15688,
+      "attempts": 1,
+      "promptChars": 9774,
+      "inputTokens": 2905,
+      "cachedTokens": 0,
+      "outputTokens": 888,
+      "reasoningTokens": 0,
+      "costUsd": 0.022035,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6534,
+        "attempts": 1,
+        "promptChars": 5295,
+        "inputTokens": 1421,
+        "cachedTokens": 0,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.008471,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

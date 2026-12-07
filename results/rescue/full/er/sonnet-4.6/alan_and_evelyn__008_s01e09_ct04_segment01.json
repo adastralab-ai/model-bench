@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/008_s01e09_ct04_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row10",
+      "gold": {
+        "emotion": "feels vulnerable and heavy as he reflects",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and cautiously hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Captures reflection, but hopefulness misses the vulnerability and heaviness."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row14",
+      "gold": {
+        "emotion": "feels trapped by the cycle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels trapped and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the core feeling of being trapped; self-criticism is an added nuance."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row18",
+      "gold": {
+        "emotion": "feels touched and encouraged by his effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly proud and warmly surprised",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Warm surprise at his effort is close to feeling touched and encouraged, though pride is less precise."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row22",
+      "gold": {
+        "emotion": "feels committed to slowing down and protecting the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and earnestly hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Earnest hope captures his wish to move forward but misses his resolve to slow down and protect the relationship."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row25",
+      "gold": {
+        "emotion": "feels warmly receptive to his love",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels softly reassured and open",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Gentle openness is close to warm receptivity, though reassurance is not quite the same as welcoming his love."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11764,
+      "attempts": 1,
+      "promptChars": 7607,
+      "inputTokens": 2297,
+      "cachedTokens": 0,
+      "outputTokens": 662,
+      "reasoningTokens": 0,
+      "costUsd": 0.016821,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7146,
+        "attempts": 1,
+        "promptChars": 3334,
+        "inputTokens": 927,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005684,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

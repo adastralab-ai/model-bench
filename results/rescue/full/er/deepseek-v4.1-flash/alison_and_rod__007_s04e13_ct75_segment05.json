@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/007_s04e13_ct75_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row15",
+      "gold": {
+        "emotion": "feels validated that the therapist sees her reactivity",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and blamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Feeling blamed misses his sense of being validated by the therapist."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by his counter-attack",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry and unjustly accused",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her anger in response to what she experiences as an unfair counterattack."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row28",
+      "gold": {
+        "emotion": "feels profound grief and pain over years of suppression",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels weary and hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the accumulated hurt, though weariness is not quite grief."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row33",
+      "gold": {
+        "emotion": "feels intense guilt, shame, and self-directed anger",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry at herself",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-directed anger but misses guilt and shame."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row41",
+      "gold": {
+        "emotion": "feels completely depleted and wants to collapse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels drained and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Feeling drained matches depletion; resignation is less clearly supported."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2628,
+      "attempts": 1,
+      "promptChars": 7261,
+      "inputTokens": 2165,
+      "cachedTokens": 128,
+      "outputTokens": 344,
+      "reasoningTokens": 0,
+      "costUsd": 0.001024668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5481,
+        "attempts": 1,
+        "promptChars": 3499,
+        "inputTokens": 988,
+        "cachedTokens": 0,
+        "outputTokens": 352,
+        "reasoningTokens": 0,
+        "costUsd": 0.005496,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

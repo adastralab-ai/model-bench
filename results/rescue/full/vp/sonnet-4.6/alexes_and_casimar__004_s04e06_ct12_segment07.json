@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row6",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "they had a highly active early sex life",
+          "attitude": "fond but distant recollection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Casimar is recounting the early, sexually active and cohabiting phase of his relationship with Alexes to"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the active early sex life but identifies the therapist, rather than Alexes, as the target."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row13",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he was highly accommodating to Casimar's sexual preferences",
+          "attitude": "feels justified in his frustration given his efforts"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar was someone Alexes was fully sexually accommodating toward, willing to do whatever Casimar wanted in order to satisfy him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Alexes's willingness to accommodate Casimar's sexual preferences."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row21",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes was dealing with intense trauma that made sexual requests feel impossible",
+          "attitude": "feels highly protective but also silenced by his partner's pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes is a trauma survivor (rape victim) whose pain made it impossible for Casimar to feel entitled to demand sex, leaving Casimar feeling helpless and unable to express his own sexual needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Alexes's trauma made Casimar feel unable to voice his sexual needs."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row29",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is still deeply attracted to and connected to Alexes",
+          "attitude": "feels loving and deeply attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "Alexes is someone Casimar is wildly attracted to and believes genuinely loves what he sees in Casimar, and the deep connection between them still exists"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Casimar's ongoing attraction and deep connection to Alexes."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row34",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is not to blame for the situation they are trapped in",
+          "attitude": "feels forgiving and understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is not to blame for the sexual difficulties; Alexes wants Casimar to be fulfilled and feels bad that Casimar's needs are going unmet"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly captures that Alexes does not blame Casimar, but adds feelings about unmet needs that are not stated in this turn."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14709,
+      "attempts": 1,
+      "promptChars": 7629,
+      "inputTokens": 2374,
+      "cachedTokens": 0,
+      "outputTokens": 906,
+      "reasoningTokens": 0,
+      "costUsd": 0.020712,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9249,
+        "attempts": 1,
+        "promptChars": 4869,
+        "inputTokens": 1314,
+        "cachedTokens": 0,
+        "outputTokens": 492,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

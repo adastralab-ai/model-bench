@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/005_s01e04_ct81_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row12",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes their current issues with mistrust are deeply infected by his father's history",
+          "attitude": "wants intensely for her to understand he is not like his father"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Therapist",
+          "viewpoint": "Alan is explaining to the therapist that despite appearances, he would never betray Evelyn's trust — he sees the mistrust issue as central to their relationship problems and wants to be understood as someone incapable of infidelity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Names the therapist instead of Evelyn. Captures mistrust and Alan's denial of infidelity but misses the link to his father's history."
+    },
+    {
+      "id": "alan_and_evelyn/005_s01e04_ct81_segment03__row13",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "views cheating on her as an absolute, unforgivable line he will never cross",
+          "attitude": "fiercely committed and protective of her trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "cheating on her would be an unforgivable, irreversible act — he views their relationship as one where infidelity would mean no possibility of recovery"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly identifies Evelyn and captures cheating as unforgivable and irreversible, but leaves Alan's commitment never to cross that line implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7411,
+      "attempts": 1,
+      "promptChars": 3802,
+      "inputTokens": 1111,
+      "cachedTokens": 0,
+      "outputTokens": 375,
+      "reasoningTokens": 0,
+      "costUsd": 0.008958,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6383,
+        "attempts": 1,
+        "promptChars": 2632,
+        "inputTokens": 694,
+        "cachedTokens": 0,
+        "outputTokens": 231,
+        "reasoningTokens": 0,
+        "costUsd": 0.003698,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

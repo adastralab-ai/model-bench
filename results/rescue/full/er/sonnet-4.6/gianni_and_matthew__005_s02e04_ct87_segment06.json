@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row12",
+      "gold": {
+        "emotion": "feels genuine mutual fear about the separation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxious and mutually frightened about the relationship's fragility",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the mutual fear, though it frames the concern more broadly than separation."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row20",
+      "gold": {
+        "emotion": "feels emotionally blackmailed and angry",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels trapped and resentful by Matthew's ultimatums",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling trapped and resentful closely matches feeling coerced and angry."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row24",
+      "gold": {
+        "emotion": "feels highly stressed and trapped by the remembered threats",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and vindicated in his grievance",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation overlaps with distress, but feeling vindicated misses the sense of being trapped by threats."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row32",
+      "gold": {
+        "emotion": "feels deep anxiety about the uncertainty of his partner's return",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncertain about the relationship's future timeline",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anxiety about uncertain timing, but misses the specific focus on his partner's return."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row36",
+      "gold": {
+        "emotion": "feels crushed by the weight of caretaking responsibility and anticipatory guilt",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels guilty, conflicted, and emotionally burdened by obligation to Matthew",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both guilt and the emotional burden of responsibility for Matthew."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14615,
+      "attempts": 1,
+      "promptChars": 6811,
+      "inputTokens": 2065,
+      "cachedTokens": 0,
+      "outputTokens": 784,
+      "reasoningTokens": 0,
+      "costUsd": 0.017955,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7305,
+        "attempts": 1,
+        "promptChars": 3587,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005722,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

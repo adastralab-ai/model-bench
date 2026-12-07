@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/001_s01e01_ct19_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row2",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he used to be a grounding and calming presence for her",
+          "attitude": "fondness for his past role in her life"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he is her polar opposite who initially calmed her down and was woken up by her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his early calming role; the added context is consistent."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids genuine engagement by pacifying her",
+          "attitude": "resentful and critical of his emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he placates her to avoid conversation because he expects her to yell or scream"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures that he placates her to avoid engaging."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row13",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he imposes unfair communication restrictions on her",
+          "attitude": "resentful of his strict boundaries"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he does not allow her to call him while he is at work"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the restriction but leaves her view that it is unfair implicit."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row22",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is completely unreasonable and demanding of his time",
+          "attitude": "highly critical and exhausted by her behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she calls him excessively, expects him to answer every time, and her calls are not important"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures why he sees her demands on his time as unreasonable."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row27",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she acts like a relentless interrogator who refuses to trust him",
+          "attitude": "exhausted and resentful of her lack of trust"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she greets him with accusatory questions and does not give him the benefit of the doubt"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the accusatory questioning and the lack of trust."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7365,
+      "attempts": 1,
+      "promptChars": 7179,
+      "inputTokens": 2219,
+      "cachedTokens": 128,
+      "outputTokens": 1572,
+      "reasoningTokens": 1097,
+      "costUsd": 0.002514468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7596,
+        "attempts": 1,
+        "promptChars": 4672,
+        "inputTokens": 1319,
+        "cachedTokens": 0,
+        "outputTokens": 465,
+        "reasoningTokens": 0,
+        "costUsd": 0.007946,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

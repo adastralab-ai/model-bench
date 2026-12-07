@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/007_s02e07_ct13_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row10",
+      "gold": {
+        "emotion": "feels self-aware and accepting of the generational pattern she is perpetuating",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels self-aware and quietly ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-awareness, but adds shame where the gold emphasizes acceptance."
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row15",
+      "gold": {
+        "emotion": "feels sadness mixed with heavy understanding regarding her mother's unfulfilled life",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sad and empathetic toward her mother",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Sadness and empathy closely match her sadness and understanding of her mother's regrets."
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row18",
+      "gold": {
+        "emotion": "feels intrigued but slightly resistant as she integrates the new perspective",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly resistant and unsettled by a new realization",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures resistance, but substitutes unease for curiosity about the new perspective."
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row20",
+      "gold": {
+        "emotion": "feels resistant to the idea that her life revolves around fixing her mother's feelings",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly dismissive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness captures her pushback, though dismissiveness is less clearly supported."
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row27",
+      "gold": {
+        "emotion": "feels hesitant to accept that her situation is uniquely problematic, seeking to normalize it",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels skeptical and intellectually resistant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures skepticism and resistance, but misses her effort to frame the pattern as normal."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13424,
+      "attempts": 1,
+      "promptChars": 8075,
+      "inputTokens": 2384,
+      "cachedTokens": 0,
+      "outputTokens": 702,
+      "reasoningTokens": 0,
+      "costUsd": 0.017682,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7072,
+        "attempts": 1,
+        "promptChars": 3791,
+        "inputTokens": 1018,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.005766,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

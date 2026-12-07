@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/007_s03e18_ct23_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row7",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "views her partner's coping mechanisms as stereotypically millennial",
+          "attitude": "affectionately teasing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is thinking in a characteristically millennial way — using self-care routines like journaling and baths to cope with emotional overwhelm"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing and an accurate paraphrase of the millennial coping comment."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row10",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Therapist",
+          "viewpoint": "sees the therapeutic space as loving and connected despite external political tensions",
+          "attitude": "feels connected and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she is someone with whom Nadine shares a genuine, loving connection despite their politically fraught Israeli-Palestinian dynamic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures love and connection amid political tension, but attributes them to Nadine's bond with Christine rather than to the therapeutic space with the therapist."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row13",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "recognizes her partner as a human who shares trauma rather than an enemy",
+          "attitude": "empathic and humanizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she (and people like her) are not enemies but fellow human beings trying to live, shaped by their own trauma — separation structures prevent this recognition"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures seeing Christine as a fellow human shaped by trauma rather than as an enemy."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row16",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "hopes their relationship transforms into a lasting friendship",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is someone Christine hopes to maintain a transforming, ongoing relationship with, and whose choices Christine fully supports regardless of outcome"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the hope for a lasting, evolving relationship but does not specify friendship."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row18",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "views Christine as a profound catalyst for her personal growth",
+          "attitude": "deeply grateful and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she has been a deeply formative partner from whom Nadine has learned and grown enormously, and who created a safe, expansive space for that growth"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies Christine as a formative partner who made space for Nadine's growth."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15423,
+      "attempts": 1,
+      "promptChars": 10269,
+      "inputTokens": 2942,
+      "cachedTokens": 0,
+      "outputTokens": 884,
+      "reasoningTokens": 0,
+      "costUsd": 0.022086,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7823,
+        "attempts": 1,
+        "promptChars": 5320,
+        "inputTokens": 1346,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

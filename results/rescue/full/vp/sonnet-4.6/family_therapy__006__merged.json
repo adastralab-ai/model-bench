@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/006/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/006/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "saw him withdrawing and isolating in his room",
+          "attitude": "concerned and proactive about seeking medical help"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Maria is reporting to about Joel's distress — she noticed Joel withdrawing to his room and crying, and took action by bringing him to the doctors"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Joel's withdrawal and Maria's concern, but incorrectly lists the therapist as the target."
+    },
+    {
+      "id": "family_therapy/006/merged__row13",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Nick",
+          "viewpoint": "wants to avoid arguing with him",
+          "attitude": "aversive and avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Therapist",
+          "viewpoint": "the therapist is asking about something Joel wants to avoid — he does not want to get into arguments and distances himself from the topic of conflict with Nick"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Joel's wish to avoid conflict with Nick, but lists the therapist instead of Nick as the target."
+    },
+    {
+      "id": "family_therapy/006/merged__row36",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is the one who offers her the most sympathy",
+          "attitude": "feels aligned and comforted by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel is the family member who shows her the most sympathy when she is unhappy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Maria's view that Joel offers her the most sympathy."
+    },
+    {
+      "id": "family_therapy/006/merged__row48",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "notes that she is more visibly expressive with her emotions",
+          "attitude": "observant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "Maria expresses her unhappiness more openly and visibly than others in the family do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Joel's view that Maria shows her feelings more visibly."
+    },
+    {
+      "id": "family_therapy/006/merged__row63",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he struggles most to see past anger",
+          "attitude": "evaluative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel would find it hardest to see sadness rather than anger in the family"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing and a close paraphrase, though the gold emphasizes seeing past anger."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14348,
+      "attempts": 1,
+      "promptChars": 9439,
+      "inputTokens": 2614,
+      "cachedTokens": 0,
+      "outputTokens": 821,
+      "reasoningTokens": 0,
+      "costUsd": 0.020157,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7401,
+        "attempts": 1,
+        "promptChars": 4085,
+        "inputTokens": 1083,
+        "cachedTokens": 0,
+        "outputTokens": 427,
+        "reasoningTokens": 0,
+        "costUsd": 0.006976,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

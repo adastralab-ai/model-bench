@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/007/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/007/merged__row41",
+      "gold": {
+        "emotion": "feels disconnected and unaware of Suzie's internal state",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels stunned and guilty upon learning her daughter was secretly worried about her",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Surprise reflects her prior unawareness, but guilt misses the sense of disconnection."
+    },
+    {
+      "id": "family_therapy/007/merged__row59",
+      "gold": {
+        "emotion": "feels avoidant and prefers isolation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly withdrawn and self-contained",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Withdrawal captures her preference for solitude, though the avoidance is less explicit."
+    },
+    {
+      "id": "family_therapy/007/merged__row88",
+      "gold": {
+        "emotion": "feels excluded, hurt, and secondary to her sibling",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and excluded by being kept out of the loop",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures hurt and exclusion but misses feeling secondary to her sibling."
+    },
+    {
+      "id": "family_therapy/007/merged__row105",
+      "gold": {
+        "emotion": "feels wary about the fragility of the peace",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful but conditionally guarded about reconnecting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness captures her wariness, though the prediction puts more emphasis on hope than on how easily the peace could break."
+    },
+    {
+      "id": "family_therapy/007/merged__row127",
+      "gold": {
+        "emotion": "feels guilty that her protection caused harm",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels remorseful and regretful for over-protecting Jess at her expense",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Remorse about overprotecting Jess closely matches guilt that her protection caused harm."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11693,
+      "attempts": 1,
+      "promptChars": 7532,
+      "inputTokens": 2123,
+      "cachedTokens": 0,
+      "outputTokens": 608,
+      "reasoningTokens": 0,
+      "costUsd": 0.015489,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5719,
+        "attempts": 1,
+        "promptChars": 3570,
+        "inputTokens": 929,
+        "cachedTokens": 0,
+        "outputTokens": 327,
+        "reasoningTokens": 0,
+        "costUsd": 0.005128,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

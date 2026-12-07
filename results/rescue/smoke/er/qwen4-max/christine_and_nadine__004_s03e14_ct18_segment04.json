@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "qwen4-max",
+  "modelId": "qwen/qwen4-max",
+  "items": [
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row13",
+      "gold": {
+        "emotion": "feels trapped by financial logistics amidst heartbreak",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry, betrayed, and trapped",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling trapped, though it emphasizes betrayal rather than the financial bind."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row19",
+      "gold": {
+        "emotion": "feels rejected and misunderstood by her father",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels rejected and devastated by family loss",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt of her father's rejection but misses feeling misunderstood by him."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row24",
+      "gold": {
+        "emotion": "feels profound grief and cognitive dissonance over her father's complete personality shift",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deep grief and sense of erasure",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Grief matches directly, and erasure captures how unreal the earlier bond feels without fully conveying the clash between past and present."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row28",
+      "gold": {
+        "emotion": "feels the impossible weight of the bind she was placed in",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels painfully torn between selfhood and belonging",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Being torn between selfhood and belonging names both sides of the impossible bind."
+    },
+    {
+      "id": "christine_and_nadine/004_s03e14_ct18_segment04__row35",
+      "gold": {
+        "emotion": "feels regret for her harshness and a renewed sense of connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels remorseful and softening toward compassion",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Remorse matches her regret, and compassion captures the shift from seeing Nadine as hostile to feeling connected again."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6814,
+      "attempts": 1,
+      "promptChars": 8250,
+      "inputTokens": 2550,
+      "outputTokens": 488,
+      "reasoningTokens": 0,
+      "costUsd": 0.00260091,
+      "isCostKnown": true,
+      "provider": "Alibaba",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9023,
+        "attempts": 1,
+        "promptChars": 3990,
+        "inputTokens": 1058,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.025774,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

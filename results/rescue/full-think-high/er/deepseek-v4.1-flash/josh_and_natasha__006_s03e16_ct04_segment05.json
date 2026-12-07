@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/006_s03e16_ct04_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row12",
+      "gold": {
+        "emotion": "feels stagnant and dissatisfied",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels fearful and stuck about relationship stagnation",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling stuck, but emphasizes fear over dissatisfaction."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row19",
+      "gold": {
+        "emotion": "feels criticized and unfairly targeted",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels criticized and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling criticized, but inadequacy is different from feeling unfairly singled out."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row27",
+      "gold": {
+        "emotion": "feels resolute about wanting her efforts to be valued",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels burdened and insistent on mutual recognition",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Insistence on recognition captures her resolve, though feeling burdened is not central."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row31",
+      "gold": {
+        "emotion": "feels remorseful and committed to validating her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels remorseful and self-critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures remorse but misses his commitment to validating her experience."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row35",
+      "gold": {
+        "emotion": "feels relieved, lighter, and amused by his own stubbornness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels raw and humbled after being hurt",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Feeling humbled loosely reflects letting go of ego, but the prediction misses relief and amusement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5276,
+      "attempts": 1,
+      "promptChars": 7582,
+      "inputTokens": 2233,
+      "cachedTokens": 128,
+      "outputTokens": 936,
+      "reasoningTokens": 556,
+      "costUsd": 0.001755468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10337,
+        "attempts": 1,
+        "promptChars": 3591,
+        "inputTokens": 982,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.005594,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

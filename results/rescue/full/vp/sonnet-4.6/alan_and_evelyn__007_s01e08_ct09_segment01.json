@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/007_s01e08_ct09_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row1",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is already moving on without him",
+          "attitude": "dismayed by her detachment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she was already looking at places to move/separate even before things were resolved, which Alan finds strange and unsettling"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Her early search for a place captures the implication that she is already moving on without him."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row6",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she dismisses all of his hard work and dedication",
+          "attitude": "resentful of her perceived apathy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she does not care about his efforts to meet her expectations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her perceived indifference, though it narrows his dedication to meeting her expectations."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is oblivious to his efforts to improve her life",
+          "attitude": "disappointed by her lack of recognition"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she has never acknowledged or appreciated that he is genuinely trying to improve her life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her lack of recognition, though not acknowledging his efforts can differ from being unaware of them."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row15",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has kept his true feelings hidden from her",
+          "attitude": "confused by his lack of communication"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has never communicated to her that he feels this way, so she had no way of knowing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures that Alan had not shared these feelings and Evelyn did not know about them."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9924,
+      "attempts": 1,
+      "promptChars": 5489,
+      "inputTokens": 1648,
+      "cachedTokens": 0,
+      "outputTokens": 639,
+      "reasoningTokens": 0,
+      "costUsd": 0.014529,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7402,
+        "attempts": 1,
+        "promptChars": 3484,
+        "inputTokens": 983,
+        "cachedTokens": 0,
+        "outputTokens": 392,
+        "reasoningTokens": 0,
+        "costUsd": 0.005886,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/006_s04e08_ct04_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row13",
+      "gold": {
+        "emotion": "feels triumphant and highly amused by his partner's bashfulness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and cautiously hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Shares the positive tone but misses the triumph and amusement."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row21",
+      "gold": {
+        "emotion": "feels deep appreciation for feeling safe, followed by a pang of sadness about the contrast at home",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels admiring but wistful and burdened",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Admiration and wistfulness capture the emotional contrast, though feeling protected is missing."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row26",
+      "gold": {
+        "emotion": "feels anxious about losing the connection they just found",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and defensive about relapse",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures anxiety about slipping back, but adds defensiveness."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row32",
+      "gold": {
+        "emotion": "feels profound emotional intimacy and safety",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels tender and sincere",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Tenderness suggests closeness, but sincerity does not capture emotional safety."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row35",
+      "gold": {
+        "emotion": "feels exposed and slightly embarrassed by his own vulnerability",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and reserved",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures vulnerability, though reserve is not quite embarrassment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6747,
+      "attempts": 1,
+      "promptChars": 7228,
+      "inputTokens": 2191,
+      "cachedTokens": 128,
+      "outputTokens": 1101,
+      "reasoningTokens": 745,
+      "costUsd": 0.001940868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9993,
+        "attempts": 1,
+        "promptChars": 3564,
+        "inputTokens": 997,
+        "cachedTokens": 0,
+        "outputTokens": 353,
+        "reasoningTokens": 0,
+        "costUsd": 0.005524,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/009_s02e09_ct36_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row4",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he gave her a wonderful surprise",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he did something unexpectedly sweet and surprising by bringing home a puppy with a red bow"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her appreciation of Dru's sweet surprise."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row8",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he wants her to know the depth of his devotion",
+          "attitude": "deeply committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is someone he would go to the ends of the Earth for, and he hopes she now understands the depth of his devotion"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his devotion and his hope that she understands it."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row14",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his specific acknowledgment of her hard year was deeply meaningful",
+          "attitude": "profoundly appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is deeply caring and thoughtful; his acknowledgment of her hard year and his gesture left her overwhelmed with gratitude"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how deeply she appreciated his acknowledgment of her hard year."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row28",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "he always trusted her fundamentally, but not with his vulnerability",
+          "attitude": "trusting but previously guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is trustworthy and has always been trustworthy, but he had not allowed himself to be vulnerable with her for a long time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Preserves the contrast between longstanding trust and being guarded about vulnerability."
+    },
+    {
+      "id": "dru_and_tashira/009_s02e09_ct36_segment03__row33",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "they are strong enough to continue their progress on their own",
+          "attitude": "encouraging and faithful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she believes they are capable together and will be okay as a couple"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her confidence in them as a couple but leaves out continuing their progress on their own."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13127,
+      "attempts": 1,
+      "promptChars": 8238,
+      "inputTokens": 2651,
+      "cachedTokens": 0,
+      "outputTokens": 829,
+      "reasoningTokens": 0,
+      "costUsd": 0.020388,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6594,
+        "attempts": 1,
+        "promptChars": 4269,
+        "inputTokens": 1219,
+        "cachedTokens": 0,
+        "outputTokens": 462,
+        "reasoningTokens": 0,
+        "costUsd": 0.007666,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

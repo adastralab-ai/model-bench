@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row9",
+      "gold": {
+        "emotion": "feels profound love, longing, and grief regarding his father",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels tender and tearful with loving grief",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the love and grief; longing is implicit."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row12",
+      "gold": {
+        "emotion": "feels defensive of his current stance while acknowledging past pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels justified and somewhat defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his defensive sense of justification but omits his acknowledgment of past pain."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row14",
+      "gold": {
+        "emotion": "feels intellectually engaged but emotionally cautious",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels thoughtful and cautiously concerned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Thoughtfulness and cautious concern capture both reflection and emotional reserve."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row22",
+      "gold": {
+        "emotion": "feels highly aversive and resistant to being cast as the damaging figure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels shocked and uncomfortable, wanting to avoid it",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Discomfort and the urge to push the thought away capture her aversion and resistance."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row23",
+      "gold": {
+        "emotion": "feels daunted but fundamentally enlightened by the sudden insight into his own psychology",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels startled and overwhelmed by new insight",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the sudden insight and feeling daunted, but emphasizes overwhelm over newfound clarity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2977,
+      "attempts": 1,
+      "promptChars": 9358,
+      "inputTokens": 2598,
+      "cachedTokens": 128,
+      "outputTokens": 410,
+      "reasoningTokens": 0,
+      "costUsd": 0.001233768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5731,
+        "attempts": 1,
+        "promptChars": 5268,
+        "inputTokens": 1370,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.0070335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

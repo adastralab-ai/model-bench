@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1357,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "反问用户为何没回答住址，并提醒自己前晚已说过",
+    "原因": "用户连续追问她住哪却未回应她的反问，让她觉得被单方面打探",
+    "情绪态度": "轻松调侃中带一点防备和不耐",
+    "社交意图": "情感维护、化解尴尬、平等交换信息",
+    "沟通策略": "承认疏忽，主动先答并请她提醒",
+    "回复": "那我先说，你再说一遍？"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了反问和防备，却没点明对方用含糊回应回避透露位置、同时维持聊天气氛的动机；回复也未实际先答或承认疏忽，反而再次要求对方透露住址。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4548,
+      "attempts": 1,
+      "promptChars": 1008,
+      "inputTokens": 663,
+      "cachedTokens": 256,
+      "outputTokens": 614,
+      "reasoningTokens": 523,
+      "costUsd": 0.000430218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 2562,
+        "attempts": 1,
+        "promptChars": 1376,
+        "inputTokens": 1058,
+        "cachedTokens": 0,
+        "outputTokens": 116,
+        "reasoningTokens": 0,
+        "costUsd": 0.0038035,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

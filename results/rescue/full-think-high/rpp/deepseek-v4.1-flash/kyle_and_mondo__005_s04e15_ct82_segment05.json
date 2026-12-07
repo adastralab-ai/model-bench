@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "kyle_and_mondo/005_s04e15_ct82_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "005_s04e15_ct82_segment05__row7",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7592,
+      "attempts": 1,
+      "promptChars": 6326,
+      "inputTokens": 1593,
+      "cachedTokens": 640,
+      "outputTokens": 1066,
+      "reasoningTokens": 947,
+      "costUsd": 0.00156894,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

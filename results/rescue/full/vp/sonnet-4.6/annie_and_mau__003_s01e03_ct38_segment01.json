@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/003_s01e03_ct38_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row1",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is unwilling to respect her perspective without an outside authority",
+          "attitude": "frustrated and invalidated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "therapy is necessary because Mau would not respect her opinions without outside help"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures Mau's unwillingness to respect Annie's opinion without help, but labels the therapist rather than Mau as the target."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he routinely dismisses the things she cares about",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is dismissive of things that matter deeply to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Annie's view that Mau dismisses what matters deeply to her."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row6",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she only sees a biased, one-sided fraction of the truth",
+          "attitude": "dismissive and intellectually superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Therapist",
+          "viewpoint": "Annie's account is only one partial side of the story and should not be taken as the whole picture"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the one-sidedness of Annie's account, but labels the therapist rather than Annie as the target."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row10",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her arguments are logically unsound and fail to make a coherent point",
+          "attitude": "patronizing and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she chose a poor or flawed example to illustrate her point"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Correctly identifies Mau's criticism of Annie, but limits it to one example rather than the reasoning behind her argument."
+    },
+    {
+      "id": "annie_and_mau/003_s01e03_ct38_segment01__row16",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her approach and delivery are the exclusive cause of their negative interactions",
+          "attitude": "blaming and accusatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her own approach or attitude is the consistent cause of the problems in their interactions, not his behavior"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Mau's attribution of their problems to Annie's approach rather than his own behavior."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12040,
+      "attempts": 1,
+      "promptChars": 6541,
+      "inputTokens": 2008,
+      "cachedTokens": 0,
+      "outputTokens": 757,
+      "reasoningTokens": 0,
+      "costUsd": 0.017379,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8757,
+        "attempts": 1,
+        "promptChars": 4204,
+        "inputTokens": 1168,
+        "cachedTokens": 0,
+        "outputTokens": 562,
+        "reasoningTokens": 73,
+        "costUsd": 0.0085385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

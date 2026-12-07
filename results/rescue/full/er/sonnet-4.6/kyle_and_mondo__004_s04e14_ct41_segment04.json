@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/004_s04e14_ct41_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row18",
+      "gold": {
+        "emotion": "feels misunderstood, trying to explain his intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and eager to be heard",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Wanting to be heard fits his effort to clarify, though defensiveness is not quite the same as feeling misunderstood."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row23",
+      "gold": {
+        "emotion": "feels nostalgic and vulnerable recalling the positive connection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels nostalgic and warmly reflective but tinged with sadness",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the warm nostalgia, but substitutes sadness for vulnerability."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row25",
+      "gold": {
+        "emotion": "feels defeated and overwhelmed by communication barriers",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly defeated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defeat and giving up, but misses feeling overwhelmed."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row33",
+      "gold": {
+        "emotion": "feels afraid of rejection and abandonment if he speaks up",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and fearful of rejection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Fear of rejection closely matches his fear that speaking up will make his partner walk away."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row37",
+      "gold": {
+        "emotion": "feels clarity mixed with sadness about his own behavior",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels soberly self-aware and quietly ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Self-awareness captures the clarity, but shame is distinct from sadness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11306,
+      "attempts": 1,
+      "promptChars": 6859,
+      "inputTokens": 2011,
+      "cachedTokens": 0,
+      "outputTokens": 628,
+      "reasoningTokens": 0,
+      "costUsd": 0.015453,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5069,
+        "attempts": 1,
+        "promptChars": 3705,
+        "inputTokens": 1001,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005662,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

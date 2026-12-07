@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 365,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "委婉拒绝用户靠近，保持距离",
+    "原因": "用户主动提出过去陪对方，对方对用户还不够熟悉或信任，感到有些不自在",
+    "情绪态度": "略显警惕但用表情包缓和，带点俏皮，并非完全冷漠",
+    "社交意图": "化解尴尬，维持关系热度，不让对话冷场",
+    "沟通策略": "顺着对方的玩笑接话，自我调侃化解被拒的尴尬，保持轻松氛围",
+    "回复": "好好好，保持距离😂"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了警惕与玩笑并存的态度，但没把连续邀约、追问住处和索要定位带来的压力联系起来，策略也偏重缓解尴尬，「好好好」略显敷衍。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5350,
+      "attempts": 1,
+      "promptChars": 656,
+      "inputTokens": 654,
+      "cachedTokens": 0,
+      "outputTokens": 197,
+      "reasoningTokens": 0,
+      "costUsd": 0.004917,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5815,
+        "attempts": 1,
+        "promptChars": 1029,
+        "inputTokens": 796,
+        "cachedTokens": 0,
+        "outputTokens": 123,
+        "reasoningTokens": 0,
+        "costUsd": 0.002822,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

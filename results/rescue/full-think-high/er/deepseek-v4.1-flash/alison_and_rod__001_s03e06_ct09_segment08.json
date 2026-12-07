@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/001_s03e06_ct09_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row11",
+      "gold": {
+        "emotion": "feels confused and irritated by mixed messages",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels skeptical and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Skepticism and resentment overlap with confusion and irritation but miss his puzzlement over mixed messages."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row16",
+      "gold": {
+        "emotion": "feels a need to rationalize her behavior",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels defensive and eager to justify",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "The urge to justify herself closely matches the need to rationalize her behavior."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row21",
+      "gold": {
+        "emotion": "feels exposed but honest about his longing",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exposed and agreeable",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling exposed, but agreeableness misses his honesty about what he longs for."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row23",
+      "gold": {
+        "emotion": "feels passive and conflict-avoidant",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and conflict-avoidant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Resignation closely matches his passivity, and conflict avoidance is explicit."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row31",
+      "gold": {
+        "emotion": "feels inadequate but willing to try",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and self-reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Uncertainty and reflection partly fit, but miss his sense of inadequacy and willingness to try."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6494,
+      "attempts": 1,
+      "promptChars": 7392,
+      "inputTokens": 2191,
+      "cachedTokens": 128,
+      "outputTokens": 1172,
+      "reasoningTokens": 776,
+      "costUsd": 0.002026068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7161,
+        "attempts": 1,
+        "promptChars": 3600,
+        "inputTokens": 1014,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005798,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

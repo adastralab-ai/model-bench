@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/003_s02e02_ct87_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row8",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "sees himself as the easygoing partner in contrast to the planning struggle",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapist's praise of being 'open to anything' is generic and not particularly meaningful"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses Matthew's portrayal of himself as the easygoing partner."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row12",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes Gianni is the one who is truly controlling and rigid about plans",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is the one who needs everything planned, not Matthew — Gianni is misrepresenting who requires the plan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's claim that Gianni, not Matthew, insists on planning everything."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row32",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes Gianni views him as a buzzkill who requires special handling",
+          "attitude": "hurt and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni sees Matthew as a burden — no longer fun, too sensitive, and a constraint because of his sobriety"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's belief that Gianni finds him less fun and feels he must tread carefully around him."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row59",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "believes Matthew will reliably choose withdrawal and avoidance",
+          "attitude": "pessimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew will not go on the trip — he is unlikely to follow through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Predicts Matthew won't go, but misses Gianni's broader expectation that Matthew will choose to withdraw."
+    },
+    {
+      "id": "gianni_and_matthew/003_s02e02_ct87_segment03__row80",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "believes Matthew creates his own fragility and blames Gianni for it",
+          "attitude": "resentful and fed up"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew is impossible to make happy, constantly projects blame onto Gianni, and makes Gianni feel like he must walk on eggshells"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the projection and blame, though it frames the eggshells as Gianni's experience rather than Matthew's projection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15194,
+      "attempts": 1,
+      "promptChars": 8030,
+      "inputTokens": 2398,
+      "cachedTokens": 0,
+      "outputTokens": 867,
+      "reasoningTokens": 0,
+      "costUsd": 0.020199,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8199,
+        "attempts": 1,
+        "promptChars": 4532,
+        "inputTokens": 1240,
+        "cachedTokens": 0,
+        "outputTokens": 493,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

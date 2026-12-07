@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row1",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes there is a core value difference between them",
+          "attitude": "resigned observation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "there is a core value difference between us"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Casimar's view that they differ on a core value."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row3",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes will never prioritize the relationship over his extended family",
+          "attitude": "deeply disappointed and convinced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is not what is most beneficial for us and may fight against it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Touches on what's best for the relationship but misses her belief that Alexes will put extended family first."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is stubbornly ignoring the reality of his commitment and sacrifices",
+          "attitude": "frustrated desperation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he dismisses her truth and fails to recognize she prioritizes him above all"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the complaint about unrecognized commitment but reverses who prioritizes whom."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row8",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "sees Alexes' effort in cleaning for his niece as proof that family matters more",
+          "attitude": "hurt and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he makes her feel less than, as shown by cleaning only when his niece visits"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The cleaning example and feeling less valued convey the implied family priority."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes only truly cares and reacts when his family is threatened",
+          "attitude": "testing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he reacts most strongly and immediately when his family is insulted"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his immediate, intense reaction to family insults but softens the claim that only family elicits a reaction."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2941,
+      "attempts": 1,
+      "promptChars": 7003,
+      "inputTokens": 2083,
+      "cachedTokens": 0,
+      "outputTokens": 446,
+      "reasoningTokens": 0,
+      "costUsd": 0.0011601,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7062,
+        "attempts": 1,
+        "promptChars": 4844,
+        "inputTokens": 1338,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

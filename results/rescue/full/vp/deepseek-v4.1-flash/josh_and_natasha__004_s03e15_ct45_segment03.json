@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_natasha/004_s03e15_ct45_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row9",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "experiences historical echoes of being kept away",
+          "attitude": "protective of his father's memory and sensitive to abandonment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "he is a trusted listener who wants to hear about Josh's childhood micro-moments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Targets the therapist and misses how being kept from his father echoes in Josh's relationship with Natasha."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row12",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Natasha",
+          "viewpoint": "believes his reactions toward her are warranted",
+          "attitude": "justified and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Therapist",
+          "viewpoint": "he is someone Josh is explaining his feelings to and seeking validation from"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Seeking validation is weakly related, but Josh says his feelings toward Natasha are already justified."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row14",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "recognizes she is being cast in the role of his adversarial mother",
+          "attitude": "observant but wary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Therapist",
+          "viewpoint": "he is a therapy-oriented observer whose perspective she is adopting to explain the dynamic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Mistakes the therapy lens for the target and misses Natasha's sense that Josh casts her in his mother's role."
+    },
+    {
+      "id": "josh_and_natasha/004_s03e15_ct45_segment03__row22",
+      "gold": [
+        {
+          "source": "Natasha",
+          "target": "Josh",
+          "viewpoint": "rejects the role of being the one who withholds",
+          "attitude": "defensive and eager to distance herself"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Natasha",
+          "target": "Therapist",
+          "viewpoint": "he is someone she is confiding in about her uncomfortable reaction"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Natasha's discomfort but misses that she rejects being cast as the one who withholds from Josh."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2395,
+      "attempts": 1,
+      "promptChars": 8787,
+      "inputTokens": 2416,
+      "cachedTokens": 128,
+      "outputTokens": 366,
+      "reasoningTokens": 0,
+      "costUsd": 0.001126368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5967,
+        "attempts": 1,
+        "promptChars": 4866,
+        "inputTokens": 1291,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.007206,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

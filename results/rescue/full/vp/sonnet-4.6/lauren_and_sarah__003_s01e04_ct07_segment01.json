@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "lauren_and_sarah/003_s01e04_ct07_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row5",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "perceives Lauren as merely accommodating rather than genuinely desiring",
+          "attitude": "unfulfilled and slightly rejecting of mere compliance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren is not genuinely into having sex despite agreeing to it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between agreeing to sex and genuinely wanting it."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row9",
+      "gold": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "experiences Sarah as overly critical of her efforts",
+          "attitude": "hurt and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lauren",
+          "target": "Sarah",
+          "viewpoint": "Sarah continually blames Lauren for their sexual mismatch"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lauren's sense of repeated blame, though it does not specifically frame the criticism as directed at her efforts."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row25",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "saw Lauren become open and solution-oriented",
+          "attitude": "appreciative and pleasantly surprised"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren became less defensive and more open once the relationship was opened, even reconsidering her own desires"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lauren's shift from defensiveness to openness but leaves out her active search for a solution to Sarah's needs."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row33",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "sees Lauren as incapable of meeting her current energetic state",
+          "attitude": "frustrated but recognizing her partner's limit"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren is currently not in a place to match or engage with Sarah's sexual energy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches Sarah's view that Lauren cannot meet her energy right now."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row36",
+      "gold": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "wants Lauren to match her spontaneous, energetic desire",
+          "attitude": "longing and requesting mutual passion"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sarah",
+          "target": "Lauren",
+          "viewpoint": "Lauren lacks the same level of enthusiasm and desire for sex with Sarah that Sarah has for Lauren"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the gap in enthusiasm but states it as a mismatch rather than Sarah's wish for mutual desire."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12346,
+      "attempts": 1,
+      "promptChars": 8219,
+      "inputTokens": 2393,
+      "cachedTokens": 0,
+      "outputTokens": 768,
+      "reasoningTokens": 0,
+      "costUsd": 0.018699,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7105,
+        "attempts": 1,
+        "promptChars": 4308,
+        "inputTokens": 1168,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

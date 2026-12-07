@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/001_s03e01_ct02_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row14",
+      "gold": {
+        "emotion": "feels warmth recalling their early connection",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels warmly nostalgic and lightly amused",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Warm nostalgia captures the fond recollection; amusement is a minor addition."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row18",
+      "gold": {
+        "emotion": "feels deeply insecure and devalued by her partner's desire for an open relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply hurt and morally judged",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Hurt overlaps with feeling devalued, but moral judgment misses the insecurity."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row21",
+      "gold": {
+        "emotion": "feels overshadowed or suffocated by her partner's perfect caretaking",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels conflicted and quietly resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Conflict and resignation do not capture feeling overshadowed or smothered."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row30",
+      "gold": {
+        "emotion": "feels physically and emotionally restricted by the secure relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally trapped and restless",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling trapped and wanting out captures the core sense of restriction."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row35",
+      "gold": {
+        "emotion": "feels profoundly rejected and emotionally unsafe",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply hurt and emotionally lost",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hurt and feeling lost are close, but less specific than rejection and emotional unsafety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12163,
+      "attempts": 1,
+      "promptChars": 6915,
+      "inputTokens": 2118,
+      "cachedTokens": 0,
+      "outputTokens": 669,
+      "reasoningTokens": 0,
+      "costUsd": 0.016389,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6888,
+        "attempts": 1,
+        "promptChars": 3696,
+        "inputTokens": 1029,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.006201,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

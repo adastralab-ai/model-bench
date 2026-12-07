@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/012_s04e18_ct04_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row30",
+      "gold": {
+        "emotion": "feels suddenly intimidated and vulnerable seeing the whole picture of their dynamic",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frightened and overwhelmed by clarity",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her fear and overwhelm at seeing the whole picture."
+    },
+    {
+      "id": "alison_and_rod/012_s04e18_ct04_segment08__row33",
+      "gold": {
+        "emotion": "feels a deep sense of relief, safety, and reassurance about their relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reassured and hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures reassurance, though hope does not fully convey her relief and sense of safety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1330,
+      "attempts": 1,
+      "promptChars": 3293,
+      "inputTokens": 965,
+      "cachedTokens": 128,
+      "outputTokens": 159,
+      "reasoningTokens": 0,
+      "costUsd": 0.000442668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4682,
+        "attempts": 1,
+        "promptChars": 1919,
+        "inputTokens": 511,
+        "cachedTokens": 0,
+        "outputTokens": 167,
+        "reasoningTokens": 0,
+        "costUsd": 0.002692,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

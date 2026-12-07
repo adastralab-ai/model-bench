@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/002_s03e02_ct49_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row8",
+      "gold": {
+        "emotion": "feels trapped between vindictive anger and desperate self-preservation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels torn, conflicted, and deeply pained",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling torn but misses the anger and drive for self-preservation."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row10",
+      "gold": {
+        "emotion": "feels a heavy realization of their long-term avoidance",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed, raw, and disbelieving",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the distress but misses the realization of how long they have avoided the topic."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row13",
+      "gold": {
+        "emotion": "feels emotionally dead, crushed by grief and anger",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels devastated, rageful, and emotionally dead inside",
+        "intensity": 10
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Matches the devastation, anger, and feeling emotionally dead."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row16",
+      "gold": {
+        "emotion": "feels intense shame, regret, and disbelief at his own destructive actions",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels stunned, guilt-ridden, and unable to process reality",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Guilt and shock closely match the shame and disbelief, though regret is less explicit."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row22",
+      "gold": {
+        "emotion": "feels crushed and hopelessly stuck under the weight of their shared history",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lost, helpless, and desperate for direction",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures helplessness and feeling stuck, but not the burden of their shared history."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12110,
+      "attempts": 1,
+      "promptChars": 7493,
+      "inputTokens": 2179,
+      "cachedTokens": 0,
+      "outputTokens": 718,
+      "reasoningTokens": 0,
+      "costUsd": 0.017307,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7208,
+        "attempts": 1,
+        "promptChars": 3972,
+        "inputTokens": 1086,
+        "cachedTokens": 0,
+        "outputTokens": 367,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

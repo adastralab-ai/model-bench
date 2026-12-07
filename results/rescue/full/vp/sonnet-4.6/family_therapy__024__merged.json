@@ -1,0 +1,179 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/024/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/024/merged__row2",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he immediately brings work negativity into the home",
+          "attitude": "frustrated and drained by his energy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he comes home from work and dismisses unresolved arguments without addressing them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing, but the prediction focuses on unresolved arguments rather than Charles bringing work negativity home."
+    },
+    {
+      "id": "family_therapy/024/merged__row8",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "mom yells frequently and gets into intense moods",
+          "attitude": "critical and weary of the volatility"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "dad entirely disengages and shuts down during fights",
+          "attitude": "frustrated by his emotional withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "her mom is emotionally volatile and mean during arguments, then feels bad afterward"
+        },
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "her dad shuts down and just keeps going rather than engaging with conflict"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Tracy's volatility and Charles's withdrawal, though it does not specify Tracy's frequent yelling."
+    },
+    {
+      "id": "family_therapy/024/merged__row18",
+      "gold": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "focuses only on her nagging tone rather than the content of her words",
+          "attitude": "dismissive of the content due to the delivery"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Charles",
+          "target": "Tracy",
+          "viewpoint": "she communicates with a nagging tone that causes him to shut down and stop listening to the actual content of what she says"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Charles hears the nagging tone and stops listening to the content."
+    },
+    {
+      "id": "family_therapy/024/merged__row26",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "sees him placate her mother just to end the argument",
+          "attitude": "recognizes his avoidance strategy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles",
+          "viewpoint": "he shuts down and gives empty agreement rather than genuinely engaging"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Empty agreement captures the placating behavior but leaves its purpose of ending the argument implicit."
+    },
+    {
+      "id": "family_therapy/024/merged__row32",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "believes they must function better as a team to effectively parent their children",
+          "attitude": "desires collaboration and unity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "they are not working as a team and poor communication between them is the foundation of their issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the teamwork problem but omits Tracy's goal of working together to parent their daughters effectively."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12460,
+      "attempts": 1,
+      "promptChars": 8789,
+      "inputTokens": 2359,
+      "cachedTokens": 0,
+      "outputTokens": 727,
+      "reasoningTokens": 0,
+      "costUsd": 0.017982,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6396,
+        "attempts": 1,
+        "promptChars": 5296,
+        "inputTokens": 1322,
+        "cachedTokens": 0,
+        "outputTokens": 434,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

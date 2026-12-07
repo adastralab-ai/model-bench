@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/003_s03e12_ct01_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row1",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine repeatedly crosses established boundaries without communication",
+          "attitude": "distrustful and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine repeatedly crosses agreed boundaries without communication, especially with a particular lover, making cohabitation untenable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the repeated boundary crossings and lack of communication."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row6",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine makes the home environment frightening when triggered",
+          "attitude": "fearful and cautious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's reaction to the visit is disproportionate given how brief and innocent the interaction was"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Focuses on whether the reaction was justified, missing Nadine's fear of what would happen at home."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row18",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine secretly hates being polyamorous and punishes her for it through disproportionate reactions",
+          "attitude": "frustrated and constrained"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine is fundamentally unwilling to embrace polyamory and her disproportionate reactions force Nadine to endure her resentment of the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's view that Christine resents polyamory and that Nadine bears the brunt of her disproportionate reactions."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row27",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine fundamentally prioritizes her own desires over Christine's needs or their shared agreements",
+          "attitude": "resentful and defeated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine disregards their shared agreements and does whatever she wants, leaving Christine feeling deprioritized and forced to constantly acquiesce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine putting her own wishes above Christine's needs and their agreements."
+    },
+    {
+      "id": "christine_and_nadine/003_s03e12_ct01_segment06__row40",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is a spiritually enriching partner who opened her eyes to the world and belongs in her life forever",
+          "attitude": "deeply loving and reverent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is a transformative, deeply spiritual, and irreplaceable presence whom Christine loves profoundly and wants as a long-term life partner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nadine's transformative spiritual influence and Christine's wish for a lasting partnership."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14636,
+      "attempts": 1,
+      "promptChars": 8420,
+      "inputTokens": 2419,
+      "cachedTokens": 0,
+      "outputTokens": 867,
+      "reasoningTokens": 0,
+      "costUsd": 0.020262,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6917,
+        "attempts": 1,
+        "promptChars": 6024,
+        "inputTokens": 1500,
+        "cachedTokens": 0,
+        "outputTokens": 481,
+        "reasoningTokens": 0,
+        "costUsd": 0.0085585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

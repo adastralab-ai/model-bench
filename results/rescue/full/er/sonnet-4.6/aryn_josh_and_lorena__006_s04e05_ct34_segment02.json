@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/006_s04e05_ct34_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row9",
+      "gold": {
+        "emotion": "feels overwhelmed by the memory of public exposure and impending ruin",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels betrayed and stunned by institutional injustice",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Stunned partly captures the overwhelm, but betrayal misses the dread of public exposure and impending ruin."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row11",
+      "gold": {
+        "emotion": "feels a deep sense of injustice and lasting betrayal by authorities",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels bitterly wronged and helplessly angry",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling bitterly wronged captures the injustice, though helpless anger is less specific than lasting betrayal by authorities."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row13",
+      "gold": {
+        "emotion": "feels weary recalling the protracted legal nightmare",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and burdened by prolonged injustice",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling burdened by the prolonged ordeal is close, though overwhelm is not quite weariness."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row19",
+      "gold": {
+        "emotion": "feels a need to mitigate the heaviness of his trauma",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly resigned and self-minimizing about his suffering",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Self-minimizing captures his attempt to lighten the weight of the trauma; resignation adds a different element."
+    },
+    {
+      "id": "aryn_josh_and_lorena/006_s04e05_ct34_segment02__row22",
+      "gold": {
+        "emotion": "feels helpless and shut out when his trauma gets triggered",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels helpless and emotionally shut out by Josh",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Matches her helplessness and sense of being shut out, even without naming the trauma trigger."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16615,
+      "attempts": 1,
+      "promptChars": 11501,
+      "inputTokens": 3121,
+      "cachedTokens": 0,
+      "outputTokens": 788,
+      "reasoningTokens": 0,
+      "costUsd": 0.021183,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7565,
+        "attempts": 1,
+        "promptChars": 4047,
+        "inputTokens": 1078,
+        "cachedTokens": 0,
+        "outputTokens": 398,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/006_s03e08_ct19_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row6",
+      "gold": {
+        "emotion": "feels validated but still upset",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unheard and quietly resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures lingering distress, but feeling unheard runs counter to feeling validated."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row8",
+      "gold": {
+        "emotion": "feels misunderstood, thinks he was being playful",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly confused",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness fits feeling misunderstood, but the prediction misses his sense that he was being playful."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row11",
+      "gold": {
+        "emotion": "feels vulnerable, letting go of past hurt temporarily",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and emotionally exposed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures vulnerability, but misses the temporary release of past hurt."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row12",
+      "gold": {
+        "emotion": "feels disappointed that her vulnerable effort wasn't matched",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful but let down",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling let down, but doesn't tie it to her vulnerable effort going unmatched."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row14",
+      "gold": {
+        "emotion": "feels defensive, rejecting the reframe out of frustration",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and mildly irritated at being misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures frustration, but misses her defensive rejection of the reframe."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14052,
+      "attempts": 1,
+      "promptChars": 7895,
+      "inputTokens": 2333,
+      "cachedTokens": 0,
+      "outputTokens": 739,
+      "reasoningTokens": 0,
+      "costUsd": 0.018084,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7434,
+        "attempts": 1,
+        "promptChars": 3616,
+        "inputTokens": 976,
+        "cachedTokens": 0,
+        "outputTokens": 360,
+        "reasoningTokens": 0,
+        "costUsd": 0.005552,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

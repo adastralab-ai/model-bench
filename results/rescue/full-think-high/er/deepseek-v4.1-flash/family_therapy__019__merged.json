@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/019/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/019/merged__row9",
+      "gold": {
+        "emotion": "feels irritated and tired of the continuous lying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels irritated and exasperated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Irritation and exasperation capture how fed up she feels with the repeated lying."
+    },
+    {
+      "id": "family_therapy/019/merged__row11",
+      "gold": {
+        "emotion": "feels comfortable with his peripheral disciplinary role",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels detached and minimally involved",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures his limited role, but detachment misses that he feels comfortable with it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4226,
+      "attempts": 1,
+      "promptChars": 4007,
+      "inputTokens": 1123,
+      "cachedTokens": 128,
+      "outputTokens": 498,
+      "reasoningTokens": 352,
+      "costUsd": 0.000896868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4079,
+        "attempts": 1,
+        "promptChars": 2223,
+        "inputTokens": 555,
+        "cachedTokens": 0,
+        "outputTokens": 150,
+        "reasoningTokens": 0,
+        "costUsd": 0.00261,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

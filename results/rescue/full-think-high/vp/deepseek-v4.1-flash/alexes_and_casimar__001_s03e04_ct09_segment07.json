@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/001_s03e04_ct09_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row1",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes there is a core value difference between them",
+          "attitude": "resigned observation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "we have a core value difference between us"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Casimar's belief that they differ on a core value."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row3",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes will never prioritize the relationship over his extended family",
+          "attitude": "deeply disappointed and convinced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is never going to be what is most beneficial for us"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Conveys doubt about Alexes but misses the key claim that he will put extended family ahead of the relationship."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is stubbornly ignoring the reality of his commitment and sacrifices",
+          "attitude": "frustrated desperation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is my highest priority, but he does not recognize my commitment to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unrecognized commitment but softens the sense that Casimar is stubbornly discounting Alexes's sacrifices."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row8",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "sees Alexes' effort in cleaning for his niece as proof that family matters more",
+          "attitude": "hurt and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he makes special effort for his niece in a way that makes me feel less important"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how the extra effort for his niece makes Casimar feel less important, without explicitly saying it proves family comes first."
+    },
+    {
+      "id": "alexes_and_casimar/001_s03e04_ct09_segment07__row23",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "believes Alexes only truly cares and reacts when his family is threatened",
+          "attitude": "testing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he only reacts strongly when his family is insulted, not when I or us are insulted"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the key contrast: Alexes reacts strongly to insults against his family but not against Casimar or the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13595,
+      "attempts": 1,
+      "promptChars": 7003,
+      "inputTokens": 2107,
+      "cachedTokens": 128,
+      "outputTokens": 2693,
+      "reasoningTokens": 2231,
+      "costUsd": 0.003826068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 23324,
+        "attempts": 2,
+        "promptChars": 4849,
+        "inputTokens": 1343,
+        "cachedTokens": 0,
+        "outputTokens": 504,
+        "reasoningTokens": 0,
+        "costUsd": 0.008396,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

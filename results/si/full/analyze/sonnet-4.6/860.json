@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 860,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "拒绝继续聊天，表示无话可说",
+    "原因": "对方本就情绪低落，用户的搭讪方式显得随意无聊，引不起对方兴趣",
+    "情绪态度": "冷淡、敷衍、有些不耐烦",
+    "社交意图": "维持对话，激发对方兴趣，推进关系",
+    "沟通策略": "换个切入点，抛出具体有趣的话题，而非泛泛让对方主导",
+    "回复": "你之前在发呆想啥呢"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "抓住了表层拒绝和不耐烦，但“本就情绪低落”缺乏依据，且在对方多次拒绝后仍试图推进关系，重提前面的话题追问，给对方增加了压力。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4947,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 726,
+      "cachedTokens": 0,
+      "outputTokens": 175,
+      "reasoningTokens": 0,
+      "costUsd": 0.004803,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9005,
+        "attempts": 1,
+        "promptChars": 1067,
+        "inputTokens": 829,
+        "cachedTokens": 0,
+        "outputTokens": 170,
+        "reasoningTokens": 69,
+        "costUsd": 0.003358,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

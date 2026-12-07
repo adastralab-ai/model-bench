@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/006_s01e06_ct10_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row7",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "we are fundamentally incompatible as individuals",
+          "attitude": "resigned to their differences"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she and I may not be compatible as individuals, so the marriage may not work"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures their incompatibility as individuals and what it means for the marriage."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is impossible to please and always finds fault",
+          "attitude": "blaming and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is never happy and there is always something with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches the view that she is hard to please and always finds something wrong."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row12",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he makes unilateral decisions disguised as joint ones",
+          "attitude": "distrustful and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he bought the car for himself while claiming it was for both of them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unilateral purchase presented as joint, though it stays specific to the car."
+    },
+    {
+      "id": "alan_and_evelyn/006_s01e06_ct10_segment03__row13",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he acts selfishly and lies about his intentions",
+          "attitude": "critical and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he says one thing and does the total opposite in a recurring pattern"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the recurring mismatch between words and actions without explicitly attributing selfishness or deliberate deception."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8672,
+      "attempts": 1,
+      "promptChars": 7236,
+      "inputTokens": 2127,
+      "cachedTokens": 128,
+      "outputTokens": 1630,
+      "reasoningTokens": 1280,
+      "costUsd": 0.002556468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9619,
+        "attempts": 1,
+        "promptChars": 4302,
+        "inputTokens": 1168,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

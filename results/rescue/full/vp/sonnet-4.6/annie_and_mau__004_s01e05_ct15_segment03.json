@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/004_s01e05_ct15_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he does not share her goals",
+          "attitude": "disconnected and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "the therapist's confusion about what the couple wants to work on makes total sense because she and Mau are not on the same page, but she personally knows what she wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the mismatch in goals, but names the therapist rather than Mau as the target."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row9",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she must accept him as he is or leave",
+          "attitude": "inflexible and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Therapist",
+          "viewpoint": "the therapist should understand that Annie has long been threatening to leave and that Mau is unlikely to change dramatically, so the only real path forward is for Annie to make a decision"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Mau's resistance to change and Annie's need to decide, but names the therapist as the target."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row30",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "his attempt to build her confidence actually made her feel exposed and objectified",
+          "attitude": "conflicted and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "Mau's encouragement of her sexual confidence, while well-intentioned, crossed into objectification by pushing her to dress provocatively in public, not just at home"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures how Mau's well-intentioned encouragement felt objectifying, but names the therapist rather than Mau as the target."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row46",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her feelings are purely subjective and he is merely an objective observer",
+          "attitude": "detached and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "he is simply listening to Annie describe her own internal experience and has no external basis to form an opinion about it; he is not dismissing it as 'all in her head'"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing and core view of Mau as an observer of Annie's internal experience, though the prediction softens the invalidating tone."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row63",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "he cannot be what she needs and she is better off without him",
+          "attitude": "hopeless and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "Annie is living in a debilitating level of distress and, if he is the cause, she should leave him rather than continue suffering"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing and captures that Annie would be better off leaving if Mau is causing her distress, without explicitly saying he cannot meet her needs."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15874,
+      "attempts": 1,
+      "promptChars": 8009,
+      "inputTokens": 2427,
+      "cachedTokens": 0,
+      "outputTokens": 898,
+      "reasoningTokens": 0,
+      "costUsd": 0.020751,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8394,
+        "attempts": 1,
+        "promptChars": 5291,
+        "inputTokens": 1407,
+        "cachedTokens": 0,
+        "outputTokens": 503,
+        "reasoningTokens": 0,
+        "costUsd": 0.008546,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

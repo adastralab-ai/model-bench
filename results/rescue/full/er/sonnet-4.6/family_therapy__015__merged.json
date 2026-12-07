@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/015/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/015/merged__row24",
+      "gold": {
+        "emotion": "feels willing to try, pragmatic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly discouraged",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Resignation misses his pragmatic willingness to try other work."
+    },
+    {
+      "id": "family_therapy/015/merged__row32",
+      "gold": {
+        "emotion": "feels highly amused but slightly skeptical of the change",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels lightly amused but gently self-deprecating",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Captures amusement but mistakes skepticism about the change for self-deprecation."
+    },
+    {
+      "id": "family_therapy/015/merged__row47",
+      "gold": {
+        "emotion": "feels moderately optimistic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful but uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Cautious hope is close to optimism, though the prediction adds uncertainty."
+    },
+    {
+      "id": "family_therapy/015/merged__row59",
+      "gold": {
+        "emotion": "feels a strong desire for reconnection with her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hopeful and invested in her son's recovery",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures her investment in her son but misses her specific longing to reconnect."
+    },
+    {
+      "id": "family_therapy/015/merged__row68",
+      "gold": {
+        "emotion": "feels hopeful for a change in family dynamics",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels quietly hopeful but emotionally guarded about his father",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures hope about his father but adds guardedness and narrows the broader family focus."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11195,
+      "attempts": 1,
+      "promptChars": 7078,
+      "inputTokens": 2015,
+      "cachedTokens": 0,
+      "outputTokens": 576,
+      "reasoningTokens": 0,
+      "costUsd": 0.014685,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5914,
+        "attempts": 1,
+        "promptChars": 3063,
+        "inputTokens": 819,
+        "cachedTokens": 0,
+        "outputTokens": 315,
+        "reasoningTokens": 0,
+        "costUsd": 0.004788,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

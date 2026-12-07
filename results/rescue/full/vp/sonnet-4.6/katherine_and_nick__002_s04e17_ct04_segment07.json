@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/002_s04e17_ct04_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row1",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she hides her internal struggles",
+          "attitude": "observant but feeling left out of the loop"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has internal dialogues and goes through a lot internally without him knowing it is happening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Nick is unaware of her internal struggles, without implying she actively hides them."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row7",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she is accurately describing her pattern",
+          "attitude": "supportive and aligned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she struggles with running from and rejecting her past self, and he relates to that same experience in himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Endorses the pattern she describes and captures Nick's identification with it, though his explicit validation is implicit."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row19",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has successfully moved past that version of herself",
+          "attitude": "affirming and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she is defined by a struggle to reject and escape her past self, but he believes she has actually moved beyond that past self"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Nick's belief that Katherine has moved past her former self."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row23",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he is kind and would have accepted her",
+          "attitude": "appreciative and trusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he would have been a kind and friendly presence to her younger self, though she is uncertain he would have been romantically attracted to her back then"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Katherine's belief that Nick would have been kind and accepting toward her younger self."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row26",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was very attractive even back then",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was an adorable child, and she has imaginatively placed their younger selves together as a way of connecting their histories"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling young Nick adorable captures her admiring view of how cute he was."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14658,
+      "attempts": 1,
+      "promptChars": 7786,
+      "inputTokens": 2268,
+      "cachedTokens": 0,
+      "outputTokens": 820,
+      "reasoningTokens": 0,
+      "costUsd": 0.019104,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8327,
+        "attempts": 1,
+        "promptChars": 4453,
+        "inputTokens": 1193,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.007741,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

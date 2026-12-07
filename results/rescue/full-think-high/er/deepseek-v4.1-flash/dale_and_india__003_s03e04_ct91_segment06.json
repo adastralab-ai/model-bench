@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/003_s03e04_ct91_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row13",
+      "gold": {
+        "emotion": "feels a deep desire for shared connection and mutual gratitude",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels relieved and grateful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures gratitude but misses the desire for shared connection and mutual appreciation."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row18",
+      "gold": {
+        "emotion": "feels deeply guilty and criticized for her absence",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and criticized",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both guilt and the sense of being criticized."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row24",
+      "gold": {
+        "emotion": "feels immediately attacked and defensive about her mothering",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels annoyed and defensive",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures defensiveness; annoyance fits but does not fully convey feeling attacked."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row30",
+      "gold": {
+        "emotion": "feels suffocated by the impending necessity to choose",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pressured and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Pressure captures the feeling of being forced to choose, though resentment is less central."
+    },
+    {
+      "id": "dale_and_india/003_s03e04_ct91_segment06__row34",
+      "gold": {
+        "emotion": "feels a deep resonance with her own harshness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-critical and ashamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-criticism captures her harshness toward herself; shame is not clearly supported."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6275,
+      "attempts": 1,
+      "promptChars": 6351,
+      "inputTokens": 1916,
+      "cachedTokens": 128,
+      "outputTokens": 1165,
+      "reasoningTokens": 813,
+      "costUsd": 0.001935168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9630,
+        "attempts": 1,
+        "promptChars": 3358,
+        "inputTokens": 926,
+        "cachedTokens": 0,
+        "outputTokens": 356,
+        "reasoningTokens": 0,
+        "costUsd": 0.005412,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

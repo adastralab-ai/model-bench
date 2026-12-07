@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/004_s02e04_ct70_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row2",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is responsible for his departure from a highly desired career path",
+          "attitude": "Blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is to blame for me leaving my dream job"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Gianni blaming Matthew for leaving his dream job."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row4",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Was overly dependent, catastrophizing, and unsupportive of the long separation",
+          "attitude": "Frustrated but historically acquiescent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was fearful and pessimistic about the Japan trip and pressured me into leaving"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's catastrophizing and pressure, though his dependence is only implicit."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row7",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "is softening or denying his real regret",
+          "attitude": "challenging and insistent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he regrets leaving his dream job and has said so many times"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Matthew's insistence that Gianni regrets leaving, but misses that he sees Gianni as downplaying it now."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row17",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Is avoiding true accountability by eagerly accepting the comforting narrative",
+          "attitude": "Skeptical and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his current good outcome is unlikely to last"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Gianni's skepticism, but not his view that Matthew is accepting a comforting account to avoid accountability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7925,
+      "attempts": 1,
+      "promptChars": 6385,
+      "inputTokens": 1910,
+      "cachedTokens": 128,
+      "outputTokens": 1580,
+      "reasoningTokens": 1227,
+      "costUsd": 0.002431368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7065,
+        "attempts": 1,
+        "promptChars": 3486,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 400,
+        "reasoningTokens": 0,
+        "costUsd": 0.005972,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

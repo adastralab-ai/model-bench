@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/009_s01e10_ct12_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row12",
+      "gold": {
+        "emotion": "feels determined to hold boundaries",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and firm that the betrayal cannot be easily dismissed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her resolve to hold the boundary, though it adds hurt."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row16",
+      "gold": {
+        "emotion": "feels defensive and minimizes the interaction",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and minimizing guilt",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures defensiveness and minimization, but shifts the focus from the interaction to guilt."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row19",
+      "gold": {
+        "emotion": "feels unheard and invalidated",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels invalidated and indignant",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling invalidated, but substitutes indignation for feeling unheard."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row29",
+      "gold": {
+        "emotion": "feels angry, resentful, and tempted to act out",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and trapped by ongoing punishment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures resentment but misses the temptation to act out."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row36",
+      "gold": {
+        "emotion": "feels a moment of shared levity and recognition",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels a moment of lightness and recognition",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Matches the moment of levity and recognition."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13562,
+      "attempts": 1,
+      "promptChars": 7006,
+      "inputTokens": 2118,
+      "cachedTokens": 0,
+      "outputTokens": 712,
+      "reasoningTokens": 0,
+      "costUsd": 0.017034,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6187,
+        "attempts": 1,
+        "promptChars": 3445,
+        "inputTokens": 982,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005624,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

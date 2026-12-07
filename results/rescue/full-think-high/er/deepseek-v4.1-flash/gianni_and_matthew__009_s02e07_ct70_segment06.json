@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/009_s02e07_ct70_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row20",
+      "gold": {
+        "emotion": "feels valued and accommodated",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels warm and pleased",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the positive feeling but not specifically feeling valued and accommodated."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row29",
+      "gold": {
+        "emotion": "feels his point is being missed",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels skeptical and dismissive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures his minimizing tone but misses his feeling that his point was overlooked."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row39",
+      "gold": {
+        "emotion": "feels dismissive of the conflict",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels resigned and uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resignation loosely fits letting the matter go, but uncertainty misses his dismissiveness."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row50",
+      "gold": {
+        "emotion": "feels justified by focusing on literal words",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his defensiveness but misses that he feels justified by the exact wording."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row58",
+      "gold": {
+        "emotion": "feels unable to drop his defensive posture entirely",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and insistent",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness and insistence capture his difficulty letting go of his defensive stance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5822,
+      "attempts": 1,
+      "promptChars": 5690,
+      "inputTokens": 1771,
+      "cachedTokens": 128,
+      "outputTokens": 953,
+      "reasoningTokens": 597,
+      "costUsd": 0.001637268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5196,
+        "attempts": 1,
+        "promptChars": 3043,
+        "inputTokens": 873,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.005466,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

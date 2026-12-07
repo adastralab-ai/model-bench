@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/003_s03e04_ct19_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row8",
+      "gold": {
+        "emotion": "feels slightly ashamed and self-aware",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Guilt and self-criticism closely track shame and recognition of her own behavior."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row13",
+      "gold": {
+        "emotion": "feels undervalued and reduced to a functional role in the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and unappreciated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unappreciated captures being undervalued, but misses feeling reduced to household duties."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row15",
+      "gold": {
+        "emotion": "feels uncomfortable with Yaya's hurt and tries to shift the blame back",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels blamed and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling blamed suggests defensiveness, but frustration misses her discomfort with Yaya's hurt."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row17",
+      "gold": {
+        "emotion": "feels bewildered and angry at the audacity of the demand",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels incredulous and exasperated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Incredulity and exasperation closely capture bewilderment and anger at the demand."
+    },
+    {
+      "id": "cyn_and_yaya/003_s03e04_ct19_segment04__row19",
+      "gold": {
+        "emotion": "feels genuinely hurt and disappointed by the interaction",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels upset and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Upset fits broadly, but resentment does not capture the specific hurt and disappointment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3677,
+      "attempts": 1,
+      "promptChars": 5906,
+      "inputTokens": 1889,
+      "cachedTokens": 128,
+      "outputTokens": 651,
+      "reasoningTokens": 294,
+      "costUsd": 0.001310268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9011,
+        "attempts": 1,
+        "promptChars": 3133,
+        "inputTokens": 909,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005568,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

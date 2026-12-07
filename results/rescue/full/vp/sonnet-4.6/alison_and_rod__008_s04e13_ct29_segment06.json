@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/008_s04e13_ct29_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row1",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is not giving enough",
+          "attitude": "disappointed and expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Therapist",
+          "viewpoint": "therapy has taught her that she expects more than she is currently receiving"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures that Alison expects more than she gets, but names the therapist instead of Rod."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row26",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is unjustly accusing her",
+          "attitude": "hostile and reactive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she is challenging Rod to finish expressing his feelings, implying he is being evasive or incomplete"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies whom Alison challenges, but reads Rod as evasive rather than as unfairly accusing her."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row39",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is volatile and triggers instantly",
+          "attitude": "exasperated and relieved to be seen"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she triggers emotionally very quickly and her reactions are disproportionate or alarming"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rod's view that Alison reacts almost instantly and with alarming intensity."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row56",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he hijacks conversations with unfair attacks",
+          "attitude": "furious and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "Rod's comments about her spending make her angry because he is reducing a legitimate conversation to petty criticism"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the derailment through unfair criticism, though it narrows the view to comments about spending."
+    },
+    {
+      "id": "alison_and_rod/008_s04e13_ct29_segment06__row68",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is condescending and twists her words",
+          "attitude": "dismissive and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "Rod is condescending about her work situation, making her unwilling to engage with him on the topic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Rod's condescension and Alison's withdrawal, but misses that she sees him as twisting her words."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13285,
+      "attempts": 1,
+      "promptChars": 6463,
+      "inputTokens": 1976,
+      "cachedTokens": 0,
+      "outputTokens": 803,
+      "reasoningTokens": 0,
+      "costUsd": 0.017973,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6840,
+        "attempts": 1,
+        "promptChars": 4104,
+        "inputTokens": 1142,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

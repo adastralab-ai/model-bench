@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/004_s01e07_ct78_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row12",
+      "gold": {
+        "emotion": "feels a brief sense of regained control through intellectualization",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guarded and self-protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Self-protection is related, but misses the brief sense of regaining control by thinking it through."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row17",
+      "gold": {
+        "emotion": "feels profoundly trapped by biological and financial limits",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels grief-stricken and emotionally conflicted",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures grief and ambivalence, but misses the central feeling of being trapped by limited options."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row22",
+      "gold": {
+        "emotion": "feels disconnected and overwhelmed by practical demands",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally isolated and overwhelmed by circumstances",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Closely captures emotional disconnection and overwhelm, though the practical demands are less specific."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row26",
+      "gold": {
+        "emotion": "feels resistant to giving up her meaning-making structure",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels skeptical and quietly resistant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures resistance but not what she is resisting: giving up her way of making sense of events."
+    },
+    {
+      "id": "lauren_and_sarah/004_s01e07_ct78_segment02__row32",
+      "gold": {
+        "emotion": "feels attacked, translating observation into harsh self-blame",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-blaming and bitterly resigned",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the self-blame, but resignation misses her sense of being attacked."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16678,
+      "attempts": 1,
+      "promptChars": 6923,
+      "inputTokens": 2000,
+      "cachedTokens": 0,
+      "outputTokens": 747,
+      "reasoningTokens": 0,
+      "costUsd": 0.017205,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6072,
+        "attempts": 1,
+        "promptChars": 3514,
+        "inputTokens": 940,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.0057,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

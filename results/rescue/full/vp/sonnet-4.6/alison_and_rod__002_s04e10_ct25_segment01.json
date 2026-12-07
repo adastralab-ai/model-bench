@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/002_s04e10_ct25_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row2",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she frequently escalates conflicts to the point of threatening divorce",
+          "attitude": "critical and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she repeatedly threatens divorce, implying she uses it as a recurring weapon or pattern in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the repeated divorce threats, though calling them a weapon implies a motive the gold does not specify."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row6",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he consistently deflects blame onto her rather than taking responsibility",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he always singles her out and points the finger at her, making her the one to blame"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Almost exact: Rod consistently singles Alison out for blame."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row8",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "they are mutually caught in a profoundly hurtful dynamic",
+          "attitude": "sorrowful but clear-sighted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he and she have been hurting each other deeply without her fully realizing it until now"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the depth and mutual nature of the hurt, as well as Alison's realization."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row15",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "expressing a direct need to him feels too risky or pointless",
+          "attitude": "guarded and self-protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "she initially feels she needs him but then corrects herself, suggesting she is conflicted about depending on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her hesitation but frames it as ambivalence about dependence rather than reluctance to voice a need to Rod."
+    },
+    {
+      "id": "alison_and_rod/002_s04e10_ct25_segment01__row19",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is capable of being open and vulnerable, which she values",
+          "attitude": "warm and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he briefly opened up and let his guard down last week, but typically keeps himself emotionally closed off"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Rod's opening up but emphasizes his usual guardedness rather than Alison's appreciation of his vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13734,
+      "attempts": 1,
+      "promptChars": 7253,
+      "inputTokens": 2240,
+      "cachedTokens": 0,
+      "outputTokens": 823,
+      "reasoningTokens": 0,
+      "costUsd": 0.019065,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10649,
+        "attempts": 1,
+        "promptChars": 4180,
+        "inputTokens": 1167,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.007736,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

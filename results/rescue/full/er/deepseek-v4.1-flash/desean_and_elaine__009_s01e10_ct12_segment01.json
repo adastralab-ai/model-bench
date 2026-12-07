@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/009_s01e10_ct12_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row12",
+      "gold": {
+        "emotion": "feels determined to hold boundaries",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wary and resigned, bracing for ongoing hurt",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Wariness fits her caution, but resignation misses her resolve to hold a boundary."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row16",
+      "gold": {
+        "emotion": "feels defensive and minimizes the interaction",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels ashamed and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Self-justification captures the defensiveness, though shame is not central."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row19",
+      "gold": {
+        "emotion": "feels unheard and invalidated",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and insistent on being heard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Hurt and insistence on being heard closely reflect feeling unheard, though invalidation is less explicit."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row29",
+      "gold": {
+        "emotion": "feels angry, resentful, and tempted to act out",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and cornered",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures resentment, but feeling cornered misses the impulse to act out."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row36",
+      "gold": {
+        "emotion": "feels a moment of shared levity and recognition",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels reflective and slightly amused",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Amusement captures the levity, but misses the shared recognition."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3207,
+      "attempts": 1,
+      "promptChars": 7006,
+      "inputTokens": 2110,
+      "cachedTokens": 128,
+      "outputTokens": 413,
+      "reasoningTokens": 0,
+      "costUsd": 0.001090968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7166,
+        "attempts": 1,
+        "promptChars": 3407,
+        "inputTokens": 980,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.00576,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

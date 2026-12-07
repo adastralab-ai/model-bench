@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row7",
+      "gold": {
+        "emotion": "feels eager to share experiences but uncertain how to facilitate them",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels uncertain and wanting to help but unsure how",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures wanting to help and not knowing how, but misses his eagerness to share experiences."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row8",
+      "gold": {
+        "emotion": "feels baffled and irritated by his own internal resistance",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels puzzled and self-critical about discomfort",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures bewilderment and self-criticism, though irritation with his own resistance is less explicit."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row10",
+      "gold": {
+        "emotion": "feels heavily exposed and scared of being truly seen",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exposed and vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling exposed and vulnerable, but leaves the fear of being truly seen implicit."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row11",
+      "gold": {
+        "emotion": "feels ashamed of his own vulnerability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and less attracted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Picks up the negative appraisal but mistakes shame about his own vulnerability for diminished attraction."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by vulnerability and frustrated by his block",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and confused by vulnerability",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling overwhelmed by vulnerability, but emphasizes confusion rather than frustration with his block."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2286,
+      "attempts": 1,
+      "promptChars": 8732,
+      "inputTokens": 2571,
+      "cachedTokens": 128,
+      "outputTokens": 355,
+      "reasoningTokens": 0,
+      "costUsd": 0.001159668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5856,
+        "attempts": 1,
+        "promptChars": 3853,
+        "inputTokens": 1042,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

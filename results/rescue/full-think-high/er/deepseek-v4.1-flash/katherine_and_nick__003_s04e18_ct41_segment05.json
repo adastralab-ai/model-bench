@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/003_s04e18_ct41_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row17",
+      "gold": {
+        "emotion": "feels alarmed by the relapse risk",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels alarmed and mistrustful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the alarm about relapse, but adds mistrust."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row25",
+      "gold": {
+        "emotion": "feels slightly softened by his shift toward explaining his core wound",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously relieved and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Cautious relief is close to her softening as he opens up."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row30",
+      "gold": {
+        "emotion": "feels profoundly relieved and emotionally held by her listening",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels grateful and moved",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Gratitude and feeling moved fit, though they understate the sense of being emotionally held."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row36",
+      "gold": {
+        "emotion": "feels a sense of growth and renewed intimacy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and warmly relieved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the positive shift but misses the renewed closeness."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row43",
+      "gold": {
+        "emotion": "feels empowered to ask for emotional support simply and directly",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels reflective and hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Hope is related, but misses his newfound confidence in asking for support."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7652,
+      "attempts": 1,
+      "promptChars": 6922,
+      "inputTokens": 2068,
+      "cachedTokens": 128,
+      "outputTokens": 1476,
+      "reasoningTokens": 1129,
+      "costUsd": 0.002353968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10363,
+        "attempts": 1,
+        "promptChars": 3823,
+        "inputTokens": 1039,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.006206,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/006_s03e06_ct72_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row15",
+      "gold": {
+        "emotion": "feels deeply resentful of being continually penalized for the past",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and fed up with being blamed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Being fed up with blame captures the resentment, but misses the focus on repeatedly paying for past mistakes."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row27",
+      "gold": {
+        "emotion": "feels invalidated, rushed, and deeply resentful of her demands",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resentful and unheard about being dismissed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures resentment and invalidation, but misses the pressure to move on at her pace."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row32",
+      "gold": {
+        "emotion": "feels a strange sense of comfort amidst the pain of being involved in her acting out",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and unsettled by an unexpected sense of inclusion",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the strange sense of inclusion but misses that it was comforting despite the pain."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row35",
+      "gold": {
+        "emotion": "feels profound, childhood-level loneliness and abandonment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply lonely and emotionally abandoned",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core loneliness and abandonment, even without the childhood framing."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row39",
+      "gold": {
+        "emotion": "feels oddly relieved to know he mattered enough to be a target",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels cautiously relieved and tentatively valued",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures relief at feeling valued, but misses the paradox that being targeted made him feel he mattered."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11046,
+      "attempts": 1,
+      "promptChars": 6526,
+      "inputTokens": 1953,
+      "cachedTokens": 0,
+      "outputTokens": 636,
+      "reasoningTokens": 0,
+      "costUsd": 0.015399,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7407,
+        "attempts": 1,
+        "promptChars": 3732,
+        "inputTokens": 1018,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005806,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

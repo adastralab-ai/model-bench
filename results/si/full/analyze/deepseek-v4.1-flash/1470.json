@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1470,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "用拒绝和调侃保持距离，测试用户的诚意",
+    "原因": "用户连续用亲密称呼和邀约推进关系，对方感到节奏太快，用玩笑式拒绝来缓冲",
+    "情绪态度": "轻松带点防备，半开玩笑地推拒",
+    "社交意图": "推进关系，试探边界",
+    "沟通策略": "化解冲突，用自嘲和幽默降低压力，不硬推",
+    "回复": "那我免费搬，管饭就行"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "分析抓住了连续示好后对方以调侃拉开距离，但“测试诚意”缺乏依据，也淡化了不耐烦的信号；回复把“不约”当成价格问题继续争取见面，与“不硬推”的策略相矛盾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1994,
+      "attempts": 1,
+      "promptChars": 685,
+      "inputTokens": 422,
+      "cachedTokens": 256,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.000086268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3799,
+        "attempts": 1,
+        "promptChars": 1038,
+        "inputTokens": 782,
+        "cachedTokens": 0,
+        "outputTokens": 129,
+        "reasoningTokens": 0,
+        "costUsd": 0.002854,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/003_s02e02_ct32_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is entirely passive and refuses to take the first step in intimacy",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he never initiates affection and has failed to take the first step in 11 years of marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Michal's complaint that Michael never takes the first step toward intimacy."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row9",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is a potential source of anger and criticism, making engagement feel risky",
+          "attitude": "fearful and avoidant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is a source of baseline fear — he constantly worries she is angry or upset with him, making him unable to respond to her advances"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Michael's fear of Michal's anger and his resulting hesitation, though criticism is not explicit."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row14",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she frequently shoots down his attempts to converse",
+          "attitude": "discouraged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she routinely shuts down his conversational topics, making him feel dismissed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Michael's sense that Michal routinely shuts down his attempts at conversation."
+    },
+    {
+      "id": "michael_and_michal/003_s02e02_ct32_segment01__row27",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she constantly unloads negativity on him the moment he arrives",
+          "attitude": "overwhelmed and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she greets him every day with something terrible that happened, making coming home feel stressful and anxiety-inducing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the recurring pattern of Michal sharing bad news as soon as Michael comes home."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10285,
+      "attempts": 1,
+      "promptChars": 6019,
+      "inputTokens": 1797,
+      "cachedTokens": 0,
+      "outputTokens": 655,
+      "reasoningTokens": 0,
+      "costUsd": 0.015216,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7331,
+        "attempts": 1,
+        "promptChars": 4204,
+        "inputTokens": 1124,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.0067585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

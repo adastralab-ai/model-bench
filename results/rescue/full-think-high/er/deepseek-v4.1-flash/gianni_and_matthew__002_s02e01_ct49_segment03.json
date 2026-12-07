@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/002_s02e01_ct49_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row9",
+      "gold": {
+        "emotion": "feels shaken recalling the near-death physical consequences",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frightened and self-blaming",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Fear closely matches feeling shaken; self-blame is not central."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row11",
+      "gold": {
+        "emotion": "feels extreme disappointment in his past self",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and defeated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Shame is close to disappointment in himself, though defeat is less precise."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row17",
+      "gold": {
+        "emotion": "feels profound grief and longing for alcohol as a coping mechanism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and achingly vulnerable",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the distress but misses the grief and longing for alcohol."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row19",
+      "gold": {
+        "emotion": "feels the painful emptiness and vulnerability of sobriety",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels bereft and sad",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling bereft captures the painful emptiness, though vulnerability is less explicit."
+    },
+    {
+      "id": "gianni_and_matthew/002_s02e01_ct49_segment03__row22",
+      "gold": {
+        "emotion": "feels validated in his hope and proud of his commitment through the dark times",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels relieved and hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Hope overlaps, but the prediction misses feeling vindicated and proud of staying committed."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6021,
+      "attempts": 1,
+      "promptChars": 6511,
+      "inputTokens": 1945,
+      "cachedTokens": 128,
+      "outputTokens": 1157,
+      "reasoningTokens": 800,
+      "costUsd": 0.001934268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10511,
+        "attempts": 1,
+        "promptChars": 3476,
+        "inputTokens": 970,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.00562,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

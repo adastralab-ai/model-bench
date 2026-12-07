@@ -1,0 +1,64 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/009_s03e18_ct25_segment10",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row8",
+      "gold": {
+        "emotion": "feels receptive and connected to the feedback",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly acknowledged and reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Reflectiveness partly captures receptivity, but feeling acknowledged is distinct from feeling connected to the feedback."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4811,
+      "attempts": 1,
+      "promptChars": 2457,
+      "inputTokens": 673,
+      "cachedTokens": 0,
+      "outputTokens": 188,
+      "reasoningTokens": 0,
+      "costUsd": 0.004839,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3211,
+        "attempts": 1,
+        "promptChars": 1238,
+        "inputTokens": 334,
+        "cachedTokens": 0,
+        "outputTokens": 108,
+        "reasoningTokens": 0,
+        "costUsd": 0.001748,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

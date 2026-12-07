@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row1",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's orientation is the driving force behind their relationship shift",
+          "attitude": "accepting but challenged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is polyamorous, which is why our relationship needs to transition into polyamory"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Nadine's orientation as the reason for the relationship shift."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row4",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "wants to find a mutually comfortable dynamic despite fundamental differences",
+          "attitude": "committed but weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "we share love but still need a relationship dynamic that is comfortable for both of us"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the need for a dynamic that works for both, but leaves their underlying differences implicit."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row8",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "was so infatuated that she compromised her true self initially",
+          "attitude": "adoring but self-sacrificing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she captivated me from the moment we first met"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Nadine's initial infatuation but misses that it led her to suppress part of herself."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row20",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "provided the unconditional love needed for her self-discovery",
+          "attitude": "profoundly grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she was the first woman I wanted a romantic future with, and she made me feel unconditional love and free to open up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Christine's unconditional love gave Nadine the freedom to open up."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row38",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's intrinsic desire for polyamory feels threatening or invalidating",
+          "attitude": "hurt and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "her desire-driven openness hurts my feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Nadine's own desire for openness hurts Christine, without specifying that it feels threatening or invalidating."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15153,
+      "attempts": 1,
+      "promptChars": 7660,
+      "inputTokens": 2241,
+      "cachedTokens": 128,
+      "outputTokens": 2767,
+      "reasoningTokens": 2325,
+      "costUsd": 0.003955068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11918,
+        "attempts": 1,
+        "promptChars": 4664,
+        "inputTokens": 1243,
+        "cachedTokens": 0,
+        "outputTokens": 482,
+        "reasoningTokens": 0,
+        "costUsd": 0.007926,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

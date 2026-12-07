@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/008_s04e08_ct05_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row9",
+      "gold": {
+        "emotion": "feels profoundly empty, isolated, and disconnected from her own agency",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels lost, overwhelmed, and emotionally adrift",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Feeling lost and adrift captures disconnection from her own agency, but misses the emptiness and isolation."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row11",
+      "gold": {
+        "emotion": "feels relieved and optimistic about her own side of the polycule dynamics",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful but burdened by relational tension",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hopefulness is close to optimism, but the prediction emphasizes relational strain rather than relief."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row13",
+      "gold": {
+        "emotion": "feels caught off guard and slightly embarrassed by her own distraction",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels mildly flustered and self-conscious but relieved",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Flustered and self-conscious closely match being caught off guard and embarrassed, though relief is not central."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8733,
+      "attempts": 1,
+      "promptChars": 6039,
+      "inputTokens": 1739,
+      "cachedTokens": 0,
+      "outputTokens": 480,
+      "reasoningTokens": 0,
+      "costUsd": 0.012417,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5656,
+        "attempts": 1,
+        "promptChars": 3234,
+        "inputTokens": 859,
+        "cachedTokens": 0,
+        "outputTokens": 256,
+        "reasoningTokens": 0,
+        "costUsd": 0.004278,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

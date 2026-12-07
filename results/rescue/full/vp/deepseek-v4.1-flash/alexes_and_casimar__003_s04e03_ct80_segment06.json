@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/003_s04e03_ct80_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row1",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar is a highly skilled writer",
+          "attitude": "admiring and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "his writing is one of his highest skills and they should write a book together about trauma in a relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's admiration for Casimar's writing; the book proposal is accurate extra context."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row6",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "views Alexes as having been entirely out of control and unfiltered",
+          "attitude": "cautious and slightly overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he was not in control of his emotions and spoke without any filter"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the lack of emotional control and the unfiltered speech."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row19",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "worries that Alexes's trauma responses are crossing into outright abuse",
+          "attitude": "grappling and alarmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "his behavior may cross the line from trauma survivor response into being abusive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Casimar's concern that a trauma response may cross into abuse."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row28",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "understands that Alexes's younger part is highly reactive to perceived opposition",
+          "attitude": "understanding but cautious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he is very vocal and will speak up against anything that feels like opposition"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the vocal reaction to perceived opposition but omits that this describes Alexes's younger part."
+    },
+    {
+      "id": "alexes_and_casimar/003_s04e03_ct80_segment06__row40",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "believes Casimar would be safer if he just left the relationship entirely",
+          "attitude": "protective but deeply avoidant and ashamed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "the relationship is extra scary because she fears becoming like her abuser and her brain tells her to pull the rug and leave to stay safe"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures the urge to leave for safety but frames it as self-protection rather than making Casimar safer."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2236,
+      "attempts": 1,
+      "promptChars": 8386,
+      "inputTokens": 2464,
+      "cachedTokens": 128,
+      "outputTokens": 437,
+      "reasoningTokens": 0,
+      "costUsd": 0.001225968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6519,
+        "attempts": 1,
+        "promptChars": 4624,
+        "inputTokens": 1255,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.007996,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

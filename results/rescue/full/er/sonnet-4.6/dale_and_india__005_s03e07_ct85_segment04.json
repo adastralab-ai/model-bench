@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/005_s03e07_ct85_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row9",
+      "gold": {
+        "emotion": "feels deeply drained by the effort of processing emotions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally burdened and reluctant to engage",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures the emotional burden, though it emphasizes reluctance over feeling drained by processing emotions."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row10",
+      "gold": {
+        "emotion": "feels avoidant as a protective measure against exhaustion",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and emotionally withdrawn",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Withdrawal overlaps with avoidance, but resignation misses its protective purpose."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row12",
+      "gold": {
+        "emotion": "feels protective of his partner, hesitating to overwhelm her",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and emotionally stuck",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Uncertainty captures some hesitation but misses his concern about overwhelming his partner."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row15",
+      "gold": {
+        "emotion": "feels emotionally detached in those moments",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels emotionally flat and quietly defeated",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Emotional flatness is close to detachment, but feeling defeated adds unsupported discouragement."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row21",
+      "gold": {
+        "emotion": "feels a deep sense of longing and desire for closeness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels a quiet longing and emotional vulnerability",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures the core longing for closeness through vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13183,
+      "attempts": 1,
+      "promptChars": 6603,
+      "inputTokens": 1993,
+      "cachedTokens": 0,
+      "outputTokens": 666,
+      "reasoningTokens": 0,
+      "costUsd": 0.015969,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6597,
+        "attempts": 1,
+        "promptChars": 3326,
+        "inputTokens": 922,
+        "cachedTokens": 0,
+        "outputTokens": 356,
+        "reasoningTokens": 0,
+        "costUsd": 0.005404,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

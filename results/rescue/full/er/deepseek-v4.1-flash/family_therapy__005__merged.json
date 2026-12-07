@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/005/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/005/merged__row29",
+      "gold": {
+        "emotion": "feels defensive and frustrated by perceived blame",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels blamed and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures defensiveness in response to perceived blame; frustration is implicit."
+    },
+    {
+      "id": "family_therapy/005/merged__row44",
+      "gold": {
+        "emotion": "feels disconnected and longing for emotional access",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and shut out",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling shut out captures disconnection but misses the longing to reconnect."
+    },
+    {
+      "id": "family_therapy/005/merged__row57",
+      "gold": {
+        "emotion": "feels frustrated, unheard, and resentful",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core frustration and feeling unheard, though resentment is not explicit."
+    },
+    {
+      "id": "family_therapy/005/merged__row67",
+      "gold": {
+        "emotion": "feels misunderstood and anxious to clarify his intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels accused and defiant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Feeling accused is related to feeling misunderstood, but defiance misses the anxiety to clarify."
+    },
+    {
+      "id": "family_therapy/005/merged__row89",
+      "gold": {
+        "emotion": "feels relieved and appreciative of the structure provided",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels appreciative and reflective",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Appreciation matches, but reflection does not capture relief."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6162,
+      "attempts": 2,
+      "promptChars": 7404,
+      "inputTokens": 2089,
+      "cachedTokens": 128,
+      "outputTokens": 307,
+      "reasoningTokens": 0,
+      "costUsd": 0.000957468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4903,
+        "attempts": 1,
+        "promptChars": 3067,
+        "inputTokens": 818,
+        "cachedTokens": 0,
+        "outputTokens": 312,
+        "reasoningTokens": 0,
+        "costUsd": 0.004756,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

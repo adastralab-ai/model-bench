@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/003_s03e02_ct78_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row1",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was initially resistant but eventually opened up to him",
+          "attitude": "fond and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she initially turned him down but became flirtatious and talkative with him at a holiday party"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both her initial rejection and how she later opened up to him."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row5",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was once her safe, calming haven, but that version feels lost",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was the first person who truly saw and understood her, and he is kind, gentle, and calm—the opposite of chaos"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures how safe and understood he made her feel, but misses that this closeness now feels lost."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row13",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he destroyed her safety at her most vulnerable moment",
+          "attitude": "deeply resentful and traumatized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he had an inappropriate relationship with someone else while she was pregnant, pulling the rug out from under her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The rug-pulled-out metaphor captures her loss of safety, and the pregnancy conveys her vulnerability."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row17",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his infidelity directly forced her to sacrifice another child, killing a part of her",
+          "attitude": "angry and shattered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she was so angry at him because his actions forced her to lose a child again"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her anger and the loss she believes he forced on her, but omits how dead she still feels inside."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row23",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was entirely unavailable to hold space for her survival",
+          "attitude": "alienated and desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she was crying out for someone to hold space for her outside the marriage because she wasn't getting it from him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his emotional unavailability and her desperation for support, though it softens the stakes."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2991,
+      "attempts": 1,
+      "promptChars": 8738,
+      "inputTokens": 2512,
+      "cachedTokens": 128,
+      "outputTokens": 442,
+      "reasoningTokens": 0,
+      "costUsd": 0.001246368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8442,
+        "attempts": 1,
+        "promptChars": 5726,
+        "inputTokens": 1549,
+        "cachedTokens": 0,
+        "outputTokens": 487,
+        "reasoningTokens": 0,
+        "costUsd": 0.008741,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/002_s04e17_ct04_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row12",
+      "gold": {
+        "emotion": "feels profound helplessness, isolation, and lingering trauma",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply traumatized, alone, and unprotected",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the trauma, isolation, and sense of being unprotected."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row16",
+      "gold": {
+        "emotion": "feels an internal split between logic and deep-seated trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels intellectually aware but emotionally stuck and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the split between rational understanding and feeling stuck, though it leaves the role of trauma implicit."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row19",
+      "gold": {
+        "emotion": "feels a strong desire to reassure and validate her progress",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels protective and quietly frustrated that Katherine can't see her own growth",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Protectiveness fits his wish to validate her growth, but frustration is not supported."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row23",
+      "gold": {
+        "emotion": "feels warmed by his defense but still insecure about her past appearance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels touched and cautiously hopeful but still uncertain about her worth",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling touched yet insecure, but makes her insecurity more general than concern about her past appearance."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row28",
+      "gold": {
+        "emotion": "feels unable to accept the compliment due to ingrained shame",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels deflated and self-deprecating, dismissing her own worth",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Self-deprecation fits her shame-driven rejection of the compliment; feeling deflated is less clearly supported."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14787,
+      "attempts": 1,
+      "promptChars": 8447,
+      "inputTokens": 2423,
+      "cachedTokens": 0,
+      "outputTokens": 732,
+      "reasoningTokens": 0,
+      "costUsd": 0.018249,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5806,
+        "attempts": 1,
+        "promptChars": 3947,
+        "inputTokens": 1061,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.006431,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

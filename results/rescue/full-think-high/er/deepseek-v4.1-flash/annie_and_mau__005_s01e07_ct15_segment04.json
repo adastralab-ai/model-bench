@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/005_s01e07_ct15_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row15",
+      "gold": {
+        "emotion": "feels restless and needs to move",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels guarded and evasive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness and evasion miss his restlessness and urge to move."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row20",
+      "gold": {
+        "emotion": "feels validated that the core issue is recognized",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels validated and emphatic",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her feeling validated that the core issue was recognized."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row25",
+      "gold": {
+        "emotion": "feels overwhelmed and unable to handle his intellectualizing",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and pleading",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Pleading captures her appeal, but frustration only partly conveys how overwhelmed she feels."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row29",
+      "gold": {
+        "emotion": "feels unfairly accused and determined to prove his flexibility",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Defensiveness and feeling misunderstood fit his sense of being unfairly accused, but miss his resolve to prove his flexibility."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row31",
+      "gold": {
+        "emotion": "feels completely depleted and hopeless about the relationship",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resigned and stuck",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 1
+      },
+      "note": "Resignation and feeling stuck are close to hopelessness, though they miss her sense of depletion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6767,
+      "attempts": 1,
+      "promptChars": 7643,
+      "inputTokens": 2315,
+      "cachedTokens": 128,
+      "outputTokens": 1092,
+      "reasoningTokens": 752,
+      "costUsd": 0.001967268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10287,
+        "attempts": 1,
+        "promptChars": 3270,
+        "inputTokens": 917,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005524,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

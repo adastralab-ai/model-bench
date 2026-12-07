@@ -1,0 +1,27 @@
+{
+  "caseId": "r26",
+  "candidate": "deepseek-v4.1-flash+think",
+  "judge": "gpt-6.2-sol",
+  "order": "BA",
+  "outcomes": {
+    "overallAccuracy": "loss",
+    "personalityMatch": "loss",
+    "keySentenceAccuracy": "loss",
+    "analysisDepth": "loss",
+    "suggestionUsefulness": "tie",
+    "dataAccuracy": "win",
+    "expression": "tie",
+    "overall": "loss"
+  },
+  "reasons": {
+    "overallAccuracy": "A把重点放在小林引用「都来添乱」并回应这件事上，比B从一次斗嘴推断双方都有亲近和试探更贴合记录。不过，小林是在认真解释还是顺着玩笑接话，仍无法确定。",
+    "personalityMatch": "A主要描述两人在这一次对话里怎么接话；B则把单次互动归纳成两人都习惯用玩笑藏住在意，还推断小林想靠近又要留退路，依据不足。",
+    "keySentenceAccuracy": "两份都抓住了第13、14条的关键转折，B也补上了前面的玩笑报价，但把「你请我吃」写成了报价之前的话，实际是用户在报价后才提出请客。A对核心来回的还原更准，但把「哎」读成委屈也不是唯一解释。",
+    "analysisDepth": "A注意到小林特意引用「都来添乱」，因此她的话可能是在澄清自己并非只来起哄，而不一定是在试探好感。B串起了更多互动环节，但「谁先认真谁就输」没有更多对话支撑。",
+    "suggestionUsefulness": "两份都没有独立的建议模块；B只在结论里简短提到可以偶尔认真回一句。",
+    "dataAccuracy": "B的事实列表大体可从记录核对，不过把图片里的疑似淀粉肠写成了确定事实，正文也有先后顺序写反的问题。A则把未获确认的「同校」和「班级或社团群」列为事实，超出了记录能证明的范围。",
+    "expression": "两份都自然、口语化。A的「细节有戏」略有暗示性，B的「谁先认真谁就输」虽生动，却也把暧昧气氛渲染得比原话更满，表达上没有明显高下。",
+    "overall": "A更能帮用户看清这段对话里值得留意的地方：小林接住了「都来添乱」这句话，用户则用「装啥呀」把话带回了斗嘴。A有未经证实的场景细节，也把语气读得偏确定，但比B更少把一次接话拔高成双向暧昧。"
+  },
+  "costUsd": 0.0130785
+}

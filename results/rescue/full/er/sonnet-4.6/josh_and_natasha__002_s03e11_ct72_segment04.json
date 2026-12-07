@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/002_s03e11_ct72_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row12",
+      "gold": {
+        "emotion": "feels detached from sexuality generally, not just toward Josh",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and disconnected from her own desire",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her broader disconnection from sexual desire, but adds resignation."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row17",
+      "gold": {
+        "emotion": "feels guilty and conflicted about forcing herself",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels conflicted and self-betraying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the conflict and sense of betraying herself, though guilt is only implicit."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row19",
+      "gold": {
+        "emotion": "feels somewhat open to softer physical contact",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels uncertain and emotionally guarded",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Uncertainty fits the hesitation, but guardedness misses her openness to gentler contact."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row23",
+      "gold": {
+        "emotion": "feels flooded by frustration and is struggling to contain it",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels suppressed frustration and helplessness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his effort to contain frustration, but adds helplessness."
+    },
+    {
+      "id": "josh_and_natasha/002_s03e11_ct72_segment04__row32",
+      "gold": {
+        "emotion": "feels willing to compromise when the pressure is named",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels compliant but emotionally flat",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Compliance loosely reflects agreement, but emotional flatness misses his willingness to compromise."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12408,
+      "attempts": 1,
+      "promptChars": 6362,
+      "inputTokens": 1937,
+      "cachedTokens": 0,
+      "outputTokens": 656,
+      "reasoningTokens": 0,
+      "costUsd": 0.015651,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6561,
+        "attempts": 1,
+        "promptChars": 3391,
+        "inputTokens": 939,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005538,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

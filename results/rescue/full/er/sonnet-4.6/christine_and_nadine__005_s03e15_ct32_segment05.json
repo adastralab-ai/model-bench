@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/005_s03e15_ct32_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row18",
+      "gold": {
+        "emotion": "feels unfairly attacked and tries to shift the focus to Christine's behavior",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and indignant about being wrongly accused",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling unfairly attacked and defensive, but misses the shift of focus to Christine's behavior."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row28",
+      "gold": {
+        "emotion": "feels genuine love and attachment despite the conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warmly loving yet quietly conflicted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures genuine affection, though feeling conflicted is not quite the same as feeling love despite the conflict."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row34",
+      "gold": {
+        "emotion": "feels the weight of the conflict",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reluctantly honest and mildly pained",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "The pain partly reflects the burden of the conflict, but reluctant honesty shifts the focus."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row43",
+      "gold": {
+        "emotion": "feels acute loss and longing for the shared life",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deep grief and longing over the separation",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Grief and longing over the separation closely capture the loss of their shared life."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row51",
+      "gold": {
+        "emotion": "feels anxious about the total cutoff and seeks reassurance",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and emotionally vulnerable masked by lightness",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures anxiety and vulnerability but misses the fear of losing contact and the bid for reassurance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13174,
+      "attempts": 1,
+      "promptChars": 7391,
+      "inputTokens": 2192,
+      "cachedTokens": 0,
+      "outputTokens": 715,
+      "reasoningTokens": 0,
+      "costUsd": 0.017301,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5696,
+        "attempts": 1,
+        "promptChars": 3820,
+        "inputTokens": 1018,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005836,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

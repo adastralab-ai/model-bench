@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1470,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "拒绝见面但留有余地",
+    "原因": "对方用玩笑方式婉拒，并非强硬拒绝",
+    "情绪态度": "俏皮带点抗拒，但氛围轻松",
+    "社交意图": "推进见面可能性，维持轻松氛围",
+    "沟通策略": "顺着玩笑接话，化解拒绝，继续推进",
+    "回复": "免费的，不收钱"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 0,
+    "情绪态度": 0,
+    "社交意图": 0,
+    "沟通策略": 0,
+    "回复": 0
+  },
+  "note": "虽看出对方在拒绝见面，却忽略了明确的“不约”和此前多次抗拒，把“请不起”误当成留有余地，继续接梗邀约容易给对方施压。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3809,
+      "attempts": 1,
+      "promptChars": 685,
+      "inputTokens": 670,
+      "cachedTokens": 0,
+      "outputTokens": 144,
+      "reasoningTokens": 0,
+      "costUsd": 0.00417,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 2279,
+        "attempts": 1,
+        "promptChars": 1007,
+        "inputTokens": 760,
+        "cachedTokens": 0,
+        "outputTokens": 116,
+        "reasoningTokens": 0,
+        "costUsd": 0.00268,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

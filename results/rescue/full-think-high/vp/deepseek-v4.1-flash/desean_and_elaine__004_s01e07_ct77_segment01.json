@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her as unreasonably combative over a minor and disconnected event",
+          "attitude": "defensive and confused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is irrationally angry and accusatory about his going to a coworker's funeral, while demanding he do things for her instead"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his view of her as unreasonably combative, but leaves implicit that he sees the funeral as minor and unrelated to her request."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row3",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "views him as capable of effort but intentionally withholding it from her",
+          "attitude": "critical and profoundly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he will not get up for her but will get up for a coworker's funeral, so he prioritizes others over her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The contrast between what he will do for others and what he will not do for her captures the selective withholding of effort."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row6",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "experiences him as placing her at the bottom of his list",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he gives everyone else priority in his life that she does not have"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Giving everyone else more priority is equivalent to putting her last."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her demands as an illogical trap that punishes him for existing outside her",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she unreasonably expects him to never do anything independently after he refuses one request"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the unreasonable bind he feels: saying no once seems to rule out doing anything independently."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes her needs are an endless void that he fundamentally lacks the capacity to fill",
+          "attitude": "hopeless and resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she has an insatiable need to feel special that he cannot fulfill unless he drops everyone and focuses on her 24/7"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his belief that her need to feel special is beyond what he can realistically meet."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11046,
+      "attempts": 1,
+      "promptChars": 9592,
+      "inputTokens": 2790,
+      "cachedTokens": 128,
+      "outputTokens": 2118,
+      "reasoningTokens": 1647,
+      "costUsd": 0.003340968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14679,
+        "attempts": 1,
+        "promptChars": 5377,
+        "inputTokens": 1477,
+        "cachedTokens": 0,
+        "outputTokens": 502,
+        "reasoningTokens": 0,
+        "costUsd": 0.008711,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

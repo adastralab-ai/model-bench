@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/001_s01e01_ct19_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row10",
+      "gold": {
+        "emotion": "feels justified in her communication style and defensive of her personality",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both her defensiveness and her sense that her way of speaking is justified."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row14",
+      "gold": {
+        "emotion": "feels misrepresented and compelled to set the record straight",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels annoyed and corrective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the urge to correct her, but not the feeling of being misrepresented."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row18",
+      "gold": {
+        "emotion": "feels exasperated that she misses the actual reason",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and challenging",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Frustration is close to exasperation, but the prediction misses that she has misunderstood his reason."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row22",
+      "gold": {
+        "emotion": "feels overwhelmed, harassed, and suffocated by her demands",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures his frustration but misses how overwhelmed and hemmed in he feels by the demands."
+    },
+    {
+      "id": "desean_and_elaine/001_s01e01_ct19_segment01__row27",
+      "gold": {
+        "emotion": "feels unfairly attacked, perpetually on trial, and exhausted",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unfairly accused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Feeling unfairly accused captures the core of feeling on trial, but misses his exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5563,
+      "attempts": 1,
+      "promptChars": 6453,
+      "inputTokens": 2012,
+      "cachedTokens": 128,
+      "outputTokens": 998,
+      "reasoningTokens": 651,
+      "costUsd": 0.001763568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11327,
+        "attempts": 1,
+        "promptChars": 3603,
+        "inputTokens": 1023,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.005946,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

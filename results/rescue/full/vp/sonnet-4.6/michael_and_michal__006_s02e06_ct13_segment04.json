@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/006_s02e06_ct13_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row13",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demands total control",
+          "attitude": "feels it is easier to just sit back and let her handle it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demanding, which causes him to disengage and let her take over"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her domineering demands and his response of sitting back and letting her take over."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row28",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is inherently lazy and avoids taking adult action",
+          "attitude": "feels burdened and annoyed by having to manage him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has an inherent tendency toward laziness and passivity, falling back on childhood patterns instead of taking adult action"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches her view that he defaults to laziness rather than taking adult action."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row30",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she creates unnecessary hoops and then takes over",
+          "attitude": "feels resentful of her intrusive controlling behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she overrides his choices and takes control even when he is trying to handle things himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her interference and takeover, but misses the unnecessary hoops she imposes first."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row39",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is a child she is forced to parent",
+          "attitude": "deeply resents his incompetence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is failing to function as a capable adult and she resents being burdened with teaching him basic adult responsibilities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his perceived failure to act like an adult and her resentment at having to teach him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10881,
+      "attempts": 1,
+      "promptChars": 7840,
+      "inputTokens": 2231,
+      "cachedTokens": 0,
+      "outputTokens": 663,
+      "reasoningTokens": 0,
+      "costUsd": 0.016638,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5703,
+        "attempts": 1,
+        "promptChars": 4493,
+        "inputTokens": 1184,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.0068985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

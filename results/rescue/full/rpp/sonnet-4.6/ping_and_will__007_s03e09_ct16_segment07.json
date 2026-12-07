@@ -1,0 +1,198 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/007_s03e09_ct16_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "007_s03e09_ct16_segment07__row11",
+      "gold": "attack_attack",
+      "prediction": [
+        "repair_softening",
+        "withdraw_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "007_s03e09_ct16_segment07__row12",
+      "gold": "mixed_transition",
+      "prediction": [
+        "withdraw_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "007_s03e09_ct16_segment07__row13",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "withdraw_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "007_s03e09_ct16_segment07__row14",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "withdraw_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "007_s03e09_ct16_segment07__row15",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "withdraw_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "007_s03e09_ct16_segment07__row19",
+      "gold": "attack_attack",
+      "prediction": [
+        "withdraw_withdraw",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5165,
+      "attempts": 1,
+      "promptChars": 6256,
+      "inputTokens": 1685,
+      "cachedTokens": 0,
+      "outputTokens": 190,
+      "reasoningTokens": 0,
+      "costUsd": 0.009096,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5293,
+      "attempts": 1,
+      "promptChars": 6436,
+      "inputTokens": 1743,
+      "cachedTokens": 1589,
+      "outputTokens": 209,
+      "reasoningTokens": 0,
+      "costUsd": 0.00411645,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5121,
+      "attempts": 1,
+      "promptChars": 6701,
+      "inputTokens": 1818,
+      "cachedTokens": 1647,
+      "outputTokens": 195,
+      "reasoningTokens": 0,
+      "costUsd": 0.0039876,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4197,
+      "attempts": 1,
+      "promptChars": 7128,
+      "inputTokens": 1931,
+      "cachedTokens": 1722,
+      "outputTokens": 175,
+      "reasoningTokens": 0,
+      "costUsd": 0.0038526,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4888,
+      "attempts": 1,
+      "promptChars": 7572,
+      "inputTokens": 2040,
+      "cachedTokens": 1835,
+      "outputTokens": 188,
+      "reasoningTokens": 0,
+      "costUsd": 0.0040665,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4996,
+      "attempts": 1,
+      "promptChars": 8676,
+      "inputTokens": 2359,
+      "cachedTokens": 1944,
+      "outputTokens": 174,
+      "reasoningTokens": 0,
+      "costUsd": 0.0046767,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

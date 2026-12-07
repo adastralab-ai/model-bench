@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/005_s03e04_ct75_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row14",
+      "gold": {
+        "emotion": "feels a deep longing for his curiosity and connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wistful and hopeful for connection",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Wistfulness captures her longing for connection, though hope is less central than wanting him to show curiosity."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row24",
+      "gold": {
+        "emotion": "feels angry and dismissive of his method",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and contemptuous",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Contempt captures her dismissiveness, and frustration is close to anger."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row29",
+      "gold": {
+        "emotion": "feels extremely frustrated that he assumes her reaction without trying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and frustrated",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation and frustration capture the core emotion."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row33",
+      "gold": {
+        "emotion": "feels sad but clear-eyed about the underlying dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels neglected and sad",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her sadness and sense of neglect, but misses her clear-eyed recognition of why it is happening."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row39",
+      "gold": {
+        "emotion": "feels exposed while admitting her own provocative role",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and anxious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-criticism and anxiety suggest vulnerability, but do not quite capture feeling exposed by the admission."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6495,
+      "attempts": 1,
+      "promptChars": 7610,
+      "inputTokens": 2311,
+      "cachedTokens": 128,
+      "outputTokens": 1280,
+      "reasoningTokens": 906,
+      "costUsd": 0.002191668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9846,
+        "attempts": 1,
+        "promptChars": 3543,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005722,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

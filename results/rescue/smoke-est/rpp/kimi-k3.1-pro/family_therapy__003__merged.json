@@ -1,0 +1,1841 @@
+{
+  "task": "rpp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "kimi-k3.1-pro",
+  "modelId": "moonshotai/kimi-k3.1-pro",
+  "items": [
+    {
+      "id": "merged__row1",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row3",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row5",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row7",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row9",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "mutual_disengagement",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row11",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "mutual_disengagement",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row12",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "escalation_conflict",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row14",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row16",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row19",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row21",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row23",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row24",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row26",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row28",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "cooperative_family_alliance",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row32",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "repair_softening",
+        "mutual_disengagement"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row34",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row36",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row38",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row39",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row41",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row42",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row44",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row45",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row50",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row55",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row57",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row58",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "escalation_conflict"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row60",
+      "gold": "mixed_transition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row61",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row62",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row64",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row66",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row68",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row70",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row71",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row73",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row75",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row76",
+      "gold": "mutual_disengagement",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row78",
+      "gold": "mixed_transition",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row79",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row81",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row83",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row85",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row87",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "repair_softening",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row89",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row91",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "boundary_hierarchy_strain",
+        "cooperative_family_alliance"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row93",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row95",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row97",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row99",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row101",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row103",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "repair_softening",
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row104",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "cross_generational_coalition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row106",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row108",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row110",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row112",
+      "gold": "cooperative_family_alliance",
+      "prediction": [
+        "repair_softening",
+        "cooperative_family_alliance",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4292,
+      "attempts": 1,
+      "promptChars": 4450,
+      "inputTokens": 1005,
+      "cachedTokens": 0,
+      "outputTokens": 79,
+      "reasoningTokens": 0,
+      "costUsd": 0.0028,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4767,
+      "attempts": 1,
+      "promptChars": 5156,
+      "inputTokens": 1181,
+      "cachedTokens": 768,
+      "outputTokens": 90,
+      "reasoningTokens": 0,
+      "costUsd": 0.0018796,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5153,
+      "attempts": 1,
+      "promptChars": 5776,
+      "inputTokens": 1344,
+      "cachedTokens": 1024,
+      "outputTokens": 109,
+      "reasoningTokens": 0,
+      "costUsd": 0.0019348,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4896,
+      "attempts": 1,
+      "promptChars": 6283,
+      "inputTokens": 1489,
+      "cachedTokens": 1024,
+      "outputTokens": 110,
+      "reasoningTokens": 0,
+      "costUsd": 0.0022348,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5649,
+      "attempts": 1,
+      "promptChars": 6883,
+      "inputTokens": 1651,
+      "cachedTokens": 1280,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.002108,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5692,
+      "attempts": 1,
+      "promptChars": 7467,
+      "inputTokens": 1808,
+      "cachedTokens": 1280,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.002502,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5754,
+      "attempts": 1,
+      "promptChars": 7636,
+      "inputTokens": 1859,
+      "cachedTokens": 1536,
+      "outputTokens": 102,
+      "reasoningTokens": 0,
+      "costUsd": 0.0019732,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7264,
+      "attempts": 1,
+      "promptChars": 8056,
+      "inputTokens": 1982,
+      "cachedTokens": 1536,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.0022792,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4920,
+      "attempts": 1,
+      "promptChars": 8669,
+      "inputTokens": 2144,
+      "cachedTokens": 1792,
+      "outputTokens": 89,
+      "reasoningTokens": 0,
+      "costUsd": 0.0019524,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5339,
+      "attempts": 1,
+      "promptChars": 9578,
+      "inputTokens": 2399,
+      "cachedTokens": 1792,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.0026024,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6378,
+      "attempts": 1,
+      "promptChars": 10194,
+      "inputTokens": 2572,
+      "cachedTokens": 2048,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.0026376,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6956,
+      "attempts": 1,
+      "promptChars": 10964,
+      "inputTokens": 2775,
+      "cachedTokens": 2304,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.0024828,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5671,
+      "attempts": 1,
+      "promptChars": 11148,
+      "inputTokens": 2829,
+      "cachedTokens": 2560,
+      "outputTokens": 115,
+      "reasoningTokens": 0,
+      "costUsd": 0.0022,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5739,
+      "attempts": 1,
+      "promptChars": 11879,
+      "inputTokens": 3016,
+      "cachedTokens": 2560,
+      "outputTokens": 103,
+      "reasoningTokens": 0,
+      "costUsd": 0.002454,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4792,
+      "attempts": 1,
+      "promptChars": 12459,
+      "inputTokens": 3166,
+      "cachedTokens": 2816,
+      "outputTokens": 99,
+      "reasoningTokens": 0,
+      "costUsd": 0.0022532,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5740,
+      "attempts": 1,
+      "promptChars": 13219,
+      "inputTokens": 3367,
+      "cachedTokens": 2816,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.0027752,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5473,
+      "attempts": 1,
+      "promptChars": 13708,
+      "inputTokens": 3500,
+      "cachedTokens": 3072,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.0026004,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6032,
+      "attempts": 1,
+      "promptChars": 14570,
+      "inputTokens": 3718,
+      "cachedTokens": 3328,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.0025656,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4462,
+      "attempts": 1,
+      "promptChars": 15019,
+      "inputTokens": 3852,
+      "cachedTokens": 3328,
+      "outputTokens": 113,
+      "reasoningTokens": 0,
+      "costUsd": 0.0028436,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5297,
+      "attempts": 1,
+      "promptChars": 15661,
+      "inputTokens": 4027,
+      "cachedTokens": 3584,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.0027928,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4354,
+      "attempts": 1,
+      "promptChars": 15901,
+      "inputTokens": 4094,
+      "cachedTokens": 3840,
+      "outputTokens": 104,
+      "reasoningTokens": 0,
+      "costUsd": 0.002316,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7385,
+      "attempts": 1,
+      "promptChars": 16481,
+      "inputTokens": 4243,
+      "cachedTokens": 3840,
+      "outputTokens": 141,
+      "reasoningTokens": 0,
+      "costUsd": 0.002984,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6263,
+      "attempts": 1,
+      "promptChars": 16761,
+      "inputTokens": 4317,
+      "cachedTokens": 3840,
+      "outputTokens": 115,
+      "reasoningTokens": 0,
+      "costUsd": 0.002872,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6371,
+      "attempts": 1,
+      "promptChars": 17314,
+      "inputTokens": 4464,
+      "cachedTokens": 4096,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.0027352,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6557,
+      "attempts": 1,
+      "promptChars": 17664,
+      "inputTokens": 4548,
+      "cachedTokens": 4096,
+      "outputTokens": 126,
+      "reasoningTokens": 0,
+      "costUsd": 0.0029832,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6394,
+      "attempts": 1,
+      "promptChars": 19444,
+      "inputTokens": 5031,
+      "cachedTokens": 4352,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034484,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5835,
+      "attempts": 1,
+      "promptChars": 21391,
+      "inputTokens": 5546,
+      "cachedTokens": 4864,
+      "outputTokens": 114,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034768,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6730,
+      "attempts": 1,
+      "promptChars": 22344,
+      "inputTokens": 5789,
+      "cachedTokens": 5376,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.0030612,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6867,
+      "attempts": 1,
+      "promptChars": 22647,
+      "inputTokens": 5864,
+      "cachedTokens": 5632,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.0028104,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6145,
+      "attempts": 1,
+      "promptChars": 23134,
+      "inputTokens": 6004,
+      "cachedTokens": 5632,
+      "outputTokens": 121,
+      "reasoningTokens": 0,
+      "costUsd": 0.0030804,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6628,
+      "attempts": 1,
+      "promptChars": 23550,
+      "inputTokens": 6105,
+      "cachedTokens": 5632,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.0033024,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5910,
+      "attempts": 1,
+      "promptChars": 23986,
+      "inputTokens": 6209,
+      "cachedTokens": 5888,
+      "outputTokens": 127,
+      "reasoningTokens": 0,
+      "costUsd": 0.0030896,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6575,
+      "attempts": 1,
+      "promptChars": 24505,
+      "inputTokens": 6360,
+      "cachedTokens": 5888,
+      "outputTokens": 135,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034716,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5281,
+      "attempts": 1,
+      "promptChars": 25096,
+      "inputTokens": 6523,
+      "cachedTokens": 6144,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.0031068,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4624,
+      "attempts": 1,
+      "promptChars": 25890,
+      "inputTokens": 6722,
+      "cachedTokens": 6144,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034448,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7295,
+      "attempts": 1,
+      "promptChars": 26544,
+      "inputTokens": 6895,
+      "cachedTokens": 6400,
+      "outputTokens": 117,
+      "reasoningTokens": 0,
+      "costUsd": 0.00344,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6830,
+      "attempts": 1,
+      "promptChars": 26952,
+      "inputTokens": 6988,
+      "cachedTokens": 6656,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.0031152,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8326,
+      "attempts": 1,
+      "promptChars": 27578,
+      "inputTokens": 7159,
+      "cachedTokens": 6656,
+      "outputTokens": 115,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034872,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6501,
+      "attempts": 1,
+      "promptChars": 28051,
+      "inputTokens": 7293,
+      "cachedTokens": 6912,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.0033044,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6629,
+      "attempts": 1,
+      "promptChars": 28219,
+      "inputTokens": 7345,
+      "cachedTokens": 6912,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.0033584,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5656,
+      "attempts": 1,
+      "promptChars": 28682,
+      "inputTokens": 7472,
+      "cachedTokens": 7168,
+      "outputTokens": 100,
+      "reasoningTokens": 0,
+      "costUsd": 0.0030416,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6111,
+      "attempts": 1,
+      "promptChars": 28943,
+      "inputTokens": 7549,
+      "cachedTokens": 7168,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034256,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6498,
+      "attempts": 1,
+      "promptChars": 29573,
+      "inputTokens": 7714,
+      "cachedTokens": 7168,
+      "outputTokens": 111,
+      "reasoningTokens": 0,
+      "costUsd": 0.0036356,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7535,
+      "attempts": 1,
+      "promptChars": 30225,
+      "inputTokens": 7885,
+      "cachedTokens": 7424,
+      "outputTokens": 117,
+      "reasoningTokens": 0,
+      "costUsd": 0.0035768,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6042,
+      "attempts": 1,
+      "promptChars": 30942,
+      "inputTokens": 8068,
+      "cachedTokens": 7680,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.003472,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5941,
+      "attempts": 1,
+      "promptChars": 31590,
+      "inputTokens": 8238,
+      "cachedTokens": 7680,
+      "outputTokens": 136,
+      "reasoningTokens": 0,
+      "costUsd": 0.004012,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6958,
+      "attempts": 1,
+      "promptChars": 32766,
+      "inputTokens": 8511,
+      "cachedTokens": 7936,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.0038172,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5988,
+      "attempts": 1,
+      "promptChars": 33209,
+      "inputTokens": 8637,
+      "cachedTokens": 8192,
+      "outputTokens": 93,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034584,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7453,
+      "attempts": 1,
+      "promptChars": 33596,
+      "inputTokens": 8751,
+      "cachedTokens": 8448,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.0033756,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7673,
+      "attempts": 1,
+      "promptChars": 34112,
+      "inputTokens": 8897,
+      "cachedTokens": 8448,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.0037476,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7071,
+      "attempts": 1,
+      "promptChars": 34464,
+      "inputTokens": 9005,
+      "cachedTokens": 8704,
+      "outputTokens": 118,
+      "reasoningTokens": 0,
+      "costUsd": 0.0035228,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6566,
+      "attempts": 1,
+      "promptChars": 34884,
+      "inputTokens": 9128,
+      "cachedTokens": 8704,
+      "outputTokens": 101,
+      "reasoningTokens": 0,
+      "costUsd": 0.0035988,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8403,
+      "attempts": 1,
+      "promptChars": 35406,
+      "inputTokens": 9271,
+      "cachedTokens": 8960,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.003604,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5809,
+      "attempts": 1,
+      "promptChars": 35752,
+      "inputTokens": 9378,
+      "cachedTokens": 8960,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.003688,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6649,
+      "attempts": 1,
+      "promptChars": 35924,
+      "inputTokens": 9431,
+      "cachedTokens": 9216,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.0034332,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6329,
+      "attempts": 1,
+      "promptChars": 36390,
+      "inputTokens": 9562,
+      "cachedTokens": 9216,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.0037252,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7109,
+      "attempts": 1,
+      "promptChars": 36828,
+      "inputTokens": 9691,
+      "cachedTokens": 9216,
+      "outputTokens": 125,
+      "reasoningTokens": 0,
+      "costUsd": 0.0040432,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6913,
+      "attempts": 1,
+      "promptChars": 37255,
+      "inputTokens": 9817,
+      "cachedTokens": 9472,
+      "outputTokens": 119,
+      "reasoningTokens": 0,
+      "costUsd": 0.0037744,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6599,
+      "attempts": 1,
+      "promptChars": 37797,
+      "inputTokens": 9959,
+      "cachedTokens": 9472,
+      "outputTokens": 125,
+      "reasoningTokens": 0,
+      "costUsd": 0.0041184,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

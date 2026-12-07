@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/003_s04e03_ct19_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row7",
+      "gold": {
+        "emotion": "feels highly agitated that his core need is being missed",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and emotionally starved for connection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and the unmet need for connection, but less directly conveys that he feels his need is being overlooked."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row10",
+      "gold": {
+        "emotion": "feels helpless, overwhelmed, and like her efforts are futile",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and defeated by repeated failure",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Overwhelm and defeat closely match helplessness and the sense that her efforts are futile."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row12",
+      "gold": {
+        "emotion": "feels deeply sarcastic, invalidated, and frustrated that her excuse is being accepted",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels mildly compliant but emotionally restrained",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 1
+      },
+      "note": "Picks up on outward agreement but misses the underlying sarcasm, frustration, and sense of invalidation."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row16",
+      "gold": {
+        "emotion": "feels cornered into agreeing with the logic, though still emotionally resistant",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels reluctantly compliant but internally resistant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Reluctant agreement and internal resistance closely match the gold emotion."
+    },
+    {
+      "id": "aryn_josh_and_lorena/003_s04e03_ct19_segment08__row18",
+      "gold": {
+        "emotion": "feels exhausted by a strategy he believes he has already exhausted",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels dismissed and defensively frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Frustration fits, but feeling dismissed and defensive misses the weariness of having already tried the strategy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13110,
+      "attempts": 1,
+      "promptChars": 7170,
+      "inputTokens": 2103,
+      "cachedTokens": 0,
+      "outputTokens": 717,
+      "reasoningTokens": 0,
+      "costUsd": 0.017064,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7682,
+        "attempts": 1,
+        "promptChars": 3591,
+        "inputTokens": 978,
+        "cachedTokens": 0,
+        "outputTokens": 397,
+        "reasoningTokens": 0,
+        "costUsd": 0.005926,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

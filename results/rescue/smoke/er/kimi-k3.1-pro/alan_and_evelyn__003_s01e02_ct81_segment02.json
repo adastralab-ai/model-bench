@@ -1,0 +1,126 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/003_s01e02_ct81_segment02",
+  "scenario": "couple",
+  "model": "kimi-k3.1-pro",
+  "modelId": "moonshotai/kimi-k3.1-pro",
+  "items": [
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row14",
+      "gold": {
+        "emotion": "feels put on the spot and reluctant to engage directly",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and put on the spot",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Matches feeling put on the spot; uncertainty suggests hesitation but not necessarily reluctance to engage."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row18",
+      "gold": {
+        "emotion": "feels frustrated by the recurring conflict and wants to shut it down",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and frustrated by repeated distrust",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his frustration with a recurring trust conflict; defensiveness fits his wish to end the pattern."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row28",
+      "gold": {
+        "emotion": "feels instantly overwhelmed and panicked by her confrontational response",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels challenged and conflicted",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Feeling challenged reflects the confrontation, but indecision is different from feeling overwhelmed and panicked."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row31",
+      "gold": {
+        "emotion": "feels deeply unimportant to him and insecure in the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and devalued",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling devalued closely matches feeling unimportant to him, though hurt does not specify relationship insecurity."
+    },
+    {
+      "id": "alan_and_evelyn/003_s01e02_ct81_segment02__row33",
+      "gold": {
+        "emotion": "feels afraid that the relationship is essentially dead and they are just roommates",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally disconnected and hopeless about closeness",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the feared loss of closeness, but describes hopelessness rather than fear about what the disconnection means."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2398,
+      "attempts": 1,
+      "promptChars": 6773,
+      "inputTokens": 1960,
+      "outputTokens": 369,
+      "reasoningTokens": 0,
+      "costUsd": 0.00761,
+      "isCostKnown": true,
+      "provider": "Nebius",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8643,
+        "attempts": 1,
+        "promptChars": 3322,
+        "inputTokens": 922,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.022856,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

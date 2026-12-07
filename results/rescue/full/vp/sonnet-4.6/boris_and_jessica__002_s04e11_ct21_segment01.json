@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/002_s04e11_ct21_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row16",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She was highly unstable and lost after leaving her husband",
+          "attitude": "protective but judgmental of her fragility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she was incredibly disoriented and lost when she came out of her previous relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how lost and disoriented Boris thought Jessica was after the relationship ended."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row20",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She leaves all the anticipation and labor to him",
+          "attitude": "deeply resentful and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she does not anticipate or handle problems, leaving him to carry an overwhelming share of responsibilities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Boris's view that Jessica leaves him to anticipate problems and carry the workload."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row26",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He rewrites her history to make her seem incompetent",
+          "attitude": "indignant and deeply hurt by his view of her"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he unfairly characterizes her competence and ability across different periods of her life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unfair portrayal of her competence but leaves implicit that it makes her seem incompetent."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row30",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He uses rigid, impossible standards to block her participation and then complains he does everything",
+          "attitude": "critical and exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he uses a single incident (the tomatoes) as proof that she cannot meet his standards, and therefore excludes her from tasks he insists on controlling himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how Boris uses his standards to exclude her, but omits that he then complains about doing everything."
+    },
+    {
+      "id": "boris_and_jessica/002_s04e11_ct21_segment01__row36",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He views her fundamentally as broken, unreliable, and untrustworthy",
+          "attitude": "deeply pained and resentful of his assessment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he sees her as forgetful, unreliable, flighty, and untrustworthy to complete tasks, which he uses to justify doing everything himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely captures Jessica's account of Boris seeing her as unreliable and not trusting her to follow through."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13005,
+      "attempts": 1,
+      "promptChars": 8273,
+      "inputTokens": 2338,
+      "cachedTokens": 0,
+      "outputTokens": 773,
+      "reasoningTokens": 0,
+      "costUsd": 0.018609,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6884,
+        "attempts": 1,
+        "promptChars": 5001,
+        "inputTokens": 1315,
+        "cachedTokens": 0,
+        "outputTokens": 488,
+        "reasoningTokens": 0,
+        "costUsd": 0.008166,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

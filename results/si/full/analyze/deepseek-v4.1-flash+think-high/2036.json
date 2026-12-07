@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 2036,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "对方仍因外貌自卑，想降低你的期待，避免见面后被否定。",
+    "原因": "你夸她好看并追问位置要接她，她发照片后强调本人和照片不一样，是在试探你是否能接受真实样子。",
+    "情绪态度": "自卑、犹豫、焦虑，带一点防备和推脱。",
+    "社交意图": "安抚情绪、降低她的外貌压力，同时推进见面。",
+    "沟通策略": "先接纳真实，不争辩照片，再给轻量推进。",
+    "回复": "没事，真实更好，我接你"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 0
+  },
+  "note": "分析抓住了外貌焦虑，却没充分考虑对方可能在委婉拒绝见面，而“我接你”在她尚未同意时就替她做了决定。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5981,
+      "attempts": 1,
+      "promptChars": 1125,
+      "inputTokens": 739,
+      "cachedTokens": 128,
+      "outputTokens": 440,
+      "reasoningTokens": 313,
+      "costUsd": 0.000356034,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6246,
+        "attempts": 1,
+        "promptChars": 1515,
+        "inputTokens": 1141,
+        "cachedTokens": 0,
+        "outputTokens": 215,
+        "reasoningTokens": 126,
+        "costUsd": 0.005001,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

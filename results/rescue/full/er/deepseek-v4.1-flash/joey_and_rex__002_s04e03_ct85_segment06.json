@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/002_s04e03_ct85_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/002_s04e03_ct85_segment06__row6",
+      "gold": {
+        "emotion": "feels numb, blocked, and detached from his own emotional core",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels numb and disconnected from his emotions",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Numbness and disconnection capture the emotional block and detachment."
+    },
+    {
+      "id": "joey_and_rex/002_s04e03_ct85_segment06__row8",
+      "gold": {
+        "emotion": "feels deeply alienated and blocked from concepts of love or hate regarding his childhood",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels conflicted and blocked about love and hate",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the block around love and hate, though conflict is not quite alienation."
+    },
+    {
+      "id": "joey_and_rex/002_s04e03_ct85_segment06__row10",
+      "gold": {
+        "emotion": "feels lingering pain, fear, and resentment from childhood verbal abuse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and hurt from constant yelling",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures hurt and resentment from the yelling, but misses fear."
+    },
+    {
+      "id": "joey_and_rex/002_s04e03_ct85_segment06__row14",
+      "gold": {
+        "emotion": "feels conflicted, intellectualizing the abuse to avoid the raw pain of feeling unloved",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels rationalizing and resigned about the berating",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the rationalization, but substitutes resignation for conflict and misses the pain of feeling unloved."
+    },
+    {
+      "id": "joey_and_rex/002_s04e03_ct85_segment06__row16",
+      "gold": {
+        "emotion": "feels a mix of sadness and resignation, trying to salvage a sense of being loved from small gestures",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wistful and quietly sad about conditional love",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Wistful sadness is close, though it misses resignation and the effort to find love in small gestures."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2616,
+      "attempts": 1,
+      "promptChars": 7979,
+      "inputTokens": 2493,
+      "cachedTokens": 128,
+      "outputTokens": 373,
+      "reasoningTokens": 0,
+      "costUsd": 0.001157868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6746,
+        "attempts": 1,
+        "promptChars": 3594,
+        "inputTokens": 1004,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.005738,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

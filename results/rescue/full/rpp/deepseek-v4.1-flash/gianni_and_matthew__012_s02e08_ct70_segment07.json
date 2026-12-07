@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "012_s02e08_ct70_segment07__row4",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "withdraw_withdraw",
+        "pursue_withdraw",
+        "constructive_alignment"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2412,
+      "attempts": 1,
+      "promptChars": 4628,
+      "inputTokens": 1132,
+      "cachedTokens": 768,
+      "outputTokens": 100,
+      "reasoningTokens": 0,
+      "costUsd": 0.000233808,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

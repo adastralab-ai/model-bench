@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her as unreasonably combative over a minor and disconnected event",
+          "attitude": "defensive and confused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Therapist",
+          "viewpoint": "the therapist has taught him useful communication skills he now applies in real life"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Captures his credit to the therapist, not his view that Elaine is picking a fight over an unrelated event."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row3",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "views him as capable of effort but intentionally withholding it from her",
+          "attitude": "critical and profoundly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone she can explain her grievances to about Desean's inconsistent priorities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Hints at her grievance about priorities but targets the therapist and misses that she sees Desean as withholding effort from her."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row6",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "experiences him as placing her at the bottom of his list",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he consistently places everyone else at a higher priority than her, making her feel unimportant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures her feeling that Desean puts everyone else ahead of her."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her demands as an illogical trap that punishes him for existing outside her",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she unreasonably expects him to never do anything for others simply because he has declined her requests before"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unreasonable bind he feels, though it frames the restriction more narrowly as doing things for others."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes her needs are an endless void that he fundamentally lacks the capacity to fill",
+          "attitude": "hopeless and resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she has an insatiable need to feel special that he is fundamentally unable to fulfill no matter what he does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his belief that her need to feel special is more than he can ever satisfy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14296,
+      "attempts": 1,
+      "promptChars": 9592,
+      "inputTokens": 2819,
+      "cachedTokens": 0,
+      "outputTokens": 821,
+      "reasoningTokens": 0,
+      "costUsd": 0.020772,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8209,
+        "attempts": 1,
+        "promptChars": 5378,
+        "inputTokens": 1464,
+        "cachedTokens": 0,
+        "outputTokens": 499,
+        "reasoningTokens": 0,
+        "costUsd": 0.0086485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "rpp",
+  "sampleId": "christine_and_nadine/004_s03e14_ct18_segment04",
+  "scenario": "couple",
+  "model": "kimi-k3.1-pro",
+  "modelId": "moonshotai/kimi-k3.1-pro",
+  "items": [
+    {
+      "id": "004_s03e14_ct18_segment04__row29",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "constructive_alignment"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e14_ct18_segment04__row30",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2446,
+      "attempts": 1,
+      "promptChars": 21272,
+      "inputTokens": 5739,
+      "outputTokens": 209,
+      "reasoningTokens": 0,
+      "costUsd": 0.013568,
+      "isCostKnown": true,
+      "provider": "Modal",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

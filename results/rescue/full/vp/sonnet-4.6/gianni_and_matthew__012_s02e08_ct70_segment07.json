@@ -1,0 +1,149 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row6",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "willing to explore and accommodate his changing needs",
+          "attitude": "supportive and eager"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the therapist is asking reasonable questions and Gianni is fully agreeable and open to their suggestions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures Gianni's willingness but directs it toward the therapist rather than Matthew's changing needs."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row7",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "wants him as a partner for life experiences but doesn't know how to ease the sexual block",
+          "attitude": "committed but puzzled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the therapist is a safe person to confide in about his desires and frustrations in the relationship"
+        },
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew is someone Gianni wants to share new experiences with, but Gianni feels uncertain about how to help Matthew or make things flow better sexually"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Gianni's wish to share experiences with Matthew and uncertainty about easing the sexual block; the therapist viewpoint is extra."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row8",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "finds him very physically attractive",
+          "attitude": "attracted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is physically attractive and sex with him is easy once initiated, but Gianni's deep familiarity with Matthew makes Matthew feel more vulnerable about taking initiative"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly captures Matthew's physical attraction to Gianni but adds an explanation about familiarity that is not stated in this turn."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row10",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels that his partner knows too much about him, creating pressure",
+          "attitude": "intimidated by the closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni knows Matthew deeply after three years together, which makes Matthew feel even more vulnerable and exposed sexually"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures how being deeply known by Gianni makes Matthew feel more vulnerable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13176,
+      "attempts": 1,
+      "promptChars": 8272,
+      "inputTokens": 2481,
+      "cachedTokens": 0,
+      "outputTokens": 766,
+      "reasoningTokens": 0,
+      "costUsd": 0.018933,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7675,
+        "attempts": 1,
+        "promptChars": 4328,
+        "inputTokens": 1151,
+        "cachedTokens": 0,
+        "outputTokens": 410,
+        "reasoningTokens": 0,
+        "costUsd": 0.006976,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

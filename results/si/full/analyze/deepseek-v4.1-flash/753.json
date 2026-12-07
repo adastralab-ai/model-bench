@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 753,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想礼貌地结束当前邀约话题，不想直接拒绝伤和气，也不想立刻答应",
+    "原因": "用户连续多次邀约并带有调侃暧昧，对方已明确说过不见、太晚了，现在用模糊回应收尾",
+    "情绪态度": "态度偏冷淡、敷衍，保持距离但不想撕破脸",
+    "社交意图": "情感维护，暂时收住推进节奏，避免继续施压",
+    "沟通策略": "顺势给台阶，轻松回应不追问，保留后续空间",
+    "回复": "好嘞，等你闲了说"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "策略顺势收尾但缺少自然转场，回复虽轻松不追问，却把重启邀约的任务留给了对方。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1766,
+      "attempts": 1,
+      "promptChars": 884,
+      "inputTokens": 561,
+      "cachedTokens": 256,
+      "outputTokens": 123,
+      "reasoningTokens": 0,
+      "costUsd": 0.000120318,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4578,
+        "attempts": 1,
+        "promptChars": 1282,
+        "inputTokens": 988,
+        "cachedTokens": 0,
+        "outputTokens": 99,
+        "reasoningTokens": 0,
+        "costUsd": 0.002966,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

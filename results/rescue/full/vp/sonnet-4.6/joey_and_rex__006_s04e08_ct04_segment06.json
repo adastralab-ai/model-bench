@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/006_s04e08_ct04_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row15",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she stepped out of her usual comfort zone",
+          "attitude": "delighted and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey going along with the sexual encounter is amusing and somewhat surprising to Rex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Rex's amused surprise, but only implies that Joey stepped outside her usual comfort zone."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row21",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he was brave and protective when it counted",
+          "attitude": "deeply admiring and feeling safe"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "Rex was brave and protective during the bear encounter but does not show that same leadership and reliability at home, where Joey feels she runs most things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view that Rex was brave, protective, and someone she could rely on during the encounter."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row28",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he made an effort to care for her at home",
+          "attitude": "deeply appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "Rex cooking for her that night was a meaningful, caring gesture that contributed to their intimacy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Identifies cooking as a caring effort that mattered to Joey."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row33",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is letting her into his heart and hopes",
+          "attitude": "profoundly moved and deeply connected"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "the nightly prayer ritual gives Joey a rare and valued window into Rex's inner thoughts, feelings, and hopes"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how much Joey values hearing Rex's private thoughts, feelings, and hopes."
+    },
+    {
+      "id": "joey_and_rex/006_s04e08_ct04_segment06__row34",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she is deeply loved and they survived the year together",
+          "attitude": "unconditional love and vulnerability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Rex loves Joey deeply and is proud they have made it through a year together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Rex's deep love for Joey and his recognition that they made it through the year together."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14158,
+      "attempts": 1,
+      "promptChars": 8435,
+      "inputTokens": 2522,
+      "cachedTokens": 0,
+      "outputTokens": 789,
+      "reasoningTokens": 0,
+      "costUsd": 0.019401,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8541,
+        "attempts": 1,
+        "promptChars": 4572,
+        "inputTokens": 1284,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/006_s03e07_ct41_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is intentionally emotionally unavailable",
+          "attitude": "critical and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he has emotionally disconnected from almost all emotions and never engages or taps in, even during positive or playful moments of connection"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Dale’s emotional unavailability but does not make its intentional nature explicit."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row14",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she is emotionally free",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "he admires her ability to express her emotions freely"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Dale’s admiration for India’s emotional freedom."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row19",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he avoids processing his own racial trauma",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he does not openly engage with or talk about the specific racial experiences Black men face, leaving India questioning whether they share the same Black experience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Dale’s reluctance to discuss racial experiences, but not specifically his avoidance of processing his own racial trauma."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row22",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "she is an outsider to the Black experience",
+          "attitude": "careful but direct"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Therapist",
+          "viewpoint": "as a white woman, the Therapist requires India to carefully frame and 'dress up' their Black experience in order to be understood, creating an extra layer of effort and racial distance in the therapeutic relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Conveys the therapist’s outsider status through India’s need to reframe her experience to be understood."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row36",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "he wants her to be a safe space for vulnerability",
+          "attitude": "yearning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "he has longed for her to be more vulnerable with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Dale’s yearning for vulnerability but focuses on India opening up rather than on her providing a safe space for vulnerability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13628,
+      "attempts": 1,
+      "promptChars": 7477,
+      "inputTokens": 2166,
+      "cachedTokens": 0,
+      "outputTokens": 809,
+      "reasoningTokens": 0,
+      "costUsd": 0.018633,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7928,
+        "attempts": 1,
+        "promptChars": 4438,
+        "inputTokens": 1192,
+        "cachedTokens": 0,
+        "outputTokens": 533,
+        "reasoningTokens": 53,
+        "costUsd": 0.0083085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "joey_and_rex/007_s04e09_ct25_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "007_s04e09_ct25_segment06__row5",
+      "gold": "repair_softening",
+      "prediction": [
+        "mixed_transition",
+        "pursue_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5627,
+      "attempts": 1,
+      "promptChars": 4926,
+      "inputTokens": 1251,
+      "cachedTokens": 0,
+      "outputTokens": 163,
+      "reasoningTokens": 0,
+      "costUsd": 0.00706425,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

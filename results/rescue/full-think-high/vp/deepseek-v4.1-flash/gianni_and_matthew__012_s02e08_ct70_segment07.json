@@ -1,0 +1,138 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/012_s02e08_ct70_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row6",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "willing to explore and accommodate his changing needs",
+          "attitude": "supportive and eager"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No viewpoint was predicted, missing Gianni's willingness to accommodate Matthew's changing needs."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row7",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "wants him as a partner for life experiences but doesn't know how to ease the sexual block",
+          "attitude": "committed but puzzled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he wants Matthew to be there with him as he experiences new things, and he is unsure how to help things flow"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's wish to share new experiences with Matthew and his uncertainty about how to help, but leaves the sexual block implicit."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row8",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "finds him very physically attractive",
+          "attitude": "attracted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is very attracted to Gianni and sex with him is easy once started, though Matthew has to take the initiative"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's strong physical attraction to Gianni; the added context is consistent with the turn."
+    },
+    {
+      "id": "gianni_and_matthew/012_s02e08_ct70_segment07__row10",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels that his partner knows too much about him, creating pressure",
+          "attitude": "intimidated by the closeness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni knows him well and has seen a lot of him, which makes Matthew feel more vulnerable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how being so well known by Gianni makes Matthew feel more vulnerable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8579,
+      "attempts": 1,
+      "promptChars": 8272,
+      "inputTokens": 2480,
+      "cachedTokens": 128,
+      "outputTokens": 1486,
+      "reasoningTokens": 1121,
+      "costUsd": 0.002489568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10920,
+        "attempts": 1,
+        "promptChars": 3864,
+        "inputTokens": 1062,
+        "cachedTokens": 0,
+        "outputTokens": 403,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

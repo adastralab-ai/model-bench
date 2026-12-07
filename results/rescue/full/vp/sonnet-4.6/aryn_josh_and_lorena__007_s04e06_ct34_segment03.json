@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row3",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he deserves space with his other partner",
+          "attitude": "supportive but hesitant about her own space"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Aryn can openly explain her self-modifying behavior to — she consciously pulls back physical affection and attention toward Josh when Lorena is present, and she is partly at peace with that differential treatment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Targets the therapist instead of Josh. Captures Aryn pulling back, but only implies that Josh deserves space with Lorena."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row7",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he was present but felt emotionally distant or divided",
+          "attitude": "longing and sad"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Aryn is confiding in about an unexpected emotional cost — spending a full day with Josh alongside Lorena left her feeling more longing for Josh by the end, not less, despite the day being positive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Targets the therapist instead of Josh, but captures Aryn missing Josh more despite spending a good day with him."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row16",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he expects her to conform to his vision of the relationship",
+          "attitude": "pressured and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Therapist",
+          "viewpoint": "the therapist is being told that Josh imposes his ideals on Aryn — she feels stuck and unable to stand up for herself, as though she is sinking in quicksand under the weight of living up to Josh's vision of what is right"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Targets the therapist instead of Josh, but closely captures Aryn feeling pressured to conform to Josh's vision."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row26",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "they are successfully executing their relationship model",
+          "attitude": "affirming but expecting alignment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Aryn",
+          "viewpoint": "Aryn and he are successfully living out the polyamorous life he envisioned — she is a capable and willing partner in the relationship structure he hoped for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Josh's view that they are succeeding at the polyamorous relationship he envisioned, though Aryn's willingness is inferred."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row28",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "his other relationship has grown beyond what she anticipated or feels comfortable with",
+          "attitude": "overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "Josh's relationship with Lorena has grown more serious and significant than Aryn agreed to or anticipated — it has exceeded the scope she originally signed up for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Josh as the target and captures that his relationship with Lorena became more significant than Aryn signed up for."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 18730,
+      "attempts": 1,
+      "promptChars": 8042,
+      "inputTokens": 2419,
+      "cachedTokens": 0,
+      "outputTokens": 1016,
+      "reasoningTokens": 0,
+      "costUsd": 0.022497,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8744,
+        "attempts": 1,
+        "promptChars": 5127,
+        "inputTokens": 1372,
+        "cachedTokens": 0,
+        "outputTokens": 522,
+        "reasoningTokens": 0,
+        "costUsd": 0.0086485,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

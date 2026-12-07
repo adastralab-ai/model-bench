@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/007_s04e13_ct75_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row1",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is not providing enough",
+          "attitude": "disappointed and longing for more"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Therapist",
+          "viewpoint": "therapy has taught her that she expects more than she is currently receiving"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures that Alison wants more, but targets the therapist rather than Rod."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row12",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is responding with unjustified anger",
+          "attitude": "defensive and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is becoming angry even when she is asking him nicely"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The contrast with her polite request conveys that she sees Rod's anger as unjustified."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row18",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he spends money secretly and unfairly",
+          "attitude": "resentful and suspicious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he makes unilateral spending decisions without discussing them with her, leaving her blindsided by large unexplained withdrawals"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unfairness of unilateral spending and the surprise withdrawals, but implies less deliberate secrecy."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row22",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he withholds information maliciously to use later",
+          "attitude": "distrustful and blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he withholds concerns instead of communicating them to her in a timely way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures withholding and delayed communication, but misses the attributed motive of using the information against her later."
+    },
+    {
+      "id": "alison_and_rod/007_s04e13_ct75_segment05__row38",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is a wonderful mother whose sacrifices were worth it",
+          "attitude": "admiring and supportive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she is an awesome mother whose sacrifices have produced a great child and rich life experiences, even if not financial wealth"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Rod's praise of Alison as a mother and his view that her sacrifices paid off in nonfinancial ways."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11765,
+      "attempts": 1,
+      "promptChars": 7452,
+      "inputTokens": 2230,
+      "cachedTokens": 0,
+      "outputTokens": 746,
+      "reasoningTokens": 0,
+      "costUsd": 0.01788,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6752,
+        "attempts": 1,
+        "promptChars": 4390,
+        "inputTokens": 1214,
+        "cachedTokens": 0,
+        "outputTokens": 481,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/004_s04e11_ct47_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row26",
+      "gold": {
+        "emotion": "feels exposed but willing to own her pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Self-criticism loosely fits the admission, but defensiveness misses her openness to owning the pattern."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row40",
+      "gold": {
+        "emotion": "longs for him to initiate so she doesn't have to risk rejection",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels longing and vulnerable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Longing and vulnerability capture her wish for him to initiate and her fear of rejection."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row52",
+      "gold": {
+        "emotion": "feels profound shame, anxiety, and exposure discussing their lack of sex",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels panicked and overwhelmed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Panic captures the anxiety, but misses the shame and feeling of exposure."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row63",
+      "gold": {
+        "emotion": "feels physically closed off as a result of emotional injury",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Hurt and guardedness closely capture how emotional injury makes him withdraw from intimacy."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row71",
+      "gold": {
+        "emotion": "feels deeply aware of the damage they are doing to each other",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels discouraged and concerned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Concern fits her recognition of mutual harm, though discouragement is less central."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2824,
+      "attempts": 1,
+      "promptChars": 6397,
+      "inputTokens": 1934,
+      "cachedTokens": 128,
+      "outputTokens": 358,
+      "reasoningTokens": 0,
+      "costUsd": 0.000972168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6796,
+        "attempts": 1,
+        "promptChars": 3106,
+        "inputTokens": 888,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.005496,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

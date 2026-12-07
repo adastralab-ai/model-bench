@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "annie_and_mau/001_s01e01_ct91_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "001_s01e01_ct91_segment01__row10",
+      "gold": "attack_attack",
+      "prediction": [
+        "pursue_withdraw",
+        "attack_attack",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1647,
+      "attempts": 1,
+      "promptChars": 6599,
+      "inputTokens": 1732,
+      "cachedTokens": 768,
+      "outputTokens": 104,
+      "reasoningTokens": 0,
+      "costUsd": 0.000418608,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/004_s03e14_ct77_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row7",
+      "gold": {
+        "emotion": "feels frustrated and unacknowledged",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unappreciated, pleading to be believed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her frustration and sense that her efforts go unacknowledged."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row11",
+      "gold": {
+        "emotion": "feels lingering hurt from past manipulation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resentful and wounded recalling being made to compete",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt of being made to compete, but adds resentment."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row14",
+      "gold": {
+        "emotion": "feels physically inadequate compared to his brother",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels insecure and inferior about his appearance and athleticism",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his sense of physical inferiority in appearance and athleticism."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row16",
+      "gold": {
+        "emotion": "feels vulnerable and embarrassed by his past",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels embarrassed and inadequate about his younger self",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures embarrassment about his younger self, but emphasizes inadequacy over vulnerability."
+    },
+    {
+      "id": "brock_and_kristi/004_s03e14_ct77_segment04__row20",
+      "gold": {
+        "emotion": "feels deep longing and love",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels loving and earnest, pleading to be trusted",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both her love and her longing for him to believe it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4719,
+      "attempts": 1,
+      "promptChars": 7783,
+      "inputTokens": 2330,
+      "cachedTokens": 128,
+      "outputTokens": 881,
+      "reasoningTokens": 488,
+      "costUsd": 0.001718568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9034,
+        "attempts": 1,
+        "promptChars": 3939,
+        "inputTokens": 1096,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

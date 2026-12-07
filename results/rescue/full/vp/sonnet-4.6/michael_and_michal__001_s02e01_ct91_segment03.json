@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/001_s02e01_ct91_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row3",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "views him as the sole obstacle to achieving her desired life milestones",
+          "attitude": "blaming and deeply resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is responsible for her dissatisfaction and she blames him for their financial struggles, lack of intimacy, and inability to have another child"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her blame across the major areas of dissatisfaction, but not quite the idea that he is the sole obstacle."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row11",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "sees her demands as insatiable and unreasonable",
+          "attitude": "defensive and slightly mocking"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she has unmet expectations that he has failed to satisfy, and he is defensive or bewildered about why he has not fulfilled her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Recognizes defensiveness and unmet expectations, but misses that he portrays her demands as unreasonable and impossible to satisfy."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row32",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "views her core expectation of him as a punitive ransom rather than a partnership goal",
+          "attitude": "cynical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is holding him hostage to an impossible financial standard, making her demands feel like a ransom rather than a reasonable expectation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the core view that her financial expectation feels like a ransom rather than a shared goal."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row58",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "believes he cruelly dismisses her massive efforts and mocks her pain",
+          "attitude": "hateful and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is dismissive and irresponsible — he laughs at her serious pain, does not pull his weight, and she sometimes hates him for it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his perceived mockery and her hatred, but substitutes a claim about his lack of effort for his dismissal of hers."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row68",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "values her intense demands as a necessary catalyst for his own growth",
+          "attitude": "appreciative yet detached from the cost"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "her high demands hurt him but also positively motivate him to do more and be better"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how he values her demands as motivation to improve, but incorrectly says the hurt is his rather than hers."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13905,
+      "attempts": 1,
+      "promptChars": 7955,
+      "inputTokens": 2348,
+      "cachedTokens": 0,
+      "outputTokens": 835,
+      "reasoningTokens": 0,
+      "costUsd": 0.019569,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9081,
+        "attempts": 1,
+        "promptChars": 5238,
+        "inputTokens": 1396,
+        "cachedTokens": 0,
+        "outputTokens": 507,
+        "reasoningTokens": 0,
+        "costUsd": 0.0085585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

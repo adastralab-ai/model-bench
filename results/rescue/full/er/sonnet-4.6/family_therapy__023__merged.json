@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/023/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/023/merged__row26",
+      "gold": {
+        "emotion": "feels deeply distressed by the loss of shared values and betrayed by her husband's enabling",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels unheard, frustrated, and morally distressed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Moral distress captures the conflict over shared values, but misses the sense of betrayal by her husband."
+    },
+    {
+      "id": "family_therapy/023/merged__row35",
+      "gold": {
+        "emotion": "feels immense pressure and weight from maternal expectations",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentful of impossible expectations",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling burdened by impossible expectations closely matches the pressure she describes; resentment is less evident."
+    },
+    {
+      "id": "family_therapy/023/merged__row44",
+      "gold": {
+        "emotion": "feels unappreciated as a provider and defensive about his parenting style",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and unappreciated for his sacrifices",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both his defensiveness and his feeling that his sacrifices as a provider go unappreciated."
+    },
+    {
+      "id": "family_therapy/023/merged__row55",
+      "gold": {
+        "emotion": "feels nothing she does is ever good enough",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unfairly criticized despite doing her part",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling criticized despite doing her part closely reflects her sense that her efforts are never enough."
+    },
+    {
+      "id": "family_therapy/023/merged__row64",
+      "gold": {
+        "emotion": "feels overwhelmed and stressed by her parents' constant fighting",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and sarcastically resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation captures some distress, but sarcastic resignation misses how overwhelmed she feels by the fighting."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12880,
+      "attempts": 1,
+      "promptChars": 8686,
+      "inputTokens": 2341,
+      "cachedTokens": 0,
+      "outputTokens": 636,
+      "reasoningTokens": 0,
+      "costUsd": 0.016563,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6565,
+        "attempts": 1,
+        "promptChars": 3962,
+        "inputTokens": 996,
+        "cachedTokens": 0,
+        "outputTokens": 337,
+        "reasoningTokens": 0,
+        "costUsd": 0.005362,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

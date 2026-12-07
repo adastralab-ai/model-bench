@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/012/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/012/merged__row4",
+      "gold": {
+        "emotion": "feels protective and resolute",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels protective but tense and conflicted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures protectiveness, but feeling conflicted contrasts with his resolve."
+    },
+    {
+      "id": "family_therapy/012/merged__row5",
+      "gold": {
+        "emotion": "feels loyal to his mother and rejects the idea that she hurts him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and upset, protective of mother",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defending his mother captures his loyalty, though his denial of harm is implicit."
+    },
+    {
+      "id": "family_therapy/012/merged__row6",
+      "gold": {
+        "emotion": "feels empathy for son's conflict but remains firm",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted and defensive, trying to justify",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on the explanation but assigns the son's conflict to the father and misses his empathy and firmness."
+    },
+    {
+      "id": "family_therapy/012/merged__row7",
+      "gold": {
+        "emotion": "feels unfairly targeted and shifts blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels hurt and accusatory, seeking protection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Hurt and accusation capture his sense of being wronged and his redirection of blame."
+    },
+    {
+      "id": "family_therapy/012/merged__row9",
+      "gold": {
+        "emotion": "feels responsible for maintaining peace between sons",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels protective and authoritative, slightly strained",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Protectiveness and authority fit, though the prediction misses his responsibility to both sons."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5322,
+      "attempts": 1,
+      "promptChars": 9087,
+      "inputTokens": 2502,
+      "cachedTokens": 128,
+      "outputTokens": 972,
+      "reasoningTokens": 626,
+      "costUsd": 0.001879368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6634,
+        "attempts": 1,
+        "promptChars": 3005,
+        "inputTokens": 804,
+        "cachedTokens": 0,
+        "outputTokens": 326,
+        "reasoningTokens": 0,
+        "costUsd": 0.004868,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

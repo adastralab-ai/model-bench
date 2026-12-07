@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "joey_and_rex/007_s04e09_ct25_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "007_s04e09_ct25_segment06__row5",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "withdraw_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1943,
+      "attempts": 1,
+      "promptChars": 4926,
+      "inputTokens": 1205,
+      "cachedTokens": 768,
+      "outputTokens": 106,
+      "reasoningTokens": 0,
+      "costUsd": 0.000262908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

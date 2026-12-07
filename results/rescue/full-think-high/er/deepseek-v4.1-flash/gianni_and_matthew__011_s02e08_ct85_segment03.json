@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/011_s02e08_ct85_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row10",
+      "gold": {
+        "emotion": "feels deeply rejected, condemned, and heartbroken by his father's words",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and resigned about father's rejection",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures the hurt of rejection, though resignation misses the feeling of being condemned."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row15",
+      "gold": {
+        "emotion": "feels profound shame and sorrow about his past coping mechanisms",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels ashamed and pained recalling suppression",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures shame and sorrow but ties them to suppression rather than to how he coped."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row17",
+      "gold": {
+        "emotion": "feels the heavy, lingering weight of internalized homophobia and self-shame",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels ashamed and self-critical",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures self-directed shame but misses its lingering connection to his sexuality."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row22",
+      "gold": {
+        "emotion": "feels profound admiration and love for his partner's resilience",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels admiring and supportive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures admiration, but supportiveness does not fully convey his love for his partner."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row28",
+      "gold": {
+        "emotion": "feels profoundly touched and momentarily hopeful about his life and relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful and wistful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures the hope, but wistfulness misses that he feels touched."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5268,
+      "attempts": 1,
+      "promptChars": 7141,
+      "inputTokens": 2144,
+      "cachedTokens": 128,
+      "outputTokens": 846,
+      "reasoningTokens": 481,
+      "costUsd": 0.001620768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10298,
+        "attempts": 1,
+        "promptChars": 3723,
+        "inputTokens": 1027,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.006296,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

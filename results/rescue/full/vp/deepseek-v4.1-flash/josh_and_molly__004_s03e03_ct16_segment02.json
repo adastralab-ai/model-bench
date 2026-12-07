@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/004_s03e03_ct16_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row10",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she felt suffocated by the boundaries of their marriage",
+          "attitude": "worried and acutely aware of her discontent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she felt very trapped and confined by the parameters of their marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly feeling trapped by the boundaries of their marriage."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row12",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was deeply untrusting and constantly interrogating her",
+          "attitude": "annoyed and feeling unfairly scrutinized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he became very untrusting and questioned her constantly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's distrust and constant questioning."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row17",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she blatantly ignored his explicit requests for reassurance",
+          "attitude": "resentful and confronting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she refused to stop talking to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the refusal but misses that Josh saw it as ignoring his request for reassurance."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row23",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "their relationship would have been different if he had expressed himself",
+          "attitude": "yearning for more openness from him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is unable to express himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his difficulty expressing himself but omits Molly's belief that greater openness would have changed their relationship."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row24",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she wants him to share whatever he is feeling instead of staying closed off",
+          "attitude": "pleading for emotional communication"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he does not talk to her about his feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his lack of emotional openness but leaves Molly's wish for him to share implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2393,
+      "attempts": 1,
+      "promptChars": 9010,
+      "inputTokens": 2594,
+      "cachedTokens": 128,
+      "outputTokens": 374,
+      "reasoningTokens": 0,
+      "costUsd": 0.001189368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7018,
+        "attempts": 1,
+        "promptChars": 4112,
+        "inputTokens": 1144,
+        "cachedTokens": 0,
+        "outputTokens": 534,
+        "reasoningTokens": 67,
+        "costUsd": 0.0081985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

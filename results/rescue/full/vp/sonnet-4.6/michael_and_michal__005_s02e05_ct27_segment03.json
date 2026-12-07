@@ -1,0 +1,101 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row13",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has fundamentally improved his helpfulness without prompting",
+          "attitude": "appreciative but still holding onto past complaints"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has made a meaningful positive change by proactively helping with household tasks and childcare with little to no prompting, addressing long-standing complaints"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Michael's substantial improvement in helping with little or no prompting."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row19",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is not the monster he has been made out to be",
+          "attitude": "protective and balancing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has been unfairly portrayed as having all the faults in the relationship and painted as a horrible monster, which is inaccurate"
+        },
+        {
+          "source": "Michal",
+          "target": "Michal",
+          "viewpoint": "she herself is very difficult to deal with and not the perfect angel the therapy sessions may have implied"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the gold view that Michael was unfairly portrayed as a monster. The extra self-view is supported by the turn but not annotated in the gold."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7664,
+      "attempts": 1,
+      "promptChars": 5273,
+      "inputTokens": 1457,
+      "cachedTokens": 0,
+      "outputTokens": 418,
+      "reasoningTokens": 0,
+      "costUsd": 0.010641,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4608,
+        "attempts": 1,
+        "promptChars": 3449,
+        "inputTokens": 856,
+        "cachedTokens": 0,
+        "outputTokens": 225,
+        "reasoningTokens": 0,
+        "costUsd": 0.003962,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

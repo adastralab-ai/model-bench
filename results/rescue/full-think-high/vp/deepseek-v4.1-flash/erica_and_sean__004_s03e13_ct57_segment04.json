@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/004_s03e13_ct57_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row5",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes Sean wants her to suppress her feelings to maintain a good time",
+          "attitude": "resentful of being silenced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he dismisses her affair-related doubts and frames her as interfering with a good time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his dismissal of her feelings to preserve a good time, though the pressure to suppress them is implicit."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row17",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes her persistent anger prevents them from repairing the relationship",
+          "attitude": "critical and exhausted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is angry and her anger is a major cause of their relationship and communication problems"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures anger as a major relationship problem, though it does not explicitly say it blocks repair."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row27",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes Erica uses him as a punching bag for her external stress",
+          "attitude": "resentful and victimized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she attacks and dismisses him and takes out her bad day on him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Taking out her bad day on him closely matches using him as a punching bag for outside stress."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row41",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes Erica inherently is an angry person who uses him",
+          "attitude": "martyred and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is an angry person and treats him as her punching bag"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both anger as a character trait and his sense that she uses him as a punching bag."
+    },
+    {
+      "id": "erica_and_sean/004_s03e13_ct57_segment04__row54",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes her failure to understand her own anger is his only real problem",
+          "attitude": "inflexible and superior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is still very angry with him and needs to understand why"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his view that she needs to understand her anger, but misses that he frames her lack of insight as his only real problem."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11776,
+      "attempts": 1,
+      "promptChars": 8138,
+      "inputTokens": 2413,
+      "cachedTokens": 128,
+      "outputTokens": 2445,
+      "reasoningTokens": 2022,
+      "costUsd": 0.003620268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12576,
+        "attempts": 1,
+        "promptChars": 4485,
+        "inputTokens": 1236,
+        "cachedTokens": 0,
+        "outputTokens": 495,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

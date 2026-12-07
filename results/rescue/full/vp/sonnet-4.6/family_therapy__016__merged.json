@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/016/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/016/merged__row6",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Bill",
+          "viewpoint": "notices and appreciates his effort to get up earlier",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Bill",
+          "viewpoint": "Bill has made a positive change by getting up early every morning before Jane leaves for work"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Jane's positive view of Bill getting up earlier, though appreciation of his effort is implicit."
+    },
+    {
+      "id": "family_therapy/016/merged__row67",
+      "gold": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "believes he has always been caring",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jane",
+          "target": "Joe",
+          "viewpoint": "Joe has always genuinely cared about causes and people"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Jane's view that Joe has always genuinely cared about people and causes."
+    },
+    {
+      "id": "family_therapy/016/merged__row101",
+      "gold": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "sees his father as fighting the problem",
+          "attitude": "encouraged and allied"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joe",
+          "target": "Bill",
+          "viewpoint": "seeing Bill up in the morning makes Joe feel that Bill is also fighting hopelessness alongside him, which is meaningful and encouraging"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joe's sense that Bill is fighting hopelessness alongside him and that this is encouraging."
+    },
+    {
+      "id": "family_therapy/016/merged__row120",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "wants to see sustained behavioral change",
+          "attitude": "expectant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Joe",
+          "viewpoint": "Joe is currently at a moderate level of progress but would reach a higher level if he consistently gets up and goes to school every day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the sustained change Bill wants to see, framing it as a condition for a higher rating."
+    },
+    {
+      "id": "family_therapy/016/merged__row150",
+      "gold": [
+        {
+          "source": "Bill",
+          "target": "Jane",
+          "viewpoint": "values the open communication they are building",
+          "attitude": "appreciation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Bill",
+          "target": "Therapist",
+          "viewpoint": "the Therapist has facilitated a valuable and emotionally rewarding conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes that Bill feels good about the conversation but credits the therapist rather than identifying the open communication Bill values with Jane."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12837,
+      "attempts": 1,
+      "promptChars": 8230,
+      "inputTokens": 2425,
+      "cachedTokens": 0,
+      "outputTokens": 723,
+      "reasoningTokens": 0,
+      "costUsd": 0.01812,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6645,
+        "attempts": 1,
+        "promptChars": 3905,
+        "inputTokens": 1058,
+        "cachedTokens": 0,
+        "outputTokens": 438,
+        "reasoningTokens": 0,
+        "costUsd": 0.0070235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

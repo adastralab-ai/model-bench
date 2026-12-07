@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/012/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/012/merged__row1",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Therapist",
+          "viewpoint": "seeking guidance",
+          "attitude": "receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Father is uncertain how to navigate the situation with, and he is unsure how to handle explaining the court/mother situation to his sons without it backfiring"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Father's uncertainty but only implies that he is seeking the therapist's guidance."
+    },
+    {
+      "id": "family_therapy/012/merged__row4",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "wants to protect him",
+          "attitude": "caring and firm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "Aaron is a child who needs to be protected from his mother because she hurts him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Father's intent to protect Aaron from harm."
+    },
+    {
+      "id": "family_therapy/012/merged__row5",
+      "gold": [
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "disagrees with father's assessment of mother",
+          "attitude": "defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "Father is wrong that the mother hurts Aaron; Aaron believes his mother likes him and does not hurt him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Aaron's disagreement with Father's assessment of his mother."
+    },
+    {
+      "id": "family_therapy/012/merged__row7",
+      "gold": [
+        {
+          "source": "Aaron",
+          "target": "Robbie",
+          "viewpoint": "sees brother as a source of harm",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aaron",
+          "target": "Father",
+          "viewpoint": "Father should know that Robbie is the one who actually hurts Aaron, not the mother"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Aaron's view of Robbie as a source of harm but incorrectly lists Father as the target."
+    },
+    {
+      "id": "family_therapy/012/merged__row9",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "requires safe behavior from him",
+          "attitude": "firm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Aaron",
+          "viewpoint": "Aaron is capable of hurting Robbie and needs to be stopped from doing so"
+        },
+        {
+          "source": "Father",
+          "target": "Robbie",
+          "viewpoint": "Robbie is capable of hurting Aaron and also needs to be protected against"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Recovers Father's firm expectation that Aaron not hurt Robbie, with an extra unscored pairing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12290,
+      "attempts": 1,
+      "promptChars": 9121,
+      "inputTokens": 2505,
+      "cachedTokens": 0,
+      "outputTokens": 763,
+      "reasoningTokens": 0,
+      "costUsd": 0.01896,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7836,
+        "attempts": 1,
+        "promptChars": 4044,
+        "inputTokens": 1082,
+        "cachedTokens": 0,
+        "outputTokens": 422,
+        "reasoningTokens": 0,
+        "costUsd": 0.0069235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

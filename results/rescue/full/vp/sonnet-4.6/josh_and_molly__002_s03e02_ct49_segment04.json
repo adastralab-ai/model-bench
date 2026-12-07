@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/002_s03e02_ct49_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row4",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "believes he failed to be present for her during her suffering",
+          "attitude": "feels remorseful and ashamed toward his past behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "her suffering during the miscarriages was something he could not access or share in, and he feels he failed her by being emotionally absent during that time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's belief that he failed to be there for Molly during her suffering."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row7",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "views his actions as an ultimate betrayal during a highly vulnerable time",
+          "attitude": "holds deep resentment and unresolved hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he betrayed her by pursuing an inappropriate relationship with another woman while she was pregnant, which felt like a devastating, destabilizing act of betrayal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the devastating betrayal and Molly's vulnerability during pregnancy."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row8",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "sees him as the direct cause of the chaos that forced her impossible choice",
+          "attitude": "feels deep bitterness toward his destructive impact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his betrayal created such chaos that she felt torn between punishing him by terminating the pregnancy and trying to save the family despite his actions"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly links Josh's betrayal to the chaos that forced Molly into an agonizing choice."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row13",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "holds him entirely responsible for forcing another devastating loss",
+          "attitude": "expresses profound anger and resentment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is directly responsible for forcing her to go through another devastating pregnancy loss, and she feels profound anger toward him for it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's direct blame and profound anger over another devastating loss."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11897,
+      "attempts": 1,
+      "promptChars": 6905,
+      "inputTokens": 2044,
+      "cachedTokens": 0,
+      "outputTokens": 710,
+      "reasoningTokens": 0,
+      "costUsd": 0.016782,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6439,
+        "attempts": 1,
+        "promptChars": 4403,
+        "inputTokens": 1149,
+        "cachedTokens": 0,
+        "outputTokens": 379,
+        "reasoningTokens": 0,
+        "costUsd": 0.006661,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

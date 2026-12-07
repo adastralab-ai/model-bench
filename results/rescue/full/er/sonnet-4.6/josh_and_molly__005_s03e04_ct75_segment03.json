@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/005_s03e04_ct75_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row14",
+      "gold": {
+        "emotion": "feels a deep longing for his curiosity and connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels longing and emotionally unmet",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her longing for connection and the unmet need behind it."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row24",
+      "gold": {
+        "emotion": "feels angry and dismissive of his method",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels contemptuous and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Contempt and frustration closely match her anger and dismissiveness."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row29",
+      "gold": {
+        "emotion": "feels extremely frustrated that he assumes her reaction without trying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and unheard",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Exasperation matches well, though feeling unheard is less specific than feeling frustrated by his assumptions."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row33",
+      "gold": {
+        "emotion": "feels sad but clear-eyed about the underlying dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sad and self-aware but emotionally pained",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures both her sadness and her clear-eyed awareness of the dynamic."
+    },
+    {
+      "id": "josh_and_molly/005_s03e04_ct75_segment03__row39",
+      "gold": {
+        "emotion": "feels exposed while admitting her own provocative role",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxiously trapped in a cycle of testing and rejection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes the testing cycle but misses how exposed she feels admitting her role in it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13951,
+      "attempts": 1,
+      "promptChars": 7610,
+      "inputTokens": 2317,
+      "cachedTokens": 0,
+      "outputTokens": 755,
+      "reasoningTokens": 0,
+      "costUsd": 0.018276,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7642,
+        "attempts": 1,
+        "promptChars": 3587,
+        "inputTokens": 995,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.00563,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

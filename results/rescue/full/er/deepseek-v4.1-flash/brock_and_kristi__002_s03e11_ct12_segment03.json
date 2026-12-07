@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/002_s03e11_ct12_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row12",
+      "gold": {
+        "emotion": "feels a sense of loss over the shift in their timeline",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels flustered and overwhelmed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures distress but misses the sense of loss."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row16",
+      "gold": {
+        "emotion": "feels protective but unwilling to cross a boundary",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guarded and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness captures his restraint, but resentment misses his protectiveness."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row17",
+      "gold": {
+        "emotion": "feels deep shame and vulnerability",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels ashamed and exposed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Shame and feeling exposed closely match shame and vulnerability."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row21",
+      "gold": {
+        "emotion": "feels immensely unburdened and lighter",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels relieved but bittersweet",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Relief captures feeling unburdened; bittersweet adds an emotion not in the gold annotation."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row24",
+      "gold": {
+        "emotion": "feels betrayed by the specific choice of person",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels betrayed and bitter",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Betrayal is the core emotion; the prediction omits only what prompted it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2875,
+      "attempts": 1,
+      "promptChars": 6232,
+      "inputTokens": 1896,
+      "cachedTokens": 128,
+      "outputTokens": 368,
+      "reasoningTokens": 0,
+      "costUsd": 0.000972768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6640,
+        "attempts": 1,
+        "promptChars": 3447,
+        "inputTokens": 978,
+        "cachedTokens": 0,
+        "outputTokens": 368,
+        "reasoningTokens": 0,
+        "costUsd": 0.005636,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

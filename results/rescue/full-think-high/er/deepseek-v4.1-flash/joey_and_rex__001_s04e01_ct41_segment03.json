@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/001_s04e01_ct41_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row19",
+      "gold": {
+        "emotion": "detached and intellectualizing the conflict",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels detached and mildly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures detachment, but defensiveness is not the same as intellectualizing the conflict."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row22",
+      "gold": {
+        "emotion": "feeling torn, guilty, and deeply anxious about her decision",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels torn and anxious",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling torn and anxious, but misses guilt."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row27",
+      "gold": {
+        "emotion": "feeling insecure and fearful about her commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels doubtful and fearful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Doubt and fear closely match insecurity and fear about her commitment."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row37",
+      "gold": {
+        "emotion": "feeling anxious about impending emotional fallout",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels worried and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Worry captures the central anxiety, but frustration is not supported."
+    },
+    {
+      "id": "joey_and_rex/001_s04e01_ct41_segment03__row41",
+      "gold": {
+        "emotion": "feeling invisible, defeated, and resentful of conceding",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and dismissed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resentment and feeling dismissed fit well, but miss the sense of defeat."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5271,
+      "attempts": 1,
+      "promptChars": 7295,
+      "inputTokens": 2178,
+      "cachedTokens": 128,
+      "outputTokens": 889,
+      "reasoningTokens": 530,
+      "costUsd": 0.001682568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10133,
+        "attempts": 1,
+        "promptChars": 3767,
+        "inputTokens": 1037,
+        "cachedTokens": 0,
+        "outputTokens": 359,
+        "reasoningTokens": 0,
+        "costUsd": 0.006181,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

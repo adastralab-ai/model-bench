@@ -1,0 +1,64 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/009_s03e18_ct25_segment10",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row8",
+      "gold": {
+        "emotion": "feels receptive and connected to the feedback",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and quietly receptive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures receptiveness but misses the sense of connection to the feedback."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1504,
+      "attempts": 1,
+      "promptChars": 2457,
+      "inputTokens": 667,
+      "cachedTokens": 128,
+      "outputTokens": 97,
+      "reasoningTokens": 0,
+      "costUsd": 0.000278868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3086,
+        "attempts": 1,
+        "promptChars": 1235,
+        "inputTokens": 334,
+        "cachedTokens": 0,
+        "outputTokens": 102,
+        "reasoningTokens": 0,
+        "costUsd": 0.001688,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

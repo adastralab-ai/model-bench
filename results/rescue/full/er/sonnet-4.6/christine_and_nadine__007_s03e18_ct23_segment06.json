@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/007_s03e18_ct23_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row10",
+      "gold": {
+        "emotion": "feels vulnerable but comforted by the shared connection",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally exhausted yet warmly relieved and cautiously hopeful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Warm relief captures the comfort, but exhaustion and hope take the place of vulnerability."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row13",
+      "gold": {
+        "emotion": "feels a sense of shared humanity and sorrow",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels thoughtfully pained and earnestly hopeful about human connection across division",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Pain and human connection are close, though hoping for connection differs from already sensing shared humanity."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row17",
+      "gold": {
+        "emotion": "feels reflective, accepting, and slightly melancholic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels bittersweet and philosophically accepting of loss",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Bittersweet, philosophical acceptance captures the reflection, sadness, and acceptance."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row19",
+      "gold": {
+        "emotion": "feels playful and warmly connected to the therapist",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels playfully curious and lightly deflecting",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Playfulness matches, but deflection misses the warm connection to the therapist."
+    },
+    {
+      "id": "christine_and_nadine/007_s03e18_ct23_segment06__row24",
+      "gold": {
+        "emotion": "feels overwhelming gratitude and reverence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply moved and profoundly grateful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Being deeply moved and grateful is an almost exact match, though reverence is implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 20287,
+      "attempts": 1,
+      "promptChars": 9223,
+      "inputTokens": 2610,
+      "cachedTokens": 0,
+      "outputTokens": 854,
+      "reasoningTokens": 0,
+      "costUsd": 0.02064,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5142,
+        "attempts": 1,
+        "promptChars": 4201,
+        "inputTokens": 1098,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

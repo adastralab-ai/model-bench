@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/008_s03e17_ct40_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row24",
+      "gold": {
+        "emotion": "feels that authentic love inherently demands a high tolerance for risk and pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and misunderstood, correcting Brock's definition with controlled irritation",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes that she's correcting Brock, but substitutes irritation for her conviction that love requires accepting risk and pain."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row44",
+      "gold": {
+        "emotion": "feels that a simple promise cheapens the massive painful rupture they went through",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels deeply wounded and dismissed, grieving that the complexity of her pain is being reduced to a simple promise",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt of having their painful rupture reduced to a simple promise."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row49",
+      "gold": {
+        "emotion": "feels highly triggered by the word commitment, associating it with historical oppression",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels triggered and emotionally flooded, connecting Brock's words to a painful memory of rigid, loveless commitment",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures how talk of commitment triggers a painful association, though it omits the link to historical oppression."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row59",
+      "gold": {
+        "emotion": "feels entirely hollowed out by the false resolution",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resigned and passively hostile, withdrawing from the fight with a deflated, cutting concession",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Deflated resignation partly captures his emptiness, but the prediction adds hostility and a cutting intent."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row71",
+      "gold": {
+        "emotion": "feels a profound, sorrowful grief over her fundamental inability to trust",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels quietly devastated and exposed, acknowledging a deep-seated inability to trust what she loves",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures her sorrow over a deep-seated inability to trust what she loves."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16922,
+      "attempts": 1,
+      "promptChars": 6902,
+      "inputTokens": 2120,
+      "cachedTokens": 0,
+      "outputTokens": 860,
+      "reasoningTokens": 0,
+      "costUsd": 0.01926,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5358,
+        "attempts": 1,
+        "promptChars": 3907,
+        "inputTokens": 1042,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

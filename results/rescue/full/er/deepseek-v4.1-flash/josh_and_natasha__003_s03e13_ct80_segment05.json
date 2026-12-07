@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/003_s03e13_ct80_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row9",
+      "gold": {
+        "emotion": "feels paralyzed by the thought of conflict",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 1
+      },
+      "note": "Self-consciousness suggests discomfort but misses feeling frozen by conflict."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row12",
+      "gold": {
+        "emotion": "feels distress and lingering pain from past toxicity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pained and candid",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the pain but not its lingering connection to past toxicity."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row16",
+      "gold": {
+        "emotion": "feels overwhelmed by the carryover of past trauma",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-aware and wary",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Wariness hints at a sense of threat but misses feeling overwhelmed by past trauma."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row22",
+      "gold": {
+        "emotion": "feels uncertain and insecure about the future of the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncertain",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures uncertainty and related anxiety without naming the relationship's future."
+    },
+    {
+      "id": "josh_and_natasha/003_s03e13_ct80_segment05__row24",
+      "gold": {
+        "emotion": "feels intensely terrified of the relationship failing",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels terrified and vulnerable",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core emotion of terror, though its source is left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3450,
+      "attempts": 1,
+      "promptChars": 6963,
+      "inputTokens": 2105,
+      "cachedTokens": 128,
+      "outputTokens": 373,
+      "reasoningTokens": 0,
+      "costUsd": 0.001041468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7050,
+        "attempts": 1,
+        "promptChars": 3441,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 359,
+        "reasoningTokens": 0,
+        "costUsd": 0.005512,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

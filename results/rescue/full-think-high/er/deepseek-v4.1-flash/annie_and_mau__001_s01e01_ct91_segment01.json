@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/001_s01e01_ct91_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row12",
+      "gold": {
+        "emotion": "feels criticized and immediately intellectualizes the word choice to deflect the emotional inquiry",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and corrective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his defensive correction, but leaves implicit that he feels criticized and uses word choice to deflect."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row13",
+      "gold": {
+        "emotion": "feels exasperated but validated that his behavior is happening live in front of the therapist",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Gets the exasperation but misses that she feels validated by the therapist witnessing the behavior."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row14",
+      "gold": {
+        "emotion": "feels firmly justified in his semantic correction, completely missing the emotional point",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and argumentative",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures his argumentative stance but not his conviction that the correction is justified."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row18",
+      "gold": {
+        "emotion": "feels anxious about the emotional framing and attempts to quickly problem-solve it away",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels skeptical and task-focused",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Gets the turn to problem-solving, but skepticism misses his anxiety about the emotional framing."
+    },
+    {
+      "id": "annie_and_mau/001_s01e01_ct91_segment01__row20",
+      "gold": {
+        "emotion": "feels rigid and genuinely unable to access or articulate the emotional register being asked of him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and resistant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Confusion and resistance partly capture his stuckness, but miss his genuine inability to access or express the emotion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6716,
+      "attempts": 1,
+      "promptChars": 7644,
+      "inputTokens": 2269,
+      "cachedTokens": 128,
+      "outputTokens": 1249,
+      "reasoningTokens": 891,
+      "costUsd": 0.002141868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11275,
+        "attempts": 1,
+        "promptChars": 3608,
+        "inputTokens": 972,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005694,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

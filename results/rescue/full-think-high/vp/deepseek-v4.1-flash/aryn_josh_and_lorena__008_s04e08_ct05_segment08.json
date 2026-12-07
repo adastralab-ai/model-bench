@@ -1,0 +1,146 @@
+{
+  "task": "vp",
+  "sampleId": "aryn_josh_and_lorena/008_s04e08_ct05_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row1",
+      "gold": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "believes she is continually letting him down",
+          "attitude": "guilty and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Lorena",
+          "target": "Josh",
+          "viewpoint": "she feels she has let him down and is nervous about getting their connection right"
+        },
+        {
+          "source": "Lorena",
+          "target": "Aryn",
+          "viewpoint": "she feels she has let her down"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Lorena's guilt about letting Josh down, but softens the recurring pattern and misidentifies her other partner as Aryn."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row2",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "sees her as stuck and failing to take basic action",
+          "attitude": "critical but seeking to understand"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Lorena",
+          "viewpoint": "she has taken no action to arrange the party invitation despite discussing it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's criticism of Lorena's inaction, but leaves implicit his sense that she is stuck."
+    },
+    {
+      "id": "aryn_josh_and_lorena/008_s04e08_ct05_segment08__row11",
+      "gold": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "admires his ability to reflect and pause",
+          "attitude": "appreciative and proud"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he is capable of deeper reflection and pause, and she is proud of that"
+        },
+        {
+          "source": "Aryn",
+          "target": "Josh",
+          "viewpoint": "he was volatile with Laura and after a messy breakup does not want to engage with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Aryn's pride in Josh's ability to reflect and pause; the breakup is extra context."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8567,
+      "attempts": 1,
+      "promptChars": 5488,
+      "inputTokens": 1538,
+      "cachedTokens": 128,
+      "outputTokens": 1429,
+      "reasoningTokens": 1193,
+      "costUsd": 0.002138568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict-single",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7243,
+      "attempts": 1,
+      "promptChars": 2136,
+      "inputTokens": 578,
+      "cachedTokens": 384,
+      "outputTokens": 1234,
+      "reasoningTokens": 1095,
+      "costUsd": 0.001541304,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10151,
+        "attempts": 1,
+        "promptChars": 4040,
+        "inputTokens": 1079,
+        "cachedTokens": 0,
+        "outputTokens": 328,
+        "reasoningTokens": 0,
+        "costUsd": 0.005976,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

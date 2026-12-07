@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/007_s01e08_ct15_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row4",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "appreciates the length of their engagement",
+          "attitude": "respectful and engaged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "this therapist has seen them far more often than any prior therapist"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the unusually long engagement but leaves Annie's appreciation implicit."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row20",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "believes his stated desire for connection is false because he acts uncomfortable around her",
+          "attitude": "critical and disbelieving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is uncomfortable spending time together and unclear about what life experiences he wants with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his discomfort and her doubts, but stops short of saying she disbelieves his stated desire for connection."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row28",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "considers him a poor companion for the life she actually wants",
+          "attitude": "dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is not a good fit for the activities and life she wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches her view that Mau is a poor companion for the life she wants."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row39",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "believes she constructs narratives to make him the villain in order to avoid deeper issues",
+          "attitude": "patronizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she needs him to be the bad guy and now needs to frame them as incompatible"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Mau's view that Annie casts him as the bad guy, but omits his belief that this helps her avoid deeper issues."
+    },
+    {
+      "id": "annie_and_mau/007_s01e08_ct15_segment05__row50",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "loves him but fundamentally rejects how he engages with her",
+          "attitude": "boundaried"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he treats her poorly and she does not like him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her rejection of how Mau treats her but omits the gold's distinction between loving him and not liking him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10691,
+      "attempts": 1,
+      "promptChars": 8046,
+      "inputTokens": 2495,
+      "cachedTokens": 128,
+      "outputTokens": 2142,
+      "reasoningTokens": 1722,
+      "costUsd": 0.003281268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12586,
+        "attempts": 1,
+        "promptChars": 4313,
+        "inputTokens": 1207,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.007876,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

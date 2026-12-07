@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/009_s03e18_ct78_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "unsafe to trust",
+          "attitude": "guarded and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Therapist",
+          "viewpoint": "he does not trust, which is why part of him runs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Recognizes Brock's distrust but misidentifies its target as the therapist rather than Kristi."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row16",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "demanding and withholding",
+          "attitude": "resentful of the ultimatum"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he handed out a cruel ultimatum: commit to him in his way or he won't open his heart to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Brock's demand for commitment and his threat to withhold emotional openness."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row19",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "playing cruel games",
+          "attitude": "accusing and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his ultimatum was cruel"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kristi's accusation of cruelty without explicitly framing Brock's conduct as game-playing."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row26",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "capable of abandoning him easily",
+          "attitude": "fearful of her independence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she showed she has the power to forget about him and do something"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Conveys Brock's sense that Kristi could leave him behind, though the ease of abandonment is implicit."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row41",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "soulmate and partner",
+          "attitude": "deeply loving and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is someone she loves and will care for, though she cannot promise him freedom from pain or fear"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Kristi's love and commitment to care but misses the lifelong bond implied by soulmate."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3540,
+      "attempts": 1,
+      "promptChars": 8568,
+      "inputTokens": 2518,
+      "cachedTokens": 128,
+      "outputTokens": 428,
+      "reasoningTokens": 0,
+      "costUsd": 0.001231368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7401,
+        "attempts": 1,
+        "promptChars": 4419,
+        "inputTokens": 1259,
+        "cachedTokens": 0,
+        "outputTokens": 488,
+        "reasoningTokens": 0,
+        "costUsd": 0.008026,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

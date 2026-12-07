@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/010_s04e16_ct57_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row14",
+      "gold": {
+        "emotion": "feels overshadowed by her energy but acknowledges his own complicity in stepping back",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels overshadowed and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling overshadowed, but resignation misses his awareness that he chose to step back."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row21",
+      "gold": {
+        "emotion": "feels a genuine desire to accommodate him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conciliatory and willing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Conciliatory willingness closely matches her genuine desire to accommodate him."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row27",
+      "gold": {
+        "emotion": "feels disoriented and baffled by the sudden anger",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and helpless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Confusion captures his bafflement; helplessness is less clearly supported."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row31",
+      "gold": {
+        "emotion": "desires a shared burden of vulnerability rather than carrying it alone",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and wanting fairness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Wanting fairness partly captures her desire for reciprocity, but misses the specific wish to share vulnerability."
+    },
+    {
+      "id": "alison_and_rod/010_s04e16_ct57_segment07__row37",
+      "gold": {
+        "emotion": "feels deeply reconnected and attracted to his assertiveness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pleased and approving",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her positive reaction but misses the renewed closeness and attraction she feels when he speaks up."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8083,
+      "attempts": 1,
+      "promptChars": 7326,
+      "inputTokens": 2272,
+      "cachedTokens": 128,
+      "outputTokens": 1490,
+      "reasoningTokens": 1119,
+      "costUsd": 0.002431968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6579,
+        "attempts": 1,
+        "promptChars": 3496,
+        "inputTokens": 973,
+        "cachedTokens": 0,
+        "outputTokens": 375,
+        "reasoningTokens": 0,
+        "costUsd": 0.005696,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/002_s03e11_ct29_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row1",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she has not suffered as significantly as he has",
+          "attitude": "feels his deeper losses are being minimized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she has not lost anywhere near as much as I have"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Sean's view that Erica has lost much less than he has."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row14",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he minimizes and dismisses her hard work and sacrifices",
+          "attitude": "feels profoundly undervalued by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he downplays the true sacrifices I have made"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's central point that Sean minimizes her sacrifices."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row16",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "his moral superiority about relationships is impractical and hypocritical",
+          "attitude": "resents his 'pedestal talk' and judgments"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he puts career and work accomplishments on a pedestal while ignoring practical financial realities"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures the financial tension but puts career rather than relationships on Sean's pedestal."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row18",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he repaid her hard work and sacrifice with painful infidelity",
+          "attitude": "feels deeply wronged and betrayed by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he does not understand her sacrifice and repays her by cheating on her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Erica's view that Sean repaid her sacrifices by cheating."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row27",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she completely fails to listen to him and misjudges his support for her",
+          "attitude": "feels neglected, unheard, and falsely accused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she barely listens to him and believes he does not champion her success"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures both complaints, though it leaves implicit that Sean thinks Erica is wrong about his support."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7204,
+      "attempts": 1,
+      "promptChars": 7756,
+      "inputTokens": 2250,
+      "cachedTokens": 128,
+      "outputTokens": 1315,
+      "reasoningTokens": 918,
+      "costUsd": 0.002215368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11570,
+        "attempts": 1,
+        "promptChars": 4759,
+        "inputTokens": 1280,
+        "cachedTokens": 0,
+        "outputTokens": 469,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

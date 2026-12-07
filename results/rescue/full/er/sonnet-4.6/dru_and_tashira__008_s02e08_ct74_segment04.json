@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/008_s02e08_ct74_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row13",
+      "gold": {
+        "emotion": "feels vulnerable connecting her past isolation to her present defensiveness",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-aware and mildly defensive, offering explanation for her controlling tendencies",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures self-reflection about her defensiveness but misses the vulnerability of disclosing past isolation."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row17",
+      "gold": {
+        "emotion": "feels exhausted by the effort required to suppress her automatic protective responses",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and conflicted, admitting deep-seated mistrust she struggles to control",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes her struggle to manage mistrust but misses how exhausting that effort feels."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row20",
+      "gold": {
+        "emotion": "feels impatient and exhausted by having to constantly prove his reliability",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly frustrated and weary, suppressing impatience about the ongoing trust issue",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Weariness and restrained impatience closely match his feelings about repeatedly having to earn trust."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row28",
+      "gold": {
+        "emotion": "feels exposed and vulnerable admitting her deep-seated fear of hoping for a future",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels quietly fearful and emotionally exposed, articulating a core fear of loss and impermanence",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her emotional exposure and fear that the future she hopes for may not last."
+    },
+    {
+      "id": "dru_and_tashira/008_s02e08_ct74_segment04__row38",
+      "gold": {
+        "emotion": "feels deep shame and fear of being unlovable because of her trauma baggage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels anxious and insecure, afraid of being abandoned if she cannot resolve her issues fast enough",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures fear of abandonment and insecurity but misses the shame of feeling unlovable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13529,
+      "attempts": 1,
+      "promptChars": 7898,
+      "inputTokens": 2335,
+      "cachedTokens": 0,
+      "outputTokens": 707,
+      "reasoningTokens": 0,
+      "costUsd": 0.01761,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7083,
+        "attempts": 1,
+        "promptChars": 4071,
+        "inputTokens": 1089,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.006541,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

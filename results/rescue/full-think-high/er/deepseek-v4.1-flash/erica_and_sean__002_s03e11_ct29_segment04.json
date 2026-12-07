@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/002_s03e11_ct29_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row10",
+      "gold": {
+        "emotion": "feels intense physiological arousal, anger, and defensiveness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels anxious and physically activated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures physical arousal, but substitutes anxiety for anger and defensiveness."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row12",
+      "gold": {
+        "emotion": "feels overwhelmed and wants to shut down to protect herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels detached and avoidant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures withdrawal but misses the overwhelm driving her to shut down."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row14",
+      "gold": {
+        "emotion": "feels deeply unappreciated, frustrated, and hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and invalidated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration and feeling unappreciated, though the hurt is less explicit."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row18",
+      "gold": {
+        "emotion": "feels profoundly betrayed, exhausted, sorrowful, and defeated",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels betrayed, resentful, and wronged",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures betrayal and feeling wronged but misses sorrow, exhaustion, and defeat."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row25",
+      "gold": {
+        "emotion": "feels overly criticized and firmly rejects her interference",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and irritated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness and irritation fit his pushback, though feeling overly criticized is not explicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4961,
+      "attempts": 1,
+      "promptChars": 7108,
+      "inputTokens": 2080,
+      "cachedTokens": 128,
+      "outputTokens": 938,
+      "reasoningTokens": 582,
+      "costUsd": 0.001711968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9075,
+        "attempts": 1,
+        "promptChars": 3657,
+        "inputTokens": 999,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005698,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

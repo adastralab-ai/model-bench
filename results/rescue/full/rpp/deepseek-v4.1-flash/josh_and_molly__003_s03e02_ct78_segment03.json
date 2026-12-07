@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "josh_and_molly/003_s03e02_ct78_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "003_s03e02_ct78_segment03__row18",
+      "gold": "mixed_transition",
+      "prediction": [
+        "withdraw_withdraw",
+        "repair_softening",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1864,
+      "attempts": 1,
+      "promptChars": 9554,
+      "inputTokens": 2562,
+      "cachedTokens": 768,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.000672408,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

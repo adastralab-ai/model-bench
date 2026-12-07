@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row13",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has fundamentally improved his helpfulness without prompting",
+          "attitude": "appreciative but still holding onto past complaints"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has been making a substantive positive change by helping with household tasks and childcare without being asked"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Michael's substantial improvement in helping without being asked."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row19",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is not the monster he has been made out to be",
+          "attitude": "protective and balancing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has been unfairly painted as having all these faults and being a horrible monster"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Michal's view that Michael has been unfairly portrayed as a monster."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2322,
+      "attempts": 1,
+      "promptChars": 5273,
+      "inputTokens": 1427,
+      "cachedTokens": 128,
+      "outputTokens": 190,
+      "reasoningTokens": 0,
+      "costUsd": 0.000618468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3519,
+        "attempts": 1,
+        "promptChars": 3189,
+        "inputTokens": 802,
+        "cachedTokens": 0,
+        "outputTokens": 210,
+        "reasoningTokens": 0,
+        "costUsd": 0.003704,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

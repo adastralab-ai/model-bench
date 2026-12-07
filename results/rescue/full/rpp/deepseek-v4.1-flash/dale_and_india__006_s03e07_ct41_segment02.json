@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "dale_and_india/006_s03e07_ct41_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "006_s03e07_ct41_segment02__row33",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "withdraw_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "006_s03e07_ct41_segment02__row34",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "pursue_withdraw",
+        "withdraw_withdraw",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4894,
+      "attempts": 1,
+      "promptChars": 13367,
+      "inputTokens": 3661,
+      "cachedTokens": 768,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.001006908,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2000,
+      "attempts": 1,
+      "promptChars": 13651,
+      "inputTokens": 3753,
+      "cachedTokens": 3328,
+      "outputTokens": 137,
+      "reasoningTokens": 0,
+      "costUsd": 0.000311868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/004_s04e03_ct07_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row11",
+      "gold": {
+        "emotion": "feels defensive about being seen as cruel",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his defensiveness about how his intentions are perceived."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row15",
+      "gold": {
+        "emotion": "feels caught off guard by his sudden accusation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels confused and probing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Confusion fits, but probing describes her response rather than the surprise behind it."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row20",
+      "gold": {
+        "emotion": "feels exposed and ashamed while admitting the breach",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and confessional",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Guilt is close to shame, but the prediction misses how exposed she feels."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row26",
+      "gold": {
+        "emotion": "feels deeply betrayed and needs the reality of the trauma acknowledged",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the hurt but misses the specific sense of betrayal and need for acknowledgment."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row30",
+      "gold": {
+        "emotion": "feels love and connection overriding the past hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels warm and supportive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Warmth and support are close to loving connection, though the shift away from past hurt is missing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2324,
+      "attempts": 1,
+      "promptChars": 6632,
+      "inputTokens": 1986,
+      "cachedTokens": 128,
+      "outputTokens": 377,
+      "reasoningTokens": 0,
+      "costUsd": 0.001010568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6429,
+        "attempts": 1,
+        "promptChars": 3581,
+        "inputTokens": 988,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.005796,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

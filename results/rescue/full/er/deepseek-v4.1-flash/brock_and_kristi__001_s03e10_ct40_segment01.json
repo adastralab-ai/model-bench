@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/001_s03e10_ct40_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row7",
+      "gold": {
+        "emotion": "feels pressured, resentful of being pushed, and protective of his autonomy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and resolute",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his resistance and resolve to decide for himself, but misses his resentment at being pressured."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row9",
+      "gold": {
+        "emotion": "feels intensely lonely, desperate to be heard, and isolated in her experience",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lonely and deeply hurt",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her loneliness and hurt, but misses her desperation to be heard."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row12",
+      "gold": {
+        "emotion": "feels ungrounded and uncertain about the future of their relationship",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his uncertainty, though reflection is not the same as feeling ungrounded."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row17",
+      "gold": {
+        "emotion": "feels deeply frustrated and exhausted by having to rebuild their foundational identities so late",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and sad",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resentment overlaps with frustration, but sadness misses the exhaustion of having to rebuild."
+    },
+    {
+      "id": "brock_and_kristi/001_s03e10_ct40_segment01__row20",
+      "gold": {
+        "emotion": "feels profound grief and a sense of irreplaceable loss regarding her past",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels grieving and robbed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both her grief and her sense that part of her life was taken from her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2800,
+      "attempts": 1,
+      "promptChars": 7945,
+      "inputTokens": 2359,
+      "cachedTokens": 128,
+      "outputTokens": 378,
+      "reasoningTokens": 0,
+      "costUsd": 0.001123668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5639,
+        "attempts": 1,
+        "promptChars": 4323,
+        "inputTokens": 1183,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.006766,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

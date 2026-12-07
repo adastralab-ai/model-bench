@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/003_s03e02_ct78_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row1",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was initially resistant but eventually opened up to him",
+          "attitude": "fond and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was someone he was immediately and strongly attracted to, who initially rejected him but eventually connected with him in a meaningful, spontaneous way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's initial rejection and eventual openness to Josh."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row5",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was once her safe, calming haven, but that version feels lost",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was the first person who truly saw and understood her, and was a calming, kind, gentle presence who made her feel alive — but that version of him feels distant and far away now given the pain that followed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how safe and understood Molly once felt with Josh and how distant that now feels."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row13",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he destroyed her safety at her most vulnerable moment",
+          "attitude": "deeply resentful and traumatized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he betrayed her by having an inappropriate relationship with another woman while she was pregnant, causing her world to collapse at her most vulnerable moment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Josh's betrayal shattered Molly's sense of safety while she was pregnant."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row17",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his infidelity directly forced her to sacrifice another child, killing a part of her",
+          "attitude": "angry and shattered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she is intensely angry at him because his betrayal forced her into losing another child, leaving her feeling devastated and emotionally dead"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Molly's anger at Josh, her sense that his betrayal forced another loss, and the devastation that followed."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row23",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was entirely unavailable to hold space for her survival",
+          "attitude": "alienated and desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he failed to hold space for her within their marriage, leaving her so unsupported that she sought emotional support outside the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh's failure to hold space for Molly but softens the desperation of her need for support."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16191,
+      "attempts": 1,
+      "promptChars": 8738,
+      "inputTokens": 2563,
+      "cachedTokens": 0,
+      "outputTokens": 888,
+      "reasoningTokens": 0,
+      "costUsd": 0.021009,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6636,
+        "attempts": 1,
+        "promptChars": 6020,
+        "inputTokens": 1589,
+        "cachedTokens": 0,
+        "outputTokens": 479,
+        "reasoningTokens": 0,
+        "costUsd": 0.008761,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

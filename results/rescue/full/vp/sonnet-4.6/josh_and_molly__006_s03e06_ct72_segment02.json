@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/006_s03e06_ct72_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row4",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he might be avoiding deeper issues",
+          "attitude": "suspicious of the current harmony"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Therapist",
+          "viewpoint": "being in a really good place may be a way of avoiding or suppressing unresolved issues that still need to be examined"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the suspicion that harmony masks unresolved issues, but names the therapist rather than Josh as the target."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row9",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he uses her past mistakes as ammunition during conflict",
+          "attitude": "resentful and defensive toward his reactions"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is unpredictable and cannot be fully trusted to let go of past grievances — he may suddenly throw everything back at her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her fear that Josh will throw past mistakes back at her, though it emphasizes unpredictability over using them as ammunition."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row15",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he weaponizes her past mistakes during unrelated conflicts",
+          "attitude": "angry and unwilling to accept his dynamic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he repeatedly resurfaces her past wrongdoings during difficult moments, which she finds unacceptable and exhausting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Josh repeatedly bringing up her past mistakes and her refusal to accept it, but leaves implicit that the conflicts are unrelated."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row26",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is being dismissive of her frustration",
+          "attitude": "vigilant and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he is dismissive or contemptuous — he just rolled his eyes at her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies the eye roll as Josh being dismissive toward Molly."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row36",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she is fundamentally indifferent to his existence",
+          "attitude": "devastated by her perceived apathy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was not thinking about him during her infidelity, which he interprets as evidence that she did not care about him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Josh's conclusion that Molly does not care about him because she was not thinking of him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13058,
+      "attempts": 1,
+      "promptChars": 7187,
+      "inputTokens": 2218,
+      "cachedTokens": 0,
+      "outputTokens": 822,
+      "reasoningTokens": 0,
+      "costUsd": 0.018984,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8378,
+        "attempts": 1,
+        "promptChars": 4386,
+        "inputTokens": 1203,
+        "cachedTokens": 0,
+        "outputTokens": 495,
+        "reasoningTokens": 0,
+        "costUsd": 0.007956,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

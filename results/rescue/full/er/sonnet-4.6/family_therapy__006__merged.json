@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/006/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/006/merged__row21",
+      "gold": {
+        "emotion": "feels overwhelmed and unsure how to articulate his needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and self-doubting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures uncertainty but misses feeling overwhelmed and struggling to express his needs."
+    },
+    {
+      "id": "family_therapy/006/merged__row26",
+      "gold": {
+        "emotion": "feels burdened by being positioned as the cause of the problem",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uncertain and mildly defensive",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Defensiveness is related to feeling blamed, but the prediction misses the burden of being seen as the cause."
+    },
+    {
+      "id": "family_therapy/006/merged__row42",
+      "gold": {
+        "emotion": "feels guilty and conflicted about relying on her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and conflicted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Matches the guilt and conflict, though it leaves the source unstated."
+    },
+    {
+      "id": "family_therapy/006/merged__row52",
+      "gold": {
+        "emotion": "feels intuitive maternal concern for her withdrawn son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels worried and helplessly attuned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Worry and attunement capture her intuitive concern; helplessness is not central."
+    },
+    {
+      "id": "family_therapy/006/merged__row56",
+      "gold": {
+        "emotion": "feels easily provoked by familial sadness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful yet apprehensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Apprehension is loosely related, but cautious hope misses his sensitivity to family sadness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11870,
+      "attempts": 1,
+      "promptChars": 7015,
+      "inputTokens": 1957,
+      "cachedTokens": 0,
+      "outputTokens": 641,
+      "reasoningTokens": 0,
+      "costUsd": 0.015486,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4859,
+        "attempts": 1,
+        "promptChars": 3362,
+        "inputTokens": 881,
+        "cachedTokens": 0,
+        "outputTokens": 325,
+        "reasoningTokens": 0,
+        "costUsd": 0.005012,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

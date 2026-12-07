@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/004_s04e14_ct41_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he forces me into a parental role by not communicating",
+          "attitude": "resentful and burdened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he is evasive and gets upset instead of answering directly"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Kyle's lack of a direct answer but misses that it leaves Mondo feeling forced into a parental role."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row6",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he deliberately ruins positive moments with sullenness",
+          "attitude": "blaming and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "he shut down and is ruining the good mood with his problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Kyle shutting down and spoiling the mood, but not Mondo's sense that it was deliberate."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row24",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "your friends require me to work too hard to follow along",
+          "attitude": "exhausted and alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he wants Kyle to be dull and responsible and to back off from having fun"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Kyle's frustration at having to stop having fun, but misses how hard it is to follow conversations with Mondo's friends."
+    },
+    {
+      "id": "kyle_and_mondo/004_s04e14_ct41_segment04__row33",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "you will abandon me if I voice my needs",
+          "attitude": "fearful and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "he would turn away and walk away if Kyle said what he needed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Kyle's fear that Mondo would walk away if Kyle voiced his needs."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2876,
+      "attempts": 1,
+      "promptChars": 7507,
+      "inputTokens": 2207,
+      "cachedTokens": 128,
+      "outputTokens": 352,
+      "reasoningTokens": 0,
+      "costUsd": 0.001046868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5567,
+        "attempts": 1,
+        "promptChars": 4318,
+        "inputTokens": 1186,
+        "cachedTokens": 0,
+        "outputTokens": 409,
+        "reasoningTokens": 0,
+        "costUsd": 0.0070535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

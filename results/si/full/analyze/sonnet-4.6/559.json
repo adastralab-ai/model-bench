@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 559,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "结束对话，准备睡觉",
+    "原因": "聊天时间较晚，对方感到疲惫想休息",
+    "情绪态度": "平和友好，自然收尾",
+    "社交意图": "维持良好印象，为下次聊天留下好感",
+    "沟通策略": "温柔回应道晚安，留下余地",
+    "回复": "晚安，姐姐[/月亮]"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 0,
+    "情绪态度": 0,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析只看到表面的礼貌收尾，无依据地归因于时间晚和疲惫，忽略了对方反问、沉默后在追问下结束对话的退避信号，回复也延续了略显亲昵的称呼。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3391,
+      "attempts": 1,
+      "promptChars": 846,
+      "inputTokens": 887,
+      "cachedTokens": 0,
+      "outputTokens": 133,
+      "reasoningTokens": 0,
+      "costUsd": 0.004656,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6857,
+        "attempts": 1,
+        "promptChars": 1166,
+        "inputTokens": 885,
+        "cachedTokens": 0,
+        "outputTokens": 126,
+        "reasoningTokens": 0,
+        "costUsd": 0.00303,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

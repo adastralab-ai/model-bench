@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/003_s03e12_ct40_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row10",
+      "gold": {
+        "emotion": "feels pained remembering the breach",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally detached",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt captures the pain of recalling the breach; detachment is not in the gold."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row13",
+      "gold": {
+        "emotion": "feels empowered and autonomous despite guilt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty but powerful and defiant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the central mix of guilt and empowerment; defiance is a slight extra."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row16",
+      "gold": {
+        "emotion": "feels exhausted but compliant",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels guarded and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation suggests reluctant compliance, but guardedness misses the exhaustion."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row25",
+      "gold": {
+        "emotion": "feels oddly grateful for the rupture and deeply convicted about its meaning",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels self-justifying and proud",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Self-justification loosely echoes her conviction, but pride misses her unexpected gratitude."
+    },
+    {
+      "id": "brock_and_kristi/003_s03e12_ct40_segment01__row28",
+      "gold": {
+        "emotion": "feels paradoxically proud of having forced the system to change despite the damage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels defiant and proud",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the pride but misses the paradox of being proud of the change despite the damage."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9231,
+      "attempts": 1,
+      "promptChars": 7657,
+      "inputTokens": 2268,
+      "cachedTokens": 128,
+      "outputTokens": 1721,
+      "reasoningTokens": 1354,
+      "costUsd": 0.002707968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6675,
+        "attempts": 1,
+        "promptChars": 3519,
+        "inputTokens": 992,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005754,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

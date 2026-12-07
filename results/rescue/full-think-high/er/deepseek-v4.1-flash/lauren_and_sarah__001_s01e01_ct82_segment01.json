@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/001_s01e01_ct82_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row12",
+      "gold": {
+        "emotion": "feels profound fear of losing her identity right after securing it",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels scared and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures the fear and vulnerability but misses that she fears losing her newly secured identity."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row17",
+      "gold": {
+        "emotion": "feels exposed but understood in her panic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-critical",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 4
+      },
+      "note": "Guilt and self-criticism miss feeling exposed yet understood in her panic."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row21",
+      "gold": {
+        "emotion": "feels exhausted recalling the fight",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resignation overlaps with feeling worn down, but hurt is not the exhaustion she feels recalling the fight."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row27",
+      "gold": {
+        "emotion": "feels utterly abandoned and betrayed by the person she needed most",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels betrayed and desperate",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures betrayal directly, but desperation does not quite convey feeling abandoned."
+    },
+    {
+      "id": "lauren_and_sarah/001_s01e01_ct82_segment01__row36",
+      "gold": {
+        "emotion": "feels defensive and firm on her boundary regarding the baby",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures defensiveness, but feeling misunderstood misses her resolve to hold the boundary."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7881,
+      "attempts": 1,
+      "promptChars": 7328,
+      "inputTokens": 2136,
+      "cachedTokens": 128,
+      "outputTokens": 1591,
+      "reasoningTokens": 1226,
+      "costUsd": 0.002512368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7267,
+        "attempts": 1,
+        "promptChars": 3464,
+        "inputTokens": 957,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.005644,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 166,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "表达不确定，保持弹性",
+    "原因": "身体不舒服但还没决定要不要出门",
+    "情绪态度": "有些难受，态度随意轻松",
+    "社交意图": "情感维护，表达关心，推进约见",
+    "沟通策略": "表达关心同时给对方留余地",
+    "回复": "好，你好点了告诉我哈"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了身体不适和暂不决定的表层意思，却没点出对方既不想勉强答应出门、也不想把话说死的两难；回复自然体贴，但主要是被动等待对方更新。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4031,
+      "attempts": 1,
+      "promptChars": 751,
+      "inputTokens": 769,
+      "cachedTokens": 0,
+      "outputTokens": 124,
+      "reasoningTokens": 0,
+      "costUsd": 0.004167,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6754,
+        "attempts": 1,
+        "promptChars": 1083,
+        "inputTokens": 824,
+        "cachedTokens": 0,
+        "outputTokens": 201,
+        "reasoningTokens": 98,
+        "costUsd": 0.003658,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

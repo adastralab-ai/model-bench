@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/002_s04e17_ct04_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row1",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she hides her internal struggles",
+          "attitude": "observant but feeling left out of the loop"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has internal dialogues and goes through things he does not know are happening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that her struggles are private and Nick is unaware of them, though it does not explicitly say she hides them."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row7",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she is accurately describing her pattern",
+          "attitude": "supportive and aligned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "what she is going through is exactly what he is also going through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Nick's sense of shared experience but misses his explicit agreement that Katherine accurately describes her own pattern."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row19",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has successfully moved past that version of herself",
+          "attitude": "affirming and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "much of what she goes through is not wanting to be her past self"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Identifies her wish not to be her past self but misses Nick's belief that she has already moved past that version of herself."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row23",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he is kind and would have accepted her",
+          "attitude": "appreciative and trusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he would have been her friend, though she is unsure if he would have been attracted to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Her belief that he would have befriended her conveys acceptance, though his kindness is left implicit."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row26",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was very attractive even back then",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was very cute at that age, and she imagines the two of them together then"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Katherine's admiration for how attractive Nick was at that age."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7206,
+      "attempts": 1,
+      "promptChars": 7786,
+      "inputTokens": 2296,
+      "cachedTokens": 128,
+      "outputTokens": 1376,
+      "reasoningTokens": 930,
+      "costUsd": 0.002302368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14797,
+        "attempts": 1,
+        "promptChars": 4221,
+        "inputTokens": 1158,
+        "cachedTokens": 0,
+        "outputTokens": 495,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

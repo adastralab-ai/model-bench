@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/006_s03e08_ct19_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row6",
+      "gold": {
+        "emotion": "feels validated but still upset",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels lonely and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Frustration captures the lingering upset, but the prediction misses feeling validated."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row8",
+      "gold": {
+        "emotion": "feels misunderstood, thinks he was being playful",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling misunderstood, but misses that he saw his wink as playful."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row11",
+      "gold": {
+        "emotion": "feels vulnerable, letting go of past hurt temporarily",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels remorseful and vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures vulnerability, but remorse differs from temporarily letting go of hurt."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row12",
+      "gold": {
+        "emotion": "feels disappointed that her vulnerable effort wasn't matched",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels disappointed and unreciprocated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her disappointment that her effort to connect wasn't reciprocated."
+    },
+    {
+      "id": "ping_and_will/006_s03e08_ct19_segment06__row14",
+      "gold": {
+        "emotion": "feels defensive, rejecting the reframe out of frustration",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels annoyed and invalidated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Annoyance captures the frustration, but feeling invalidated doesn't fully capture her defensive pushback."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5906,
+      "attempts": 1,
+      "promptChars": 7895,
+      "inputTokens": 2331,
+      "cachedTokens": 128,
+      "outputTokens": 1202,
+      "reasoningTokens": 846,
+      "costUsd": 0.002104068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9584,
+        "attempts": 1,
+        "promptChars": 3578,
+        "inputTokens": 974,
+        "cachedTokens": 0,
+        "outputTokens": 360,
+        "reasoningTokens": 0,
+        "costUsd": 0.005548,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

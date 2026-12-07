@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/005_s01e07_ct10_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes she is being unreasonable about his obligations",
+          "attitude": "frustrated and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she gets angry and challenges him whenever he does something for anyone else, as if he has no right to do it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his view that she unreasonably objects when he does something for others."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "views his actions as proof that she is at the bottom of his priority list",
+          "attitude": "resentful and challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he will not make an effort for her but will get up and go for a coworker's funeral, so she questions why that person matters"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The contrast in effort conveys that she feels deprioritized, though not explicitly last."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row17",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "believes he repeatedly commits offenses he claims to regret",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he does exactly what he apologizes for, so the apology is like another punch"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that he repeats the behavior he apologizes for."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row28",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes he is causing her pain by failing to fix things",
+          "attitude": "guilty and retreating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she has a need he cannot fulfill, which makes him feel inadequate and worthless"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his sense that he cannot meet her need, but focuses on his inadequacy rather than the pain he believes he causes her."
+    },
+    {
+      "id": "desean_and_elaine/005_s01e07_ct10_segment04__row38",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "cannot separate his present actions from a long history of disappointments",
+          "attitude": "grievance-holding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he repeatedly failed to keep his word, and she mentally replays those broken promises"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her replaying past broken promises, though it leaves implicit how they shape her view of his present actions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15783,
+      "attempts": 1,
+      "promptChars": 9061,
+      "inputTokens": 2706,
+      "cachedTokens": 128,
+      "outputTokens": 2552,
+      "reasoningTokens": 2059,
+      "costUsd": 0.003836568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13931,
+        "attempts": 1,
+        "promptChars": 5282,
+        "inputTokens": 1461,
+        "cachedTokens": 0,
+        "outputTokens": 496,
+        "reasoningTokens": 0,
+        "costUsd": 0.008611,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

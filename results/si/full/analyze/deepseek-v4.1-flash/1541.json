@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1541,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方在享受被追问的暧昧感，故意卖关子保持神秘和主动权",
+    "原因": "用户连续追问市场位置，对方觉得被关注但不想轻易透露，用偷笑和拒绝来调情",
+    "情绪态度": "轻松俏皮，带点得意和撒娇，态度是享受互动但保持距离",
+    "社交意图": "情感维护，保持暧昧张力，不急于推进",
+    "沟通策略": "化解追问的尴尬，用轻松调侃接住对方的卖关子，不再逼问",
+    "回复": "行吧，神秘买家"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "把对方的退让读成了故意调情，低估了“问那么清楚”可能表达的边界感，也没考虑“不一定”可能是说买菜地点不固定；回复虽停止了追问，但偏向收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2000,
+      "attempts": 1,
+      "promptChars": 869,
+      "inputTokens": 541,
+      "cachedTokens": 256,
+      "outputTokens": 122,
+      "reasoningTokens": 0,
+      "costUsd": 0.000116718,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5827,
+        "attempts": 1,
+        "promptChars": 1279,
+        "inputTokens": 973,
+        "cachedTokens": 0,
+        "outputTokens": 214,
+        "reasoningTokens": 99,
+        "costUsd": 0.004086,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

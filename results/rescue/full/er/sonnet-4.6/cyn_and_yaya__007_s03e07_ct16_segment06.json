@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/007_s03e07_ct16_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row16",
+      "gold": {
+        "emotion": "feels deeply relaxed and soothed by the memory",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warmly nostalgic and peacefully content",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Peaceful contentment closely matches feeling soothed by the memory."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row22",
+      "gold": {
+        "emotion": "feels satisfied with her own effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly proud and reassured",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Pride is close to satisfaction with her own effort; reassurance is less central."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row26",
+      "gold": {
+        "emotion": "feels empathetic and wants to alleviate Cyn's self-blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and slightly pressured",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Yaya wants to ease Cyn's pressure rather than feeling pressured herself."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row31",
+      "gold": {
+        "emotion": "feels a sobering realization about her lifelong pattern",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels quietly resigned and emotionally detached",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Resignation shares the sober tone, but detachment misses the personal realization."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row45",
+      "gold": {
+        "emotion": "feels deeply connected, happy, and slightly shy",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels playfully lighthearted and gently pleased",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Captures happiness but misses the sense of connection and slight shyness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12045,
+      "attempts": 1,
+      "promptChars": 6684,
+      "inputTokens": 2117,
+      "cachedTokens": 0,
+      "outputTokens": 656,
+      "reasoningTokens": 0,
+      "costUsd": 0.016191,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6755,
+        "attempts": 1,
+        "promptChars": 3164,
+        "inputTokens": 902,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.005414,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

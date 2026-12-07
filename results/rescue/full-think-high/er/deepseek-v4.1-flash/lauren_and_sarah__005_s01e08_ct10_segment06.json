@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/005_s01e08_ct10_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row13",
+      "gold": {
+        "emotion": "feels unfairly judged overall, triggering immediate defensiveness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the defensiveness but misses the feeling of being unfairly judged."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row16",
+      "gold": {
+        "emotion": "feels validated in her anger but impatient",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insistent and concerned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Insistence hints at impatience, but concern misses the sense of vindication in her anger."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row24",
+      "gold": {
+        "emotion": "feels fundamentally deficient and incapable of meeting expectations",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels inadequate and ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Inadequacy closely matches feeling deficient, though the prediction leaves out the sense that she cannot meet expectations."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row28",
+      "gold": {
+        "emotion": "feels an aching sense of exhausted effort",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unappreciated and hurt",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Hurt captures the ache, but feeling unappreciated shifts the focus away from exhaustion after trying hard."
+    },
+    {
+      "id": "lauren_and_sarah/005_s01e08_ct10_segment06__row33",
+      "gold": {
+        "emotion": "feels exhausted, unappreciated, and deeply hurt by constant criticism despite maximum effort",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resentful and unappreciated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling unappreciated, but resentment misses much of the hurt and exhaustion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5420,
+      "attempts": 1,
+      "promptChars": 6347,
+      "inputTokens": 1939,
+      "cachedTokens": 128,
+      "outputTokens": 1052,
+      "reasoningTokens": 694,
+      "costUsd": 0.001806468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10605,
+        "attempts": 1,
+        "promptChars": 3503,
+        "inputTokens": 968,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.005776,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

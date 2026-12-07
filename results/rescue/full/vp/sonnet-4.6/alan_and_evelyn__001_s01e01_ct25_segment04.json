@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/001_s01e01_ct25_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row2",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is perpetually dissatisfied and impossible to please",
+          "attitude": "blaming and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is never happy and always has something to complain about"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's view that Evelyn is never satisfied and always finds something wrong."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row6",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he misrepresents the root of the problem to avoid his own flaws",
+          "attitude": "guarded and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "his claim that she is simply unhappy is a deflection; her unhappiness has a legitimate cause rooted in his behavior"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's view that Alan deflects attention from his own behavior by blaming her unhappiness."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row7",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is deeply inconsistent and unreliable",
+          "attitude": "disappointed and mistrustful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he consistently says one thing and does another, which is the foundation of her unhappiness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The repeated mismatch between Alan's words and actions captures the pattern Evelyn sees as unreliable."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row8",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he fundamentally lacks integrity in their relationship",
+          "attitude": "condemnatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he habitually says one thing and does another in their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the relationship-specific pattern, though it is less explicit about the judgment that Alan lacks integrity."
+    },
+    {
+      "id": "alan_and_evelyn/001_s01e01_ct25_segment04__row9",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is unwilling to put in the effort and is fundamentally lost",
+          "attitude": "resigned and doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he does not genuinely want to change or improve things, and is confused about what he wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Alan's perceived unwillingness to change and his uncertainty about what he wants."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11983,
+      "attempts": 1,
+      "promptChars": 6765,
+      "inputTokens": 2086,
+      "cachedTokens": 0,
+      "outputTokens": 767,
+      "reasoningTokens": 0,
+      "costUsd": 0.017763,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7990,
+        "attempts": 1,
+        "promptChars": 4168,
+        "inputTokens": 1172,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077285,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

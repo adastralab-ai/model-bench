@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/008_s03e17_ct40_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row2",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he unfairly dismisses her entire self and history when he is angry",
+          "attitude": "wounded and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he remains deeply angry at her despite knowing everything about her, and her full self means nothing to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her sense that his anger makes everything he knows about her count for nothing."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row6",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his fear and need for safety is actually a regressive desire for patriarchal control",
+          "attitude": "dismissive and intellectualizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wants to revert to a patriarchal order where men control women, is scared because she subverted that order, and instead of growing beyond it he regresses"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her view that fear drives him back toward patriarchal control."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row15",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his desire for a completely safe relationship is an unrealistic illusion",
+          "attitude": "contemptuous and dismissing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is chasing an unrealistic, non-existent idea of partnership — a mirage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the mirage, but leaves out that complete safety is what makes the partnership unrealistic."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row49",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his language echoes the patriarchal figures she is fighting against",
+          "attitude": "alienated and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his voice and values echo her grandfather's rigid, commitment-above-all worldview, prioritizing commitment over love, compassion, and forgiveness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the echo of her grandfather's worldview but leaves the broader patriarchal association implicit."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row68",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she ceases to see him as an individual and projects the church's oppression onto his basic needs",
+          "attitude": "unseen and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she does not hear him as an individual — she filters his words through historical baggage (church, patriarchy, family) so that his opinions stop being about him and become about broader systemic issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his sense that she hears him as a stand-in for oppressive institutions rather than as an individual."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15419,
+      "attempts": 1,
+      "promptChars": 8289,
+      "inputTokens": 2507,
+      "cachedTokens": 0,
+      "outputTokens": 916,
+      "reasoningTokens": 0,
+      "costUsd": 0.021261,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6436,
+        "attempts": 1,
+        "promptChars": 5183,
+        "inputTokens": 1399,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.008326,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

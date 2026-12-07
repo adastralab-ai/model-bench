@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "kyle_and_mondo/006_s04e18_ct36_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row2",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views their relationship as having a solid foundational history",
+          "attitude": "appreciative and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Therapist",
+          "viewpoint": "therapy has been beneficial and has made him feel more grounded and confident"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Focuses on therapy gains rather than Kyle's view that his relationship with Mondo was already solid."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row4",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views them as capable of building a stronger mutual understanding",
+          "attitude": "hopeful and united"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Therapist",
+          "viewpoint": "the therapy sessions have enabled a healthy exchange and balance between him and Kyle, giving him hope they can better understand each other"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Mondo's hope for stronger mutual understanding but targets the therapist instead of Kyle."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row5",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "acknowledges profound positive growth in his partner",
+          "attitude": "deeply appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "Kyle has grown into a much more responsible person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Mondo's appreciation of Kyle's growth, specifically his increased responsibility."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row8",
+      "gold": [
+        {
+          "source": "Mondo",
+          "target": "Kyle",
+          "viewpoint": "views their dynamic as a playful, innocent connection between their inner children",
+          "attitude": "deeply loving and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mondo",
+          "target": "Therapist",
+          "viewpoint": "the Therapist's observation resonates deeply, as it connects to the shared inner-child concept Mondo and Kyle already use in their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Recognizes the shared inner-child theme but misses the playful connection and targets the therapist instead of Kyle."
+    },
+    {
+      "id": "kyle_and_mondo/006_s04e18_ct36_segment07__row16",
+      "gold": [
+        {
+          "source": "Kyle",
+          "target": "Mondo",
+          "viewpoint": "views partner as his ultimate refuge from a lonely world",
+          "attitude": "immensely grateful and dependent"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kyle",
+          "target": "Therapist",
+          "viewpoint": "the Therapist's framing of them as two lost children who found each other resonates as deeply true and emotionally significant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the image of two lost children finding each other but misses that Kyle sees Mondo as a refuge from loneliness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12897,
+      "attempts": 1,
+      "promptChars": 7843,
+      "inputTokens": 2326,
+      "cachedTokens": 0,
+      "outputTokens": 774,
+      "reasoningTokens": 0,
+      "costUsd": 0.018588,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8090,
+        "attempts": 1,
+        "promptChars": 4518,
+        "inputTokens": 1221,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.007951,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

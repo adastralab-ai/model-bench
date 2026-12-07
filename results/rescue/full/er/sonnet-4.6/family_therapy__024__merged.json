@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/024/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/024/merged__row11",
+      "gold": {
+        "emotion": "feels a deep yearning for peaceful connection and simple partnership",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exhausted and longing for peace",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the longing for peace, but misses the desire for connection and partnership."
+    },
+    {
+      "id": "family_therapy/024/merged__row17",
+      "gold": {
+        "emotion": "feels willing to try adjusting his defensive reactions",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive yet cautiously self-reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-reflection fits, but the gold emphasizes willingness to change rather than feeling defensive."
+    },
+    {
+      "id": "family_therapy/024/merged__row22",
+      "gold": {
+        "emotion": "feels helpless and emotionally drained by the repetitive cycle",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly defeated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Resignation and defeat closely match helplessness, though emotional exhaustion is less explicit."
+    },
+    {
+      "id": "family_therapy/024/merged__row28",
+      "gold": {
+        "emotion": "feels frustrated that his withdrawal makes things worse, but anxious about engaging",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted and mildly self-doubting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures ambivalence and doubt, but misses the frustration with withdrawing and the anxiety about engaging."
+    },
+    {
+      "id": "family_therapy/024/merged__row32",
+      "gold": {
+        "emotion": "feels convinced that their marital discord undermines their parenting",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hopeful yet burdened by responsibility",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Responsibility loosely fits the parenting concern, but hopefulness misses her conviction that discord undermines their teamwork."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11843,
+      "attempts": 1,
+      "promptChars": 8689,
+      "inputTokens": 2300,
+      "cachedTokens": 0,
+      "outputTokens": 577,
+      "reasoningTokens": 0,
+      "costUsd": 0.015555,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6873,
+        "attempts": 1,
+        "promptChars": 4538,
+        "inputTokens": 1109,
+        "cachedTokens": 0,
+        "outputTokens": 330,
+        "reasoningTokens": 0,
+        "costUsd": 0.006071,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

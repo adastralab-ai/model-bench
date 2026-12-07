@@ -1,0 +1,96 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/009_s04e09_ct34_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row11",
+      "gold": {
+        "emotion": "feels accepting of their primary bond",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reassuring and self-aware, slightly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Reassurance fits her tone, but the prediction misses her acceptance of their primary bond."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row12",
+      "gold": {
+        "emotion": "feels relieved and safe",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels safe and emotionally held",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling safe and emotionally held closely matches the gold, though relief is implicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/009_s04e09_ct34_segment04__row17",
+      "gold": {
+        "emotion": "feels confused and disappointed by mixed signals",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and distrustful, cautiously vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Hurt overlaps with disappointment, but distrust does not capture her confusion about what to expect."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2213,
+      "attempts": 1,
+      "promptChars": 5834,
+      "inputTokens": 1671,
+      "cachedTokens": 128,
+      "outputTokens": 257,
+      "reasoningTokens": 0,
+      "costUsd": 0.000772068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3991,
+        "attempts": 1,
+        "promptChars": 2539,
+        "inputTokens": 693,
+        "cachedTokens": 0,
+        "outputTokens": 248,
+        "reasoningTokens": 0,
+        "costUsd": 0.003866,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

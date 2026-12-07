@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/003_s04e13_ct21_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row2",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is happy with the choices that made my life harder",
+          "attitude": "feels profoundly separated from her experience"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she has a different, happier experience of their lives than he does"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast in happiness but omits the shared choices that made Boris's life harder."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row14",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He assumes I am incapable of understanding or changing",
+          "attitude": "feels unfairly written off and dismissed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he assumes she cannot understand or change and cannot give him what he wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Jessica's view that Boris assumes she cannot understand or change."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row36",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She merely tolerates and resents my distress rather than receiving it",
+          "attitude": "feels dismissed and like a burden"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she grits her teeth through the times he brings this up"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The teeth-gritting metaphor conveys reluctant tolerance, though the lack of emotional receptiveness remains implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1633,
+      "attempts": 1,
+      "promptChars": 4629,
+      "inputTokens": 1306,
+      "cachedTokens": 128,
+      "outputTokens": 261,
+      "reasoningTokens": 0,
+      "costUsd": 0.000667368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4541,
+        "attempts": 1,
+        "promptChars": 3080,
+        "inputTokens": 832,
+        "cachedTokens": 0,
+        "outputTokens": 305,
+        "reasoningTokens": 0,
+        "costUsd": 0.004714,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

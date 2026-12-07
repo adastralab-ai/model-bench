@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row1",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she dismisses his contributions",
+          "attitude": "resentful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she asks for help a lot but treats him as though he doesn't help her with anything"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's belief that Erica treats his help as if it doesn't count."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "sees her prioritizing an uncaring career over her family",
+          "attitude": "critical and deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she prioritizes work as though her job cares about her, which he cannot understand"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Sean's criticism that Erica prioritizes a job that doesn't care about her, but leaves out that she chooses it over family."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2229,
+      "attempts": 1,
+      "promptChars": 3538,
+      "inputTokens": 972,
+      "cachedTokens": 128,
+      "outputTokens": 206,
+      "reasoningTokens": 0,
+      "costUsd": 0.000501168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4367,
+        "attempts": 1,
+        "promptChars": 2338,
+        "inputTokens": 643,
+        "cachedTokens": 0,
+        "outputTokens": 221,
+        "reasoningTokens": 0,
+        "costUsd": 0.003496,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

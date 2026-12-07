@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/006_s02e05_ct06_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "views her response as unnecessarily dismissive",
+          "attitude": "frustrated and bewildered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she responds dismissively and negatively to his offer to go out to dinner"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's view that her response was dismissive."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row3",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes her resistance makes trying not worth the effort",
+          "attitude": "resigned and withdrawn"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her response shut him down and made him not want to go anymore"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his withdrawal, though it leaves implicit that trying no longer felt worth the effort."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row5",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "secretly appreciated his effort to do something special",
+          "attitude": "appreciative but guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he was offering her something special by wanting to take her out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Recognizes that she saw his offer as special, but omits that she hid her appreciation."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row13",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes and values his desire for them to spend quality time together",
+          "attitude": "empathetic and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "it is important to him for them to go out and spend time together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her recognition that time together matters to him, with less emphasis on her valuing that desire."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row19",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "deeply regrets being the source of his feelings of rejection",
+          "attitude": "protective and remorseful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she does not want to make him feel rejected or unwanted"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her concern about making him feel rejected, but not her remorse for having done so."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2838,
+      "attempts": 1,
+      "promptChars": 6576,
+      "inputTokens": 1989,
+      "cachedTokens": 128,
+      "outputTokens": 450,
+      "reasoningTokens": 0,
+      "costUsd": 0.001099068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8865,
+        "attempts": 1,
+        "promptChars": 4465,
+        "inputTokens": 1272,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080085,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/007_s02e07_ct13_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row7",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "believes she acts similarly to her mother toward him",
+          "attitude": "teasingly critical but accepting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she does that to me a little—tells me things I have to do"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the behavior Michael sees in Michal but leaves the comparison to her mother implicit."
+    },
+    {
+      "id": "michael_and_michal/007_s02e07_ct13_segment07__row9",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "believes her behavior is manageable and acceptable",
+          "attitude": "forgiving and affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she does that often and I just live with/tolerate it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he can live with her behavior, but adds unsupported frequency and sounds more resigned than accepting."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4824,
+      "attempts": 1,
+      "promptChars": 4264,
+      "inputTokens": 1252,
+      "cachedTokens": 128,
+      "outputTokens": 776,
+      "reasoningTokens": 567,
+      "costUsd": 0.001269168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6804,
+        "attempts": 1,
+        "promptChars": 2068,
+        "inputTokens": 583,
+        "cachedTokens": 0,
+        "outputTokens": 220,
+        "reasoningTokens": 0,
+        "costUsd": 0.003366,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

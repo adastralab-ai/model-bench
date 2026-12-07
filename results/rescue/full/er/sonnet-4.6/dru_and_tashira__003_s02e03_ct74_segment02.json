@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/003_s02e03_ct74_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row11",
+      "gold": {
+        "emotion": "feels guilty but resolved in her lack of physical attraction",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels ashamed and uncomfortable admitting her lack of attraction",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Shame and discomfort overlap with guilt, but the prediction misses her resolve."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row16",
+      "gold": {
+        "emotion": "feels exposed but willing to admit her detachment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cornered and quietly resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling cornered partly captures exposure, but resignation misses her willingness to admit detachment."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row24",
+      "gold": {
+        "emotion": "feels torn between her reliance on his support and her fear of commitment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and quietly fearful about commitment",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her conflict and fear of commitment, but leaves out her reliance on his support."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row28",
+      "gold": {
+        "emotion": "momentarily shifts into a practical caretaking mode",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels relieved and emotionally withdrawn from the session",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "She shifts to practical caregiving; relief and emotional withdrawal are not supported."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row33",
+      "gold": {
+        "emotion": "feels helpless, overwhelmed, and unsure of her own capacity to change",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally exhausted and doubtful about her own capacity",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures her self-doubt, though exhaustion is not quite the same as feeling overwhelmed and helpless."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14629,
+      "attempts": 1,
+      "promptChars": 7844,
+      "inputTokens": 2398,
+      "cachedTokens": 0,
+      "outputTokens": 726,
+      "reasoningTokens": 0,
+      "costUsd": 0.018084,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7849,
+        "attempts": 1,
+        "promptChars": 3717,
+        "inputTokens": 1033,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.006391,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

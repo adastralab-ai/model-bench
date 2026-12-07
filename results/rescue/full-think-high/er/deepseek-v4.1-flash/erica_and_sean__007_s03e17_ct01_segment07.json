@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row8",
+      "gold": {
+        "emotion": "feels unsettled by the parallel",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels anxious and unsettled",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her unease at recognizing the parallel."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row10",
+      "gold": {
+        "emotion": "feels deep unresolved grief and a sense of abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels grief-stricken and bitter",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the grief, but bitterness does not convey his sense of abandonment."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": {
+        "emotion": "feels a painful overlap between his wife's choices and his mother's abandonment",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Picks up his frustration but misses the pain of reliving his mother's abandonment."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row17",
+      "gold": {
+        "emotion": "feels empathetic towards him but defensive and confused about how to balance success and family",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sympathetic and confused",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her sympathy and confusion but misses her defensiveness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3771,
+      "attempts": 1,
+      "promptChars": 6728,
+      "inputTokens": 1945,
+      "cachedTokens": 128,
+      "outputTokens": 707,
+      "reasoningTokens": 415,
+      "costUsd": 0.001394268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5401,
+        "attempts": 1,
+        "promptChars": 3339,
+        "inputTokens": 902,
+        "cachedTokens": 0,
+        "outputTokens": 292,
+        "reasoningTokens": 0,
+        "costUsd": 0.004724,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

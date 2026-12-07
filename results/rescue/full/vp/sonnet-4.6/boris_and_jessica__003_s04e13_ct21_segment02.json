@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/003_s04e13_ct21_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row2",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She is happy with the choices that made my life harder",
+          "attitude": "feels profoundly separated from her experience"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Therapist",
+          "viewpoint": "Jessica experiences their shared life positively while he is unhappy, and their choices have made his life much harder"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the contrast in their experiences, but the target is Jessica, not the Therapist."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row14",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "He assumes I am incapable of understanding or changing",
+          "attitude": "feels unfairly written off and dismissed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Therapist",
+          "viewpoint": "Boris assumes she cannot understand him, cannot change, and cannot give him what he needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Accurately captures what Jessica thinks Boris assumes, but the target is Boris, not the Therapist."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row36",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "She merely tolerates and resents my distress rather than receiving it",
+          "attitude": "feels dismissed and like a burden"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she tolerates his emotional struggles only reluctantly, gritting her teeth rather than genuinely engaging, which leaves him feeling alone"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing and a near-exact match for reluctant tolerance rather than genuine engagement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8444,
+      "attempts": 1,
+      "promptChars": 4629,
+      "inputTokens": 1296,
+      "cachedTokens": 0,
+      "outputTokens": 488,
+      "reasoningTokens": 0,
+      "costUsd": 0.011208,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5622,
+        "attempts": 1,
+        "promptChars": 3232,
+        "inputTokens": 857,
+        "cachedTokens": 0,
+        "outputTokens": 306,
+        "reasoningTokens": 0,
+        "costUsd": 0.004774,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/008_s01e09_ct04_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row5",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "credits her for introducing a positive habit",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is the one who introduced him to meditation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly credits Evelyn with introducing him to meditation."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row16",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "realizes he has not been giving her a fair chance to succeed",
+          "attitude": "regretful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "he has been too standoffish to give her a fair opportunity, which is his own fault not hers"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's realization that his standoffishness has kept him from giving Evelyn a fair chance."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row18",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "sees him making an active effort to be more receptive",
+          "attitude": "appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has positively changed since last week by becoming more open and willing to listen, though he was unaware of this shift himself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's positive assessment that Alan has become more open to listening."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row21",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "recognizes that her defensive memory recall increases his stress",
+          "attitude": "empathic and self-accountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "her own pattern of citing past trust violations was unknowingly triggering more stress in Alan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's recognition that revisiting past trust violations was adding to Alan's stress."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row22",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "wants to cautiously rebuild and stop hurting the relationship",
+          "attitude": "protective and committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "he wants to move forward with her carefully and avoid making rash decisions about their relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's wish to move forward cautiously and avoid further rash decisions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13220,
+      "attempts": 1,
+      "promptChars": 8849,
+      "inputTokens": 2688,
+      "cachedTokens": 0,
+      "outputTokens": 783,
+      "reasoningTokens": 0,
+      "costUsd": 0.019809,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10053,
+        "attempts": 1,
+        "promptChars": 4549,
+        "inputTokens": 1253,
+        "cachedTokens": 0,
+        "outputTokens": 467,
+        "reasoningTokens": 0,
+        "costUsd": 0.007801,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

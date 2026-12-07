@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 812,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "婉拒换照片，用调侃化解尴尬并保持距离",
+    "原因": "刚认识且聊天略尬，对方不愿过早暴露隐私",
+    "情绪态度": "轻松戏谑，略敷衍但不想撕破脸",
+    "社交意图": "情感维护，尊重边界并保持轻松互动",
+    "沟通策略": "顺着玩笑接梗，不纠缠照片，转向轻松氛围",
+    "回复": "哈哈，那我默认捡到宝了"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因未结合对方明确拒绝后用户仍继续调侃的过程，回复也延续了“默认”的梗，没有自然转开话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3755,
+      "attempts": 1,
+      "promptChars": 865,
+      "inputTokens": 568,
+      "cachedTokens": 256,
+      "outputTokens": 497,
+      "reasoningTokens": 398,
+      "costUsd": 0.000345768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7786,
+        "attempts": 1,
+        "promptChars": 1226,
+        "inputTokens": 947,
+        "cachedTokens": 0,
+        "outputTokens": 189,
+        "reasoningTokens": 86,
+        "costUsd": 0.003784,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

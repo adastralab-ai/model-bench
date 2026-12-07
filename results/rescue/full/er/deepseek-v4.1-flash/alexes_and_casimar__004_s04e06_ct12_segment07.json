@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row13",
+      "gold": {
+        "emotion": "feels unappreciated despite his willingness to adapt and accommodate",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-critical and confused about rejection",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Rejection is related, but self-criticism misses feeling unappreciated for accommodating his partner."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row20",
+      "gold": {
+        "emotion": "feels heavy guilt and remorse",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and exposed admitting betrayal",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt, though feeling exposed is not the same as remorse."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row25",
+      "gold": {
+        "emotion": "feels deeply distressed by the loss of control and the prolonged physical distance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels remorseful and helpless about repeated betrayal",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Helplessness captures the loss of control, but the distress over prolonged physical distance is missing."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row29",
+      "gold": {
+        "emotion": "feels a strong, persisting desire and love for his partner despite the trauma barrier",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels reassured but anxious about attraction and fear",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Mentions attraction but centers anxiety and reassurance rather than enduring desire and love."
+    },
+    {
+      "id": "alexes_and_casimar/004_s04e06_ct12_segment07__row36",
+      "gold": {
+        "emotion": "feels exhausted and overwhelmed by the complexity of their shared issues",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels weighed down and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling weighed down is close to exhaustion and overwhelm, though resignation is less clearly supported."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2515,
+      "attempts": 1,
+      "promptChars": 7000,
+      "inputTokens": 2096,
+      "cachedTokens": 128,
+      "outputTokens": 383,
+      "reasoningTokens": 0,
+      "costUsd": 0.001050768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5958,
+        "attempts": 1,
+        "promptChars": 3695,
+        "inputTokens": 998,
+        "cachedTokens": 0,
+        "outputTokens": 382,
+        "reasoningTokens": 0,
+        "costUsd": 0.005816,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

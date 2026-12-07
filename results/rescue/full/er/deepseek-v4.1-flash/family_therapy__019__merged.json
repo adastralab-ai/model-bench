@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/019/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/019/merged__row9",
+      "gold": {
+        "emotion": "feels irritated and tired of the continuous lying",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels irritated and exasperated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Irritation and exasperation capture her frustration with the repeated lying."
+    },
+    {
+      "id": "family_therapy/019/merged__row11",
+      "gold": {
+        "emotion": "feels comfortable with his peripheral disciplinary role",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "feels detached and mildly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Detachment hints at his limited involvement, but defensiveness misses his comfort with that role."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2054,
+      "attempts": 1,
+      "promptChars": 4007,
+      "inputTokens": 1099,
+      "cachedTokens": 128,
+      "outputTokens": 137,
+      "reasoningTokens": 0,
+      "costUsd": 0.000456468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3965,
+        "attempts": 1,
+        "promptChars": 2221,
+        "inputTokens": 555,
+        "cachedTokens": 0,
+        "outputTokens": 147,
+        "reasoningTokens": 0,
+        "costUsd": 0.00258,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

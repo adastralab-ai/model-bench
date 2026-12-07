@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/003_s04e14_ct20_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row7",
+      "gold": {
+        "emotion": "feels bewildered by Kyle's delayed revelation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exasperated and confused",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Confusion closely matches bewilderment; exasperation fits the reaction."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row14",
+      "gold": {
+        "emotion": "feels a need to defend his silence as cooperative turn-taking",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and put on the spot",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the urge to defend his silence, though not his intent to take turns."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row16",
+      "gold": {
+        "emotion": "feels deeply resentful of the hearing environment and protective of his rare joy",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Frustration overlaps with resentment, but misses what he resents and the joy he wants to protect."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row17",
+      "gold": {
+        "emotion": "feels exhausted and marginalized by constant accommodation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Anger and resentment are related reactions, but miss the exhaustion and sense of exclusion."
+    },
+    {
+      "id": "kyle_and_mondo/003_s04e14_ct20_segment01__row20",
+      "gold": {
+        "emotion": "feels relieved and validated after successfully expressing himself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Resignation and defensiveness miss the relief and validation of finally being heard."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10072,
+      "attempts": 1,
+      "promptChars": 9013,
+      "inputTokens": 2649,
+      "cachedTokens": 128,
+      "outputTokens": 1961,
+      "reasoningTokens": 1595,
+      "costUsd": 0.003110268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10874,
+        "attempts": 1,
+        "promptChars": 4097,
+        "inputTokens": 1092,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

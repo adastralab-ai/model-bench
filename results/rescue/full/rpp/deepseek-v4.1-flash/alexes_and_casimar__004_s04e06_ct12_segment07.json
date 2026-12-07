@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "004_s04e06_ct12_segment07__row37",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "withdraw_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2306,
+      "attempts": 1,
+      "promptChars": 13068,
+      "inputTokens": 3703,
+      "cachedTokens": 768,
+      "outputTokens": 116,
+      "reasoningTokens": 0,
+      "costUsd": 0.001024308,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

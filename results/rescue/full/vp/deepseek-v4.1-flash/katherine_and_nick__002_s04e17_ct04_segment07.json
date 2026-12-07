@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/002_s04e17_ct04_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row1",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she hides her internal struggles",
+          "attitude": "observant but feeling left out of the loop"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has internal dialogues and goes through things he doesn't know are happening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her private struggles and his lack of awareness, without explicitly saying she hides them."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row7",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she is accurately describing her pattern",
+          "attitude": "supportive and aligned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she is dealing with exactly what he described and he relates to it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his agreement about her pattern, though it does not clearly credit her with describing it."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row19",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has successfully moved past that version of herself",
+          "attitude": "affirming and protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "much of what she goes through is not wanting to be her past self"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures her wish not to be her past self, but misses his belief that she has already moved past it."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row23",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he is kind and would have accepted her",
+          "attitude": "appreciative and trusting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he would have been her friend but she is unsure he would have been attracted to her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "His willingness to be her friend conveys the core idea that he would have accepted her."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row26",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was very attractive even back then",
+          "attitude": "admiring"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he was so cute at that age"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Being so cute at that age closely matches being very attractive back then."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2623,
+      "attempts": 1,
+      "promptChars": 7786,
+      "inputTokens": 2272,
+      "cachedTokens": 128,
+      "outputTokens": 389,
+      "reasoningTokens": 0,
+      "costUsd": 0.001110768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8055,
+        "attempts": 1,
+        "promptChars": 4163,
+        "inputTokens": 1144,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0076585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

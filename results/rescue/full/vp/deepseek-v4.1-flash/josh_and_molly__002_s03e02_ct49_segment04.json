@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/002_s03e02_ct49_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row4",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "believes he failed to be present for her during her suffering",
+          "attitude": "feels remorseful and ashamed toward his past behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "her feelings were unattainable for him and he couldn't share in her suffering"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures his inability to share her suffering, but not his belief that he failed to be there for her."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row7",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "views his actions as an ultimate betrayal during a highly vulnerable time",
+          "attitude": "holds deep resentment and unresolved hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he had an inappropriate relationship with someone else while she was pregnant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies the inappropriate relationship during pregnancy but does not convey how deeply betrayed she felt."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row8",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "sees him as the direct cause of the chaos that forced her impossible choice",
+          "attitude": "feels deep bitterness toward his destructive impact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his chaos made her consider not having the baby to spite him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Links his chaos to her decision but emphasizes spite rather than how trapped she felt by the choice."
+    },
+    {
+      "id": "josh_and_molly/002_s03e02_ct49_segment04__row13",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "holds him entirely responsible for forcing another devastating loss",
+          "attitude": "expresses profound anger and resentment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "she was so angry at him because she had to lose a child again"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her anger at him over another loss, though his full responsibility is left implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1972,
+      "attempts": 1,
+      "promptChars": 6905,
+      "inputTokens": 1997,
+      "cachedTokens": 128,
+      "outputTokens": 344,
+      "reasoningTokens": 0,
+      "costUsd": 0.000974268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5659,
+        "attempts": 1,
+        "promptChars": 4071,
+        "inputTokens": 1096,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

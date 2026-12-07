@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/008_s02e06_ct02_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by the truth of his shame",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels validated in his shame and unworthiness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures shame and the sense that it feels justified, though validation differs from being overwhelmed."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row17",
+      "gold": {
+        "emotion": "feels a need to salvage some sense of loyalty or care",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and quietly guilty",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness and guilt may accompany the response, but miss the need to show loyalty or care."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row25",
+      "gold": {
+        "emotion": "feels profound shame, regret, and overwhelm",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed with shame, regret, and grief",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures shame, regret, and overwhelm; the added grief is consistent with his sadness."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row27",
+      "gold": {
+        "emotion": "feels utterly devoid of grace for himself",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels lacking in self-compassion and quietly resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Lack of self-compassion closely matches the absence of grace for himself."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row35",
+      "gold": {
+        "emotion": "feels rigidly attached to his own guilt as a form of taking responsibility",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels trapped in self-blame and conflicted",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures persistent self-blame but misses that he holds onto guilt as a way of taking responsibility."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12360,
+      "attempts": 1,
+      "promptChars": 6686,
+      "inputTokens": 1981,
+      "cachedTokens": 0,
+      "outputTokens": 683,
+      "reasoningTokens": 0,
+      "costUsd": 0.016188,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7033,
+        "attempts": 1,
+        "promptChars": 3457,
+        "inputTokens": 968,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005796,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/002_s03e11_ct29_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row1",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she has not suffered as significantly as he has",
+          "attitude": "feels his deeper losses are being minimized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she has not lost as much as he has and her sacrifices are lesser by comparison"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's view that Erica has lost much less than he has."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row14",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he minimizes and dismisses her hard work and sacrifices",
+          "attitude": "feels profoundly undervalued by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he downplays and dismisses the true sacrifices she has been making"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Erica's view that Sean minimizes and dismisses her sacrifices."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row16",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "his moral superiority about relationships is impractical and hypocritical",
+          "attitude": "resents his 'pedestal talk' and judgments"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he arrogantly elevates career and work accomplishments on a pedestal while she values relationships more, but his attitude is impractical and irritating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Erica's irritation and the impracticality, but puts career rather than relationships on Sean's pedestal."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row18",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he repaid her hard work and sacrifice with painful infidelity",
+          "attitude": "feels deeply wronged and betrayed by him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he fails to understand the depth of her sacrifices and betrays her by cheating, leaving her feeling like she is losing everything while getting nothing in return"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's view that Sean met her sacrifices with infidelity."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row27",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she completely fails to listen to him and misjudges his support for her",
+          "attitude": "feels neglected, unheard, and falsely accused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she does not listen to him and wrongly believes he does not champion her success"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Sean's view that Erica does not listen and misjudges his support."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12023,
+      "attempts": 1,
+      "promptChars": 7756,
+      "inputTokens": 2281,
+      "cachedTokens": 0,
+      "outputTokens": 800,
+      "reasoningTokens": 0,
+      "costUsd": 0.018843,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12450,
+        "attempts": 1,
+        "promptChars": 4965,
+        "inputTokens": 1318,
+        "cachedTokens": 0,
+        "outputTokens": 468,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079735,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/009_s03e18_ct25_segment10",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row2",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is being honest about her underlying issues",
+          "attitude": "appreciative and recognizing her effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is being honest about her underlying issues and their communication has improved with more patience"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean’s view that Erica is honest about her underlying issues and adds relevant context about their patience."
+    },
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "we are engaging in a real dialogue about resentments rather than just reacting in anger",
+          "attitude": "hopeful and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Therapist",
+          "viewpoint": "the therapist gave her useful insight by pointing out she was using language to punish or influence rather than simply expressing anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Identifies the therapist instead of Sean and misses Erica’s view that she and Sean are now talking through resentments."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5803,
+      "attempts": 1,
+      "promptChars": 3854,
+      "inputTokens": 1074,
+      "cachedTokens": 0,
+      "outputTokens": 356,
+      "reasoningTokens": 0,
+      "costUsd": 0.008562,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3954,
+        "attempts": 1,
+        "promptChars": 2905,
+        "inputTokens": 738,
+        "cachedTokens": 0,
+        "outputTokens": 222,
+        "reasoningTokens": 0,
+        "costUsd": 0.003696,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

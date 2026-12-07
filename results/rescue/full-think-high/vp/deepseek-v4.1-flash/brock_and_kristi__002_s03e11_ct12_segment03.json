@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/002_s03e11_ct12_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row14",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "views them both as having acted poorly",
+          "attitude": "blame mixed with self-blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she did really shitty things to him too"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Brock's blame of Kristi; 'too' implies shared blame without stating it explicitly."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row16",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes it is her responsibility to disclose this",
+          "attitude": "insistent and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she is the one who has to bring things up because he will not"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Brock's insistence that Kristi must bring it up because he will not."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row23",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "perceives him as having felt threatened by her connection with the mutual friend",
+          "attitude": "understanding but analytical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he always felt threatened by her closeness with the mutual friend"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Kristi's view that Brock felt threatened by her closeness with the mutual friend."
+    },
+    {
+      "id": "brock_and_kristi/002_s03e11_ct12_segment03__row24",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "feels she violated a specific and agreed-upon boundary regarding that one person",
+          "attitude": "aggrieved and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she pursued the one guy he explicitly ruled out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the specific boundary violation but does not convey that the boundary was mutually agreed upon."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7939,
+      "attempts": 1,
+      "promptChars": 6463,
+      "inputTokens": 1931,
+      "cachedTokens": 128,
+      "outputTokens": 1398,
+      "reasoningTokens": 1066,
+      "costUsd": 0.002219268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6033,
+        "attempts": 1,
+        "promptChars": 3813,
+        "inputTokens": 1070,
+        "cachedTokens": 0,
+        "outputTokens": 396,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

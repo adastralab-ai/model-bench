@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1437,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "随口回应，不想解释太多",
+    "原因": "你问今天怎么突然聊，对方觉得只是没事随便聊聊",
+    "情绪态度": "平淡、轻松，略带敷衍",
+    "社交意图": "情感维护，保持轻松互动",
+    "沟通策略": "顺着话接，不追问，降低压力",
+    "回复": "没事就多聊会儿"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了对方不愿多解释的表层反应，但没联系前面的亲昵和被问及联系频率后的淡化回应，回复虽自然，也只是泛泛邀聊。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3143,
+      "attempts": 1,
+      "promptChars": 881,
+      "inputTokens": 601,
+      "cachedTokens": 256,
+      "outputTokens": 283,
+      "reasoningTokens": 204,
+      "costUsd": 0.000222318,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5492,
+        "attempts": 1,
+        "promptChars": 1229,
+        "inputTokens": 945,
+        "cachedTokens": 0,
+        "outputTokens": 110,
+        "reasoningTokens": 0,
+        "costUsd": 0.00299,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

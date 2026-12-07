@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/004_s03e05_ct03_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row13",
+      "gold": {
+        "emotion": "feels caught off guard and immediately justifies herself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and self-conscious, trying to appear cooperative",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures her defensive self-justification but misses that she feels caught off guard."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row17",
+      "gold": {
+        "emotion": "feels a tentative sense of progress",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels uncertain and quietly resigned about lack of progress",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures tentativeness but reads the moment as resignation rather than a sense of progress."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row20",
+      "gold": {
+        "emotion": "feels lost about his own role in setting her off",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and stuck, wanting clarity on his role in the conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures feeling stuck and unclear about his role, though frustration is less central."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row25",
+      "gold": {
+        "emotion": "feels deeply unvalued, used, and deprived of specialness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally exposed, hurt, and resentful of feeling used and unseen",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Hurt at feeling used and unseen closely captures her sense of being unvalued as a partner."
+    },
+    {
+      "id": "ping_and_will/004_s03e05_ct03_segment04__row31",
+      "gold": {
+        "emotion": "feels painfully invisible to him, tapping into her core wound",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deep sadness and grief over feeling invisible to Will",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the deep pain of feeling invisible to Will."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14695,
+      "attempts": 1,
+      "promptChars": 7309,
+      "inputTokens": 2164,
+      "cachedTokens": 0,
+      "outputTokens": 737,
+      "reasoningTokens": 0,
+      "costUsd": 0.017547,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5242,
+        "attempts": 1,
+        "promptChars": 3464,
+        "inputTokens": 948,
+        "cachedTokens": 0,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "costUsd": 0.005536,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

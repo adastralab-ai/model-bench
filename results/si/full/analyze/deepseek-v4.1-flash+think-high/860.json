@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 860,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "不想继续聊天，委婉拒绝",
+    "原因": "用户连续主动找话题，缺乏新鲜感，对方情绪低落且无交流意愿",
+    "情绪态度": "冷淡、敷衍、略不耐烦",
+    "社交意图": "自我保护，体面结束对话，避免尴尬",
+    "沟通策略": "边界管理，顺势收尾，不追问不纠缠",
+    "回复": "那早点休息，晚安"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 0,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方的拒绝和不耐烦，但把拒绝归因于缺乏新鲜感和情绪低落缺少依据，回复也只是礼貌收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3298,
+      "attempts": 1,
+      "promptChars": 715,
+      "inputTokens": 477,
+      "cachedTokens": 256,
+      "outputTokens": 301,
+      "reasoningTokens": 213,
+      "costUsd": 0.000214518,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7988,
+        "attempts": 1,
+        "promptChars": 1052,
+        "inputTokens": 819,
+        "cachedTokens": 0,
+        "outputTokens": 173,
+        "reasoningTokens": 84,
+        "costUsd": 0.003368,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

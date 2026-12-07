@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/003_s04e18_ct41_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row17",
+      "gold": {
+        "emotion": "feels alarmed by the relapse risk",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels alarmed and betrayed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures alarm but adds betrayal, which the gold does not indicate."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row25",
+      "gold": {
+        "emotion": "feels slightly softened by his shift toward explaining his core wound",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels cautiously relieved and tentatively hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Cautious relief is close to softening, though hope is less central."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row30",
+      "gold": {
+        "emotion": "feels profoundly relieved and emotionally held by her listening",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels genuinely grateful and emotionally moved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Gratitude fits his response to being heard, but misses the relief and sense of being emotionally held."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row36",
+      "gold": {
+        "emotion": "feels a sense of growth and renewed intimacy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and quietly proud",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Hope and pride partly capture the sense of progress but miss renewed closeness."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row43",
+      "gold": {
+        "emotion": "feels empowered to ask for emotional support simply and directly",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and emotionally grounded",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Hope and groundedness are broadly compatible but miss feeling able to ask directly for support."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11944,
+      "attempts": 1,
+      "promptChars": 6922,
+      "inputTokens": 2036,
+      "cachedTokens": 0,
+      "outputTokens": 663,
+      "reasoningTokens": 0,
+      "costUsd": 0.016053,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7486,
+        "attempts": 1,
+        "promptChars": 3859,
+        "inputTokens": 1042,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

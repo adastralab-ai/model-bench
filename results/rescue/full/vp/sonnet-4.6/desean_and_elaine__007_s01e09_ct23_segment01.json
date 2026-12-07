@@ -1,0 +1,178 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/007_s01e09_ct23_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row4",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "he used to view her as the sole source of their problems, but has now let go of that resentment",
+          "attitude": "accountable and softening"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she was the one with all the problems and he had no major issues himself (initial belief, now revised)"
+        },
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "he held resentment and ill will toward her coming into therapy, but has since let it go"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his earlier blame and his release of resentment."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row5",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "his admission of having 'ill will' is shockingly intense but she is receiving it",
+          "attitude": "surprised but receptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "she is struck and taken aback that he harbored 'ill will' toward her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her shock but leaves her receptiveness implicit."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row6",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needs to know absolutely that he is completely committed and has her back",
+          "attitude": "protective and deeply committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needs to trust him and accept that he has her back"
+        },
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she needs to truly listen and take his words seriously"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his reassurance that he has her back, but not the full strength of his commitment."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row7",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "their relationship is now resilient enough to withstand anything",
+          "attitude": "unwavering devotion and security"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "their relationship is now unbreakable and nothing can come between them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his belief that their relationship can withstand anything."
+    },
+    {
+      "id": "desean_and_elaine/007_s01e09_ct23_segment01__row8",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "she believes him and feels the solidity of his promise",
+          "attitude": "trusting and deeply moved"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "she agrees with or affirms his sentiment about their relationship being unbreakable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her agreement but leaves her trust in his promise implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14223,
+      "attempts": 1,
+      "promptChars": 10101,
+      "inputTokens": 3042,
+      "cachedTokens": 0,
+      "outputTokens": 915,
+      "reasoningTokens": 0,
+      "costUsd": 0.022851,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7403,
+        "attempts": 1,
+        "promptChars": 4996,
+        "inputTokens": 1402,
+        "cachedTokens": 0,
+        "outputTokens": 465,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

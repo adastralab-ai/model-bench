@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/007/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/007/merged__row4",
+      "gold": [
+        {
+          "source": "Pat",
+          "target": "Jess",
+          "viewpoint": "Jess's anorexia is the primary problem that needs addressing",
+          "attitude": "highly concerned"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Pat's view that Jess's anorexia is the primary concern."
+    },
+    {
+      "id": "family_therapy/007/merged__row24",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she did the best she could as a mother despite her drinking",
+          "attitude": "defensive and desperate for understanding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she is blaming me again, though I did my best and tried to help her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Susie's defense that she did her best, but omits her acknowledgment that her drinking affected Jess."
+    },
+    {
+      "id": "family_therapy/007/merged__row74",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "Jess's failure to eat will instantly trigger a full relapse",
+          "attitude": "catastrophizing and deeply fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she stops eating meals and risks us ending up back where we started"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the feared relapse, but frames it as a risk rather than an immediate, inevitable outcome."
+    },
+    {
+      "id": "family_therapy/007/merged__row108",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "wants her to stop dwelling on the past",
+          "attitude": "frustrated by the blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she keeps going on about it and is exasperating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Susie's frustration with Jess dwelling on it, though the wish for her to stop is implicit."
+    },
+    {
+      "id": "family_therapy/007/merged__row127",
+      "gold": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "wants to change the dynamic to stop causing her worry",
+          "attitude": "deeply protective but remorseful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Susie",
+          "target": "Jess",
+          "viewpoint": "she is my little girl who needed protecting, but my protection made her worried and made things worse"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Recognizes that Susie's protectiveness made Jess worry, but omits her explicit wish to change the dynamic."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15495,
+      "attempts": 1,
+      "promptChars": 8845,
+      "inputTokens": 2542,
+      "cachedTokens": 128,
+      "outputTokens": 2883,
+      "reasoningTokens": 2551,
+      "costUsd": 0.004184568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12223,
+        "attempts": 1,
+        "promptChars": 4208,
+        "inputTokens": 1130,
+        "cachedTokens": 0,
+        "outputTokens": 442,
+        "reasoningTokens": 0,
+        "costUsd": 0.0072435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

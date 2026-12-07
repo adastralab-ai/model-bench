@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/003_s04e04_ct25_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row17",
+      "gold": {
+        "emotion": "feels relief that the craziness of her reality is being externally validated",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels validated and sobered",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the validation, but substitutes feeling sobered for relief."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row23",
+      "gold": {
+        "emotion": "feels compassionate toward her but also deflects from his own exposed pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels sad and protective toward Joey",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures compassion for Joey but misses his deflection from his own pain."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row28",
+      "gold": {
+        "emotion": "feels frustrated by the lack of physical intimacy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels desirous and exposed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the desire for intimacy but not the frustration at its absence."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row34",
+      "gold": {
+        "emotion": "feels profound guilt, fear of physical pain, and helplessness about fixing the problem",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels fearful, ashamed, and helpless",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures fear, helplessness, and the guilt-like feeling of shame."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row38",
+      "gold": {
+        "emotion": "feels a sobering realization about how her own shutdown inadvertently serves her mother's agenda",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels skeptical and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Skepticism fits her opening reaction, but misses the sobering realization about her mother's agenda."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5727,
+      "attempts": 1,
+      "promptChars": 6501,
+      "inputTokens": 1974,
+      "cachedTokens": 128,
+      "outputTokens": 950,
+      "reasoningTokens": 583,
+      "costUsd": 0.001694568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6389,
+        "attempts": 1,
+        "promptChars": 3498,
+        "inputTokens": 978,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005616,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

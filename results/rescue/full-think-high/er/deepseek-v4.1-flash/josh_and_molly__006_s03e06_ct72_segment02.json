@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/006_s03e06_ct72_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row15",
+      "gold": {
+        "emotion": "feels deeply resentful of being continually penalized for the past",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels blamed and defensive",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling blamed, but misses resentment at being repeatedly penalized for the past."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row27",
+      "gold": {
+        "emotion": "feels invalidated, rushed, and deeply resentful of her demands",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resentful and defensive",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the resentment, though it misses feeling rushed and invalidated."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row32",
+      "gold": {
+        "emotion": "feels a strange sense of comfort amidst the pain of being involved in her acting out",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and ashamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Conflict hints at mixed feelings, but shame misses the unexpected comfort of being included."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row35",
+      "gold": {
+        "emotion": "feels profound, childhood-level loneliness and abandonment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels lonely and abandoned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Directly captures both loneliness and abandonment."
+    },
+    {
+      "id": "josh_and_molly/006_s03e06_ct72_segment02__row39",
+      "gold": {
+        "emotion": "feels oddly relieved to know he mattered enough to be a target",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and wistful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Vulnerability and wistfulness miss the relief of realizing he mattered."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7464,
+      "attempts": 1,
+      "promptChars": 6526,
+      "inputTokens": 1968,
+      "cachedTokens": 128,
+      "outputTokens": 1376,
+      "reasoningTokens": 984,
+      "costUsd": 0.002203968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9734,
+        "attempts": 1,
+        "promptChars": 3619,
+        "inputTokens": 1001,
+        "cachedTokens": 0,
+        "outputTokens": 357,
+        "reasoningTokens": 0,
+        "costUsd": 0.005572,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/002_s01e03_ct41_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row23",
+      "gold": {
+        "emotion": "feels criticized by Lauren's vulnerability and defends against it",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels accused and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Accused and defensive closely captures feeling criticized and defending herself."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row36",
+      "gold": {
+        "emotion": "feels overwhelmed by the systemic nature of their conflict",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resignation hints at discouragement but misses feeling overwhelmed by a recurring pattern."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row47",
+      "gold": {
+        "emotion": "feels she was treated as a servant rather than a partner",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and burdened",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resentment and burden capture feeling taken for granted, though not the full servant-versus-partner distinction."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row55",
+      "gold": {
+        "emotion": "feels completely overwhelmed by demands and unable to manage everything",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels uncertain and self-aware",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 2
+      },
+      "note": "Uncertainty echoes her wording but misses the feeling of being unable to keep up with demands."
+    },
+    {
+      "id": "lauren_and_sarah/002_s01e03_ct41_segment01__row66",
+      "gold": {
+        "emotion": "feels guilty but compelled to admit her genuine, deeply held belief about money",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels conflicted but agreeable",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Conflict and assent partly capture the admission, but miss the guilt and the conviction behind it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2381,
+      "attempts": 1,
+      "promptChars": 6242,
+      "inputTokens": 1868,
+      "cachedTokens": 128,
+      "outputTokens": 372,
+      "reasoningTokens": 0,
+      "costUsd": 0.000969168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6328,
+        "attempts": 1,
+        "promptChars": 3472,
+        "inputTokens": 962,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005664,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

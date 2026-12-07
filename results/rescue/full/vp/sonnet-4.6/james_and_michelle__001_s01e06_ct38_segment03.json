@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "james_and_michelle/001_s01e06_ct38_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row4",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "finds her voice grating and hard to tolerate",
+          "attitude": "annoyed but attempts to rationalize it as circumstantial"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "her voice is grating and irritating like nails on a chalkboard, though he does not blame her personally but rather the circumstances they are in"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both how grating he finds her voice and why he does not blame her."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row5",
+      "gold": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "believes he deliberately ignores her rather than just being overwhelmed",
+          "attitude": "distrustful and frustrated by his withdrawal"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "he deliberately ignores her and uses his irritability as an excuse, which is frustrating and annoying"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures deliberate ignoring and frustration, though calling irritability an excuse is slightly stronger than her wording."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row6",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "thinks she misinterprets his self-regulation as deliberate ignoring",
+          "attitude": "defensive but viewing his own silence as responsible"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "he does not ignore her but holds back speaking to avoid saying something hostile, framing himself as exercising self-control rather than dismissing her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his distinction between self-control and ignoring her, but leaves her misreading implicit."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row13",
+      "gold": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "sees her as harboring extreme but unstated anger toward him",
+          "attitude": "mocking and slightly antagonistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "James",
+          "target": "Michelle",
+          "viewpoint": "she harbors violent or aggressive fantasies toward him, such as hitting him with a frying pan"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the anger he attributes to her, but treats his mocking question as a more literal claim about her fantasies."
+    },
+    {
+      "id": "james_and_michelle/001_s01e06_ct38_segment03__row17",
+      "gold": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "cannot tolerate his presence or behavior right now",
+          "attitude": "deeply hostile and overwhelmed by aversion"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michelle",
+          "target": "James",
+          "viewpoint": "she cannot stand him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures her stated aversion to him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12354,
+      "attempts": 1,
+      "promptChars": 7975,
+      "inputTokens": 2348,
+      "cachedTokens": 0,
+      "outputTokens": 759,
+      "reasoningTokens": 0,
+      "costUsd": 0.018429,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7517,
+        "attempts": 1,
+        "promptChars": 4734,
+        "inputTokens": 1263,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.007986,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/006_s04e09_ct49_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row4",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "missed him while he was away",
+          "attitude": "loving and attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he missed her and was glad to be back with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that Casimar missed Alexes; adds that he was glad to reunite."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row5",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "is more emotionally expressive in text than in person",
+          "attitude": "fond but noting the discrepancy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is more affectionate and says nice things in texts than he does in person"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that Casimar is more affectionate over text than in person."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row7",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "wants to marry him and build a family together",
+          "attitude": "deeply committed and devoted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "he wants to marry her and have a child with her and become his best self for them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches the desire to marry and have a child, with supported context about self-improvement."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row23",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner's controlling nature is actually a profound drive for safety and meaning",
+          "attitude": "empathic understanding and reframing of partner's flaws"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he is controlling because he needs control to feel safe, driven to make his life worth living"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's reframing of Casimar's controlling behavior as a search for safety and meaning."
+    },
+    {
+      "id": "alexes_and_casimar/006_s04e09_ct49_segment06__row25",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "partner teaches him not to feel shame for wanting more out of life",
+          "attitude": "deep appreciation and unconditional love"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "he can remind her not to feel shame in wanting more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Casimar can remind Alexes not to feel ashamed for wanting more."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2975,
+      "attempts": 1,
+      "promptChars": 8475,
+      "inputTokens": 2483,
+      "cachedTokens": 128,
+      "outputTokens": 451,
+      "reasoningTokens": 0,
+      "costUsd": 0.001248468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8171,
+        "attempts": 1,
+        "promptChars": 5064,
+        "inputTokens": 1380,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.0082885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

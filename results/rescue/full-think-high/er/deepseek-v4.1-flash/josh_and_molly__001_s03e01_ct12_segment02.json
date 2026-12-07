@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/001_s03e01_ct12_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row9",
+      "gold": {
+        "emotion": "feels certain of his fear and slightly frustrated by his avoidance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels perceptive and challengingly impatient",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her frustration and directness, but leaves her certainty about his fear implicit."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row12",
+      "gold": {
+        "emotion": "feels ashamed but desperate for honesty",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful about lingering anger",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Picks up on lingering anger but misses her shame and urgent desire for honesty."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row16",
+      "gold": {
+        "emotion": "feels protective but also burdened by managing her reactions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and worried about upsetting her",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Worry about upsetting her reflects his protectiveness, but misses the burden of managing her reactions."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row24",
+      "gold": {
+        "emotion": "feels completely burnt out by his lack of authenticity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and worried about suppressing him",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures frustration around his not speaking freely, but shifts the focus from burnout to worry about her role."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row26",
+      "gold": {
+        "emotion": "feels heartbroken and desperate for repair",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels desperate and yearning to heal",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures her desperate wish for repair, but leaves out the heartbreak."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5169,
+      "attempts": 1,
+      "promptChars": 7250,
+      "inputTokens": 2228,
+      "cachedTokens": 128,
+      "outputTokens": 868,
+      "reasoningTokens": 492,
+      "costUsd": 0.001672368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6333,
+        "attempts": 1,
+        "promptChars": 3248,
+        "inputTokens": 914,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.005588,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

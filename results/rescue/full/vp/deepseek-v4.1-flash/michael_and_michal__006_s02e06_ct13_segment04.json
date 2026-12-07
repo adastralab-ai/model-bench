@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/006_s02e06_ct13_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row13",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demands total control",
+          "attitude": "feels it is easier to just sit back and let her handle it"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is domineering and demanding that things be done exactly her certain way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her domineering insistence that things be done her way."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row28",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is inherently lazy and avoids taking adult action",
+          "attitude": "feels burdened and annoyed by having to manage him"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has an inherent tendency to fall back into laziness and avoid taking action"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the inherent tendency toward laziness and inaction."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row30",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she creates unnecessary hoops and then takes over",
+          "attitude": "feels resentful of her intrusive controlling behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she insists on controlling the dentist choice and says she'll do it herself"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her controlling behavior and takeover, but omits the unnecessary hoops."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row39",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is a child she is forced to parent",
+          "attitude": "deeply resents his incompetence"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he is not acting like an adult and needs to be taught how to adult"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his failure to act like an adult but omits that she feels forced to parent him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2416,
+      "attempts": 1,
+      "promptChars": 7840,
+      "inputTokens": 2179,
+      "cachedTokens": 128,
+      "outputTokens": 343,
+      "reasoningTokens": 0,
+      "costUsd": 0.001027668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7023,
+        "attempts": 1,
+        "promptChars": 4366,
+        "inputTokens": 1163,
+        "cachedTokens": 0,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "costUsd": 0.006746,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

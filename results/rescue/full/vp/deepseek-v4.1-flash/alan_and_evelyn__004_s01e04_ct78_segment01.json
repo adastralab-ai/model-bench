@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/004_s01e04_ct78_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row4",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he was inconsiderate of her evening plans",
+          "attitude": "mild resentment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he is strange and inconsiderate for not calling to invite me and for going off without explanation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the perceived inconsideration but treats his unexplained departure as more certain than Evelyn does."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row8",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he does not care enough to put effort into the relationship",
+          "attitude": "hurt and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "his lack of effort shows he does not care about me and his feelings for me are not good"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's inference that Alan's lack of effort shows he does not care enough."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row12",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is blowing a harmless event out of proportion",
+          "attitude": "dismissive and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is overreacting to something that was nothing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly matches Alan's view that Evelyn is overreacting to a harmless event."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row13",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she greets him with unwarranted hostility",
+          "attitude": "aggrieved"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she greets him with immediate attitude and assumes the worst about what he is doing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the immediate hostility Alan sees as unwarranted."
+    },
+    {
+      "id": "alan_and_evelyn/004_s01e04_ct78_segment01__row28",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she constantly suspects him and pushes him away",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she treats him as dishonest or deceitful and that pushes him away"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Evelyn's perceived suspicion and its effect of pushing Alan away."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3145,
+      "attempts": 1,
+      "promptChars": 8912,
+      "inputTokens": 2656,
+      "cachedTokens": 128,
+      "outputTokens": 462,
+      "reasoningTokens": 0,
+      "costUsd": 0.001313568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7935,
+        "attempts": 1,
+        "promptChars": 4798,
+        "inputTokens": 1346,
+        "cachedTokens": 0,
+        "outputTokens": 470,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/007_s02e06_ct13_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row5",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he does not fully grasp my emotional experience",
+          "attitude": "longing to be understood"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Gianni's sense that Matthew does not fully understand how he felt."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row26",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "his desire to leave was justified",
+          "attitude": "forgiving and unresentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he cannot be blamed for wanting to leave the situation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures that Matthew sees Gianni's wish to leave as justified."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row32",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he suffered immensely through my actions",
+          "attitude": "sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "it was very bad for him too"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Recognizes Gianni's suffering but understates its severity and omits Matthew's role in causing it."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row34",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "staying when he could have left demonstrated profound strength",
+          "attitude": "admiring and deeply appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is strong for not escaping even though he wanted to leave"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's admiration for Gianni's strength in staying despite wanting to leave."
+    },
+    {
+      "id": "gianni_and_matthew/007_s02e06_ct13_segment05__row35",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he endured trauma out of deep care for me",
+          "attitude": "loved and grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he cares a lot about me to go through that"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Matthew's view that what Gianni endured shows how deeply he cares."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2358,
+      "attempts": 1,
+      "promptChars": 7294,
+      "inputTokens": 2170,
+      "cachedTokens": 128,
+      "outputTokens": 363,
+      "reasoningTokens": 0,
+      "costUsd": 0.001048968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7573,
+        "attempts": 1,
+        "promptChars": 3757,
+        "inputTokens": 1073,
+        "cachedTokens": 0,
+        "outputTokens": 481,
+        "reasoningTokens": 0,
+        "costUsd": 0.007491,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

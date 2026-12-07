@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/006_s03e07_ct41_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row12",
+      "gold": {
+        "emotion": "feels slightly defensive about the word jealousy",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and eager to clarify",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the defensiveness and the impulse to clarify the jealousy label."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row17",
+      "gold": {
+        "emotion": "feels vulnerable and wishes to avoid deeper pain",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels exposed and emotionally guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling exposed captures vulnerability, and guardedness implies pulling back from pain."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row22",
+      "gold": {
+        "emotion": "feels the exhausting necessity of code-switching",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously guarded and racially self-conscious",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures racial self-monitoring but misses the burden of having to code-switch."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row26",
+      "gold": {
+        "emotion": "feels determined to survive through practical action",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and quietly resolute",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Resolve captures the determination to push through, though defensiveness is not central."
+    },
+    {
+      "id": "dale_and_india/006_s03e07_ct41_segment02__row36",
+      "gold": {
+        "emotion": "feels a deep longing for closer emotional contact with her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wistful and emotionally longing",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures the central feeling of longing for emotional closeness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12254,
+      "attempts": 1,
+      "promptChars": 7647,
+      "inputTokens": 2201,
+      "cachedTokens": 0,
+      "outputTokens": 661,
+      "reasoningTokens": 0,
+      "costUsd": 0.016518,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5707,
+        "attempts": 1,
+        "promptChars": 3384,
+        "inputTokens": 928,
+        "cachedTokens": 0,
+        "outputTokens": 354,
+        "reasoningTokens": 0,
+        "costUsd": 0.005396,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

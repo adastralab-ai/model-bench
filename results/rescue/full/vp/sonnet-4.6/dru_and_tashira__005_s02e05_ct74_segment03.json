@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/005_s02e05_ct74_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "believes there is a real possibility he might not stay in the relationship long-term",
+          "attitude": "apprehensive and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he may not stay in the relationship permanently — the relationship with him is uncertain and potentially impermanent"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Tashira's belief that Dru might not stay long-term."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row3",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "fears investing effort into the relationship only for him to eventually abandon her family",
+          "attitude": "fearful and self-protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he might leave despite her efforts, making him an unreliable long-term presence for her children"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her fear that Dru might leave despite her efforts and the impact on her children, though it slightly overstates his unreliability."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6654,
+      "attempts": 1,
+      "promptChars": 2884,
+      "inputTokens": 886,
+      "cachedTokens": 0,
+      "outputTokens": 360,
+      "reasoningTokens": 0,
+      "costUsd": 0.008058,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4897,
+        "attempts": 1,
+        "promptChars": 2454,
+        "inputTokens": 670,
+        "cachedTokens": 0,
+        "outputTokens": 224,
+        "reasoningTokens": 0,
+        "costUsd": 0.00358,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alan_and_evelyn/008_s01e09_ct04_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row10",
+      "gold": {
+        "emotion": "feels vulnerable and heavy as he reflects",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and cautiously engaged",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures reflection but misses the vulnerability and emotional heaviness."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row14",
+      "gold": {
+        "emotion": "feels trapped by the cycle",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels stuck and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling stuck closely matches feeling trapped; self-criticism is extra."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row18",
+      "gold": {
+        "emotion": "feels touched and encouraged by his effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hopeful and appreciative",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Hope and appreciation closely match feeling encouraged and touched."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row22",
+      "gold": {
+        "emotion": "feels committed to slowing down and protecting the relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels sincere and cautious about the future",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures caution but misses his commitment to slowing down and protecting the relationship."
+    },
+    {
+      "id": "alan_and_evelyn/008_s01e09_ct04_segment01__row25",
+      "gold": {
+        "emotion": "feels warmly receptive to his love",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels warm and receptive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Matches the emotional state of warm receptivity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2854,
+      "attempts": 1,
+      "promptChars": 7607,
+      "inputTokens": 2289,
+      "cachedTokens": 128,
+      "outputTokens": 369,
+      "reasoningTokens": 0,
+      "costUsd": 0.001091868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4974,
+        "attempts": 1,
+        "promptChars": 3320,
+        "inputTokens": 924,
+        "cachedTokens": 0,
+        "outputTokens": 350,
+        "reasoningTokens": 0,
+        "costUsd": 0.005348,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

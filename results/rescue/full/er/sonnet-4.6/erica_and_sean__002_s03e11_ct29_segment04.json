@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/002_s03e11_ct29_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row10",
+      "gold": {
+        "emotion": "feels intense physiological arousal, anger, and defensiveness",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels physically activated and agitated by Sean's words",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures physical arousal and agitation, but misses defensiveness."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row12",
+      "gold": {
+        "emotion": "feels overwhelmed and wants to shut down to protect herself",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally shut down and withdrawing",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures shutdown and withdrawal, but misses the overwhelm driving them."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row14",
+      "gold": {
+        "emotion": "feels deeply unappreciated, frustrated, and hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unrecognized for her sacrifices",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Closely captures frustration and feeling unappreciated for her sacrifices; hurt is implicit."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row18",
+      "gold": {
+        "emotion": "feels profoundly betrayed, exhausted, sorrowful, and defeated",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels deeply wronged, overwhelmed, and despairing",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling wronged and despairing captures betrayal and defeat, but exhaustion is less clear."
+    },
+    {
+      "id": "erica_and_sean/002_s03e11_ct29_segment04__row25",
+      "gold": {
+        "emotion": "feels overly criticized and firmly rejects her interference",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and stung by Erica's criticism",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling criticized and defensive, but not his firm rejection of her input."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13429,
+      "attempts": 1,
+      "promptChars": 7108,
+      "inputTokens": 2080,
+      "cachedTokens": 0,
+      "outputTokens": 738,
+      "reasoningTokens": 0,
+      "costUsd": 0.01731,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5189,
+        "attempts": 1,
+        "promptChars": 3738,
+        "inputTokens": 1014,
+        "cachedTokens": 0,
+        "outputTokens": 365,
+        "reasoningTokens": 0,
+        "costUsd": 0.005678,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/013/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/013/merged__row3",
+      "gold": [
+        {
+          "source": "Ben",
+          "target": "Heather",
+          "viewpoint": "she was being unreasonable and aggressive by waking him up instead of moving the car herself",
+          "attitude": "resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ben",
+          "target": "Heather",
+          "viewpoint": "she unreasonably demands he move the car when the keys are right there and he is tired"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unreasonable demand but omits that Heather woke him by pounding and yelling."
+    },
+    {
+      "id": "family_therapy/013/merged__row8",
+      "gold": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he is selfish, inconsiderate, and at fault for staying out late",
+          "attitude": "blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he comes home so late that his sister has to get up for class and it is his fault"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the blame for coming home late, though it makes the sister's class sound like a consequence of his lateness."
+    },
+    {
+      "id": "family_therapy/013/merged__row10",
+      "gold": [
+        {
+          "source": "Don",
+          "target": "Ben",
+          "viewpoint": "his late-night whereabouts are unacceptable and worrying to the parents",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Don",
+          "target": "Ben",
+          "viewpoint": "he is out all over town and they don't know where he is"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the unknown whereabouts but leaves Don's worry and disapproval implicit."
+    },
+    {
+      "id": "family_therapy/013/merged__row19",
+      "gold": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he has withdrawn from the family and fails to show her respect",
+          "attitude": "hurt and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he is not available to the family and does not respect her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches both his lack of availability to the family and his lack of respect for Heather."
+    },
+    {
+      "id": "family_therapy/013/merged__row25",
+      "gold": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he was capable of listening and being fully present with her",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Heather",
+          "target": "Ben",
+          "viewpoint": "he listened to her and was really present, making it feel like a real conversation"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Heather's appreciation that Ben listened and was fully present."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3016,
+      "attempts": 1,
+      "promptChars": 7878,
+      "inputTokens": 2269,
+      "cachedTokens": 128,
+      "outputTokens": 383,
+      "reasoningTokens": 0,
+      "costUsd": 0.001102668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7159,
+        "attempts": 1,
+        "promptChars": 4437,
+        "inputTokens": 1169,
+        "cachedTokens": 0,
+        "outputTokens": 426,
+        "reasoningTokens": 0,
+        "costUsd": 0.007181,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/003_s04e04_ct25_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row23",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes her burden is heavier than his",
+          "attitude": "protective and sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey is someone to feel sad for, not himself — she is the one suffering more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rex's sympathy for Joey and his sense that she is suffering more."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row25",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "wants him to be an active partner in forming their boundaries",
+          "attitude": "seeking solidarity"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "Rex's honest emotional expression is what she needs and it empowers her to make decisions independently of her mother"
+        },
+        {
+          "source": "Joey",
+          "target": "Joey's mother",
+          "viewpoint": "her mother has power over her decisions but that power diminishes when Rex is open with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the value of Rex's openness but emphasizes Joey's independence from her mother rather than the couple's shared decisions."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row28",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "desires a complete physical and emotional relationship with her",
+          "attitude": "longing but thwarted"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "he fully desires Joey physically and wants her completely as she is"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures physical desire and wanting Joey as a whole, with emotional connection left implicit."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row32",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "experiences her as physically closed off and rejecting of his touch",
+          "attitude": "pained and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey consistently and repeatedly rejects his physical touch, leaving him feeling shut out sexually for months and years"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures repeated rejection of Rex's touch and his sense of being shut out."
+    },
+    {
+      "id": "joey_and_rex/003_s04e04_ct25_segment05__row35",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes he has stayed loyal despite severe deprivation",
+          "attitude": "committed but feeling unacknowledged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "despite the prolonged lack of sex, he has remained committed to Joey, viewing his continued presence as a significant but unacknowledged endurance"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rex's loyalty despite years without sex and his feeling that this goes unacknowledged."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13023,
+      "attempts": 1,
+      "promptChars": 7427,
+      "inputTokens": 2221,
+      "cachedTokens": 0,
+      "outputTokens": 769,
+      "reasoningTokens": 0,
+      "costUsd": 0.018198,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8240,
+        "attempts": 1,
+        "promptChars": 4380,
+        "inputTokens": 1239,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.007926,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

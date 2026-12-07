@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/007_s01e08_ct09_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row1",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is already moving on without him",
+          "attitude": "dismayed by her detachment"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she had already been looking at places when they went out to dinner, which he finds weird"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her looking at places but leaves implicit his sense that she is moving on without him."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row6",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she dismisses all of his hard work and dedication",
+          "attitude": "resentful of her perceived apathy"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she doesn't care at all about his efforts to meet her expectations"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her perceived indifference to his efforts, though it frames them more narrowly as meeting her expectations."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row8",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she is oblivious to his efforts to improve her life",
+          "attitude": "disappointed by her lack of recognition"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she has never stopped to recognize that he is trying to make her life better"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches his view that she has not recognized his efforts to improve her life."
+    },
+    {
+      "id": "alan_and_evelyn/007_s01e08_ct09_segment01__row15",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has kept his true feelings hidden from her",
+          "attitude": "confused by his lack of communication"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he has never expressed that he felt this way before"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he had not shared these feelings, without the gold's stronger framing of concealment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1796,
+      "attempts": 1,
+      "promptChars": 5489,
+      "inputTokens": 1633,
+      "cachedTokens": 0,
+      "outputTokens": 346,
+      "reasoningTokens": 0,
+      "costUsd": 0.0009051,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7701,
+        "attempts": 1,
+        "promptChars": 3408,
+        "inputTokens": 971,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.005892,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

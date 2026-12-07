@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/023/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/023/merged__row26",
+      "gold": {
+        "emotion": "feels deeply distressed by the loss of shared values and betrayed by her husband's enabling",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels upset and resentful, blaming Charles for enabling",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures distress and resentment over Charles's enabling, but misses the sense of betrayal and loss of shared values."
+    },
+    {
+      "id": "family_therapy/023/merged__row35",
+      "gold": {
+        "emotion": "feels immense pressure and weight from maternal expectations",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels pressured and criticized by mother",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the pressure Anna feels from her mother's expectations."
+    },
+    {
+      "id": "family_therapy/023/merged__row44",
+      "gold": {
+        "emotion": "feels unappreciated as a provider and defensive about his parenting style",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and unappreciated despite providing",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling unappreciated as a provider and defensive, though it leaves the parenting focus implicit."
+    },
+    {
+      "id": "family_therapy/023/merged__row55",
+      "gold": {
+        "emotion": "feels nothing she does is ever good enough",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unfairly criticized and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures frustration at persistent criticism but stops short of feeling that nothing she does is good enough."
+    },
+    {
+      "id": "family_therapy/023/merged__row64",
+      "gold": {
+        "emotion": "feels overwhelmed and stressed by her parents' constant fighting",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels fed up and sarcastically resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Being fed up overlaps with distress, but the prediction emphasizes sarcasm and resentment over feeling overwhelmed by her parents' fighting."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3410,
+      "attempts": 1,
+      "promptChars": 8686,
+      "inputTokens": 2368,
+      "cachedTokens": 128,
+      "outputTokens": 329,
+      "reasoningTokens": 0,
+      "costUsd": 0.001067568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6306,
+        "attempts": 1,
+        "promptChars": 3925,
+        "inputTokens": 990,
+        "cachedTokens": 0,
+        "outputTokens": 337,
+        "reasoningTokens": 0,
+        "costUsd": 0.00535,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

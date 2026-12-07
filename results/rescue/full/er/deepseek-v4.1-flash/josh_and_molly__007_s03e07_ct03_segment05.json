@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/007_s03e07_ct03_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row11",
+      "gold": {
+        "emotion": "feels the weight of past grief and unresolved conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels tense and guarded, bracing for conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Picks up on conflict, but anticipates a fight rather than feeling the weight of past grief."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row16",
+      "gold": {
+        "emotion": "feels defensive and triggered by any suggestion she is asking too much",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and hopeless about being heard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures frustration about not being heard, but misses her defensiveness at the suggestion she asks too much."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row20",
+      "gold": {
+        "emotion": "feels infuriated by the therapy dynamic always favoring his sensitivity over her needs",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and dismissed, tired of repeating herself",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures resentment and feeling dismissed, but misses that therapy keeps prioritizing his sensitivity over her needs."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row24",
+      "gold": {
+        "emotion": "feels a desperate need to shatter his illusion that things are fine",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels defiant and hurt, insisting her pain is still unheard",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her insistence that her pain is unheard, but misses her urgent need to make him see that things are not fine."
+    },
+    {
+      "id": "josh_and_molly/007_s03e07_ct03_segment05__row28",
+      "gold": {
+        "emotion": "feels entirely dismissed and furious at his posture and tone",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels furious and invalidated by his attitude",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Fury and feeling invalidated by his attitude closely match the gold emotion."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3515,
+      "attempts": 1,
+      "promptChars": 10737,
+      "inputTokens": 2963,
+      "cachedTokens": 128,
+      "outputTokens": 426,
+      "reasoningTokens": 0,
+      "costUsd": 0.001362468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6451,
+        "attempts": 1,
+        "promptChars": 3788,
+        "inputTokens": 1029,
+        "cachedTokens": 0,
+        "outputTokens": 391,
+        "reasoningTokens": 0,
+        "costUsd": 0.006481,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

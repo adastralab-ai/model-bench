@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/009_s01e10_ct12_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row2",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he engaged in behavior that caused instability",
+          "attitude": "disturbed by his recent actions"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he did something that has destabilized her emotionally"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that his actions left her feeling off balance."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row4",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he crossed marital boundaries with another person",
+          "attitude": "distrustful and quietly angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he engaged in inappropriate communications with someone else, which she views as a betrayal"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that she sees his communications with someone else as crossing marital boundaries."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row12",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he expects a quick resolution",
+          "attitude": "skeptical of his ability to do deep repair work"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "a simple apology from him is not sufficient to repair the damage he caused"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her rejection of an apology as sufficient but leaves implicit that she sees him as expecting a quick resolution."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row18",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is overreacting because nothing physical happened",
+          "attitude": "dismissive of her emotional pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "her strong reaction is unwarranted because nothing actually happened"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he sees her reaction as unwarranted, though it does not specify that nothing physical happened."
+    },
+    {
+      "id": "desean_and_elaine/009_s01e10_ct12_segment01__row27",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he avoids the difficult emotional work",
+          "attitude": "disappointed by his lack of effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "his impatience signals he is unwilling to put in the effort needed to work through the problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that she reads his impatience as unwillingness to do the work needed to move forward."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11018,
+      "attempts": 1,
+      "promptChars": 7286,
+      "inputTokens": 2235,
+      "cachedTokens": 0,
+      "outputTokens": 756,
+      "reasoningTokens": 0,
+      "costUsd": 0.018045,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6659,
+        "attempts": 1,
+        "promptChars": 4190,
+        "inputTokens": 1170,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

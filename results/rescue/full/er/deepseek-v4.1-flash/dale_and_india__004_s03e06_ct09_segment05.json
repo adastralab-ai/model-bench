@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dale_and_india/004_s03e06_ct09_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row8",
+      "gold": {
+        "emotion": "feels proud of taking the high road",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Self-justification is related, but misses her pride in apologizing and taking the high road."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row11",
+      "gold": {
+        "emotion": "feels misunderstood regarding his intentions",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels frustrated and misunderstood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core feeling that his intentions were misunderstood."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row14",
+      "gold": {
+        "emotion": "feels invalidated and mocked",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels mocked and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling mocked, but resentment is not quite the same as feeling invalidated."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row16",
+      "gold": {
+        "emotion": "feels strongly about appropriateness of setting",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels justified and mildly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling justified partly captures his conviction, but misses his focus on the setting."
+    },
+    {
+      "id": "dale_and_india/004_s03e06_ct09_segment05__row19",
+      "gold": {
+        "emotion": "feels deeply wounded by his lack of grace for her humanity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels unfairly judged and hurt",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt of being judged rather than given grace for a human moment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2455,
+      "attempts": 1,
+      "promptChars": 8249,
+      "inputTokens": 2353,
+      "cachedTokens": 128,
+      "outputTokens": 393,
+      "reasoningTokens": 0,
+      "costUsd": 0.001139868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5651,
+        "attempts": 1,
+        "promptChars": 3705,
+        "inputTokens": 1004,
+        "cachedTokens": 0,
+        "outputTokens": 362,
+        "reasoningTokens": 0,
+        "costUsd": 0.005628,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 503,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "接住玩笑但回避‘女朋友’的关系定位，保持距离",
+    "原因": "用户用‘像女朋友’试探关系，对方不想确认也不想让气氛尴尬",
+    "情绪态度": "轻松调侃中带一点防备和分寸感",
+    "社交意图": "化解试探、维护关系、保持轻松氛围",
+    "沟通策略": "幽默自嘲给台阶，降级关系压力",
+    "回复": "哈哈，开个玩笑别当真"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因只着眼于最后一句，未串联前面的吃醋调侃与否认；回复虽能降温，但“别当真”略显防御，既没有自嘲，也未自然接续话题。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5418,
+      "attempts": 1,
+      "promptChars": 851,
+      "inputTokens": 563,
+      "cachedTokens": 128,
+      "outputTokens": 356,
+      "reasoningTokens": 258,
+      "costUsd": 0.000279234,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5403,
+        "attempts": 1,
+        "promptChars": 1198,
+        "inputTokens": 911,
+        "cachedTokens": 0,
+        "outputTokens": 118,
+        "reasoningTokens": 0,
+        "costUsd": 0.003002,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

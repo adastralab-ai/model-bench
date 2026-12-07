@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/005_s02e04_ct87_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row12",
+      "gold": {
+        "emotion": "feels genuine mutual fear about the separation",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxious and vulnerable about the looming separation",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures Gianni's fear about the separation but misses that he recognizes it as mutual."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row20",
+      "gold": {
+        "emotion": "feels emotionally blackmailed and angry",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pressured and resentful about Matthew's ultimatum",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Pressure and resentment closely match feeling coerced and angry."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row24",
+      "gold": {
+        "emotion": "feels highly stressed and trapped by the remembered threats",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defiant and bitter about the breakup threat",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Identifies the breakup threat, but defiance and bitterness miss the stress and feeling of being trapped."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row32",
+      "gold": {
+        "emotion": "feels deep anxiety about the uncertainty of his partner's return",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels worried and uneasy about the return date",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Worry about the return date closely matches anxiety about not knowing when his partner will return."
+    },
+    {
+      "id": "gianni_and_matthew/005_s02e04_ct87_segment06__row36",
+      "gold": {
+        "emotion": "feels crushed by the weight of caretaking responsibility and anticipatory guilt",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels guilty and trapped by worry for Matthew",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures guilt and feeling trapped by concern for Matthew, but leaves the caretaking burden and anticipated self-blame implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2911,
+      "attempts": 1,
+      "promptChars": 6811,
+      "inputTokens": 2069,
+      "cachedTokens": 128,
+      "outputTokens": 388,
+      "reasoningTokens": 0,
+      "costUsd": 0.001048668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5814,
+        "attempts": 1,
+        "promptChars": 3524,
+        "inputTokens": 973,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005806,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

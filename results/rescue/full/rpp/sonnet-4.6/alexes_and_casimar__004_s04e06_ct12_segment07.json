@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "alexes_and_casimar/004_s04e06_ct12_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "004_s04e06_ct12_segment07__row37",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6001,
+      "attempts": 1,
+      "promptChars": 13068,
+      "inputTokens": 3799,
+      "cachedTokens": 0,
+      "outputTokens": 212,
+      "reasoningTokens": 0,
+      "costUsd": 0.01735125,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

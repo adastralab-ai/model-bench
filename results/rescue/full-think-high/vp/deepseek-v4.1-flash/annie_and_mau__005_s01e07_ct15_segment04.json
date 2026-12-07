@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/005_s01e07_ct15_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row1",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "believes their compatibility is forced and effortful",
+          "attitude": "disheartened"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "they are incompatible, and any shared interests come only from effort rather than naturally"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that their common ground takes effort rather than coming naturally."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row5",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "recalls seeing their union as a mistake from the beginning but choosing it anyway",
+          "attitude": "defiant yet admitting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "being with her was a terrible mistake, though he is going into it with eyes wide open"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that he knowingly chose what he saw as a mistake, without explicitly locating that judgment at the start."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row18",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "sees him as rigidly immovable and controlling the direction of their life",
+          "attitude": "exhausted and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is an impossible ship to steer, and being with him leaves her exhausted and unable to be the driver"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The steering and driving metaphors capture his rigidity and her lack of say in their direction."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row26",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "thinks he can validate her by telling her she is correct to feel that way",
+          "attitude": "prescriptive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she is right and her feelings are valid"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his validation, but softens the prescriptive claim that she should feel that way."
+    },
+    {
+      "id": "annie_and_mau/005_s01e07_ct15_segment04__row30",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "implies she would be better off with someone simpler, dismissing their compatibility",
+          "attitude": "condescending and rejecting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she does not have a problem and would fit better with a less challenging relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that she is not the problem and would be a better fit in an easier relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10051,
+      "attempts": 1,
+      "promptChars": 7978,
+      "inputTokens": 2420,
+      "cachedTokens": 128,
+      "outputTokens": 1936,
+      "reasoningTokens": 1492,
+      "costUsd": 0.003011568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13370,
+        "attempts": 1,
+        "promptChars": 5016,
+        "inputTokens": 1380,
+        "cachedTokens": 0,
+        "outputTokens": 475,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081985,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

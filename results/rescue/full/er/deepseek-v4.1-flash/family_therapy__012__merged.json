@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/012/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/012/merged__row4",
+      "gold": {
+        "emotion": "feels protective and resolute",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels firm and protective, with underlying tension",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Firm and protective closely matches protective and resolute."
+    },
+    {
+      "id": "family_therapy/012/merged__row5",
+      "gold": {
+        "emotion": "feels loyal to his mother and rejects the idea that she hurts him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and hurt, wanting to correct father",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his pushback but misses loyalty to his mother and adds hurt."
+    },
+    {
+      "id": "family_therapy/012/merged__row6",
+      "gold": {
+        "emotion": "feels empathy for son's conflict but remains firm",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels insistent and justifying, trying to persuade",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his firmness but misses empathy for Aaron's conflict."
+    },
+    {
+      "id": "family_therapy/012/merged__row7",
+      "gold": {
+        "emotion": "feels unfairly targeted and shifts blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels aggrieved and eager to shift blame",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures both feeling wronged and redirecting blame."
+    },
+    {
+      "id": "family_therapy/012/merged__row9",
+      "gold": {
+        "emotion": "feels responsible for maintaining peace between sons",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels authoritative and protective, setting firm boundaries",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Protective boundary-setting is close, though it emphasizes authority over responsibility for peace between the boys."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2525,
+      "attempts": 1,
+      "promptChars": 9087,
+      "inputTokens": 2478,
+      "cachedTokens": 128,
+      "outputTokens": 330,
+      "reasoningTokens": 0,
+      "costUsd": 0.001101768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5818,
+        "attempts": 1,
+        "promptChars": 3020,
+        "inputTokens": 809,
+        "cachedTokens": 0,
+        "outputTokens": 309,
+        "reasoningTokens": 0,
+        "costUsd": 0.004708,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

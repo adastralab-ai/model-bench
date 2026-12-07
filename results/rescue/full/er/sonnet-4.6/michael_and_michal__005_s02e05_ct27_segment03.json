@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/005_s02e05_ct27_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row13",
+      "gold": {
+        "emotion": "feels relieved and validated by his recent changes",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels cautiously hopeful and relieved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures relief, but substitutes cautious hope for feeling validated."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row19",
+      "gold": {
+        "emotion": "feels guilty about the unbalanced narrative and desires to be fair to him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and compelled to defend Michael",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures guilt and the urge to correct an unfair portrayal of Michael."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row20",
+      "gold": {
+        "emotion": "feels ready to accept her share of the blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and earnestly accountable",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Earnest accountability captures her readiness to own her share."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row21",
+      "gold": {
+        "emotion": "feels highly amused and warmly surprised by her self-awareness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels lightly amused and mildly sardonic",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Captures amusement, but the sardonic tone misses his warm surprise."
+    },
+    {
+      "id": "michael_and_michal/005_s02e05_ct27_segment03__row26",
+      "gold": {
+        "emotion": "feels confronted and tries to quickly resolve it with a simple action plan",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and somewhat deflated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Resignation suggests some acceptance but misses feeling confronted and wanting a quick fix."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13878,
+      "attempts": 1,
+      "promptChars": 10533,
+      "inputTokens": 2917,
+      "cachedTokens": 0,
+      "outputTokens": 715,
+      "reasoningTokens": 0,
+      "costUsd": 0.019476,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6565,
+        "attempts": 1,
+        "promptChars": 4363,
+        "inputTokens": 1142,
+        "cachedTokens": 0,
+        "outputTokens": 361,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

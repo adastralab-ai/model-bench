@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/001_s02e01_ct91_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row23",
+      "gold": {
+        "emotion": "feels unfairly minimized despite believing he fulfills his obligations",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels falsely accused and defensively indignant",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures his sense of unfairness and defensiveness, but not specifically that his efforts are being minimized."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row37",
+      "gold": {
+        "emotion": "feels overwhelmingly tired of the recurring circular arguments",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exhausted and emotionally depleted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Emotional exhaustion closely matches feeling worn down by the recurring arguments."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row49",
+      "gold": {
+        "emotion": "feels overwhelmingly angry and triggered by his complacency",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels furious and resentful at being taken for granted",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her anger, but frames it as being taken for granted rather than frustration with his complacency."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row64",
+      "gold": {
+        "emotion": "feels disconnected from her pain, retreating into intellectualization and justification",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels detached amusement mixed with mild defensiveness",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures detachment and some defensiveness, but emphasizes amusement over disconnection from her pain."
+    },
+    {
+      "id": "michael_and_michal/001_s02e01_ct91_segment03__row72",
+      "gold": {
+        "emotion": "feels somber as he acknowledges the pragmatic but painful reality of his role in the dynamic",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guardedly self-aware and mildly uncomfortable",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Self-awareness and discomfort partly fit, but miss the somber acknowledgment of a painful yet useful role."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12507,
+      "attempts": 1,
+      "promptChars": 6648,
+      "inputTokens": 1978,
+      "cachedTokens": 0,
+      "outputTokens": 728,
+      "reasoningTokens": 0,
+      "costUsd": 0.016854,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7084,
+        "attempts": 1,
+        "promptChars": 3908,
+        "inputTokens": 1041,
+        "cachedTokens": 0,
+        "outputTokens": 390,
+        "reasoningTokens": 0,
+        "costUsd": 0.006501,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

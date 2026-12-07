@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/001_s03e10_ct07_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row1",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's orientation is the driving force behind their relationship shift",
+          "attitude": "accepting but challenged"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is polyamorous by orientation and the relationship must transition to polyamory or it will not survive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correctly identifies Nadine's orientation as driving the transition, but adds an unsupported claim that the relationship will otherwise end."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row4",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "wants to find a mutually comfortable dynamic despite fundamental differences",
+          "attitude": "committed but weary"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is someone Christine loves deeply but whose needs require finding a mutually workable relationship dynamic"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Christine's love and her wish for a relationship dynamic that works for both partners."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row8",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "was so infatuated that she compromised her true self initially",
+          "attitude": "adoring but self-sacrificing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine was so captivating that Nadine suppressed her polyamorous identity for her, out of love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Nadine's early infatuation with Christine led her to suppress her polyamorous identity."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row20",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "provided the unconditional love needed for her self-discovery",
+          "attitude": "profoundly grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine is the first woman Nadine desired a real future with and the one who gave her unconditional love that allowed her to be her true self"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how Christine's unconditional love gave Nadine the freedom to acknowledge and express her true self."
+    },
+    {
+      "id": "christine_and_nadine/001_s03e10_ct07_segment04__row38",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's intrinsic desire for polyamory feels threatening or invalidating",
+          "attitude": "hurt and inadequate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's desire-driven openness to other partners hurts Christine's feelings, unlike openness born of practical necessity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the hurt Christine feels about Nadine's desire for other partners, but leaves the sense of threat or inadequacy implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13713,
+      "attempts": 1,
+      "promptChars": 7660,
+      "inputTokens": 2211,
+      "cachedTokens": 0,
+      "outputTokens": 843,
+      "reasoningTokens": 0,
+      "costUsd": 0.019278,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6485,
+        "attempts": 1,
+        "promptChars": 4868,
+        "inputTokens": 1274,
+        "cachedTokens": 0,
+        "outputTokens": 498,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

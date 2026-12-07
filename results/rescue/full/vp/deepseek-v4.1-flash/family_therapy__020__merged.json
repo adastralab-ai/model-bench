@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/020/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/020/merged__row1",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "believes her distress is temporary and situational",
+          "attitude": "minimizing her emotional pain"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she is just upset because two of her friends left the hospital and will feel much better in a couple of days"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the situational cause and George's expectation that her distress will pass soon."
+    },
+    {
+      "id": "family_therapy/020/merged__row7",
+      "gold": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "wants to comfort and protect her",
+          "attitude": "paternal affection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "George",
+          "target": "Sonia",
+          "viewpoint": "she needs comfort and reassurance that everything will be all right"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures comfort and reassurance but shifts from George wanting to offer them to Sonia needing them."
+    },
+    {
+      "id": "family_therapy/020/merged__row9",
+      "gold": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "appreciates his supportive stance",
+          "attitude": "warmth and gratitude"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sonia",
+          "target": "George",
+          "viewpoint": "what he said is more like what she needs"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Recognizes that George's support fits what Sonia needs, though her appreciation is implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1699,
+      "attempts": 1,
+      "promptChars": 4831,
+      "inputTokens": 1348,
+      "cachedTokens": 128,
+      "outputTokens": 222,
+      "reasoningTokens": 0,
+      "costUsd": 0.000633168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4259,
+        "attempts": 1,
+        "promptChars": 2791,
+        "inputTokens": 747,
+        "cachedTokens": 0,
+        "outputTokens": 269,
+        "reasoningTokens": 0,
+        "costUsd": 0.004184,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

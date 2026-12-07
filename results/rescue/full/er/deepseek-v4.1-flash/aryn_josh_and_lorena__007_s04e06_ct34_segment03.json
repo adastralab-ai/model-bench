@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row10",
+      "gold": {
+        "emotion": "feels overwhelmed by the sudden rush of emotion and slightly ashamed of it",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and self-critical about crying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the overwhelm and the shame implied by judging herself for crying."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row16",
+      "gold": {
+        "emotion": "feels trapped, helpless, and resentful of her own compliance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels stuck and resentful about not standing up for herself",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling stuck and resenting her own acquiescence closely matches the gold."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row25",
+      "gold": {
+        "emotion": "feels confident in their shared history and capability",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels matter-of-fact and slightly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Matter-of-factness suggests some assurance, but defensiveness misses his confidence in their shared experience and ability."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row27",
+      "gold": {
+        "emotion": "feels genuinely confused or resistant to her struggle, seeking to understand her baseline",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels curious but subtly challenging",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Curiosity captures his wish to understand, and the challenging edge fits possible resistance, though confusion is less explicit."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row30",
+      "gold": {
+        "emotion": "feels exhausted by the effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and quietly distressed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures her struggle, but vulnerability and distress do not specifically convey being worn down by the effort."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2973,
+      "attempts": 1,
+      "promptChars": 6709,
+      "inputTokens": 1985,
+      "cachedTokens": 128,
+      "outputTokens": 376,
+      "reasoningTokens": 0,
+      "costUsd": 0.001009068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7681,
+        "attempts": 1,
+        "promptChars": 3494,
+        "inputTokens": 968,
+        "cachedTokens": 0,
+        "outputTokens": 395,
+        "reasoningTokens": 0,
+        "costUsd": 0.005886,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

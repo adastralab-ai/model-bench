@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 21,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "保留主动权，不想被安排",
+    "原因": "你连续建议和追问，她用轻松回应保持距离",
+    "情绪态度": "轻松随意，略敷衍",
+    "社交意图": "情感维护，避免施压",
+    "沟通策略": "轻松附和，给对方空间",
+    "回复": "好呀，随你心情～"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 5,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "原因没有点明对方如何用“哈哈”和“看心情”既不答应也不直接拒绝；回复虽给了空间，但“随你心情”略显被动，也可能被听成敷衍。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3611,
+      "attempts": 1,
+      "promptChars": 668,
+      "inputTokens": 442,
+      "cachedTokens": 256,
+      "outputTokens": 354,
+      "reasoningTokens": 280,
+      "costUsd": 0.000241068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11854,
+        "attempts": 1,
+        "promptChars": 993,
+        "inputTokens": 758,
+        "cachedTokens": 0,
+        "outputTokens": 272,
+        "reasoningTokens": 174,
+        "costUsd": 0.004236,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

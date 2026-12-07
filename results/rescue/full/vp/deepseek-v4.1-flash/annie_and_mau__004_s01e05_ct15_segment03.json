@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/004_s01e05_ct15_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he does not share her goals",
+          "attitude": "disconnected and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Therapist",
+          "viewpoint": "the therapist's point makes total sense because they are not on the same page"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Recognizes that they want different things, but targets the therapist instead of Mau."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row9",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she must accept him as he is or leave",
+          "attitude": "inflexible and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she has been threatening to leave for a while and needs to make a decision"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the need for a decision but leaves the choice between accepting him as he is and leaving implicit."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row30",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "his attempt to build her confidence actually made her feel exposed and objectified",
+          "attitude": "conflicted and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he wanted her to have sexual confidence but in a way that felt like objectification and vulnerability"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his intent to build her sexual confidence and her feeling exposed and objectified."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row46",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "her feelings are purely subjective and he is merely an objective observer",
+          "attitude": "detached and invalidating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she is describing her own internal experience and he is only listening, not giving an external opinion"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures his view that the experience is subjective and that he is only listening."
+    },
+    {
+      "id": "annie_and_mau/004_s01e05_ct15_segment03__row63",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "he cannot be what she needs and she is better off without him",
+          "attitude": "hopeless and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she is living in consternation and should leave if he is the cause rather than live disabled"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that she would be better off leaving if he causes her distress, but leaves his inability to meet her needs implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2620,
+      "attempts": 1,
+      "promptChars": 8009,
+      "inputTokens": 2405,
+      "cachedTokens": 128,
+      "outputTokens": 453,
+      "reasoningTokens": 0,
+      "costUsd": 0.001227468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8981,
+        "attempts": 1,
+        "promptChars": 4911,
+        "inputTokens": 1328,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/007_s04e09_ct25_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row7",
+      "gold": {
+        "emotion": "feels a mix of resignation and dark amusement at the futile heroic fantasy",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels determined but resigned and self-critical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures resignation but misses the dark amusement, adding determination and self-criticism instead."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row8",
+      "gold": {
+        "emotion": "feels amused and connected through shared humor",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels wry and protective with mild worry",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Wryness captures the humor, but protectiveness and worry miss the sense of shared connection."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row9",
+      "gold": {
+        "emotion": "feels grounded in reality, acknowledging the fantasy nature of his thought process",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hopeful but self-aware and deflated",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Self-awareness fits his recognition that it's a fantasy, but hope and deflation are not the main emotion."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row11",
+      "gold": {
+        "emotion": "feels pleasantly surprised and deeply appreciative of his vulnerability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels surprised and warmly encouraged",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the pleasant surprise and warmth; encouragement is close to appreciation of his vulnerability."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row13",
+      "gold": {
+        "emotion": "feels confident, secure, and relieved about the progress of their relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels proud and reassured",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Reassurance fits her security and relief, though pride is less central than confidence in the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2741,
+      "attempts": 1,
+      "promptChars": 6743,
+      "inputTokens": 2086,
+      "cachedTokens": 128,
+      "outputTokens": 388,
+      "reasoningTokens": 0,
+      "costUsd": 0.001053768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5894,
+        "attempts": 1,
+        "promptChars": 3452,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005782,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "annie_and_mau/002_s01e01_ct15_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row2",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau is not as easy to deal with as he claims",
+          "attitude": "disbelieving and challenging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he is not as easy, transparent, or consistent as he claims to be"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Annie's skepticism that Mau is as easy to deal with as he claims."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row15",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "believes her grand gestures are ultimately about what she wants, not what he needs",
+          "attitude": "resentful and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she does what she thinks he wants instead of listening to what he actually wants"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that Annie disregards Mau's wishes, but substitutes what she thinks he wants for what she herself wants."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row26",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau has framed their relationship solely through the lens of their mismatched sexual appetites",
+          "attitude": "resigned to his perspective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he always wants sex and sees them as sexually incompatible because of his appetite"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Mau's framing of sexual incompatibility through appetite, but not how exclusively he relies on that framing."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row30",
+      "gold": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "Mau's demands were disordered, overwhelming, and held the entire relationship hostage",
+          "attitude": "highly critical and boundary-setting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Annie",
+          "target": "Mau",
+          "viewpoint": "he has a sex addiction and a disordered relationship to sex, demanding sex three times a day"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the disordered and excessive demands, but omits how they governed the relationship and presents a past judgment as current."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row38",
+      "gold": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she navigates the emotional world with a grace that highlights his own profound struggle",
+          "attitude": "admiring and slightly sorrowful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Mau",
+          "target": "Annie",
+          "viewpoint": "she seems to walk effortlessly on top of the tide while he struggles to hold everything back"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The tide metaphor conveys Annie's grace in contrast to Mau's struggle."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9911,
+      "attempts": 1,
+      "promptChars": 8821,
+      "inputTokens": 2608,
+      "cachedTokens": 128,
+      "outputTokens": 1634,
+      "reasoningTokens": 1187,
+      "costUsd": 0.002705568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14913,
+        "attempts": 1,
+        "promptChars": 4904,
+        "inputTokens": 1336,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

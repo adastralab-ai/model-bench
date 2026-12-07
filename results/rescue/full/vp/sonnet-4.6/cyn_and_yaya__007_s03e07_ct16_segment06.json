@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/007_s03e07_ct16_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row8",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "acknowledges that Yaya made a massive, difficult effort",
+          "attitude": "appreciative and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Therapist",
+          "viewpoint": "the therapist did indeed give a prescription (directive to go home and pack bags), confirming her account"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Credits the therapist with giving a directive instead of recognizing Yaya's difficult effort."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row20",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "worried about failing to meet Cyn's expectations",
+          "attitude": "anxious to please"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn sets a high standard that is hard to satisfy, causing Yaya anxiety about whether the experience will be good enough for her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Yaya's worry about meeting Cyn's expectations, but treats the high standard as more firmly established than the gold does."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row26",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "sees Cyn as being too hard on herself",
+          "attitude": "protective and sympathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "Cyn puts too much pressure on herself (and the situation), which is counterproductive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Yaya's view that Cyn is putting too much pressure on herself."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row28",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "wants to ensure Yaya knows she is not the cause of the emotional gap",
+          "attitude": "protective of Yaya"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "Yaya is not responsible for Cyn's emotional disconnection; the issue is entirely Cyn's own"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Cyn's reassurance that Yaya did not cause the emotional disconnection."
+    },
+    {
+      "id": "cyn_and_yaya/007_s03e07_ct16_segment06__row45",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "loves the current dynamic and closeness between them",
+          "attitude": "deeply affectionate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "the energy between them right now is positive and enjoyable, making Cyn want to stay present with Yaya"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Cyn's enjoyment of their current dynamic, though it conveys less affection and closeness than the gold."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15733,
+      "attempts": 1,
+      "promptChars": 7793,
+      "inputTokens": 2515,
+      "cachedTokens": 0,
+      "outputTokens": 917,
+      "reasoningTokens": 0,
+      "costUsd": 0.0213,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6636,
+        "attempts": 1,
+        "promptChars": 4134,
+        "inputTokens": 1195,
+        "cachedTokens": 0,
+        "outputTokens": 486,
+        "reasoningTokens": 0,
+        "costUsd": 0.007846,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

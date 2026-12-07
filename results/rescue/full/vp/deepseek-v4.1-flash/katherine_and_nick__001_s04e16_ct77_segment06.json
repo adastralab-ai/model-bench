@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/001_s04e16_ct77_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row6",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he will be upset by the financial hit",
+          "attitude": "preemptive and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he needed to be warned before looking at the account because of what he would see"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the need to warn Nick but leaves his expected upset about the financial hit implicit."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row11",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she has a repetitive problem with overspending",
+          "attitude": "critical and unyielding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she repeatedly overspends when she takes Luna out, unlike him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Nick's view that Katherine repeatedly overspends."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row13",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "her spending is excessive compared to his self-control",
+          "attitude": "superior and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she spends far more freely than he does when out with Luna"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast between Katherine's spending and Nick's restraint."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row14",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "her behavior stems from deeper childhood issues rather than just financial irresponsibility",
+          "attitude": "psychoanalytical but somewhat empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "her spending issue is really about unresolved younger-life dynamics with other people, not about his power and control"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the deeper roots in early relationships, though it contrasts them with Nick's control rather than financial irresponsibility."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row25",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he has become cold, removed, and aloof",
+          "attitude": "disappointed and craving warmth"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he is cold, removed, and aloof and no longer gives her warmth and love"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Katherine's view that Nick has become cold, removed, and aloof."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2785,
+      "attempts": 1,
+      "promptChars": 8636,
+      "inputTokens": 2541,
+      "cachedTokens": 128,
+      "outputTokens": 441,
+      "reasoningTokens": 0,
+      "costUsd": 0.001253868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7749,
+        "attempts": 1,
+        "promptChars": 4710,
+        "inputTokens": 1296,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

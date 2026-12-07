@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row1",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her as unreasonably combative over a minor and disconnected event",
+          "attitude": "defensive and confused"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she is angry and upset with him for going to a coworker's funeral while refusing to do things he asked of her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her anger but misses that Desean sees it as unreasonable and the two events as unrelated."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row3",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "views him as capable of effort but intentionally withholding it from her",
+          "attitude": "critical and profoundly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he won't wake up early for her but will get up to attend a stranger's funeral, so she questions the importance of that person to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast in effort, though it leaves deliberate withholding implicit."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row6",
+      "gold": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "experiences him as placing her at the bottom of his list",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Elaine",
+          "target": "Desean",
+          "viewpoint": "he gives everyone else priority in his life that he doesn't give her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Elaine's sense that Desean prioritizes everyone else over her."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "views her demands as an illogical trap that punishes him for existing outside her",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she expects him to never do anything on his own because he once said no to her, which is ridiculous"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures why Desean sees her expectation as an unreasonable limit on what he can do independently."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "believes her needs are an endless void that he fundamentally lacks the capacity to fill",
+          "attitude": "hopeless and resigned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Desean",
+          "target": "Elaine",
+          "viewpoint": "she has a need to feel special that he cannot fulfill unless he drops everything and focuses on her 24/7"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Desean's belief that he cannot meet Elaine's need to feel special without giving her his undivided attention."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2873,
+      "attempts": 1,
+      "promptChars": 9592,
+      "inputTokens": 2766,
+      "cachedTokens": 128,
+      "outputTokens": 483,
+      "reasoningTokens": 0,
+      "costUsd": 0.001371768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8300,
+        "attempts": 1,
+        "promptChars": 5389,
+        "inputTokens": 1481,
+        "cachedTokens": 0,
+        "outputTokens": 558,
+        "reasoningTokens": 62,
+        "costUsd": 0.009281,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

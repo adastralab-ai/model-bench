@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/008_s03e08_ct72_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row9",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "assuming Yaya might dismiss or minimize the significance of a crush",
+          "attitude": "preemptively defensive of the importance of her disclosure"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she treats my crushes as little and unimportant"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the minimization, though Cyn anticipates it rather than stating it as fact."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row12",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "viewing Cyn's comment as intentionally destructive or careless",
+          "attitude": "profoundly wounded and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "her claim or concern is bullshit and nonsense"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Captures Yaya's rejection but not her view that the comment was destructive or careless."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row15",
+      "gold": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "viewing Cyn's focus on crushes as cruel and completely misaligned with the moment",
+          "attitude": "resentful, critical, and profoundly disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Yaya",
+          "target": "Cyn",
+          "viewpoint": "her worry about crushes is bullshit and nonsense"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies Yaya's criticism of the focus on crushes but misses why she finds it cruel and out of place."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row17",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "viewing Yaya's reaction as an uncharitable misinterpretation of her intent",
+          "attitude": "defensive and eager to clarify"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "I am just trying to be honest with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "States Cyn's intent to be honest but leaves implicit her view that Yaya misread that intent."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 18497,
+      "attempts": 1,
+      "promptChars": 5935,
+      "inputTokens": 1866,
+      "cachedTokens": 128,
+      "outputTokens": 3726,
+      "reasoningTokens": 3402,
+      "costUsd": 0.004993368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11178,
+        "attempts": 1,
+        "promptChars": 3324,
+        "inputTokens": 958,
+        "cachedTokens": 0,
+        "outputTokens": 400,
+        "reasoningTokens": 0,
+        "costUsd": 0.005916,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

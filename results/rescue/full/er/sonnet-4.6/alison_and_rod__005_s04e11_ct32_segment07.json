@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/005_s04e11_ct32_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row11",
+      "gold": {
+        "emotion": "feels the gravity of their estrangement",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels suddenly alarmed and flustered",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the shock, but misses the weight of recognizing their estrangement."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row18",
+      "gold": {
+        "emotion": "feels hurt by past interactions and protective of himself",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally vulnerable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the hurt and sensitivity, but misses his instinct to protect himself."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row21",
+      "gold": {
+        "emotion": "feels unfairly blamed for her moods",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and quietly resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness and resentment fit, though the prediction doesn't specify that he feels unfairly blamed."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row23",
+      "gold": {
+        "emotion": "feels vindicated but aggravated by the paradox",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Frustration matches the aggravation, but feeling unheard misses his sense of vindication."
+    },
+    {
+      "id": "alison_and_rod/005_s04e11_ct32_segment07__row26",
+      "gold": {
+        "emotion": "feels deeply weary of the cycle but relieved to have it named",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and sorrowfully self-aware",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation overlaps with weariness, but misses the relief of naming the pattern."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12367,
+      "attempts": 1,
+      "promptChars": 6676,
+      "inputTokens": 2037,
+      "cachedTokens": 0,
+      "outputTokens": 711,
+      "reasoningTokens": 0,
+      "costUsd": 0.016776,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5557,
+        "attempts": 1,
+        "promptChars": 3257,
+        "inputTokens": 922,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005584,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

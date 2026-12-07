@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "boris_and_jessica/005_s04e14_ct21_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row8",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "saw his emotional needs as a threat to her own space",
+          "attitude": "defensive and guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he is unhappy, and co-signing his unhappiness would mean giving up my newly gained time"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that acknowledging his unhappiness felt like risking the time she had just reclaimed."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row22",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "recalls how intensely he would push her away into an adversary role",
+          "attitude": "exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "when we are disconnected, he intensely others me and treats me as just another parent who doesn't understand"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how intensely he cast her as an outsider who didn't understand him."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row24",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "believes her exhaustion with his behavior was completely justified",
+          "attitude": "validating and yielding"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she was justifiably sick of it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his view that she was justified in being fed up; the cause is implicit."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row33",
+      "gold": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "felt she became more open and receptive after the fun evening",
+          "attitude": "grateful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Boris",
+          "target": "Jessica",
+          "viewpoint": "she became more open to hearing where I was after a relaxed, fun evening"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his sense that the relaxed evening made her more receptive to him."
+    },
+    {
+      "id": "boris_and_jessica/005_s04e14_ct21_segment04__row40",
+      "gold": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "understands the heavy burden of responsibility he has carried since childhood",
+          "attitude": "deeply empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Jessica",
+          "target": "Boris",
+          "viewpoint": "he went from being a pampered little prince to a burdened little king and grew increasingly resentful of the role"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the burden he took on in childhood, but foregrounds his resentment rather than her empathy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10279,
+      "attempts": 1,
+      "promptChars": 9205,
+      "inputTokens": 2612,
+      "cachedTokens": 128,
+      "outputTokens": 2124,
+      "reasoningTokens": 1689,
+      "costUsd": 0.003294768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13889,
+        "attempts": 1,
+        "promptChars": 5007,
+        "inputTokens": 1341,
+        "cachedTokens": 0,
+        "outputTokens": 477,
+        "reasoningTokens": 0,
+        "costUsd": 0.008121,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

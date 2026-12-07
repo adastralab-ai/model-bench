@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/007_s04e06_ct34_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row10",
+      "gold": {
+        "emotion": "feels overwhelmed by the sudden rush of emotion and slightly ashamed of it",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally overwhelmed and self-conscious about her vulnerability",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the overwhelm and self-consciousness about showing emotion."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row16",
+      "gold": {
+        "emotion": "feels trapped, helpless, and resentful of her own compliance",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels trapped and powerless in the relationship dynamic",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling trapped and helpless, but misses resentment of her own compliance."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row25",
+      "gold": {
+        "emotion": "feels confident in their shared history and capability",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels grounded and matter-of-fact about their relationship history",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Groundedness overlaps with confidence, but misses his belief in their shared capability."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row27",
+      "gold": {
+        "emotion": "feels genuinely confused or resistant to her struggle, seeking to understand her baseline",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels genuinely curious and mildly confused about Aryn's expectations",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his confusion and genuine effort to understand what she expected."
+    },
+    {
+      "id": "aryn_josh_and_lorena/007_s04e06_ct34_segment03__row30",
+      "gold": {
+        "emotion": "feels exhausted by the effort",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly pained and resigned while trying to stay supportive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Pain and resignation suggest strain, but miss exhaustion and add unsupported details about staying supportive."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11672,
+      "attempts": 1,
+      "promptChars": 6709,
+      "inputTokens": 2014,
+      "cachedTokens": 0,
+      "outputTokens": 684,
+      "reasoningTokens": 0,
+      "costUsd": 0.016302,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5970,
+        "attempts": 1,
+        "promptChars": 3596,
+        "inputTokens": 982,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.005704,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

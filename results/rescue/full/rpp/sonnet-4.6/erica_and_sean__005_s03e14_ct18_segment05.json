@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "erica_and_sean/005_s03e14_ct18_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "005_s03e14_ct18_segment05__row27",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "005_s03e14_ct18_segment05__row52",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5481,
+      "attempts": 1,
+      "promptChars": 9822,
+      "inputTokens": 2792,
+      "cachedTokens": 0,
+      "outputTokens": 201,
+      "reasoningTokens": 0,
+      "costUsd": 0.0134115,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5324,
+      "attempts": 1,
+      "promptChars": 15816,
+      "inputTokens": 4609,
+      "cachedTokens": 2695,
+      "outputTokens": 188,
+      "reasoningTokens": 0,
+      "costUsd": 0.0107325,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

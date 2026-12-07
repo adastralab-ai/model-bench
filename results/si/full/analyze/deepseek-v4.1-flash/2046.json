@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 2046,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想借撒娇表达被冷落的小情绪，同时试探用户是否愿意为她付出、拉近关系。",
+    "原因": "用户之前说忙、回应简短，对方先表达失落，又主动找话题关心用户，最后用'不煮给我吃'半开玩笑地索取关注。",
+    "情绪态度": "略带撒娇和失落，语气轻松但期待被哄、被重视。",
+    "社交意图": "情感维护，顺势推进关系。",
+    "沟通策略": "接住撒娇，用轻松承诺化解，留出见面由头。",
+    "回复": "下次专门煮给你吃"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 10
+  },
+  "note": "准确读出了玩笑背后想被惦记的心思，但社交意图表述偏泛，策略主要靠一句承诺接住撒娇，没有进一步接续玩笑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2637,
+      "attempts": 1,
+      "promptChars": 663,
+      "inputTokens": 411,
+      "cachedTokens": 256,
+      "outputTokens": 132,
+      "reasoningTokens": 0,
+      "costUsd": 0.000103218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6450,
+        "attempts": 1,
+        "promptChars": 1057,
+        "inputTokens": 809,
+        "cachedTokens": 0,
+        "outputTokens": 198,
+        "reasoningTokens": 88,
+        "costUsd": 0.003598,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

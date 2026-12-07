@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "aryn_josh_and_lorena/004_s04e03_ct07_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row11",
+      "gold": {
+        "emotion": "feels defensive about being seen as cruel",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and self-justifying",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures his defensiveness and effort to explain that he wasn't being cruel."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row15",
+      "gold": {
+        "emotion": "feels caught off guard by his sudden accusation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels confused and cautiously probing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Confusion fits, but cautious probing describes her response more than the surprise of being accused."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row20",
+      "gold": {
+        "emotion": "feels exposed and ashamed while admitting the breach",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and reluctantly confessional",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Guilt and reluctance are close to shame, though the prediction misses feeling exposed."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row26",
+      "gold": {
+        "emotion": "feels deeply betrayed and needs the reality of the trauma acknowledged",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels a need to assert the painful truth with controlled hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures his hurt and need to have what happened acknowledged, though it doesn't name betrayal."
+    },
+    {
+      "id": "aryn_josh_and_lorena/004_s04e03_ct07_segment05__row30",
+      "gold": {
+        "emotion": "feels love and connection overriding the past hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels warmly affirming and emotionally moved",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Warm affirmation is close to loving connection, though it misses that connection taking precedence over past hurt."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12993,
+      "attempts": 1,
+      "promptChars": 6632,
+      "inputTokens": 2023,
+      "cachedTokens": 0,
+      "outputTokens": 731,
+      "reasoningTokens": 0,
+      "costUsd": 0.017034,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6077,
+        "attempts": 1,
+        "promptChars": 3669,
+        "inputTokens": 1003,
+        "cachedTokens": 0,
+        "outputTokens": 388,
+        "reasoningTokens": 0,
+        "costUsd": 0.005886,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

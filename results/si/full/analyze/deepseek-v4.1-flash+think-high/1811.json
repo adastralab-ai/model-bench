@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1811,
+  "scenario": "言外之意-委婉",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "婉拒邀约并结束对话",
+    "原因": "下雨天不想出门，对见面不积极，想继续睡觉",
+    "情绪态度": "轻松敷衍，略冷淡",
+    "社交意图": "情感维护，自我保护，避免纠缠",
+    "沟通策略": "顺势收尾，轻松回应，保留余地",
+    "回复": "好，睡吧，改天约"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "抓住了玩笑语气下的拒绝，也联系了雨天、不愿出门和想睡觉等线索，但没点明对方在反复被邀约后是在示意别再劝，回复也只是礼貌收尾。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4191,
+      "attempts": 1,
+      "promptChars": 641,
+      "inputTokens": 428,
+      "cachedTokens": 128,
+      "outputTokens": 299,
+      "reasoningTokens": 227,
+      "costUsd": 0.000224784,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9993,
+        "attempts": 1,
+        "promptChars": 964,
+        "inputTokens": 734,
+        "cachedTokens": 0,
+        "outputTokens": 217,
+        "reasoningTokens": 115,
+        "costUsd": 0.003638,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

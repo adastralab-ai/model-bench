@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/001_s03e01_ct07_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row20",
+      "gold": {
+        "emotion": "feels disdain for the transactional nature of the rules",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels dismissive and detached about the arrangement",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Dismissiveness captures the disdain, though detachment is less apt."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row25",
+      "gold": {
+        "emotion": "feels furious at the double standard",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels betrayed and indignant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Indignation captures anger at the unfair double standard."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row35",
+      "gold": {
+        "emotion": "feels helpless and blocked from successfully reassuring her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels invalidated and helpless",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures his helplessness when his attempts to reassure her are dismissed."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row42",
+      "gold": {
+        "emotion": "feels angrily validated that his efforts are always rejected",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels stung and bitterly validated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Bitter validation fits; feeling stung leans more toward hurt than anger."
+    },
+    {
+      "id": "ping_and_will/001_s03e01_ct07_segment02__row51",
+      "gold": {
+        "emotion": "feels taken for granted and deprived of his best energy",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels taken for granted and resentfully hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling taken for granted and hurt that others get his best."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11800,
+      "attempts": 1,
+      "promptChars": 7474,
+      "inputTokens": 2211,
+      "cachedTokens": 0,
+      "outputTokens": 668,
+      "reasoningTokens": 0,
+      "costUsd": 0.016653,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5691,
+        "attempts": 1,
+        "promptChars": 3331,
+        "inputTokens": 937,
+        "cachedTokens": 0,
+        "outputTokens": 349,
+        "reasoningTokens": 0,
+        "costUsd": 0.005364,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

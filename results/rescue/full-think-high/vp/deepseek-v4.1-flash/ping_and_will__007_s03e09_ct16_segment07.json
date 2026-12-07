@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/007_s03e09_ct16_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row3",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is emotionally unavailable",
+          "attitude": "dismissive and blocked"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is closed off, so there is nothing to work with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Being closed off directly captures emotional unavailability."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row17",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is entirely unparticipatory",
+          "attitude": "unwilling to keep trying alone"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he keeps saying he is done, and without his participation there is no way out"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Conveys his lack of participation, though less categorically than the gold."
+    },
+    {
+      "id": "ping_and_will/007_s03e09_ct16_segment07__row27",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is unable to truly see her",
+          "attitude": "sad but accepting of his inability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is not a partner who sees her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Ping's view that Will does not truly see her."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6143,
+      "attempts": 1,
+      "promptChars": 5623,
+      "inputTokens": 1633,
+      "cachedTokens": 128,
+      "outputTokens": 1122,
+      "reasoningTokens": 854,
+      "costUsd": 0.001798668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5438,
+        "attempts": 1,
+        "promptChars": 3003,
+        "inputTokens": 839,
+        "cachedTokens": 0,
+        "outputTokens": 282,
+        "reasoningTokens": 0,
+        "costUsd": 0.004498,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

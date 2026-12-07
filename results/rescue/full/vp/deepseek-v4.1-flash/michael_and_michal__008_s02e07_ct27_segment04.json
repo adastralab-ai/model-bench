@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/008_s02e07_ct27_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he was completely passive and unhelpful in the past",
+          "attitude": "critical but acknowledging it is in the past"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he did nothing and she had to complain about every aspect of the marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her view that he was passive and unhelpful in the past."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row3",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has made significant tangible improvements in his behavior",
+          "attitude": "appreciative and recognizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has changed and now physically helps around the house, with chores, and the kids"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his tangible improvements and gives concrete examples."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row4",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he might regress if she is not constantly vigilant",
+          "attitude": "distrustful of his consistency"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he will slip back and slide if she lets her guard down"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her fear that he will regress if she stops being vigilant."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row5",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is unnecessarily controlling and taking on a superior role",
+          "attitude": "resentful of being managed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is appointing herself as taskmaster over him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "The self-appointed taskmaster framing captures control and superiority, but leaves his objection implicit."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row6",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he forces her into a managerial role because he doesn't act like an adult",
+          "attitude": "exhausted and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "she has to stand over him with a whip and be the adult"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her felt need to supervise him, but does not clearly say his failure to act like an adult puts her in that role."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2575,
+      "attempts": 1,
+      "promptChars": 7746,
+      "inputTokens": 2225,
+      "cachedTokens": 128,
+      "outputTokens": 406,
+      "reasoningTokens": 0,
+      "costUsd": 0.001117068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7988,
+        "attempts": 1,
+        "promptChars": 4359,
+        "inputTokens": 1199,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.007776,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

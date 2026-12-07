@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/006_s03e17_ct18_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row14",
+      "gold": {
+        "emotion": "feels deeply abandoned, carrying profound long-term hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and abandoned, with bitter resentment",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures abandonment and hurt, but adds bitter resentment and misses how long the hurt has lasted."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row21",
+      "gold": {
+        "emotion": "feels abandoned, heartbroken, and destabilized by mixed signals",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt, abandoned, and confused",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Abandonment, hurt, and confusion closely match heartbreak and feeling destabilized by mixed signals."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row22",
+      "gold": {
+        "emotion": "feels desperate to clarify her non-malicious intent and apologize",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels remorseful and defensive, wanting to be understood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the apology and wish to be understood, though the need to clarify her intent is less explicit."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row27",
+      "gold": {
+        "emotion": "feels profound grief and deep, abiding love",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply sad and loving, nostalgic",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Deep sadness and love closely match grief and enduring affection; nostalgia also fits."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row28",
+      "gold": {
+        "emotion": "feels an overwhelming sense of loss for her entire foundation and home",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels grieving and grateful, overwhelmed by loss",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures overwhelming grief but misses the sense of losing her home and foundation; gratitude is secondary."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5329,
+      "attempts": 1,
+      "promptChars": 9027,
+      "inputTokens": 2600,
+      "cachedTokens": 128,
+      "outputTokens": 1103,
+      "reasoningTokens": 718,
+      "costUsd": 0.002065968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9778,
+        "attempts": 1,
+        "promptChars": 4521,
+        "inputTokens": 1185,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.006771,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

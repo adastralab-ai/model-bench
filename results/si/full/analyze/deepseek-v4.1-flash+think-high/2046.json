@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 2046,
+  "scenario": "言外之意-幽默",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "借面条撒娇，试探你是否愿意为她付出和见面",
+    "原因": "前文她表达失落，你回应平淡；她主动问你吃啥后，用玩笑拉近关系",
+    "情绪态度": "轻松撒娇，带一点期待和试探",
+    "社交意图": "情感维护并顺势推进关系",
+    "沟通策略": "接住撒娇，用承诺加轻邀约推进对话",
+    "回复": "下次煮给你吃，来吗"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 10,
+    "回复": 10
+  },
+  "note": "主要扣分在于把撒娇解读成试探对方是否愿意付出和见面，前文更直接支持的是想被惦记、多得到一点回应。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2728,
+      "attempts": 1,
+      "promptChars": 663,
+      "inputTokens": 435,
+      "cachedTokens": 256,
+      "outputTokens": 321,
+      "reasoningTokens": 221,
+      "costUsd": 0.000220218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7691,
+        "attempts": 1,
+        "promptChars": 1007,
+        "inputTokens": 770,
+        "cachedTokens": 0,
+        "outputTokens": 268,
+        "reasoningTokens": 160,
+        "costUsd": 0.00422,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

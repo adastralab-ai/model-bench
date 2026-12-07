@@ -1,0 +1,80 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/006_s03e06_ct32_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row10",
+      "gold": {
+        "emotion": "feels pressured but willing to concede to stop the confrontation",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and mildly dismissive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation captures the concession, but dismissiveness misses the felt pressure and desire to end the confrontation."
+    },
+    {
+      "id": "cyn_and_yaya/006_s03e06_ct32_segment03__row13",
+      "gold": {
+        "emotion": "feels overwhelmed by logistical responsibilities and uses them as a shield",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels burdened and logistically overwhelmed",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the core feeling of being overwhelmed by logistics, though not their use as a shield."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5617,
+      "attempts": 1,
+      "promptChars": 3108,
+      "inputTokens": 970,
+      "cachedTokens": 0,
+      "outputTokens": 295,
+      "reasoningTokens": 0,
+      "costUsd": 0.007335,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3426,
+        "attempts": 1,
+        "promptChars": 1762,
+        "inputTokens": 485,
+        "cachedTokens": 0,
+        "outputTokens": 178,
+        "reasoningTokens": 0,
+        "costUsd": 0.00275,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

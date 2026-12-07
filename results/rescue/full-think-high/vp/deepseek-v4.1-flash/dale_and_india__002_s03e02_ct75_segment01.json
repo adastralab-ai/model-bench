@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/002_s03e02_ct75_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row1",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he was guarded and carrying baggage from his past marriage",
+          "attitude": "felt burdened by his needs"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he came into the relationship guarded from his previous marriage, making her feel pressure to measure up and keep him comfortable"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dale's guardedness after his marriage and the pressure India felt as a result."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row9",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she approaches conflict too aggressively",
+          "attitude": "critical of her communication style"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she comes at him with guns blazing whenever there is an issue and does not want to calmly talk or discuss"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dale's view that India approaches conflict aggressively rather than discussing it calmly."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row14",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she escalates issues too quickly into explosions",
+          "attitude": "judges her emotional volatility"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she escalates very quickly and becomes explosive when she has a problem"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Dale's view that India's concerns quickly become explosive."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row16",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he turns her into the bad guy when she is just trying to be heard",
+          "attitude": "resentful of how he casts her in the conflict"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he makes her feel angry, aggressive, and like the villain when she is trying to communicate and sees herself as the victim"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures India's view that Dale makes her feel like the villain when she is trying to be heard."
+    },
+    {
+      "id": "dale_and_india/002_s03e02_ct75_segment01__row25",
+      "gold": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he is the one who is truly broken and needs fixing",
+          "attitude": "dismissive of his attempts to label her as the problem"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "India",
+          "target": "Dale",
+          "viewpoint": "he may be the broken one who needs fixing, while she does not think she is broken"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures India's view that Dale, not she, may be the one who needs fixing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5795,
+      "attempts": 1,
+      "promptChars": 7244,
+      "inputTokens": 2173,
+      "cachedTokens": 128,
+      "outputTokens": 1046,
+      "reasoningTokens": 604,
+      "costUsd": 0.001869468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7945,
+        "attempts": 1,
+        "promptChars": 4896,
+        "inputTokens": 1326,
+        "cachedTokens": 0,
+        "outputTokens": 465,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079635,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "erica_and_sean/008_s03e18_ct85_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row8",
+      "gold": {
+        "emotion": "feels reassured by the progress",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels cautiously positive and self-reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her positive reflection on progress, though not quite the reassurance it gives her."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row9",
+      "gold": {
+        "emotion": "feels enlightened about her own previous communication flaws",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels reflective and slightly defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Reflection fits, but defensiveness misses her sense of gaining insight into her communication."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row11",
+      "gold": {
+        "emotion": "feels eager to share a positive example but wants to respect his boundaries",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels eager to interject",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures her eagerness to speak, but misses her care to ask permission."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row13",
+      "gold": {
+        "emotion": "feels frustrated that he holds back his warmth, but overall affectionately supportive",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels warm and gently corrective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Warmth and gentle correction fit, though her frustration that he held back is understated."
+    },
+    {
+      "id": "erica_and_sean/008_s03e18_ct85_segment05__row19",
+      "gold": {
+        "emotion": "feels seen and understood in her experience of the dynamic",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels understanding and affirming",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Describes offering understanding and affirmation rather than feeling understood and validated herself."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2613,
+      "attempts": 1,
+      "promptChars": 8360,
+      "inputTokens": 2454,
+      "cachedTokens": 128,
+      "outputTokens": 355,
+      "reasoningTokens": 0,
+      "costUsd": 0.001124568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5492,
+        "attempts": 1,
+        "promptChars": 3456,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005622,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "annie_and_mau/002_s01e01_ct15_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row15",
+      "gold": {
+        "emotion": "feels resentful that her efforts were self-centered rather than attuned to him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and quietly defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling unseen, but misses his resentment that her efforts reflected what she wanted rather than what he wanted."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row23",
+      "gold": {
+        "emotion": "feels helpless, confused, and deeply inadequate regarding how to get his needs met",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels disappointed and helplessly lost",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures helplessness and confusion, though disappointment does not fully convey his sense of inadequacy."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row28",
+      "gold": {
+        "emotion": "feels compelled to correct his sanitized version of history",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels dismissed and mildly defensive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness fits her pushback, but the prediction misses her felt need to set the record straight."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row31",
+      "gold": {
+        "emotion": "feels defensive about his motives, wanting to be seen as encouraging rather than demanding",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels misunderstood and self-doubting",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling misunderstood fits, but self-doubt misses his defensiveness about being seen as demanding rather than encouraging."
+    },
+    {
+      "id": "annie_and_mau/002_s01e01_ct15_segment01__row38",
+      "gold": {
+        "emotion": "feels the heavy weight of his own rigid way of living, contrasted against the beauty of her fluidity",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels wistful admiration tinged with longing and inadequacy",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Admiration and inadequacy capture the contrast, though the prediction is less specific about how burdened he feels by his own rigidity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14321,
+      "attempts": 1,
+      "promptChars": 8867,
+      "inputTokens": 2623,
+      "cachedTokens": 0,
+      "outputTokens": 716,
+      "reasoningTokens": 0,
+      "costUsd": 0.018609,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5389,
+        "attempts": 1,
+        "promptChars": 3850,
+        "inputTokens": 1032,
+        "cachedTokens": 0,
+        "outputTokens": 394,
+        "reasoningTokens": 0,
+        "costUsd": 0.0065185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/005_s04e15_ct82_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row9",
+      "gold": {
+        "emotion": "feels deeply triggered, viewing his current partner as repeating his core attachment injury",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and resigned about conditional love",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the hurt of conditional love, but not how it reopens an old attachment wound."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row12",
+      "gold": {
+        "emotion": "feels his actions were not malicious and wishes to be understood as having good intent",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures his impulse to explain himself, but misses his wish to be understood as having meant no harm."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row15",
+      "gold": {
+        "emotion": "feels marginalized and hyper-aware of racial dynamics that his partner ignores",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard about racial dynamics",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling unheard about race is close, though it understates the sense of being marginalized."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row18",
+      "gold": {
+        "emotion": "feels a profound overlap between adult relational rejection and childhood trauma",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels rejected and hurt like a young kid",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures how present-day rejection brings back childhood hurt."
+    },
+    {
+      "id": "kyle_and_mondo/005_s04e15_ct82_segment05__row22",
+      "gold": {
+        "emotion": "feels a shift toward collaboration rather than defense",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels reflective and slightly uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Reflectiveness suggests some openness, but uncertainty misses the shift toward collaboration."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2500,
+      "attempts": 1,
+      "promptChars": 10013,
+      "inputTokens": 2890,
+      "cachedTokens": 128,
+      "outputTokens": 385,
+      "reasoningTokens": 0,
+      "costUsd": 0.001291368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5216,
+        "attempts": 1,
+        "promptChars": 4527,
+        "inputTokens": 1192,
+        "cachedTokens": 0,
+        "outputTokens": 371,
+        "reasoningTokens": 0,
+        "costUsd": 0.0066885,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

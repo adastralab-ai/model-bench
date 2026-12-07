@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/004_s03e03_ct16_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row9",
+      "gold": {
+        "emotion": "feels vibrant and liberated when recounting the experience",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels nostalgic and wistfully alive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures feeling alive, but wistfulness does not quite capture the sense of freedom."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row12",
+      "gold": {
+        "emotion": "feels frustrated by the memory of his distrust",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and burdened by Josh's distrust",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Identifies distrust as the source of distress, but defensiveness and burden differ from frustration."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row16",
+      "gold": {
+        "emotion": "feels anxious and defensive about the timeline and severity of her connections",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly resentful and hurt by Molly's repeated boundary violations",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes distress about the connections but substitutes hurt and resentment for anxiety and defensiveness."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row22",
+      "gold": {
+        "emotion": "feels angry and hurt about the resentment that built up between them",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and unheard",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Frustration is close to anger, though feeling unheard only partly captures the hurt over mutual resentment."
+    },
+    {
+      "id": "josh_and_molly/004_s03e03_ct16_segment02__row24",
+      "gold": {
+        "emotion": "feels lonely and longs for direct emotional contact from him",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally starved and longing for connection",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Closely captures loneliness and the longing for emotional connection."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11388,
+      "attempts": 1,
+      "promptChars": 7733,
+      "inputTokens": 2268,
+      "cachedTokens": 0,
+      "outputTokens": 651,
+      "reasoningTokens": 0,
+      "costUsd": 0.016569,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5658,
+        "attempts": 1,
+        "promptChars": 3673,
+        "inputTokens": 1002,
+        "cachedTokens": 0,
+        "outputTokens": 372,
+        "reasoningTokens": 0,
+        "costUsd": 0.005724,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

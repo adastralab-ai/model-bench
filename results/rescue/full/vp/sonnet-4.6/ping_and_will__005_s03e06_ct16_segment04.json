@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "ping_and_will/005_s03e06_ct16_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row5",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "views him as hesitant or non-compliant with the shared task",
+          "attitude": "mildly critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he did not follow through on reading the book she asked him to read"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Not following through on the reading captures his noncompliance with the shared task."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row11",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees him as the initial source of hurt, though recognizes her own reactive cycle",
+          "attitude": "residual resentment paired with a desire for accountability"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "her angry retaliation has prevented Will from understanding her true perspective"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her awareness of her retaliation but misses that she sees Will as the source of the initial hurt."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row17",
+      "gold": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "sees her internal work as not translating into their shared daily interactions",
+          "attitude": "doubtful and withdrawn"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Will",
+          "target": "Ping",
+          "viewpoint": "her self-improvement efforts are not producing real change in their relationship and may be preparation for her next relationship rather than for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the lack of improvement but adds speculation about her next relationship that is not expressed in this turn."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row20",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "sees him as unwilling to do the mutual self-reflection and take his share of accountability",
+          "attitude": "sad and disappointed by his lack of participation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is not joining her on the journey of self-reflection and acknowledging his own contributions to their problems, which makes her sad"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his lack of participation in mutual reflection and accountability, along with her sadness."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row21",
+      "gold": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "views him as stonewalling and withdrawing from her",
+          "attitude": "defensive and prepared to leave if his behavior does not change"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Ping",
+          "target": "Will",
+          "viewpoint": "he is stonewalling and withdrawing from her, and if he continues, the relationship will end"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches her view that Will is stonewalling and withdrawing and that she is prepared to leave if it continues."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13783,
+      "attempts": 1,
+      "promptChars": 8301,
+      "inputTokens": 2461,
+      "cachedTokens": 0,
+      "outputTokens": 763,
+      "reasoningTokens": 0,
+      "costUsd": 0.018828,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9917,
+        "attempts": 1,
+        "promptChars": 4871,
+        "inputTokens": 1278,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079935,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

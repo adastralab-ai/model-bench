@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "michael_and_michal/008_s02e07_ct27_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row1",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he was completely passive and unhelpful in the past",
+          "attitude": "critical but acknowledging it is in the past"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he used to do nothing and failed in every aspect of the marriage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his past passivity, though 'failed in every aspect' is broader than being unhelpful."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row3",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has made significant tangible improvements in his behavior",
+          "attitude": "appreciative and recognizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he has genuinely improved across many areas of their life together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her recognition of real improvement across several areas."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row4",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he might regress if she is not constantly vigilant",
+          "attitude": "distrustful of his consistency"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "his improvements are fragile and he will revert to old habits if she stops monitoring him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the feared regression if she stops monitoring him, but states it more certainly than the gold."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row5",
+      "gold": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is unnecessarily controlling and taking on a superior role",
+          "attitude": "resentful of being managed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michael",
+          "target": "Michal",
+          "viewpoint": "she is unnecessarily taking on the role of controlling taskmaster"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches his view that she unnecessarily takes on a controlling role."
+    },
+    {
+      "id": "michael_and_michal/008_s02e07_ct27_segment04__row6",
+      "gold": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he forces her into a managerial role because he doesn't act like an adult",
+          "attitude": "exhausted and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Michal",
+          "target": "Michael",
+          "viewpoint": "he still needs to be supervised like a child rather than acting as a responsible adult on his own"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his lack of adult initiative and the perceived need for supervision, but underplays her resentment at having to supervise him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12433,
+      "attempts": 1,
+      "promptChars": 7746,
+      "inputTokens": 2275,
+      "cachedTokens": 0,
+      "outputTokens": 779,
+      "reasoningTokens": 0,
+      "costUsd": 0.01851,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9318,
+        "attempts": 1,
+        "promptChars": 4428,
+        "inputTokens": 1203,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.007846,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

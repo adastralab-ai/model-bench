@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/006_s03e15_ct40_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row12",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is being unreasonable and selfish with the limited space",
+          "attitude": "critical and dismissive of his logic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his Murphy bed preference is impractical because it would take up too much of their small shared space"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the objection about limited shared space, but frames his preference as impractical rather than selfish."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row13",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he doesn't actually want to share a life with her",
+          "attitude": "distrustful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he does not really want to live with her as a couple if he will not share the same bed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her doubt that Brock wants to live with her as a couple, though the gold frames it more broadly as sharing a life."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row18",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he views living with her as a bitter pill to swallow",
+          "attitude": "pained and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is unexcited and treats sharing a bed as an unpleasant concession to swallow"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the bitter-pill sentiment but applies it to sharing a bed rather than living together more broadly."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row25",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is unwilling to compromise for the sake of their relationship",
+          "attitude": "frustrated and judgmental"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is unwilling to compromise or give up his individual space to move in together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately identifies his unwillingness to compromise and names the specific compromise at issue."
+    },
+    {
+      "id": "brock_and_kristi/006_s03e15_ct40_segment02__row31",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he devalues her opinions and forces her into an exhausting battle",
+          "attitude": "embattled and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he devalues her preferences and opinions, forcing her to fight for their validity"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both his devaluing her opinions and her feeling forced to fight for their validity."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5938,
+      "attempts": 1,
+      "promptChars": 10304,
+      "inputTokens": 3083,
+      "cachedTokens": 128,
+      "outputTokens": 1297,
+      "reasoningTokens": 830,
+      "costUsd": 0.002443668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14625,
+        "attempts": 1,
+        "promptChars": 4869,
+        "inputTokens": 1356,
+        "cachedTokens": 0,
+        "outputTokens": 497,
+        "reasoningTokens": 0,
+        "costUsd": 0.0083585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

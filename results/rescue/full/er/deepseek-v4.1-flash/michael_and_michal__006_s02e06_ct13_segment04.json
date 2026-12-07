@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/006_s02e06_ct13_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row15",
+      "gold": {
+        "emotion": "feels recognizing of his own avoidant tendency",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels reflective and self-aware",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his self-awareness but not his recognition that he tends to withdraw."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row22",
+      "gold": {
+        "emotion": "feels profound regret or a sense of vitality having been drained",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resentful and diminished",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling diminished overlaps with feeling drained, but resentment misses the regret and loss of joy."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row29",
+      "gold": {
+        "emotion": "feels misrepresented and unfairly attacked",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and wronged",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Feeling defensive and wronged closely captures his reaction to being misrepresented and unfairly attacked."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row31",
+      "gold": {
+        "emotion": "feels furious that she is blamed for trying to be practical",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Resentment captures some of her anger, but feeling burdened misses her sense of being blamed for trying to be practical."
+    },
+    {
+      "id": "michael_and_michal/006_s02e06_ct13_segment04__row39",
+      "gold": {
+        "emotion": "feels intensely victimized by being asked to change her approach",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exasperated and unfairly burdened",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her exasperation at being unfairly made responsible for changing how she approaches him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2854,
+      "attempts": 1,
+      "promptChars": 8623,
+      "inputTokens": 2390,
+      "cachedTokens": 128,
+      "outputTokens": 370,
+      "reasoningTokens": 0,
+      "costUsd": 0.001123368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7566,
+        "attempts": 1,
+        "promptChars": 3626,
+        "inputTokens": 1006,
+        "cachedTokens": 0,
+        "outputTokens": 388,
+        "reasoningTokens": 0,
+        "costUsd": 0.005892,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

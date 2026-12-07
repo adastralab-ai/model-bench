@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/005_s03e05_ct80_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row9",
+      "gold": {
+        "emotion": "feels anxious when lacking control over her environment",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and self-protective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the anxiety and protective response, though it leaves the loss-of-control trigger implicit."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row10",
+      "gold": {
+        "emotion": "feels residual childhood fear and insecurity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels insecure and fearful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Matches the lingering fear and insecurity."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row12",
+      "gold": {
+        "emotion": "feels heavy and overwhelmed by past instability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and resentful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Resignation hints at the burden, but resentment misses the sense of being overwhelmed."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row18",
+      "gold": {
+        "emotion": "feels actively angry and deeply resentful",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels angry and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Directly matches both anger and resentment."
+    },
+    {
+      "id": "cyn_and_yaya/005_s03e05_ct80_segment03__row21",
+      "gold": {
+        "emotion": "feels the heavy impact of her past on her current relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels sad and resigned",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Sadness captures some of the heaviness, but resignation misses the focus on how the past affects the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4435,
+      "attempts": 1,
+      "promptChars": 7882,
+      "inputTokens": 2368,
+      "cachedTokens": 128,
+      "outputTokens": 742,
+      "reasoningTokens": 374,
+      "costUsd": 0.001563168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9805,
+        "attempts": 1,
+        "promptChars": 3543,
+        "inputTokens": 1010,
+        "cachedTokens": 0,
+        "outputTokens": 360,
+        "reasoningTokens": 0,
+        "costUsd": 0.00562,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

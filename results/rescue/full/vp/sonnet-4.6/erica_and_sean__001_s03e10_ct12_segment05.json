@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/001_s03e10_ct12_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he has serially broken their marital vows in secret",
+          "attitude": "deeply resentful and betrayed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he has repeatedly cheated on her throughout their marriage, with the problem escalating and ongoing since 2016"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures repeated marital betrayal but leaves the secrecy implicit."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row16",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her past comments gave him tacit permission to fulfill his needs",
+          "attitude": "justified and unaccountable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she implicitly encouraged or expected him to seek sexual encounters elsewhere while he was away, making her complicit rather than a wronged party"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures tacit permission but overstates it as encouragement and complicity."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row23",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is the catalyst for their arguments and unreasonably harps on the issue",
+          "attitude": "blaming and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is the one who keeps reigniting conflict by repeatedly accusing him of cheating despite his denials, making her the catalyst for their arguments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures his view that her repeated accusations reignite their arguments."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row41",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he was an exciting partner whose boundaries she thought were mutually agreed upon",
+          "attitude": "possessive but seeking consent-based openness"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he is sexually open and experimental, which she finds attractive and wants exclusively for herself, but any outside encounters must be mutually discussed and agreed upon"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures attraction and mutual consent, but frames the agreement as a requirement rather than an understanding she believed they shared."
+    },
+    {
+      "id": "erica_and_sean/001_s03e10_ct12_segment05__row49",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "her anger is a preexisting condition that has nothing to do with his cheating",
+          "attitude": "deflecting and minimizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "the negative behaviors she attributes to his infidelity actually predate her knowledge of it, so she is wrongly using his activities as a scapegoat for pre-existing issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his claim that the issue predates her knowledge, though it describes her anger more broadly as negative behavior."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16988,
+      "attempts": 1,
+      "promptChars": 8785,
+      "inputTokens": 2592,
+      "cachedTokens": 0,
+      "outputTokens": 928,
+      "reasoningTokens": 0,
+      "costUsd": 0.021696,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6698,
+        "attempts": 1,
+        "promptChars": 5244,
+        "inputTokens": 1372,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alison_and_rod/004_s04e11_ct47_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row3",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "views her behavior the previous day as irrational and extreme",
+          "attitude": "critical and dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she was really crazy and erratic yesterday"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rod's view that Alison behaved irrationally and extremely the previous day."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row9",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "experiences her as an unpredictable and explosive force",
+          "attitude": "wary and critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "she came in screaming at him almost immediately"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "The sudden screaming conveys explosiveness, but the prediction stays with the incident rather than the broader view that she is unpredictable."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row29",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "views him as withholding communication which fuels her frustration",
+          "attitude": "yearning and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "he is not communicating and needs to start communicating with her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his lack of communication and her desire for him to speak up, but omits how his silence fuels her frustration."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row61",
+      "gold": [
+        {
+          "source": "Rod",
+          "target": "Alison",
+          "viewpoint": "believes she shakes off conflict easily while he absorbs long-lasting damage",
+          "attitude": "alienated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rod",
+          "target": "Therapist",
+          "viewpoint": "you may not remember or be as affected by verbal attacks the way I am"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the contrast in how long verbal attacks affect each person, but wrongly identifies the therapist rather than Alison as the target."
+    },
+    {
+      "id": "alison_and_rod/004_s04e11_ct47_segment02__row67",
+      "gold": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "views his rigidity and withdrawal as the primary turn-off",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alison",
+          "target": "Rod",
+          "viewpoint": "his behavior upsets her and turns her off"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures that his behavior upsets and turns her off, but does not identify rigidity and withdrawal as the behaviors at issue."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 8935,
+      "attempts": 1,
+      "promptChars": 7068,
+      "inputTokens": 2134,
+      "cachedTokens": 128,
+      "outputTokens": 1679,
+      "reasoningTokens": 1275,
+      "costUsd": 0.002617368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14081,
+        "attempts": 1,
+        "promptChars": 4035,
+        "inputTokens": 1136,
+        "cachedTokens": 0,
+        "outputTokens": 504,
+        "reasoningTokens": 0,
+        "costUsd": 0.0078785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

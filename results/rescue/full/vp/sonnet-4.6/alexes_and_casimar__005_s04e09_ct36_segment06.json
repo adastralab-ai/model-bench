@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alexes_and_casimar/005_s04e09_ct36_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row4",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "missed his presence deeply",
+          "attitude": "loving, attached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "the therapist was missed during his absence; his presence is valued and welcomed back"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 4,
+        "total": 4
+      },
+      "note": "Captures the feeling of missing him, but misidentifies Alexes as the therapist."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row9",
+      "gold": [
+        {
+          "source": "Casimar",
+          "target": "Alexes",
+          "viewpoint": "wants a permanent future, marriage, and family",
+          "attitude": "devoted, aspirational"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Casimar",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Casimar reports his personal commitments and growth intentions to"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Mentions personal growth but assigns it to the wrong relationship and misses marriage and family."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row25",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "understands that Casimar's controlling behavior is a protective mechanism for safety",
+          "attitude": "empathetic, insightful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is controlling because he needs control to feel safe, and that need stems from a deep drive to make life worth living — his behavior is rooted in fear and survival rather than malice"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Alexes's understanding that control helps Casimar feel safe."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row26",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "sees their differences as reciprocal gifts to each other",
+          "attitude": "deeply loving, integrative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar sees Alexes as too complacent and lacking urgency, but Alexes believes his own peacefulness is actually a gift he can offer Casimar, and that Casimar can in turn help him release shame about wanting more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures their differences as reciprocal gifts, though the detail about shame goes beyond this turn."
+    },
+    {
+      "id": "alexes_and_casimar/005_s04e09_ct36_segment06__row29",
+      "gold": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "views Casimar as a survivor who is inherently worthy of love despite the difficulty",
+          "attitude": "unconditionally loving, committed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alexes",
+          "target": "Casimar",
+          "viewpoint": "Casimar is a trauma survivor whose partner will love him anyway, and navigating that relationship requires a guide — he is someone worth staying committed to despite the challenges"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alexes's commitment to loving Casimar despite the challenges."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16391,
+      "attempts": 1,
+      "promptChars": 8192,
+      "inputTokens": 2481,
+      "cachedTokens": 0,
+      "outputTokens": 899,
+      "reasoningTokens": 0,
+      "costUsd": 0.020928,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11787,
+        "attempts": 1,
+        "promptChars": 5189,
+        "inputTokens": 1389,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 0,
+        "costUsd": 0.008251,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/011_s02e08_ct85_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row1",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has seen all my flaws over three years",
+          "attitude": "apprehensive about how he is perceived"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni knowing him so deeply after three years makes Matthew feel more vulnerable and exposed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures how deeply Gianni knows Matthew and how exposed Matthew feels, but leaves the specific focus on flaws implicit."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row2",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "my deeper self is unappealing to him",
+          "attitude": "fearful of rejection"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "being so well-known by Gianni makes Matthew feel less attractive or desirable in Gianni's eyes"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Closely matches Matthew's fear that being deeply known makes him less appealing to Gianni."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row9",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "his dad's attempts at contact are pathetic and insufficient",
+          "attitude": "protective and critical of the father"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's father made minimal, inadequate effort to maintain contact (texting every eight months), but was trying in his own limited way"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the inadequacy of the father's efforts but softens Gianni's criticism."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row22",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is incredibly resilient for continuing to try despite his past",
+          "attitude": "deeply admiring and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew is remarkably resilient and admirable for continuing to put himself out there despite everything he has been through"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Gianni's admiration for Matthew's resilience and willingness to keep trying."
+    },
+    {
+      "id": "gianni_and_matthew/011_s02e08_ct85_segment03__row28",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he brings me moments of safety and hope",
+          "attitude": "deeply appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Matthew finds small moments of reassurance and hope that things will be okay, implicitly tied to his relationship with Gianni"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the moments of reassurance and hope but only loosely credits Gianni with bringing them."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12618,
+      "attempts": 1,
+      "promptChars": 6766,
+      "inputTokens": 2017,
+      "cachedTokens": 0,
+      "outputTokens": 827,
+      "reasoningTokens": 0,
+      "costUsd": 0.018456,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7396,
+        "attempts": 1,
+        "promptChars": 4401,
+        "inputTokens": 1199,
+        "cachedTokens": 0,
+        "outputTokens": 485,
+        "reasoningTokens": 0,
+        "costUsd": 0.007846,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

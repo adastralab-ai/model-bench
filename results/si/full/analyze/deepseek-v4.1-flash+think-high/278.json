@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 278,
+  "scenario": "言外之意-讽刺",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "被删后不满，嘴硬反击并试探你的底线",
+    "原因": "你因被骂删人，对方觉得不被尊重，又发现你敏感",
+    "情绪态度": "恼火、讥讽，带点不服和玩笑式攻击",
+    "社交意图": "化解冲突、维护关系并设边界",
+    "沟通策略": "轻松接梗但不接攻击，提醒好好聊",
+    "回复": "别咬，好好说话"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了对方的不满和反击，但“试探底线”缺乏依据，回复也只接了前面的“咬”梗，没接住最后一句“你不幼稚”的反讽。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6107,
+      "attempts": 1,
+      "promptChars": 681,
+      "inputTokens": 446,
+      "cachedTokens": 128,
+      "outputTokens": 540,
+      "reasoningTokens": 442,
+      "costUsd": 0.000372084,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6009,
+        "attempts": 1,
+        "promptChars": 1014,
+        "inputTokens": 782,
+        "cachedTokens": 0,
+        "outputTokens": 151,
+        "reasoningTokens": 39,
+        "costUsd": 0.003074,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

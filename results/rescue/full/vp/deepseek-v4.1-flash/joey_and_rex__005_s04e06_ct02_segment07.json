@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/005_s04e06_ct02_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row2",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "views her as the one who abruptly ended their physical connection",
+          "attitude": "resigned and subtly blaming"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "their relationship was intimate at first but then completely died and got cut off"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the abrupt loss of intimacy but omits that Rex sees Joey as the one who ended it."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row4",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "believes her strict beliefs directly ruined their sex life",
+          "attitude": "critical and attributing fault"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "her belief in abstinence killed the intimacy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly attributes the loss of sexual intimacy to Joey's belief in abstinence."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row7",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "saw him as a temporary bad boy she wouldn't marry",
+          "attitude": "dismissive at the time but transparent now"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he was a bad boy she rebelled with, not someone she planned to marry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Joey saw Rex as a bad boy to rebel with, not a future husband."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row15",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "perceives him as easily disappointed if sexual goals aren't met",
+          "attitude": "anxious and pressured"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he gets disappointed when she cannot finish or he cannot finish"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Specifies that Rex gets disappointed when either partner cannot finish."
+    },
+    {
+      "id": "joey_and_rex/005_s04e06_ct02_segment07__row19",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "believes he will inevitably push boundaries and be disappointed",
+          "attitude": "distrustful and anxious"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he will push to the next step and then express disappointment"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's expectation that Rex will push things further and then express disappointment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2431,
+      "attempts": 1,
+      "promptChars": 7210,
+      "inputTokens": 2159,
+      "cachedTokens": 128,
+      "outputTokens": 395,
+      "reasoningTokens": 0,
+      "costUsd": 0.001084068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7234,
+        "attempts": 1,
+        "promptChars": 4346,
+        "inputTokens": 1226,
+        "cachedTokens": 0,
+        "outputTokens": 472,
+        "reasoningTokens": 0,
+        "costUsd": 0.0077835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

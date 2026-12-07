@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1811,
+  "scenario": "言外之意-委婉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "拒绝邀约，想结束对话去休息",
+    "原因": "下雨天懒得出门，想睡觉，对邀约兴趣不大",
+    "情绪态度": "慵懒随意，轻松调侃，无明显反感",
+    "社交意图": "保持互动热度，留有余地，不强求",
+    "沟通策略": "顺着对方语气调侃，轻松收尾不显尴尬",
+    "回复": "睡吧睡吧，欠我的😤"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析串起了下雨、不想走和想睡觉的线索，但没点明对方是在用睡觉委婉示意别再劝，也低估了玩笑里拒绝的坚决；「欠我的😤」可能让轻松收尾变成一点人情压力。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5261,
+      "attempts": 1,
+      "promptChars": 641,
+      "inputTokens": 639,
+      "cachedTokens": 0,
+      "outputTokens": 161,
+      "reasoningTokens": 0,
+      "costUsd": 0.004332,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 3804,
+        "attempts": 1,
+        "promptChars": 980,
+        "inputTokens": 753,
+        "cachedTokens": 0,
+        "outputTokens": 189,
+        "reasoningTokens": 76,
+        "costUsd": 0.003396,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

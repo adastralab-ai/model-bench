@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/009_s03e18_ct25_segment10",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row2",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is being honest about her underlying issues",
+          "attitude": "appreciative and recognizing her effort"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she is being honest about her underlying issues"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Exact match for the source, target, and viewpoint."
+    },
+    {
+      "id": "erica_and_sean/009_s03e18_ct25_segment10__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "we are engaging in a real dialogue about resentments rather than just reacting in anger",
+          "attitude": "hopeful and collaborative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "she was speaking to him in a punishing or influencing way because of resentment, not just anger"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Correct pairing and resentment-versus-anger distinction, but focuses on past punitive speech instead of their current constructive dialogue."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2402,
+      "attempts": 1,
+      "promptChars": 3854,
+      "inputTokens": 1035,
+      "cachedTokens": 128,
+      "outputTokens": 193,
+      "reasoningTokens": 0,
+      "costUsd": 0.000504468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4297,
+        "attempts": 1,
+        "promptChars": 2804,
+        "inputTokens": 725,
+        "cachedTokens": 0,
+        "outputTokens": 213,
+        "reasoningTokens": 0,
+        "costUsd": 0.00358,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

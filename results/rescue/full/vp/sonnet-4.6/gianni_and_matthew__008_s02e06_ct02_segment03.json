@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/008_s02e06_ct02_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row3",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was unreachable and I needed him desperately",
+          "attitude": "yearning for his attention and care"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's presence and attention was what Gianni desperately needed during the crisis — getting Matthew to come was the primary motivation behind the hospital incident"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's desperate need for Matthew's presence and attention, but leaves his unreachability implicit."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row9",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "I failed to be a proper partner to him",
+          "attitude": "guilt over his inability to provide care"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni (and others present) perceived Matthew as physically present but emotionally or practically unsupportive during the hospital visit"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Matthew's lack of support, but frames it as others' perception rather than his own sense that he failed Gianni as a partner."
+    },
+    {
+      "id": "gianni_and_matthew/008_s02e06_ct02_segment03__row15",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he was inappropriate and useless in a crisis",
+          "attitude": "lingering resentment regarding his behavior"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew was irresponsible and disrespectful — he arrived at the hospital intoxicated"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's criticism of Matthew's inappropriate behavior, but leaves his inability to help in the crisis implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9049,
+      "attempts": 1,
+      "promptChars": 4435,
+      "inputTokens": 1323,
+      "cachedTokens": 0,
+      "outputTokens": 524,
+      "reasoningTokens": 0,
+      "costUsd": 0.011829,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5044,
+        "attempts": 1,
+        "promptChars": 3060,
+        "inputTokens": 822,
+        "cachedTokens": 0,
+        "outputTokens": 326,
+        "reasoningTokens": 0,
+        "costUsd": 0.004904,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 12,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想继续聊天、了解用户，但感觉被冷落，用半撒娇半抱怨的方式争取最后一点回应。",
+    "原因": "用户连续用开车、洗澡、累、睡觉等理由缩短对话，对方多次主动提问未获满足，产生被敷衍感。",
+    "情绪态度": "略带失落、不甘心，仍保持试探和期待，语气软中带怨。",
+    "社交意图": "情感维护，兼顾自我保护，避免显得纠缠。",
+    "沟通策略": "简短安抚加明确收尾，给一点回应但不展开，保留后续空间。",
+    "回复": "晚安，明天再聊。"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "策略和回复虽能安抚并收尾，但“明天再聊”给出了明确的后续预期，没能在维系关系的同时保留含糊空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2064,
+      "attempts": 1,
+      "promptChars": 912,
+      "inputTokens": 576,
+      "cachedTokens": 384,
+      "outputTokens": 137,
+      "reasoningTokens": 0,
+      "costUsd": 0.000112152,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4285,
+        "attempts": 1,
+        "promptChars": 1337,
+        "inputTokens": 1041,
+        "cachedTokens": 0,
+        "outputTokens": 108,
+        "reasoningTokens": 0,
+        "costUsd": 0.003681,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

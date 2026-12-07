@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1724,
+  "scenario": "拒绝疏远-关系推拉",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "想划清边界或试探用户意图",
+    "原因": "用户主动搭话，对方可能感到被打扰或想保持距离",
+    "情绪态度": "略带防备和不耐烦，有些强势",
+    "社交意图": "自我保护，避免显得过于主动或卑微，同时维持关系不破裂",
+    "沟通策略": "轻松化解，用幽默或自嘲回应，降低对方防备感",
+    "回复": "哈哈没事就不能聊啊"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 5,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 0
+  },
+  "note": "分析抓住了对方的防备和拉开距离的倾向，但未深入解读其中的试探意味，回复的反问又容易让对方觉得边界被质疑。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4319,
+      "attempts": 1,
+      "promptChars": 534,
+      "inputTokens": 523,
+      "cachedTokens": 0,
+      "outputTokens": 164,
+      "reasoningTokens": 0,
+      "costUsd": 0.004029,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5555,
+        "attempts": 1,
+        "promptChars": 911,
+        "inputTokens": 685,
+        "cachedTokens": 0,
+        "outputTokens": 109,
+        "reasoningTokens": 0,
+        "costUsd": 0.00246,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

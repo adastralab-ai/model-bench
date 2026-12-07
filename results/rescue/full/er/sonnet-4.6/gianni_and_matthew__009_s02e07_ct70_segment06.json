@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/009_s02e07_ct70_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row20",
+      "gold": {
+        "emotion": "feels valued and accommodated",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels pleased and proud recounting a positive shared moment",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Pleased fits, but pride misses the feeling of being valued and accommodated."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row29",
+      "gold": {
+        "emotion": "feels his point is being missed",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly dismissive and slightly self-deprecating about the significance of small gestures",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Downplaying the gestures does not capture feeling that his point was missed."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row39",
+      "gold": {
+        "emotion": "feels dismissive of the conflict",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels cautiously optimistic but guarded about the relationship's current state",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Guarded optimism misses the sense of brushing off the conflict."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row50",
+      "gold": {
+        "emotion": "feels justified by focusing on literal words",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels mildly defensive and insistent on being accurate",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensive insistence on accuracy is close to feeling justified by the literal wording."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row58",
+      "gold": {
+        "emotion": "feels unable to drop his defensive posture entirely",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels the need to justify his efforts and be understood",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "The urge to justify himself captures the lingering defensiveness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12626,
+      "attempts": 1,
+      "promptChars": 5690,
+      "inputTokens": 1747,
+      "cachedTokens": 0,
+      "outputTokens": 676,
+      "reasoningTokens": 0,
+      "costUsd": 0.015381,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5938,
+        "attempts": 1,
+        "promptChars": 3241,
+        "inputTokens": 907,
+        "cachedTokens": 0,
+        "outputTokens": 363,
+        "reasoningTokens": 0,
+        "costUsd": 0.005444,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

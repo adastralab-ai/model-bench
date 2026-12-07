@@ -1,0 +1,167 @@
+{
+  "task": "rpp",
+  "sampleId": "cyn_and_yaya/004_s03e04_ct09_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "004_s03e04_ct09_segment03__row40",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e04_ct09_segment03__row41",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e04_ct09_segment03__row45",
+      "gold": "mixed_transition",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e04_ct09_segment03__row50",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "004_s03e04_ct09_segment03__row51",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6364,
+      "attempts": 1,
+      "promptChars": 12899,
+      "inputTokens": 3826,
+      "cachedTokens": 0,
+      "outputTokens": 212,
+      "reasoningTokens": 0,
+      "costUsd": 0.0174525,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6342,
+      "attempts": 1,
+      "promptChars": 13245,
+      "inputTokens": 3946,
+      "cachedTokens": 3727,
+      "outputTokens": 205,
+      "reasoningTokens": 0,
+      "costUsd": 0.00493935,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5715,
+      "attempts": 1,
+      "promptChars": 14600,
+      "inputTokens": 4361,
+      "cachedTokens": 3847,
+      "outputTokens": 184,
+      "reasoningTokens": 0,
+      "costUsd": 0.0057666,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7185,
+      "attempts": 1,
+      "promptChars": 15954,
+      "inputTokens": 4779,
+      "cachedTokens": 4262,
+      "outputTokens": 261,
+      "reasoningTokens": 0,
+      "costUsd": 0.00705735,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6665,
+      "attempts": 1,
+      "promptChars": 16431,
+      "inputTokens": 4907,
+      "cachedTokens": 4680,
+      "outputTokens": 218,
+      "reasoningTokens": 0,
+      "costUsd": 0.00545025,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/009_s03e18_ct78_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row16",
+      "gold": {
+        "emotion": "feels backed into a corner by the demand",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt and pressured by the ultimatum",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the pressure of the ultimatum, though not quite the sense of having no way out."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row27",
+      "gold": {
+        "emotion": "feels foolish and ashamed of his retaliatory impulse",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels wounded and ashamed of retaliating",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures his shame about wanting to retaliate."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row30",
+      "gold": {
+        "emotion": "feels entirely flooded by grief and the weight of the moment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and unsure",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 1
+      },
+      "note": "Captures the overwhelm but misses the grief; uncertainty is not central."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row36",
+      "gold": {
+        "emotion": "feels desperate for basic emotional safety",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels earnest and vulnerable while setting a boundary",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes vulnerability but misses that he is pleading for basic emotional safety."
+    },
+    {
+      "id": "brock_and_kristi/009_s03e18_ct78_segment04__row41",
+      "gold": {
+        "emotion": "feels profound love and vulnerable commitment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply loving and vulnerable",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Closely captures her profound love and the vulnerability of her commitment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6405,
+      "attempts": 1,
+      "promptChars": 7084,
+      "inputTokens": 2136,
+      "cachedTokens": 128,
+      "outputTokens": 1126,
+      "reasoningTokens": 755,
+      "costUsd": 0.001954368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6682,
+        "attempts": 1,
+        "promptChars": 4040,
+        "inputTokens": 1116,
+        "cachedTokens": 0,
+        "outputTokens": 367,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064585,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

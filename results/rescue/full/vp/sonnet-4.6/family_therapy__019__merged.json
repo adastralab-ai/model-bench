@@ -1,0 +1,101 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/019/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/019/merged__row9",
+      "gold": [
+        {
+          "source": "Rosa",
+          "target": "Earl",
+          "viewpoint": "frustrated by his denial when caught with obvious evidence",
+          "attitude": "irritated, exasperated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rosa",
+          "target": "Earl",
+          "viewpoint": "he covers up his wrongdoing by lying and denying it even when caught with evidence, which is very irritating"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Rosa's irritation at Earl's denial despite clear evidence."
+    },
+    {
+      "id": "family_therapy/019/merged__row11",
+      "gold": [
+        {
+          "source": "Father",
+          "target": "Rosa",
+          "viewpoint": "expects her to handle the primary discipline and only call him when she fails",
+          "attitude": "detached, delegating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Father",
+          "target": "Rosa",
+          "viewpoint": "she is the primary disciplinarian and should handle Earl on her own, only calling on him when she cannot manage"
+        },
+        {
+          "source": "Father",
+          "target": "Earl",
+          "viewpoint": "Earl behaves well when Father is present and does not require much punishment from him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Father's expectation that Rosa handle discipline and call him only if she cannot manage. The additional Earl viewpoint is supported by the turn but is not in the gold."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7828,
+      "attempts": 1,
+      "promptChars": 4567,
+      "inputTokens": 1248,
+      "cachedTokens": 0,
+      "outputTokens": 379,
+      "reasoningTokens": 0,
+      "costUsd": 0.009429,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4219,
+        "attempts": 1,
+        "promptChars": 2860,
+        "inputTokens": 731,
+        "cachedTokens": 0,
+        "outputTokens": 199,
+        "reasoningTokens": 0,
+        "costUsd": 0.003452,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

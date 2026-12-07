@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/004_s04e14_ct21_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row13",
+      "gold": {
+        "emotion": "feels physically depleted and frightened by her failing health",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels exhausted and desperate, pleading to be seen",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures depletion and distress, but misses her fear about her declining health."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row19",
+      "gold": {
+        "emotion": "feels rigidly attached to his conceptual solution",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and analytically detached, masking underlying pain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Notices his analytical stance but mistakes rigid commitment to a solution for resignation."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row25",
+      "gold": {
+        "emotion": "feels a sobering realization of the impasse",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly devastated and defeated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures the sense of defeat, but misses the realization that the other person cannot give him what he seeks."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row31",
+      "gold": {
+        "emotion": "longs deeply for unconditional validation and profound empathic mirroring",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels emotionally starved and longing for compassion",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the longing for compassion, though not the specific need for his pain to be recognized and reflected back."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row38",
+      "gold": {
+        "emotion": "pleads fundamentally for basic care and stabilization to survive",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels doomed and pleading, desperate for Boris to prioritize her survival",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her plea for Boris to prioritize what she needs to survive."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15001,
+      "attempts": 1,
+      "promptChars": 7500,
+      "inputTokens": 2148,
+      "cachedTokens": 0,
+      "outputTokens": 819,
+      "reasoningTokens": 0,
+      "costUsd": 0.018729,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5868,
+        "attempts": 1,
+        "promptChars": 3993,
+        "inputTokens": 1056,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064685,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

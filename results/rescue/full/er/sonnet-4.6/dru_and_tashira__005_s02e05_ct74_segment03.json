@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/005_s02e05_ct74_segment03",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row7",
+      "gold": {
+        "emotion": "feels a sense of lingering emptiness regarding her lack of a strong father figure",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels matter-of-fact but quietly resigned about absent father figures",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation fits the sense of absence, but misses the lingering emptiness."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row8",
+      "gold": {
+        "emotion": "feels disturbed by the memory of the conflict between her father figures",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels uneasy and burdened recalling family conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Unease and emotional burden closely capture how disturbing the memory feels."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row10",
+      "gold": {
+        "emotion": "feels residual trauma and sadness from childhood instability",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels troubled and exposed recounting her father's violent behavior",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling troubled captures distress, but feeling exposed misses the lingering trauma and sadness."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row13",
+      "gold": {
+        "emotion": "feels profound self-doubt and fear of repeating her childhood patterns",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels anxious and deeply fearful about repeating family patterns",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the fear of repeating childhood patterns, but leaves self-doubt implicit."
+    },
+    {
+      "id": "dru_and_tashira/005_s02e05_ct74_segment03__row14",
+      "gold": {
+        "emotion": "feels conflicted between her longing for a stable family and her ingrained fear of relationship failure",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels conflicted and self-doubting between hope and internalized hopelessness",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the inner conflict, though hopelessness is less specific than fear of relationship failure."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12754,
+      "attempts": 1,
+      "promptChars": 6768,
+      "inputTokens": 2116,
+      "cachedTokens": 0,
+      "outputTokens": 696,
+      "reasoningTokens": 0,
+      "costUsd": 0.016788,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6727,
+        "attempts": 1,
+        "promptChars": 3865,
+        "inputTokens": 1057,
+        "cachedTokens": 0,
+        "outputTokens": 373,
+        "reasoningTokens": 0,
+        "costUsd": 0.006371,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

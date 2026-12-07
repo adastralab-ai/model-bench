@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/001_s03e01_ct12_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row9",
+      "gold": {
+        "emotion": "feels certain of his fear and slightly frustrated by his avoidance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels assertive and slightly confrontational, cutting through Josh's evasion",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures her confidence and frustration with his avoidance, but not her certainty that he is afraid."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row12",
+      "gold": {
+        "emotion": "feels ashamed but desperate for honesty",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels raw and burdened by unresolved anger and betrayal",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures distress, but emphasizes anger and betrayal rather than shame and a desperate need for honesty."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row16",
+      "gold": {
+        "emotion": "feels protective but also burdened by managing her reactions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels cautious and self-protective, walking on eggshells",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Walking on eggshells captures the burden of managing her reactions, though self-protection shifts the focus."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row24",
+      "gold": {
+        "emotion": "feels completely burnt out by his lack of authenticity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty and urgently wanting to free Josh from her emotional pressure",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes concern about Josh speaking freely, but substitutes guilt and urgency for burnout."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row26",
+      "gold": {
+        "emotion": "feels heartbroken and desperate for repair",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels desperate and emotionally exhausted, longing for resolution",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures desperation for repair, though exhaustion is not quite heartbreak."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13764,
+      "attempts": 1,
+      "promptChars": 7250,
+      "inputTokens": 2221,
+      "cachedTokens": 0,
+      "outputTokens": 710,
+      "reasoningTokens": 0,
+      "costUsd": 0.017313,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6279,
+        "attempts": 1,
+        "promptChars": 3353,
+        "inputTokens": 936,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.005652,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

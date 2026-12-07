@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1861,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方用反问'是吗'表达怀疑和敷衍，试探我方是否真心，同时保持距离",
+    "原因": "此前多次拒绝见面，我方仍持续邀约并表达想念，对方感到压力，用反问淡化情感表达",
+    "情绪态度": "冷淡、怀疑、略带防备，不愿深入情感话题",
+    "社交意图": "情感维护，试探边界，避免施压",
+    "沟通策略": "以轻松自嘲化解尴尬，不追问不施压，留出空间",
+    "回复": "哈哈，不信就算了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析联系了对方反复拒绝和我方继续邀约，但把含糊的“是吗”解读成试探真心缺乏依据，而“不信就算了”更像赌气收尾，不像轻松自嘲。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1505,
+      "attempts": 1,
+      "promptChars": 657,
+      "inputTokens": 411,
+      "cachedTokens": 256,
+      "outputTokens": 115,
+      "reasoningTokens": 0,
+      "costUsd": 0.000093018,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5594,
+        "attempts": 1,
+        "promptChars": 1053,
+        "inputTokens": 807,
+        "cachedTokens": 0,
+        "outputTokens": 200,
+        "reasoningTokens": 97,
+        "costUsd": 0.003614,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

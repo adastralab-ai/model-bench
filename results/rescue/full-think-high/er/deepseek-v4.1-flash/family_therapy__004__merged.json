@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/004/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/004/merged__row41",
+      "gold": {
+        "emotion": "feels protective of her younger daughter's shyness",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "concerned and protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Captures her protectiveness toward her daughter."
+    },
+    {
+      "id": "family_therapy/004/merged__row77",
+      "gold": {
+        "emotion": "feels uncomfortable and empathetic when seeing his mother cry",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "distressed and uncomfortable",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures his discomfort but leaves the empathy implicit."
+    },
+    {
+      "id": "family_therapy/004/merged__row105",
+      "gold": {
+        "emotion": "feels slightly nervous but purposeful in stating her need",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "tentative and hoping for less conflict",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Tentativeness fits her nervousness, and wanting less conflict partly captures her purpose."
+    },
+    {
+      "id": "family_therapy/004/merged__row112",
+      "gold": {
+        "emotion": "feels ready to pass the attention off to someone else",
+        "intensity": 3
+      },
+      "prediction": {
+        "emotion": "uncertain and mentally blocked",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures his difficulty finding words, not his readiness to pass the attention to someone else."
+    },
+    {
+      "id": "family_therapy/004/merged__row126",
+      "gold": {
+        "emotion": "feels relaxed and playful in the interaction",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "tentative but cooperative",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Tentativeness misses her relaxed, playful mood."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6758,
+      "attempts": 1,
+      "promptChars": 6253,
+      "inputTokens": 1854,
+      "cachedTokens": 128,
+      "outputTokens": 1141,
+      "reasoningTokens": 826,
+      "costUsd": 0.001887768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5444,
+        "attempts": 1,
+        "promptChars": 2923,
+        "inputTokens": 779,
+        "cachedTokens": 0,
+        "outputTokens": 305,
+        "reasoningTokens": 0,
+        "costUsd": 0.004608,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

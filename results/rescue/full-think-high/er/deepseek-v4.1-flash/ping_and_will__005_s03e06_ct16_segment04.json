@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "ping_and_will/005_s03e06_ct16_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row9",
+      "gold": {
+        "emotion": "feels self-aware and slightly embarrassed by her realization",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels self-critical and reflective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Reflection captures her self-awareness, though self-criticism only approximates embarrassment."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row12",
+      "gold": {
+        "emotion": "feels remorseful and overwhelmed by deeply ingrained historical patterns",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels guilty, remorseful, and helpless",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Remorse is explicit, and helplessness closely captures feeling overwhelmed by entrenched patterns."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row17",
+      "gold": {
+        "emotion": "feels skeptical, disconnected, and impatient with the lack of practical change",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels impatient and discouraged",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Impatience and discouragement fit the lack of progress, though skepticism and disconnection are less explicit."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row18",
+      "gold": {
+        "emotion": "feels hopeless, insecure, and somewhat resigned to the relationship ending",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels distrustful and hurt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Distrust and hurt partly capture his insecurity but miss his resignation about the relationship ending."
+    },
+    {
+      "id": "ping_and_will/005_s03e06_ct16_segment04__row21",
+      "gold": {
+        "emotion": "feels resolute but pained, shifting into self-protection and ultimatum",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hurt, frustrated, and resigned",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Hurt captures the pain, but resignation misses her resolve to protect herself if he keeps withdrawing."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7438,
+      "attempts": 1,
+      "promptChars": 7620,
+      "inputTokens": 2250,
+      "cachedTokens": 128,
+      "outputTokens": 1422,
+      "reasoningTokens": 1056,
+      "costUsd": 0.002343768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5718,
+        "attempts": 1,
+        "promptChars": 4068,
+        "inputTokens": 1083,
+        "cachedTokens": 0,
+        "outputTokens": 374,
+        "reasoningTokens": 0,
+        "costUsd": 0.006446,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

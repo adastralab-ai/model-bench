@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/007_s03e17_ct01_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row1",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she dismisses his contributions",
+          "attitude": "resentful and hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she asks for a lot of help but treats him as though he does not help her at all and sees him as lacking"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing; treating his help as nonexistent captures how she dismisses his contributions."
+    },
+    {
+      "id": "erica_and_sean/007_s03e17_ct01_segment07__row12",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "sees her prioritizing an uncaring career over her family",
+          "attitude": "critical and deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she picks work as though her job cares about her, which he finds incomprehensible"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Correct pairing; captures her choosing work that does not care about her, but leaves the tradeoff with family implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3158,
+      "attempts": 1,
+      "promptChars": 3538,
+      "inputTokens": 996,
+      "cachedTokens": 128,
+      "outputTokens": 557,
+      "reasoningTokens": 364,
+      "costUsd": 0.000929568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7745,
+        "attempts": 1,
+        "promptChars": 2358,
+        "inputTokens": 651,
+        "cachedTokens": 0,
+        "outputTokens": 217,
+        "reasoningTokens": 0,
+        "costUsd": 0.003472,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

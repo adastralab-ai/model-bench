@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_molly/001_s03e01_ct12_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row9",
+      "gold": {
+        "emotion": "feels certain of his fear and slightly frustrated by his avoidance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels perceptive and gently confrontational",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures her insight and pushback, but misses her certainty and frustration with his avoidance."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row12",
+      "gold": {
+        "emotion": "feels ashamed but desperate for honesty",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly angry",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Picks up on the anger she mentions, but misses her shame and urgent desire for honesty."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row16",
+      "gold": {
+        "emotion": "feels protective but also burdened by managing her reactions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures his protectiveness and worry, though not the burden of managing her reactions."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row24",
+      "gold": {
+        "emotion": "feels completely burnt out by his lack of authenticity",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and self-protective",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Frustration partly fits, but self-protection misses her exhaustion with his lack of authenticity."
+    },
+    {
+      "id": "josh_and_molly/001_s03e01_ct12_segment02__row26",
+      "gold": {
+        "emotion": "feels heartbroken and desperate for repair",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels yearning and vulnerable",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the longing for repair, though vulnerability is less specific than heartbreak."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2954,
+      "attempts": 1,
+      "promptChars": 7250,
+      "inputTokens": 2204,
+      "cachedTokens": 128,
+      "outputTokens": 354,
+      "reasoningTokens": 0,
+      "costUsd": 0.001048368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7058,
+        "attempts": 1,
+        "promptChars": 3195,
+        "inputTokens": 905,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.00558,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

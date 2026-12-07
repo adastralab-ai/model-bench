@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/006_s03e17_ct18_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row4",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's dating behavior is now painful",
+          "attitude": "jealous and unsettled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine dating others while they were together did not bother Christine much, but now that they are broken up, Nadine doing the same things makes Christine feel jealous and emotionally distressed"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the contrast with before the breakup and the jealousy and distress Christine feels now."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row6",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine acts entitled and projects blame onto me",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine is acting freely and doing whatever she wants, yet unfairly labeling Christine a liar and judging her for not disclosing her personal life after the breakup"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the perceived double standard and Christine's frustration at being called a liar."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row11",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's story is too convenient to be innocent",
+          "attitude": "distrustful and sarcastic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's explanation about the timing of her feelings for the other person is self-servingly convenient and not credible"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Nadine's sarcastic distrust of Christine's explanation."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row14",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine emotionally abandoned the relationship long before the breakup",
+          "attitude": "deeply wounded and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine emotionally checked out of their relationship from the moment she met the other person on November 5th, effectively abandoning Nadine while Nadine had to helplessly watch her leave"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the early emotional abandonment and Nadine's hurt at having to watch it happen."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row24",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "I loved you but was suffocating and handled it poorly",
+          "attitude": "apologetic and regretful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's belief that Nadine deliberately engineered the relationship's end is a misunderstanding; Nadine sees Christine as someone she deeply loved but felt suffocated by, and her actions were an attempt to cope with that suffocation, not to manipulate or exit the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures love, suffocation, and the intent to cope rather than leave, but omits Nadine's regret about how she handled it."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16945,
+      "attempts": 1,
+      "promptChars": 9595,
+      "inputTokens": 2745,
+      "cachedTokens": 0,
+      "outputTokens": 922,
+      "reasoningTokens": 0,
+      "costUsd": 0.022065,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7382,
+        "attempts": 1,
+        "promptChars": 5940,
+        "inputTokens": 1509,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.008601,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

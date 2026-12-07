@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/001_s03e01_ct02_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row14",
+      "gold": {
+        "emotion": "feels warmth recalling their early connection",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels warmly surprised and approving",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the warmth and fond approval; surprise is less central."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row18",
+      "gold": {
+        "emotion": "feels deeply insecure and devalued by her partner's desire for an open relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and resentful",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Hurt captures part of feeling devalued, but resentment misses the underlying insecurity."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row21",
+      "gold": {
+        "emotion": "feels overshadowed or suffocated by her partner's perfect caretaking",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resentful and diminished",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling diminished overlaps with feeling overshadowed, but resentment misses the sense of being smothered."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row30",
+      "gold": {
+        "emotion": "feels physically and emotionally restricted by the secure relationship",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels trapped but comforted",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling restricted by the same relationship that provides comfort and security."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row35",
+      "gold": {
+        "emotion": "feels profoundly rejected and emotionally unsafe",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and lost",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and feeling lost are close, though less specific than rejection and emotional unsafety."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2352,
+      "attempts": 1,
+      "promptChars": 6915,
+      "inputTokens": 2087,
+      "cachedTokens": 128,
+      "outputTokens": 374,
+      "reasoningTokens": 0,
+      "costUsd": 0.001037268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5150,
+        "attempts": 1,
+        "promptChars": 3642,
+        "inputTokens": 1024,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005738,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/001_s03e06_ct09_segment08",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row11",
+      "gold": {
+        "emotion": "feels confused and irritated by mixed messages",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels confused and quietly resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Confusion matches, and resentment is close to irritation."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row16",
+      "gold": {
+        "emotion": "feels a need to rationalize her behavior",
+        "intensity": 4
+      },
+      "prediction": {
+        "emotion": "feels defensive and slightly self-conscious",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness captures the urge to justify her behavior; self-consciousness is less evident."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row21",
+      "gold": {
+        "emotion": "feels exposed but honest about his longing",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels quietly vulnerable and acknowledged",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Vulnerability captures feeling exposed, but feeling acknowledged is not the same as being honest about his longing."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row23",
+      "gold": {
+        "emotion": "feels passive and conflict-avoidant",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels resigned and conflict-avoidant",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Conflict avoidance matches exactly, and resignation is close to passivity."
+    },
+    {
+      "id": "alison_and_rod/001_s03e06_ct09_segment08__row31",
+      "gold": {
+        "emotion": "feels inadequate but willing to try",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels lost and emotionally disconnected from himself",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling lost partly reflects his sense of inadequacy, but the prediction misses his willingness to try."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12486,
+      "attempts": 1,
+      "promptChars": 7392,
+      "inputTokens": 2207,
+      "cachedTokens": 0,
+      "outputTokens": 672,
+      "reasoningTokens": 0,
+      "costUsd": 0.016701,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6523,
+        "attempts": 1,
+        "promptChars": 3645,
+        "inputTokens": 1016,
+        "cachedTokens": 0,
+        "outputTokens": 369,
+        "reasoningTokens": 0,
+        "costUsd": 0.005722,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

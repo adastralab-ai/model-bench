@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "christine_and_nadine/006_s03e17_ct18_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row4",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine's dating behavior is now painful",
+          "attitude": "jealous and unsettled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she is now dating others and it makes Christine jealous and upset"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that Nadine's dating now hurts Christine and makes her jealous."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row6",
+      "gold": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "Nadine acts entitled and projects blame onto me",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Christine",
+          "target": "Nadine",
+          "viewpoint": "she does whatever she wants with her person and unfairly casts Christine as the liar"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the perceived double standard and unfair blame."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row11",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine's story is too convenient to be innocent",
+          "attitude": "distrustful and sarcastic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "her explanation is convenient and self-serving"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling the explanation self-serving captures Nadine's distrust."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row14",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "Christine emotionally abandoned the relationship long before the breakup",
+          "attitude": "deeply wounded and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she checked out of the relationship when the other person came into the picture and left Nadine watching her go"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Christine's early emotional withdrawal and Nadine having to watch it happen."
+    },
+    {
+      "id": "christine_and_nadine/006_s03e17_ct18_segment08__row24",
+      "gold": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "I loved you but was suffocating and handled it poorly",
+          "attitude": "apologetic and regretful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nadine",
+          "target": "Christine",
+          "viewpoint": "she sees things through her own lens and misunderstands Nadine's intentions in changing the relationship structure"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Recognizes a mismatch in how the change was understood, but misses Nadine's love, suffocation, and regret."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2440,
+      "attempts": 1,
+      "promptChars": 9595,
+      "inputTokens": 2772,
+      "cachedTokens": 128,
+      "outputTokens": 446,
+      "reasoningTokens": 0,
+      "costUsd": 0.001329168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6525,
+        "attempts": 1,
+        "promptChars": 5410,
+        "inputTokens": 1411,
+        "cachedTokens": 0,
+        "outputTokens": 465,
+        "reasoningTokens": 0,
+        "costUsd": 0.008176,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1357,
+  "scenario": "模糊含蓄-含糊其辞",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方觉得被连续追问隐私，用反问把话题抛回给用户，暗示用户自己也没交代清楚",
+    "原因": "用户连续追问店的位置、摆摊地点、住址，对方一直用表情回避，最后反问用户住哪，并提醒自己之前说过",
+    "情绪态度": "略带防备和不满，用反问表达'你也该说说自己'",
+    "社交意图": "情感维护、化解冲突、平衡对话",
+    "沟通策略": "先承认自己没交代，主动补上自己的信息，缓和对方防备",
+    "回复": "我住城东，你先说你的"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 0
+  },
+  "note": "分析看出了对方的隐私顾虑和对信息对等的期待，但略高估了不满；回复擅自填入“城东”，又用“你先说你的”继续追问，忽略了对方已提醒前晚说过。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2758,
+      "attempts": 1,
+      "promptChars": 1008,
+      "inputTokens": 639,
+      "cachedTokens": 256,
+      "outputTokens": 130,
+      "reasoningTokens": 0,
+      "costUsd": 0.000136218,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5044,
+        "attempts": 1,
+        "promptChars": 1426,
+        "inputTokens": 1094,
+        "cachedTokens": 0,
+        "outputTokens": 125,
+        "reasoningTokens": 0,
+        "costUsd": 0.0039835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": "vp",
+  "sampleId": "dale_and_india/005_s03e07_ct85_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row12",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "believes she might not know what to do with his emotional weight",
+          "attitude": "protective"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she may not know what to do with his emotional disclosure, so he does not want to burden her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dale's concern that India may not know how to handle what he shared."
+    },
+    {
+      "id": "dale_and_india/005_s03e07_ct85_segment04__row21",
+      "gold": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "wants her to be more emotionally accessible and vulnerable with him",
+          "attitude": "yearning"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dale",
+          "target": "India",
+          "viewpoint": "she was not vulnerable enough; he wanted her to open up more"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his wish for India to open up more, though 'not vulnerable enough' sounds more critical than his expressed yearning."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6667,
+      "attempts": 1,
+      "promptChars": 4328,
+      "inputTokens": 1266,
+      "cachedTokens": 128,
+      "outputTokens": 1096,
+      "reasoningTokens": 913,
+      "costUsd": 0.001657368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 4947,
+        "attempts": 1,
+        "promptChars": 2266,
+        "inputTokens": 629,
+        "cachedTokens": 0,
+        "outputTokens": 217,
+        "reasoningTokens": 0,
+        "costUsd": 0.003428,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

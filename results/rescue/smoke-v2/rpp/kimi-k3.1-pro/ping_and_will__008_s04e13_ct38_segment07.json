@@ -1,0 +1,43 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "kimi-k3.1-pro",
+  "modelId": "moonshotai/kimi-k3.1-pro",
+  "items": [
+    {
+      "id": "008_s04e13_ct38_segment07__row27",
+      "gold": "repair_softening",
+      "prediction": [
+        "repair_softening",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5285,
+      "attempts": 1,
+      "promptChars": 11290,
+      "inputTokens": 2927,
+      "cachedTokens": 512,
+      "outputTokens": 120,
+      "reasoningTokens": 0,
+      "costUsd": 0.0061324,
+      "isCostKnown": true,
+      "provider": "Moonshot AI",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

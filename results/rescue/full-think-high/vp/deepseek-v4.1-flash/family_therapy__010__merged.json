@@ -1,0 +1,167 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/010/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/010/merged__row6",
+      "gold": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "he is constantly angry",
+          "attitude": "frustrated and overwhelmed by his constant anger"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Laura",
+          "target": "Joel",
+          "viewpoint": "he is always angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correct pairing; 'always angry' matches 'constantly angry.'"
+    },
+    {
+      "id": "family_therapy/010/merged__row15",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she is the only one who sees his true unhappiness",
+          "attitude": "feels safer showing vulnerability to her than to others"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Laura",
+          "viewpoint": "she never sees when he is unhappy"
+        },
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "she is the one who sees when he is unhappy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Maria as the only one who sees Joel's unhappiness, but adds an unannotated viewpoint about Laura."
+    },
+    {
+      "id": "family_therapy/010/merged__row22",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "daughter's anger is complicated",
+          "attitude": "struggles to decode the underlying need"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "his anger appears as 'get out of my life' rather than 'I need you'; she only sees the dismissive kind"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures Maria's difficulty recognizing the need beneath dismissive anger, but incorrectly attributes the anger to Joel rather than Laura."
+    },
+    {
+      "id": "family_therapy/010/merged__row26",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "daughter's anger might be a call for help",
+          "attitude": "shifting from viewing it as annoyance to seeing the underlying need"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Laura",
+          "viewpoint": "she may just be annoyed because she did not get what she wanted, but she may actually be calling for help or attention"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly captures Maria's view that Laura's apparent annoyance may be a call for help or attention."
+    },
+    {
+      "id": "family_therapy/010/merged__row41",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Family",
+          "viewpoint": "family members should look past the anger to see the underlying communication",
+          "attitude": "receptive and constructive"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "No prediction; misses Maria's view that the family should look past anger to what it communicates."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 30788,
+      "attempts": 1,
+      "promptChars": 10322,
+      "inputTokens": 2839,
+      "cachedTokens": 128,
+      "outputTokens": 6296,
+      "reasoningTokens": 5911,
+      "costUsd": 0.008369268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8454,
+        "attempts": 1,
+        "promptChars": 4283,
+        "inputTokens": 1119,
+        "cachedTokens": 0,
+        "outputTokens": 442,
+        "reasoningTokens": 0,
+        "costUsd": 0.007216,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

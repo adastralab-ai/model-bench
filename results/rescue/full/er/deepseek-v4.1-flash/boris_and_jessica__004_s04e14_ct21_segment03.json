@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/004_s04e14_ct21_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row13",
+      "gold": {
+        "emotion": "feels physically depleted and frightened by her failing health",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels depleted and worried about her declining health",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both physical depletion and fear about declining health."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row19",
+      "gold": {
+        "emotion": "feels rigidly attached to his conceptual solution",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and burdened by the dynamic",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Focuses on feeling burdened rather than on his firm attachment to the proposed solution."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row25",
+      "gold": {
+        "emotion": "feels a sobering realization of the impasse",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly sad about unmet needs",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Resignation is close, but the prediction misses the moment of realizing the need cannot be met."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row31",
+      "gold": {
+        "emotion": "longs deeply for unconditional validation and profound empathic mirroring",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels earnest and wanting genuine recognition",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Wanting genuine recognition is close, though it is less specific than wanting unconditional validation and empathy."
+    },
+    {
+      "id": "boris_and_jessica/004_s04e14_ct21_segment03__row38",
+      "gold": {
+        "emotion": "pleads fundamentally for basic care and stabilization to survive",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels pleading and desperate for stability",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures her plea for the stability she needs."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2692,
+      "attempts": 1,
+      "promptChars": 7500,
+      "inputTokens": 2161,
+      "cachedTokens": 128,
+      "outputTokens": 386,
+      "reasoningTokens": 0,
+      "costUsd": 0.001073868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5103,
+        "attempts": 1,
+        "promptChars": 3946,
+        "inputTokens": 1048,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.0063185,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

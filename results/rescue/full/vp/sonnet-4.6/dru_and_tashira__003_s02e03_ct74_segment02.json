@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/003_s02e03_ct74_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row1",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is dissatisfied with their intimacy",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is unhappy with their sex life and communicated his dissatisfaction via text"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Dru's dissatisfaction with their sex life."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row5",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she is dismissive and treating their intimacy as an annoyance",
+          "attitude": "critical and wounded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she repeatedly denies sex or gives a reluctant, dismissive attitude about it, making him feel unwanted and emotionally disconnected"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's view that Tashira treats intimacy as a nuisance."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row11",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he lacks confidence in his body and she is not physically attracted to him",
+          "attitude": "critical and detached"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she is less physically attracted to him than he is to her, largely due to his weight, and he is self-conscious about his body during sex"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his body insecurity but frames her lack of attraction as comparatively weaker attraction."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row22",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she desires to be without him entirely",
+          "attitude": "bitter and accusatory"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she wants to be alone with the kids and does not want him in the relationship"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Dru's belief that Tashira wants to be with the kids without him."
+    },
+    {
+      "id": "dru_and_tashira/003_s02e03_ct74_segment02__row31",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is a genuinely good partner whom she risks losing due to her own issues",
+          "attitude": "appreciative and fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "he is one of the best men she has ever had and a genuinely good guy whom she risks losing if she does not change"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her appreciation of Dru and her fear of losing him if she does not change."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13537,
+      "attempts": 1,
+      "promptChars": 7050,
+      "inputTokens": 2208,
+      "cachedTokens": 0,
+      "outputTokens": 851,
+      "reasoningTokens": 0,
+      "costUsd": 0.019389,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8154,
+        "attempts": 1,
+        "promptChars": 4736,
+        "inputTokens": 1333,
+        "cachedTokens": 0,
+        "outputTokens": 473,
+        "reasoningTokens": 0,
+        "costUsd": 0.008061,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/009_s03e09_ct04_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row7",
+      "gold": {
+        "emotion": "feels willing to look inward and take responsibility",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and frustrated",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness contradicts the willingness to reflect and take responsibility."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row10",
+      "gold": {
+        "emotion": "feels encouraged by their resilience",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels disappointed and reflective",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Disappointment reverses the sense of encouragement about their resilience."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row12",
+      "gold": {
+        "emotion": "feels motivated to continue the work",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels hopeful and determined",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Hope and determination capture the motivation to keep working on the relationship."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row16",
+      "gold": {
+        "emotion": "feels profound gratitude and relief for Yaya's presence",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels grateful and relieved with guilt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Gratitude and relief are right on target; guilt is secondary."
+    },
+    {
+      "id": "cyn_and_yaya/009_s03e09_ct04_segment04__row18",
+      "gold": {
+        "emotion": "feels a deep sense of reconnection",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels relieved and connected",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Feeling connected is close, though it misses the sense of connection being restored."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7309,
+      "attempts": 1,
+      "promptChars": 8824,
+      "inputTokens": 2756,
+      "cachedTokens": 128,
+      "outputTokens": 1423,
+      "reasoningTokens": 1069,
+      "costUsd": 0.002496768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6116,
+        "attempts": 1,
+        "promptChars": 3455,
+        "inputTokens": 972,
+        "cachedTokens": 0,
+        "outputTokens": 355,
+        "reasoningTokens": 0,
+        "costUsd": 0.005494,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

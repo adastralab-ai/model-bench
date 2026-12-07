@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/009_s02e07_ct70_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row4",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "views partner's actions as a welcome positive change",
+          "attitude": "appreciative and pleasantly surprised"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the week was great with lots of surprises"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures the positive surprise but targets the therapist rather than Matthew and misses the appreciation of Matthew's actions."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row18",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "recognizes partner's thoughtfulness in anticipating a chore",
+          "attitude": "grateful and highly appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he is sweet for remembering to water the plants on Monday"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Calling Matthew sweet for remembering to water the plants directly conveys appreciation for his thoughtfulness."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row27",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "thinks partner minimizes the scale of his effort",
+          "attitude": "critical and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "it is comical to hear him frame things as just little things"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's framing of the efforts as little things, though the criticism that he minimizes Matthew's effort is implicit."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row35",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "sees partner's preferences as unreasonable",
+          "attitude": "exasperated but compliant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he absolutely refuses to have the AC on and hates the AC"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies Gianni's refusal to use the AC but leaves implicit Matthew's judgment that the preference is unreasonable."
+    },
+    {
+      "id": "gianni_and_matthew/009_s02e07_ct70_segment06__row56",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "believes he is making significant compromises",
+          "attitude": "burdened but trying"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is bending for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Matthew's view that he is compromising for Gianni, though it does not emphasize the extent of the compromise."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2144,
+      "attempts": 1,
+      "promptChars": 7267,
+      "inputTokens": 2187,
+      "cachedTokens": 128,
+      "outputTokens": 386,
+      "reasoningTokens": 0,
+      "costUsd": 0.001081668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9204,
+        "attempts": 1,
+        "promptChars": 4045,
+        "inputTokens": 1139,
+        "cachedTokens": 0,
+        "outputTokens": 503,
+        "reasoningTokens": 0,
+        "costUsd": 0.007876,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

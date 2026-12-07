@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/008_s03e17_ct40_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row2",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he unfairly dismisses her entire self and history when he is angry",
+          "attitude": "wounded and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is still so angry at me and none of what he knows about me means anything to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that his anger makes her feel that everything he knows about her counts for nothing."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row6",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his fear and need for safety is actually a regressive desire for patriarchal control",
+          "attitude": "dismissive and intellectualizing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wants to return to patriarchal systems where men control women; he is scared by her subverting that order and wants to revert"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her view that his fear drives him back toward patriarchal control."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row15",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his desire for a completely safe relationship is an unrealistic illusion",
+          "attitude": "contemptuous and dismissing"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wants a partnership that does not exist, a mirage"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the unrealistic ideal but leaves out that complete safety is what makes it unrealistic."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row49",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "his language echoes the patriarchal figures she is fighting against",
+          "attitude": "alienated and resistant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he sounds like my grandpa, valuing commitment over love, compassion, and forgiveness"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures the comparison to her grandfather but leaves the broader patriarchal framing implicit."
+    },
+    {
+      "id": "brock_and_kristi/008_s03e17_ct40_segment04__row68",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she ceases to see him as an individual and projects the church's oppression onto his basic needs",
+          "attitude": "unseen and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she boxes me in as the church, patriarchy, and family and turns my opinions into broader historical issues rather than about me"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures that he feels treated as a stand-in for oppressive institutions rather than heard as an individual."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6164,
+      "attempts": 1,
+      "promptChars": 8289,
+      "inputTokens": 2436,
+      "cachedTokens": 128,
+      "outputTokens": 1196,
+      "reasoningTokens": 722,
+      "costUsd": 0.002128368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6847,
+        "attempts": 1,
+        "promptChars": 4975,
+        "inputTokens": 1367,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.008216,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

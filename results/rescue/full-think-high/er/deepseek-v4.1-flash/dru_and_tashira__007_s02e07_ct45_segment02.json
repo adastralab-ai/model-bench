@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/007_s02e07_ct45_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row10",
+      "gold": {
+        "emotion": "feels disturbed, unsafe, and deeply disappointed in her father",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels angry, confused, and scared",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Fear captures feeling unsafe, but anger and confusion miss her disappointment in her father."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row15",
+      "gold": {
+        "emotion": "feels a strong desire to compartmentalize the conflict",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and guarded",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Guardedness suggests distance but misses his specific desire to keep the conflict compartmentalized."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row19",
+      "gold": {
+        "emotion": "feels resistant and uneasy about reframing his childhood",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels conflicted and uneasy about calling it violence",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Unease about calling it violence captures his reluctance to reframe his childhood."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row21",
+      "gold": {
+        "emotion": "understands logically but still feels emotionally abandoned",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels hurt and abandoned by Dru's avoidance",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures her core feeling of emotional abandonment despite understanding his perspective."
+    },
+    {
+      "id": "dru_and_tashira/007_s02e07_ct45_segment02__row24",
+      "gold": {
+        "emotion": "feels highly aversive to experiencing negative emotion intentionally",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and avoidant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Avoidance is close, but the prediction does not specify his aversion to deliberately feeling painful emotions."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7623,
+      "attempts": 1,
+      "promptChars": 9943,
+      "inputTokens": 2917,
+      "cachedTokens": 128,
+      "outputTokens": 1251,
+      "reasoningTokens": 887,
+      "costUsd": 0.002338668,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9861,
+        "attempts": 1,
+        "promptChars": 3847,
+        "inputTokens": 1054,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.0064135,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

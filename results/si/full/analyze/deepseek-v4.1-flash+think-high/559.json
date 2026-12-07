@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 559,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash+think-high",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "high",
+  "prediction": {
+    "动机": "想结束聊天，避免继续不舒适的话题",
+    "原因": "你追问单身、评价离婚太轻率，还催她回话，让她有压力",
+    "情绪态度": "略冷淡、防备，礼貌收尾",
+    "社交意图": "礼貌收尾、维护关系、不给压力",
+    "沟通策略": "尊重边界，简短道晚安，留后续空间",
+    "回复": "好，晚安，改天聊"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "动机只指出了结束不适话题，未点明对方可能在不正面冲突的情况下拉开距离；回复礼貌自然，但“改天聊”略预设了后续联系。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3213,
+      "attempts": 1,
+      "promptChars": 846,
+      "inputTokens": 555,
+      "cachedTokens": 256,
+      "outputTokens": 313,
+      "reasoningTokens": 228,
+      "costUsd": 0.000233418,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 2457,
+        "attempts": 1,
+        "promptChars": 1184,
+        "inputTokens": 901,
+        "cachedTokens": 0,
+        "outputTokens": 113,
+        "reasoningTokens": 0,
+        "costUsd": 0.002932,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

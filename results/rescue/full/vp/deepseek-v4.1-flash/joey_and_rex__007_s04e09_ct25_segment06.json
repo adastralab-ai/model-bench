@@ -1,0 +1,132 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/007_s04e09_ct25_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row1",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "the relationship was previously in grave danger",
+          "attitude": "concerned and previously fearful"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Misses Joey's view that their marriage had been in serious danger."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row2",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey's mother was the only real threat to their marriage",
+          "attitude": "defensive and shifting blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "she is the one who would lead things to divorce, not him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 1,
+        "total": 3
+      },
+      "note": "Gets the pairing but blames Joey herself rather than identifying her mother as the only threat."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row11",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is showing significant and positive emotional growth",
+          "attitude": "appreciative, proud, and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he has made huge progress by talking about his feelings"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Joey's view that Rex's willingness to talk about his feelings shows major emotional growth."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row13",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "staying together and doing the work was the right choice",
+          "attitude": "committed, positive, and deeply satisfied"
+        }
+      ],
+      "prediction": [],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 0,
+        "total": 0
+      },
+      "note": "Misses Joey's view that staying together was the right choice."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2499,
+      "attempts": 1,
+      "promptChars": 5019,
+      "inputTokens": 1492,
+      "cachedTokens": 128,
+      "outputTokens": 293,
+      "reasoningTokens": 0,
+      "costUsd": 0.000761568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6694,
+        "attempts": 1,
+        "promptChars": 3366,
+        "inputTokens": 949,
+        "cachedTokens": 0,
+        "outputTokens": 383,
+        "reasoningTokens": 0,
+        "costUsd": 0.005728,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

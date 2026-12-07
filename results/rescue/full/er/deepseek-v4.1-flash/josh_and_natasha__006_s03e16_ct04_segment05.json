@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "josh_and_natasha/006_s03e16_ct04_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row12",
+      "gold": {
+        "emotion": "feels stagnant and dissatisfied",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "fearful and anxious about stagnation",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Recognizes stagnation but emphasizes fear rather than feeling stuck and dissatisfied."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row19",
+      "gold": {
+        "emotion": "feels criticized and unfairly targeted",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "defensive and hurt, feeling blamed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling blamed and hurt closely matches feeling criticized, though the unfairness is less explicit."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row27",
+      "gold": {
+        "emotion": "feels resolute about wanting her efforts to be valued",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "pleading and wanting validation",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her wish for recognition but portrays her as pleading rather than resolute."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row31",
+      "gold": {
+        "emotion": "feels remorseful and committed to validating her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "remorseful and self-critical",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Accurately captures remorse but misses his commitment to validating her."
+    },
+    {
+      "id": "josh_and_natasha/006_s03e16_ct04_segment05__row35",
+      "gold": {
+        "emotion": "feels relieved, lighter, and amused by his own stubbornness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "raw and wounded but relieved",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures relief but emphasizes hurt instead of lightness and self-amusement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3794,
+      "attempts": 1,
+      "promptChars": 7582,
+      "inputTokens": 2209,
+      "cachedTokens": 128,
+      "outputTokens": 367,
+      "reasoningTokens": 0,
+      "costUsd": 0.001065468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5481,
+        "attempts": 1,
+        "promptChars": 3542,
+        "inputTokens": 973,
+        "cachedTokens": 0,
+        "outputTokens": 366,
+        "reasoningTokens": 0,
+        "costUsd": 0.005606,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

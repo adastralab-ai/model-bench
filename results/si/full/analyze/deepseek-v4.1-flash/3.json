@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 3,
+  "scenario": "拒绝疏远-拒绝",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "对方想彻底结束这段关系，用忙碌和家庭责任作为理由，避免直接冲突",
+    "原因": "用户多次道歉和纠缠，对方感到压力，且确实被家庭事务占满时间，决定划清界限",
+    "情绪态度": "疲惫、决绝、略带不耐烦，但保持礼貌",
+    "社交意图": "自我保护，接受结束，避免进一步纠缠",
+    "沟通策略": "边界管理，简短回应表示理解，不再施压",
+    "回复": "好，保重，不打扰了"
+  },
+  "metrics": {
+    "动机": 5,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析把对方当下明确的拒绝推得过于长远，对不耐烦的判断也略显确定；回复虽得体地收住了对话，但没有明确表达理解。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1835,
+      "attempts": 1,
+      "promptChars": 683,
+      "inputTokens": 424,
+      "cachedTokens": 256,
+      "outputTokens": 112,
+      "reasoningTokens": 0,
+      "costUsd": 0.000093168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6326,
+        "attempts": 1,
+        "promptChars": 1059,
+        "inputTokens": 808,
+        "cachedTokens": 0,
+        "outputTokens": 183,
+        "reasoningTokens": 94,
+        "costUsd": 0.003446,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

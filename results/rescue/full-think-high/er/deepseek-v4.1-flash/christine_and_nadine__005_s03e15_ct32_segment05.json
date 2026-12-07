@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "christine_and_nadine/005_s03e15_ct32_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row18",
+      "gold": {
+        "emotion": "feels unfairly attacked and tries to shift the focus to Christine's behavior",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels invaded and bewildered",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Feeling invaded is close to feeling unfairly attacked, though bewilderment misses the defensive focus on Christine’s behavior."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row28",
+      "gold": {
+        "emotion": "feels genuine love and attachment despite the conflict",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels loving and hopeful",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures the genuine love, but hopefulness is less evident than lasting attachment."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row34",
+      "gold": {
+        "emotion": "feels the weight of the conflict",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Feeling conflicted partly captures the strain, but defensiveness shifts away from how heavily the conflict weighs on her."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row43",
+      "gold": {
+        "emotion": "feels acute loss and longing for the shared life",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels deeply sad and regretful",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Sadness captures the sense of loss, but longing for their shared life is more central than regret."
+    },
+    {
+      "id": "christine_and_nadine/005_s03e15_ct32_segment05__row51",
+      "gold": {
+        "emotion": "feels anxious about the total cutoff and seeks reassurance",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels anxious and wistful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Anxiety matches, though wistfulness is less central than worry about losing contact and wanting reassurance."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6710,
+      "attempts": 1,
+      "promptChars": 7391,
+      "inputTokens": 2240,
+      "cachedTokens": 128,
+      "outputTokens": 1295,
+      "reasoningTokens": 955,
+      "costUsd": 0.002188368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 12215,
+        "attempts": 1,
+        "promptChars": 3708,
+        "inputTokens": 1003,
+        "cachedTokens": 0,
+        "outputTokens": 387,
+        "reasoningTokens": 0,
+        "costUsd": 0.005876,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

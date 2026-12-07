@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/010_s02e07_ct91_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row1",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "appreciates his recent efforts to connect",
+          "attitude": "fond and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "the small things he does make me smile"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Gianni's fond appreciation, though it doesn't identify the gestures as efforts to connect."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row6",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels his efforts are a required response to Gianni's demands rather than a natural flow",
+          "attitude": "defensive and conditionally compliant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he has made clear that I need to step up and make it worth his while"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the obligation Matthew feels in response to Gianni's expectations, though it leaves the contrast with spontaneous effort implicit."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row12",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "views Gianni's preferences as rigid, requiring his own generous accommodation",
+          "attitude": "accommodating but slightly martyred"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he absolutely refuses to have the AC on and hates it even when it is hot"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Gianni's rigidity about the AC but omits Matthew's willingness to tolerate discomfort to accommodate him."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row24",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "wants Gianni to see the personal cost of his compromises",
+          "attitude": "seeking validation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "he is the one I am bending or accommodating for"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Identifies whom Matthew is accommodating but leaves implicit that he wants Gianni to recognize what the compromise costs him."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row39",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "fears Matthew's lack of drive is secretly about losing attraction to him",
+          "attitude": "anxious and doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "he might want to be with someone else"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures one expression of Gianni's fear but misses his worry that Matthew's low desire means he no longer finds Gianni attractive."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13036,
+      "attempts": 1,
+      "promptChars": 7462,
+      "inputTokens": 2214,
+      "cachedTokens": 128,
+      "outputTokens": 2481,
+      "reasoningTokens": 2090,
+      "costUsd": 0.003603768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 14640,
+        "attempts": 1,
+        "promptChars": 4167,
+        "inputTokens": 1171,
+        "cachedTokens": 0,
+        "outputTokens": 508,
+        "reasoningTokens": 0,
+        "costUsd": 0.008006,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

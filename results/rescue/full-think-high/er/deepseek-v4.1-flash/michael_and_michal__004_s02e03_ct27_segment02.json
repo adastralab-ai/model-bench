@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "michael_and_michal/004_s02e03_ct27_segment02",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row11",
+      "gold": {
+        "emotion": "consumed by rage, feeling entirely justified in her attack",
+        "intensity": 10
+      },
+      "prediction": {
+        "emotion": "feels contemptuous and furious",
+        "intensity": 9
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Fury captures the rage; contempt does not capture her sense of being justified."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row17",
+      "gold": {
+        "emotion": "feels hopeless and blocked by his defensiveness",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and skeptical",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Frustration and doubt that things will change are close to feeling stuck and hopeless."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row22",
+      "gold": {
+        "emotion": "feels a desperate need for her massive effort to be recognized",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resentful and defiant",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Resentment is related, but misses her central need to have her effort recognized."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row26",
+      "gold": {
+        "emotion": "feels a sudden drop in anger, wanting to comply and repair with the therapist",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels willing and conciliatory",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Willing and conciliatory captures her shift toward cooperation and repair."
+    },
+    {
+      "id": "michael_and_michal/004_s02e03_ct27_segment02__row30",
+      "gold": {
+        "emotion": "feels anxious about relinquishing control and finding the time",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and reluctant",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Feeling overwhelmed partly captures the scheduling worry, but reluctance misses the anxiety about giving up control."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6875,
+      "attempts": 1,
+      "promptChars": 7128,
+      "inputTokens": 2105,
+      "cachedTokens": 128,
+      "outputTokens": 1300,
+      "reasoningTokens": 955,
+      "costUsd": 0.002153868,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 10052,
+        "attempts": 1,
+        "promptChars": 3545,
+        "inputTokens": 986,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005742,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

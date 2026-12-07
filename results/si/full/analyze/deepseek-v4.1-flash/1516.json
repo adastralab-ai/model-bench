@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1516,
+  "scenario": "测试挑战-价值测试",
+  "config": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "none",
+  "prediction": {
+    "动机": "打探经济条件，评估是否值得介绍对象或自己是否合适",
+    "原因": "前面已问过年龄、孩子、喜好，现在转向物质条件，是在做现实筛选",
+    "情绪态度": "务实、试探，略带审视",
+    "社交意图": "情感维护，保持轻松氛围同时不暴露底牌",
+    "沟通策略": "用幽默化解敏感问题，不正面交底，把话题拉回轻松",
+    "回复": "有，够住，咋还查户口"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 5,
+    "社交意图": 10,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "准确识别了择偶筛选，但情绪分析未体现可能出于帮忙介绍的善意，回复也直接透露了有房，且“查户口”略带防御。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2289,
+      "attempts": 1,
+      "promptChars": 810,
+      "inputTokens": 500,
+      "cachedTokens": 256,
+      "outputTokens": 108,
+      "reasoningTokens": 0,
+      "costUsd": 0.000102168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5524,
+        "attempts": 1,
+        "promptChars": 1178,
+        "inputTokens": 886,
+        "cachedTokens": 0,
+        "outputTokens": 109,
+        "reasoningTokens": 0,
+        "costUsd": 0.002862,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

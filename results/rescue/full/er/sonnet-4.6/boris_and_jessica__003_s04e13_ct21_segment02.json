@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "boris_and_jessica/003_s04e13_ct21_segment02",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row30",
+      "gold": {
+        "emotion": "feels unsafe and anticipates conflict based on past patterns",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defeated and emotionally exhausted",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Captures the toll of past conversations but misses feeling unsafe and expecting renewed conflict."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row37",
+      "gold": {
+        "emotion": "feels desperate for her to truly see and validate his reality",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels frustrated and desperate to be understood",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Desperation to be understood closely matches the need for her to see and validate his experience."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row38",
+      "gold": {
+        "emotion": "feels helpless and desperate to alleviate his suffering",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels pressured and helplessly willing",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures helplessness and willingness to help, though pressure is not quite the same as desperation to ease his pain."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row39",
+      "gold": {
+        "emotion": "feels overwhelmed by the inability to fix the situation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels helpless and quietly sorrowful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Helplessness captures the sense that she cannot fix things, though sorrow is less central."
+    },
+    {
+      "id": "boris_and_jessica/003_s04e13_ct21_segment02__row40",
+      "gold": {
+        "emotion": "feels profound guilt and inadequacy as a supportive partner",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels guilty and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Directly captures both guilt and inadequacy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11264,
+      "attempts": 1,
+      "promptChars": 6992,
+      "inputTokens": 2001,
+      "cachedTokens": 0,
+      "outputTokens": 648,
+      "reasoningTokens": 0,
+      "costUsd": 0.015723,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7037,
+        "attempts": 1,
+        "promptChars": 3451,
+        "inputTokens": 949,
+        "cachedTokens": 0,
+        "outputTokens": 380,
+        "reasoningTokens": 0,
+        "costUsd": 0.005698,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

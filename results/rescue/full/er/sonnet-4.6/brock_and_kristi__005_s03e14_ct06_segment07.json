@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "brock_and_kristi/005_s03e14_ct06_segment07",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row14",
+      "gold": {
+        "emotion": "feels deeply hopeless, tired, and questioning the relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels exhausted and questioning the relationship",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures exhaustion and doubts about the relationship, but misses hopelessness."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row19",
+      "gold": {
+        "emotion": "feels acutely aware of his disgust and preemptively voices it",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels stung and defensively self-aware",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures hurt and defensiveness, but misses that she anticipates and voices his disgust."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row26",
+      "gold": {
+        "emotion": "feels like talking about the betrayal yields no comfort, only more pain",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defeated and at a loss",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures defeat and futility, but misses that talking about the betrayal brings more pain rather than relief."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row33",
+      "gold": {
+        "emotion": "feels intensely pressured and doomed no matter how she answers",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels trapped and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Feeling trapped captures the no-win situation; frustration is less specific than feeling doomed regardless of her answer."
+    },
+    {
+      "id": "brock_and_kristi/005_s03e14_ct06_segment07__row40",
+      "gold": {
+        "emotion": "feels punished for trying to do the right thing by telling the truth",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resentful and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resentment suggests unfair treatment, but misses that she feels punished specifically for being honest."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11719,
+      "attempts": 1,
+      "promptChars": 6289,
+      "inputTokens": 1968,
+      "cachedTokens": 0,
+      "outputTokens": 684,
+      "reasoningTokens": 0,
+      "costUsd": 0.016164,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7182,
+        "attempts": 1,
+        "promptChars": 3401,
+        "inputTokens": 961,
+        "cachedTokens": 0,
+        "outputTokens": 385,
+        "reasoningTokens": 0,
+        "costUsd": 0.005772,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

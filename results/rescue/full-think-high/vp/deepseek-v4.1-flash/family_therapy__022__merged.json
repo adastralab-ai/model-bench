@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/022/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/022/merged__row2",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "views their marriage as a negative example",
+          "attitude": "disillusioned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles and Tracy",
+          "viewpoint": "their arguing makes her never want to get married"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the marriage as a negative example and includes Tracy in the joint target."
+    },
+    {
+      "id": "family_therapy/022/merged__row9",
+      "gold": [
+        {
+          "source": "Anna",
+          "target": "Tracy",
+          "viewpoint": "feels completely micromanaged",
+          "attitude": "suffocated and angry"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Anna",
+          "target": "Charles and Tracy",
+          "viewpoint": "they argue constantly over how to raise her and worry too much; they should let her live"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Includes Tracy and captures Anna's frustration with being micromanaged."
+    },
+    {
+      "id": "family_therapy/022/merged__row19",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "feels he provides financially but leaves her alone with the emotional and disciplinary parenting",
+          "attitude": "longing for partnership"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he works hard and provides, but she wants to feel he has her back and gives more support"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the contrast between financial provision and wanting backup, but leaves the parenting burden implicit."
+    },
+    {
+      "id": "family_therapy/022/merged__row26",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "believes they fundamentally want the same positive outcome",
+          "attitude": "collaborative and warm"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "she wants him to be happy and thinks their objectives are similar"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Tracy's belief that they want similar positive outcomes."
+    },
+    {
+      "id": "family_therapy/022/merged__row40",
+      "gold": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "acknowledges that her physiological state makes her unapproachable to him",
+          "attitude": "accountable and empathetic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tracy",
+          "target": "Charles",
+          "viewpoint": "he sees her as unapproachable when she gets angry"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures that her anger makes her unapproachable to Charles, but downplays her acknowledgment of her own physical escalation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 21693,
+      "attempts": 1,
+      "promptChars": 8862,
+      "inputTokens": 2472,
+      "cachedTokens": 128,
+      "outputTokens": 4321,
+      "reasoningTokens": 3956,
+      "costUsd": 0.005889168,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7259,
+        "attempts": 1,
+        "promptChars": 4814,
+        "inputTokens": 1243,
+        "cachedTokens": 0,
+        "outputTokens": 422,
+        "reasoningTokens": 0,
+        "costUsd": 0.007326,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

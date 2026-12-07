@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/006_s02e05_ct06_segment04",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row9",
+      "gold": {
+        "emotion": "feels genuinely mystified and trapped by her own automatic defenses",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels defensive and evasive",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes defensiveness but misses her genuine confusion and sense of being trapped by it."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row13",
+      "gold": {
+        "emotion": "feels remorseful and protective of the relationship's needs despite her actions",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels guilty and self-justifying",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Guilt is close to remorse, but self-justification misses her concern for the relationship."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row17",
+      "gold": {
+        "emotion": "feels deeply overwhelmed, sad, and flooded by emotion",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and sad",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures both sadness and feeling emotionally overwhelmed."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row19",
+      "gold": {
+        "emotion": "feels immense guilt over hurting him and fear that she is sabotaging her own happiness",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels worried about hurting him",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 2
+      },
+      "note": "Captures concern about hurting him, but not the guilt or fear of sabotaging her happiness."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row21",
+      "gold": {
+        "emotion": "feels disoriented by the intensity of her own emotional release",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and tearful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures confusion and tears, though it does not link the confusion directly to the crying."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2391,
+      "attempts": 1,
+      "promptChars": 6018,
+      "inputTokens": 1852,
+      "cachedTokens": 128,
+      "outputTokens": 375,
+      "reasoningTokens": 0,
+      "costUsd": 0.000967968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7064,
+        "attempts": 1,
+        "promptChars": 3390,
+        "inputTokens": 963,
+        "cachedTokens": 0,
+        "outputTokens": 377,
+        "reasoningTokens": 0,
+        "costUsd": 0.005696,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

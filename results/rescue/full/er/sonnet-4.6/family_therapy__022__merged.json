@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/022/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/022/merged__row13",
+      "gold": {
+        "emotion": "feels lonely, anxious, and deeply misunderstood in her intentions",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and emotionally exposed, longing to be understood",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling misunderstood but misses loneliness and anxiety."
+    },
+    {
+      "id": "family_therapy/022/merged__row19",
+      "gold": {
+        "emotion": "feels overwhelmed by solo parenting responsibilities and craves support",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels unsupported and quietly longing for partnership",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the craving for support but not the overwhelm of parenting alone."
+    },
+    {
+      "id": "family_therapy/022/merged__row26",
+      "gold": {
+        "emotion": "feels a desire to align and reduce tension",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels tentatively relieved and cautiously agreeable",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Agreeableness suggests alignment, but relief is not the same as wanting to ease tension."
+    },
+    {
+      "id": "family_therapy/022/merged__row34",
+      "gold": {
+        "emotion": "feels emotionally burnt out and disconnected",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly ashamed of the communication breakdown",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Resignation partly captures disengagement, but shame misses the emotional burnout."
+    },
+    {
+      "id": "family_therapy/022/merged__row40",
+      "gold": {
+        "emotion": "feels overwhelmed and hijacked by physiological flooding, deeply desiring regulation",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels self-aware and ashamed of her anger, overwhelmed by loss of emotional control",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures overwhelm and loss of control but substitutes shame for the desire to regain control."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14062,
+      "attempts": 1,
+      "promptChars": 8373,
+      "inputTokens": 2277,
+      "cachedTokens": 0,
+      "outputTokens": 688,
+      "reasoningTokens": 0,
+      "costUsd": 0.017151,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6358,
+        "attempts": 1,
+        "promptChars": 4450,
+        "inputTokens": 1107,
+        "cachedTokens": 0,
+        "outputTokens": 316,
+        "reasoningTokens": 0,
+        "costUsd": 0.005926,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "dru_and_tashira/006_s02e05_ct06_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row1",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "views her response as unnecessarily dismissive",
+          "attitude": "frustrated and bewildered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "she responds to his romantic gestures with dismissiveness and lack of enthusiasm"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the perceived dismissiveness but generalizes beyond this particular response."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row3",
+      "gold": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "believes her resistance makes trying not worth the effort",
+          "attitude": "resigned and withdrawn"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Dru",
+          "target": "Tashira",
+          "viewpoint": "her negative reaction shuts him down and kills his motivation to make plans"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his withdrawal, though it frames it as lost motivation rather than a judgment that trying is not worth the effort."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row5",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "secretly appreciated his effort to do something special",
+          "attitude": "appreciative but guarded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "his gesture of taking her out felt special and made her genuinely happy, even though her outward response did not show it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both her appreciation of his gesture and how she kept it from showing."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row13",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "recognizes and values his desire for them to spend quality time together",
+          "attitude": "empathetic and validating"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "spending time together and sharing meals is very important to him, and she genuinely values that"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures that she recognizes and values his desire for quality time together."
+    },
+    {
+      "id": "dru_and_tashira/006_s02e05_ct06_segment04__row19",
+      "gold": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "deeply regrets being the source of his feelings of rejection",
+          "attitude": "protective and remorseful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Tashira",
+          "target": "Dru",
+          "viewpoint": "she does not want to hurt him or make him feel unwanted or that she is rejecting happiness with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures her concern about making him feel rejected, but not her remorse for having already hurt him."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12627,
+      "attempts": 1,
+      "promptChars": 6576,
+      "inputTokens": 2070,
+      "cachedTokens": 0,
+      "outputTokens": 825,
+      "reasoningTokens": 0,
+      "costUsd": 0.018585,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6474,
+        "attempts": 1,
+        "promptChars": 4617,
+        "inputTokens": 1295,
+        "cachedTokens": 0,
+        "outputTokens": 484,
+        "reasoningTokens": 0,
+        "costUsd": 0.008076,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

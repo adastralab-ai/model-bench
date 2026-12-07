@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/016/merged",
+  "scenario": "family",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "family_therapy/016/merged__row49",
+      "gold": {
+        "emotion": "feels unsure of how to explain his own positive shift",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels uncertain and put on the spot",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his uncertainty; feeling put on the spot is an added inference."
+    },
+    {
+      "id": "family_therapy/016/merged__row85",
+      "gold": {
+        "emotion": "feels positive about socializing",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels pleased and hopeful",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Pleased fits his enjoyment of seeing friends; hopefulness is less evident."
+    },
+    {
+      "id": "family_therapy/016/merged__row105",
+      "gold": {
+        "emotion": "feels a sense of shared experience with her son",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels moved and surprised",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 5
+      },
+      "note": "Surprise is plausible, but the prediction misses her sense of connection with Joe."
+    },
+    {
+      "id": "family_therapy/016/merged__row127",
+      "gold": {
+        "emotion": "feels proud of his potential progress and wants it recognized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels assertive and mildly frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Assertiveness reflects his push for recognition, but frustration misses his pride in what he could achieve."
+    },
+    {
+      "id": "family_therapy/016/merged__row154",
+      "gold": {
+        "emotion": "feels willing to try new avenues despite previous setbacks",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels discouraged but determined",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Determination captures his willingness to keep trying; discouragement is less evident."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5097,
+      "attempts": 1,
+      "promptChars": 6467,
+      "inputTokens": 1944,
+      "cachedTokens": 128,
+      "outputTokens": 749,
+      "reasoningTokens": 448,
+      "costUsd": 0.001444368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6126,
+        "attempts": 1,
+        "promptChars": 3142,
+        "inputTokens": 846,
+        "cachedTokens": 0,
+        "outputTokens": 321,
+        "reasoningTokens": 0,
+        "costUsd": 0.004902,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "lauren_and_sarah/003_s01e04_ct07_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row13",
+      "gold": {
+        "emotion": "feels burdened by always having to be the one to start things",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and quietly resentful",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Resignation and resentment are close, though the main feeling is the burden of always initiating."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row20",
+      "gold": {
+        "emotion": "feels residual heaviness about the foundational doubt",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels anxious and uncertain",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Uncertainty captures the doubt, but anxiety misses the lingering heaviness of looking back on it."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row27",
+      "gold": {
+        "emotion": "feels great joy and connection in the memory",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels nostalgic and warmly excited",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Warm excitement captures the joy of the memory but misses the sense of connection."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row32",
+      "gold": {
+        "emotion": "feels eager to connect but blocked and unreciprocated",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels eager but disappointed",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures eagerness and disappointment, though it doesn't specify that her bid for connection feels unreciprocated."
+    },
+    {
+      "id": "lauren_and_sarah/003_s01e04_ct07_segment01__row36",
+      "gold": {
+        "emotion": "feels deep longing to be genuinely desired",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels hurt and longing for mutual desire",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Longing for mutual desire closely matches wanting to feel genuinely desired."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3147,
+      "attempts": 1,
+      "promptChars": 6951,
+      "inputTokens": 2055,
+      "cachedTokens": 128,
+      "outputTokens": 356,
+      "reasoningTokens": 0,
+      "costUsd": 0.001006068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5316,
+        "attempts": 1,
+        "promptChars": 3559,
+        "inputTokens": 977,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.005734,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "joey_and_rex/004_s04e04_ct45_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row20",
+      "gold": {
+        "emotion": "feels a deep well of accumulated hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels emotionally burdened and quietly pained",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the hurt and emotional burden, though not that the hurt has built up over time."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row31",
+      "gold": {
+        "emotion": "feels uncomfortable with his own sadness and tries to shift it to her",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels sorrowful and self-reflective guilt",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures sadness but adds guilt and misses his discomfort with owning the sadness and redirecting it toward Joey."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row37",
+      "gold": {
+        "emotion": "feels a strong physical longing",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels earnest longing and vulnerable desire",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures longing and desire, but leaves the physical focus implicit."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row41",
+      "gold": {
+        "emotion": "feels intense fear and physical aversion to sex",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels fearful, ashamed, and physically distressed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures fear and bodily distress, but adds shame and is less specific about sexual aversion."
+    },
+    {
+      "id": "joey_and_rex/004_s04e04_ct45_segment05__row49",
+      "gold": {
+        "emotion": "feels the heavy logic of her own bodily shutdown as a defense mechanism",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels resigned and grimly self-aware",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures the grim self-awareness but misses her sense that bodily shutdown protects her from pregnancy."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14196,
+      "attempts": 1,
+      "promptChars": 6248,
+      "inputTokens": 1885,
+      "cachedTokens": 0,
+      "outputTokens": 696,
+      "reasoningTokens": 0,
+      "costUsd": 0.016095,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7137,
+        "attempts": 1,
+        "promptChars": 3240,
+        "inputTokens": 927,
+        "cachedTokens": 0,
+        "outputTokens": 378,
+        "reasoningTokens": 0,
+        "costUsd": 0.005634,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

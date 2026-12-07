@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "cyn_and_yaya/001_s03e01_ct02_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row5",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "acknowledges her partner's rejection of an open relationship",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she does not want an open marriage and splitting up is the worst outcome; reconnecting is the shared hope"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Directly captures Yaya's rejection of an open marriage; the extra context is consistent with the turn."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row14",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "remembers seeing her as a positive turning point",
+          "attitude": "appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is great and fits the ideal image of a good wife"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 2,
+        "total": 4
+      },
+      "note": "Captures Cyn's appreciation but misses the sense of a turning point and adds an unsupported ideal-wife framing."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row17",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "perceives her as having a rigid view of marriage",
+          "attitude": "frustrated but accepting of the difference"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she believes a healthy marriage must be strictly monogamous, which Cyn disagrees with"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures the rigidity of Yaya's monogamy-only view and Cyn's disagreement."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row21",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "sees her as an idealized, almost overwhelmingly perfect caretaker",
+          "attitude": "admiring but distanced"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "she is universally seen as angelic, deeply motherly, and capable of nurturing and taking care of everyone around her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the idealized caretaker image, but emphasizes others' perceptions and softens the overwhelming quality."
+    },
+    {
+      "id": "cyn_and_yaya/001_s03e01_ct02_segment05__row30",
+      "gold": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "experiences her as a safe but suffocating enclosure",
+          "attitude": "claustrophobic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Cyn",
+          "target": "Yaya",
+          "viewpoint": "the relationship with her feels safe, comfortable, and warm but confining — like a sleeping bag Cyn is trying to escape from"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The sleeping-bag metaphor and desire to escape capture both safety and confinement."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14051,
+      "attempts": 1,
+      "promptChars": 8114,
+      "inputTokens": 2551,
+      "cachedTokens": 0,
+      "outputTokens": 870,
+      "reasoningTokens": 0,
+      "costUsd": 0.020703,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6314,
+        "attempts": 1,
+        "promptChars": 4510,
+        "inputTokens": 1282,
+        "cachedTokens": 0,
+        "outputTokens": 483,
+        "reasoningTokens": 0,
+        "costUsd": 0.0080335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

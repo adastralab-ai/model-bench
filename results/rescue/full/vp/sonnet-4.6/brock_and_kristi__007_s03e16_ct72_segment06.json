@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "brock_and_kristi/007_s03e16_ct72_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row4",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she is unwilling or unable to promise fidelity",
+          "attitude": "feels distrustful and highly vulnerable"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she is unwilling or unable to commit to not cheating again, making full trust impossible"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Almost exactly captures his belief that she cannot or will not promise fidelity."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row11",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she lacks the necessary guardrails to prevent her from destroying him again",
+          "attitude": "views her as inherently dangerous to his emotional safety"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she would hurt him again even knowing it would destroy him, and will not put up guardrails to prevent it — she is terrifyingly indifferent to his pain"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his fear and the missing guardrails, but adds a stronger claim of indifference."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row16",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "wants him to understand her affair was disconnected from him entirely",
+          "attitude": "feels frustrated by his inability to see outside his own injury"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he wrongly centers himself in her affair, failing to consider that her actions were not about him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her wish for him to understand that the affair was not about him."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row23",
+      "gold": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "believes he is weaponizing his injury to establish control over her",
+          "attitude": "feels resentful of his perceived dominance"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Kristi",
+          "target": "Brock",
+          "viewpoint": "he is using the affair as a tool to control the relationship rather than genuinely seeking healing"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her belief that he is using the affair as leverage for control; the contrast with healing is extra."
+    },
+    {
+      "id": "brock_and_kristi/007_s03e16_ct72_segment06__row31",
+      "gold": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "believes she can compartmentalize him effortlessly whenever it suits her needs",
+          "attitude": "feels highly guarded and resentful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Brock",
+          "target": "Kristi",
+          "viewpoint": "she holds all the power in the relationship and unilaterally decides when to re-engage with him, leaving him helpless and at her mercy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her ability to disengage and return on her terms, but overgeneralizes this to all power in the relationship."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15327,
+      "attempts": 1,
+      "promptChars": 8446,
+      "inputTokens": 2589,
+      "cachedTokens": 0,
+      "outputTokens": 860,
+      "reasoningTokens": 0,
+      "costUsd": 0.020667,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7656,
+        "attempts": 1,
+        "promptChars": 4734,
+        "inputTokens": 1290,
+        "cachedTokens": 0,
+        "outputTokens": 490,
+        "reasoningTokens": 0,
+        "costUsd": 0.0081235,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

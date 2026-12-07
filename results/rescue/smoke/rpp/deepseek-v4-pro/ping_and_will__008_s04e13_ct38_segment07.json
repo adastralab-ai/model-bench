@@ -1,0 +1,42 @@
+{
+  "task": "rpp",
+  "sampleId": "ping_and_will/008_s04e13_ct38_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4-pro",
+  "modelId": "deepseek/deepseek-v4-pro-0813",
+  "items": [
+    {
+      "id": "008_s04e13_ct38_segment07__row27",
+      "gold": "repair_softening",
+      "prediction": [
+        "pursue_withdraw",
+        "mixed_transition",
+        "repair_softening"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 1961,
+      "attempts": 1,
+      "promptChars": 11290,
+      "inputTokens": 3052,
+      "outputTokens": 168,
+      "reasoningTokens": 0,
+      "costUsd": 0.0016548,
+      "isCostKnown": true,
+      "provider": "Relace",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "cyn_and_yaya/008_s03e08_ct72_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row12",
+      "gold": {
+        "emotion": "feels suddenly blindsided, betrayed, and intensely hurt",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels frustrated and contemptuous",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Captures the angry reaction but misses the shock, betrayal, and hurt underneath."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row13",
+      "gold": {
+        "emotion": "feels highly exposed, vulnerable, and destabilized",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels raw and emotionally exposed",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Feeling raw and exposed closely captures her vulnerability and emotional instability."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row14",
+      "gold": {
+        "emotion": "feels a severe injustice that her vulnerability was met with a threat",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels overwhelmed and painfully exposed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures painful vulnerability but misses the sense of injustice at being met with a threat."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row17",
+      "gold": {
+        "emotion": "feels misunderstood and unfairly penalized for trying to do the right thing",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and misunderstood",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures feeling misunderstood, though not quite the sense of being unfairly penalized for her honesty."
+    },
+    {
+      "id": "cyn_and_yaya/008_s03e08_ct72_segment03__row21",
+      "gold": {
+        "emotion": "feels guilty for the impact but desperate to separate her intent from the outcome",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels guilty and defensive",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures guilt and defensiveness but leaves the distinction between intent and impact implicit."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6011,
+      "attempts": 1,
+      "promptChars": 6034,
+      "inputTokens": 1899,
+      "cachedTokens": 128,
+      "outputTokens": 1175,
+      "reasoningTokens": 828,
+      "costUsd": 0.001942068,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 11314,
+        "attempts": 1,
+        "promptChars": 3334,
+        "inputTokens": 941,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.005582,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

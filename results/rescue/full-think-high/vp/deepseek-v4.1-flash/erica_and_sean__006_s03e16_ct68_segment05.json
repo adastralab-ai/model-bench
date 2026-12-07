@@ -1,0 +1,120 @@
+{
+  "task": "vp",
+  "sampleId": "erica_and_sean/006_s03e16_ct68_segment05",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row1",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "cannot fully trust his current actions",
+          "attitude": "distrustful and vigilant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "his movements and communications are suspicious and untrustworthy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Erica's distrust of Sean's current actions."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row4",
+      "gold": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "believes he is dismissing her legitimate anxiety",
+          "attitude": "critical"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Erica",
+          "target": "Sean",
+          "viewpoint": "he is rolling his eyes and being dismissive"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures Sean's perceived dismissiveness but leaves implicit that he is dismissing Erica's anxiety."
+    },
+    {
+      "id": "erica_and_sean/006_s03e16_ct68_segment05__row10",
+      "gold": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "believes she is intentionally trying to hurt him",
+          "attitude": "resentful and defensive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Sean",
+          "target": "Erica",
+          "viewpoint": "she keeps bringing up his infidelity to hurt him and put him on edge"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Sean's belief that Erica is bringing up the infidelity to hurt him deliberately."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4877,
+      "attempts": 1,
+      "promptChars": 4558,
+      "inputTokens": 1345,
+      "cachedTokens": 128,
+      "outputTokens": 783,
+      "reasoningTokens": 530,
+      "costUsd": 0.001305468,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5707,
+        "attempts": 1,
+        "promptChars": 2722,
+        "inputTokens": 770,
+        "cachedTokens": 0,
+        "outputTokens": 296,
+        "reasoningTokens": 0,
+        "costUsd": 0.0045,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

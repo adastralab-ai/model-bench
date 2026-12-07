@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "desean_and_elaine/004_s01e07_ct77_segment01",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row9",
+      "gold": {
+        "emotion": "feels unsafe trusting words when actions feel like physical blows",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels betrayed and confused",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Betrayal captures the hurt, but confusion misses why his words feel unsafe to trust."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row12",
+      "gold": {
+        "emotion": "feels unfairly cornered by impossible logic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels defensive and frustrated",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness and frustration fit, though the prediction misses his sense of being unfairly put in a no-win situation."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row14",
+      "gold": {
+        "emotion": "feels a profound sense of failure and hopelessness regarding his marriage",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels helpless and resigned",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Helplessness and resignation capture his hopelessness but leave out his sense of failing as a husband."
+    },
+    {
+      "id": "desean_and_elaine/004_s01e07_ct77_segment01__row16",
+      "gold": {
+        "emotion": "feels intense shame and worthlessness, contemplating leaving to avoid causing more pain",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels inadequate and ashamed",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Inadequacy and shame capture the core feeling behind his urge to withdraw."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 3513,
+      "attempts": 1,
+      "promptChars": 8102,
+      "inputTokens": 2340,
+      "cachedTokens": 128,
+      "outputTokens": 452,
+      "reasoningTokens": 146,
+      "costUsd": 0.001206768,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 9598,
+        "attempts": 1,
+        "promptChars": 3808,
+        "inputTokens": 1028,
+        "cachedTokens": 0,
+        "outputTokens": 327,
+        "reasoningTokens": 0,
+        "costUsd": 0.0058385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

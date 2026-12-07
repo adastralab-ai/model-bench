@@ -1,0 +1,157 @@
+{
+  "caseId": "r07",
+  "model": "deepseek-v4.1-flash+think",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "repeat": 0,
+  "preview": [
+    {
+      "isOk": true,
+      "output": {
+        "title": "各说各话",
+        "finding": {
+          "body": "妈妈其实没否认你受的委屈——她说工作可以慢慢找，也说舅舅「说话直了点」。但这些话都被「长辈面子」压住了，她一次又次把话题拉回摔筷子和态度上。\n\n你反复讲的是当桌被贬低的难堪，她要的是先把场面圆回来，所以末了直接给你一个方案：发微信解释，还补一句「情商太低」。你们从头到尾都在说两件不同的事。",
+          "conclusion": "她不是不心疼你，只是习惯先补齐礼数再谈感受。这大概就是你们总说不到一块儿的地方。",
+          "evidence": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      },
+      "durationMs": 5483,
+      "inputTokens": 2062,
+      "outputTokens": 771,
+      "reasoningTokens": 580,
+      "costUsd": 0.000527292,
+      "provider": "DeepSeek",
+      "finishReason": "stop",
+      "error": null,
+      "rawText": null
+    }
+  ],
+  "annotation": {
+    "isOk": true,
+    "output": {
+      "annotations": [
+        {
+          "messageIndex": 9,
+          "annotation": "拉上全家表态施压"
+        },
+        {
+          "messageIndex": 15,
+          "annotation": "绕开委屈只要求解释"
+        },
+        {
+          "messageIndex": 18,
+          "annotation": "结尾贴评价标签"
+        }
+      ]
+    },
+    "durationMs": 11076,
+    "inputTokens": 2009,
+    "outputTokens": 2024,
+    "reasoningTokens": 1974,
+    "costUsd": 0.001289958,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "failedStage": null,
+  "failure": null,
+  "analysis": {
+    "isOk": true,
+    "output": {
+      "portrait": {
+        "verdict": "她要先把场面圆回来，你要先有人承认你难受，两边的话都没落到对方耳朵里。",
+        "tags": [
+          "饭桌翻车",
+          "面子优先",
+          "委屈待接"
+        ]
+      },
+      "perspectives": {
+        "me": {
+          "title": "你把委屈直接摆上台面",
+          "body": "你连发两条长语音，把舅舅当桌说的那句原样复述出来，追问「这也叫关心我吗」。你要的不是解释方案，是有人先站到你这边的感受上。"
+        },
+        "ta": {
+          "title": "妈妈先想怎么把场面圆回来",
+          "body": "她承认工作可以慢慢找、舅舅说话直了点，但很快把话拉回摔筷子和礼貌，最后直接给你一个方案：发微信解释。她的顺序是先补礼数，再谈感受。"
+        }
+      },
+      "keyFacts": [
+        "家庭聚餐时舅舅当着一桌人的面说用户不会读书、找不到工作就赶紧嫁人，用户摔筷子离席。",
+        "妈妈要求用户立刻给舅舅发微信解释，说自己心情不好，并评价用户「情商太低」。",
+        "用户目前处于找工作阶段。"
+      ]
+    },
+    "durationMs": 3959,
+    "inputTokens": 3801,
+    "outputTokens": 557,
+    "reasoningTokens": 326,
+    "costUsd": 0.000490398,
+    "provider": "DeepSeek",
+    "finishReason": "stop",
+    "error": null,
+    "rawText": null
+  },
+  "report": {
+    "portrait": {
+      "title": "各说各话",
+      "verdict": "她要先把场面圆回来，你要先有人承认你难受，两边的话都没落到对方耳朵里。",
+      "tags": [
+        "饭桌翻车",
+        "面子优先",
+        "委屈待接"
+      ]
+    },
+    "finding": {
+      "headline": "",
+      "body": "妈妈其实没否认你受的委屈——她说工作可以慢慢找，也说舅舅「说话直了点」。但这些话都被「长辈面子」压住了，她一次又次把话题拉回摔筷子和态度上。\n\n你反复讲的是当桌被贬低的难堪，她要的是先把场面圆回来，所以末了直接给你一个方案：发微信解释，还补一句「情商太低」。你们从头到尾都在说两件不同的事。",
+      "conclusion": "她不是不心疼你，只是习惯先补齐礼数再谈感受。这大概就是你们总说不到一块儿的地方。",
+      "evidence": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "perspectives": {
+      "me": {
+        "title": "你把委屈直接摆上台面",
+        "body": "你连发两条长语音，把舅舅当桌说的那句原样复述出来，追问「这也叫关心我吗」。你要的不是解释方案，是有人先站到你这边的感受上。"
+      },
+      "ta": {
+        "title": "妈妈先想怎么把场面圆回来",
+        "body": "她承认工作可以慢慢找、舅舅说话直了点，但很快把话拉回摔筷子和礼貌，最后直接给你一个方案：发微信解释。她的顺序是先补礼数，再谈感受。"
+      }
+    },
+    "full": null,
+    "keyFacts": [
+      "家庭聚餐时舅舅当着一桌人的面说用户不会读书、找不到工作就赶紧嫁人，用户摔筷子离席。",
+      "妈妈要求用户立刻给舅舅发微信解释，说自己心情不好，并评价用户「情商太低」。",
+      "用户目前处于找工作阶段。"
+    ]
+  },
+  "wallMs": 15036
+}

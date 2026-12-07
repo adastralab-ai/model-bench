@@ -1,0 +1,384 @@
+{
+  "task": "rpp",
+  "sampleId": "family_therapy/023/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "merged__row8",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "escalation_conflict",
+        "boundary_hierarchy_strain",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row10",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "pursue_withdraw",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row17",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "escalation_conflict",
+        "boundary_hierarchy_strain",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row25",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "mixed_transition",
+        "pursue_withdraw"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row33",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "escalation_conflict",
+        "pursue_withdraw",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row36",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "escalation_conflict",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row41",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "boundary_hierarchy_strain",
+        "escalation_conflict",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row45",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "escalation_conflict",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row47",
+      "gold": "cross_generational_coalition",
+      "prediction": [
+        "cross_generational_coalition",
+        "pursue_withdraw",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row53",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "escalation_conflict",
+        "cross_generational_coalition",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row56",
+      "gold": "boundary_hierarchy_strain",
+      "prediction": [
+        "cross_generational_coalition",
+        "escalation_conflict",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.3333333333333333
+      },
+      "note": null
+    },
+    {
+      "id": "merged__row63",
+      "gold": "escalation_conflict",
+      "prediction": [
+        "escalation_conflict",
+        "cross_generational_coalition",
+        "boundary_hierarchy_strain"
+      ],
+      "metrics": {
+        "recall1": 1,
+        "recall3": 1,
+        "mrr": 1
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4325,
+      "attempts": 1,
+      "promptChars": 6614,
+      "inputTokens": 1651,
+      "cachedTokens": 0,
+      "outputTokens": 156,
+      "reasoningTokens": 0,
+      "costUsd": 0.008451,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4568,
+      "attempts": 1,
+      "promptChars": 7301,
+      "inputTokens": 1840,
+      "cachedTokens": 1545,
+      "outputTokens": 142,
+      "reasoningTokens": 0,
+      "costUsd": 0.0036195,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5889,
+      "attempts": 1,
+      "promptChars": 9004,
+      "inputTokens": 2339,
+      "cachedTokens": 1734,
+      "outputTokens": 194,
+      "reasoningTokens": 0,
+      "costUsd": 0.0056187,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6450,
+      "attempts": 1,
+      "promptChars": 10618,
+      "inputTokens": 2824,
+      "cachedTokens": 2233,
+      "outputTokens": 198,
+      "reasoningTokens": 0,
+      "costUsd": 0.0057759,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6093,
+      "attempts": 1,
+      "promptChars": 13273,
+      "inputTokens": 3556,
+      "cachedTokens": 2718,
+      "outputTokens": 187,
+      "reasoningTokens": 0,
+      "costUsd": 0.00668265,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5975,
+      "attempts": 1,
+      "promptChars": 14471,
+      "inputTokens": 3869,
+      "cachedTokens": 3450,
+      "outputTokens": 191,
+      "reasoningTokens": 0,
+      "costUsd": 0.005391,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6612,
+      "attempts": 1,
+      "promptChars": 15700,
+      "inputTokens": 4230,
+      "cachedTokens": 3763,
+      "outputTokens": 179,
+      "reasoningTokens": 0,
+      "costUsd": 0.0054849,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5683,
+      "attempts": 1,
+      "promptChars": 17253,
+      "inputTokens": 4643,
+      "cachedTokens": 4124,
+      "outputTokens": 163,
+      "reasoningTokens": 0,
+      "costUsd": 0.0055482,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6862,
+      "attempts": 1,
+      "promptChars": 18165,
+      "inputTokens": 4879,
+      "cachedTokens": 4537,
+      "outputTokens": 197,
+      "reasoningTokens": 0,
+      "costUsd": 0.00551835,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5274,
+      "attempts": 1,
+      "promptChars": 20208,
+      "inputTokens": 5433,
+      "cachedTokens": 4773,
+      "outputTokens": 172,
+      "reasoningTokens": 0,
+      "costUsd": 0.00640665,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6519,
+      "attempts": 1,
+      "promptChars": 21335,
+      "inputTokens": 5731,
+      "cachedTokens": 5327,
+      "outputTokens": 212,
+      "reasoningTokens": 0,
+      "costUsd": 0.00621285,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 6471,
+      "attempts": 1,
+      "promptChars": 23996,
+      "inputTokens": 6438,
+      "cachedTokens": 5625,
+      "outputTokens": 185,
+      "reasoningTokens": 0,
+      "costUsd": 0.007431,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

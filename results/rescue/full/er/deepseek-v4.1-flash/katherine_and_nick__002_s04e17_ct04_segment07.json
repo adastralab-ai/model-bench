@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/002_s04e17_ct04_segment07",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row12",
+      "gold": {
+        "emotion": "feels profound helplessness, isolation, and lingering trauma",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels traumatized and alone, scared",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures trauma and isolation; fear is close to the sense of helplessness."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row16",
+      "gold": {
+        "emotion": "feels an internal split between logic and deep-seated trauma",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and stuck",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Captures the internal conflict without specifying the split between logic and trauma."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row19",
+      "gold": {
+        "emotion": "feels a strong desire to reassure and validate her progress",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels concerned and protective",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Protectiveness fits his supportive stance but misses his wish to affirm her progress."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row23",
+      "gold": {
+        "emotion": "feels warmed by his defense but still insecure about her past appearance",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels wistful and insecure",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Captures her insecurity, but wistfulness misses the warmth she feels at being defended."
+    },
+    {
+      "id": "katherine_and_nick/002_s04e17_ct04_segment07__row28",
+      "gold": {
+        "emotion": "feels unable to accept the compliment due to ingrained shame",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels self-conscious and comparing",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures self-conscious comparison but misses the shame that keeps her from accepting the compliment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2792,
+      "attempts": 1,
+      "promptChars": 8447,
+      "inputTokens": 2428,
+      "cachedTokens": 128,
+      "outputTokens": 366,
+      "reasoningTokens": 0,
+      "costUsd": 0.001129968,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5946,
+        "attempts": 1,
+        "promptChars": 3774,
+        "inputTokens": 1032,
+        "cachedTokens": 0,
+        "outputTokens": 370,
+        "reasoningTokens": 0,
+        "costUsd": 0.0062785,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

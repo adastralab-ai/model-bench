@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "gianni_and_matthew/004_s02e04_ct70_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row7",
+      "gold": {
+        "emotion": "feels frustrated and unwilling to let Gianni minimize the regret",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels defensive and corrective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Corrective captures his pushback against minimizing the regret, though it misses his frustration."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row9",
+      "gold": {
+        "emotion": "feels exposed and pushes back against being cast as the problem",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels confused and defensive",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 3
+      },
+      "note": "Defensive captures his resistance to blame, but confusion is less apt than feeling exposed."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row10",
+      "gold": {
+        "emotion": "feels agitated and eager to keep laying out the resentment",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels resigned and uncertain",
+        "intensity": 4
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 3
+      },
+      "note": "Resignation and uncertainty miss his agitation and eagerness to voice more grievances."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row16",
+      "gold": {
+        "emotion": "feels validated and unburdened by the therapist's sympathetic reframing of his past actions",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels relieved and appreciative",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Relief closely matches feeling unburdened, and appreciation fits his response to the validating reframe."
+    },
+    {
+      "id": "gianni_and_matthew/004_s02e04_ct70_segment03__row17",
+      "gold": {
+        "emotion": "feels defensive and resentful that his partner is being let off the hook so easily",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels skeptical and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Resentment is on target, though skepticism misses some of his defensiveness."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2757,
+      "attempts": 1,
+      "promptChars": 6705,
+      "inputTokens": 2016,
+      "cachedTokens": 128,
+      "outputTokens": 372,
+      "reasoningTokens": 0,
+      "costUsd": 0.001013568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6028,
+        "attempts": 1,
+        "promptChars": 3201,
+        "inputTokens": 909,
+        "cachedTokens": 0,
+        "outputTokens": 381,
+        "reasoningTokens": 0,
+        "costUsd": 0.005628,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

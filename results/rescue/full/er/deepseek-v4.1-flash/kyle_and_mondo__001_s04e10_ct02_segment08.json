@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "kyle_and_mondo/001_s04e10_ct02_segment08",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row10",
+      "gold": {
+        "emotion": "feels exhausted and resentful of the caretaking dynamic",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels burdened and resentful about being the responsible one",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures the burden and resentment of always being the caretaker."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row16",
+      "gold": {
+        "emotion": "feels intense anxiety and dread about the open relationship",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels anxious and uneasy about the open relationship",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 3
+      },
+      "note": "Captures the anxiety and apprehension about opening the relationship."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row20",
+      "gold": {
+        "emotion": "feels the acute fear of abandonment",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels resigned and pained about a possible breakup",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 3
+      },
+      "note": "Recognizes the prospect of loss but substitutes resignation and pain for fear of abandonment."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row22",
+      "gold": {
+        "emotion": "feels deeply conflicted between his love and his own safety needs",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels conflicted and loving but reluctant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures the conflict between love and reluctance without naming the need for safety."
+    },
+    {
+      "id": "kyle_and_mondo/001_s04e10_ct02_segment08__row26",
+      "gold": {
+        "emotion": "feels desperate for comprehension to make the sacrifice bearable",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels confused and earnestly seeking understanding",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 2
+      },
+      "note": "Captures the search for understanding but misses that it would help make the sacrifice bearable."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 2476,
+      "attempts": 1,
+      "promptChars": 7522,
+      "inputTokens": 2208,
+      "cachedTokens": 128,
+      "outputTokens": 383,
+      "reasoningTokens": 0,
+      "costUsd": 0.001084368,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6874,
+        "attempts": 1,
+        "promptChars": 3730,
+        "inputTokens": 1021,
+        "cachedTokens": 0,
+        "outputTokens": 362,
+        "reasoningTokens": 0,
+        "costUsd": 0.005662,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

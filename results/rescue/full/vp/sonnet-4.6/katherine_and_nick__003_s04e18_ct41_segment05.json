@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "katherine_and_nick/003_s04e18_ct41_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row8",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "recognizes that his actions broke her trust",
+          "attitude": "understanding of her anger"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she was rightfully angry at him for breaching her trust by withholding information"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both Nick's recognition of the breach of trust and his understanding of Katherine's anger."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row15",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "believes he deliberately hid his behavior out of guilt",
+          "attitude": "distrustful and frustrated"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he knowingly hid the gambling from her because he was aware it was wrong"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Katherine's belief that Nick deliberately hid the behavior because he knew it was wrong."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row18",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "feels his secrecy invalidates the therapeutic work they've done",
+          "attitude": "deeply disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "he undermined their trust-building work by still hiding things from her despite therapy"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately conveys that Nick's continued secrecy undermined their work on trust in therapy."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row30",
+      "gold": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "sees her as capable of giving him the non-judgmental space he desperately needs",
+          "attitude": "deeply appreciative and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Nick",
+          "target": "Katherine",
+          "viewpoint": "she showed admirable restraint and gave him the space he needed by listening without reacting"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Nick's appreciation for Katherine listening without reacting and giving him the space he needed."
+    },
+    {
+      "id": "katherine_and_nick/003_s04e18_ct41_segment05__row36",
+      "gold": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "sees that they are successfully breaking their negative cycles together",
+          "attitude": "feeling much closer and bonded"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Katherine",
+          "target": "Nick",
+          "viewpoint": "they have grown much closer and are breaking out of old stuck patterns together"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both their growing closeness and Katherine's sense that they are breaking old patterns together."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12550,
+      "attempts": 1,
+      "promptChars": 8136,
+      "inputTokens": 2353,
+      "cachedTokens": 0,
+      "outputTokens": 745,
+      "reasoningTokens": 0,
+      "costUsd": 0.018234,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8059,
+        "attempts": 1,
+        "promptChars": 4758,
+        "inputTokens": 1274,
+        "cachedTokens": 0,
+        "outputTokens": 480,
+        "reasoningTokens": 0,
+        "costUsd": 0.0079835,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

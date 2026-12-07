@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "dru_and_tashira/001_s02e01_ct74_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row17",
+      "gold": {
+        "emotion": "feels deprived and unhappy with the living arrangement",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels unhappy and resistant about the sleeping arrangement",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Captures his unhappiness with the arrangement, but resistance is not quite the same as feeling deprived."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row22",
+      "gold": {
+        "emotion": "feels lonely and misses a warm family dynamic",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels emotionally disconnected and quietly pained",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Painful disconnection is close to loneliness, though it misses his longing for warmth at home."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row31",
+      "gold": {
+        "emotion": "feels completely stuck and clueless about how to reach her",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels helpless and confused about how to reach his partner",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Helplessness and confusion closely match feeling stuck and not knowing how to reach her."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row40",
+      "gold": {
+        "emotion": "feels invisible and desperately wants to be acknowledged",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels invisible and emotionally neglected",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 5
+      },
+      "note": "Feeling invisible and neglected captures the core emotion of not being seen or acknowledged."
+    },
+    {
+      "id": "dru_and_tashira/001_s02e01_ct74_segment01__row48",
+      "gold": {
+        "emotion": "feels unfairly singled out and criticized",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and unheard after being called out",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Defensiveness after criticism is close, but feeling unheard misses her sense of being unfairly singled out."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12019,
+      "attempts": 1,
+      "promptChars": 6480,
+      "inputTokens": 2012,
+      "cachedTokens": 0,
+      "outputTokens": 689,
+      "reasoningTokens": 0,
+      "costUsd": 0.016371,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5362,
+        "attempts": 1,
+        "promptChars": 3464,
+        "inputTokens": 969,
+        "cachedTokens": 0,
+        "outputTokens": 386,
+        "reasoningTokens": 0,
+        "costUsd": 0.005798,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "josh_and_molly/003_s03e02_ct78_segment03",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row1",
+      "gold": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she was initially resistant but eventually opened up to him",
+          "attitude": "fond and appreciative"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Josh",
+          "target": "Molly",
+          "viewpoint": "she initially turned him down but later became flirtatious and talkative with him at the holiday party"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures her initial rejection and how she later opened up to him."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row5",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was once her safe, calming haven, but that version feels lost",
+          "attitude": "longing but deeply hurt"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was the first person who truly saw and understood her, kind and gentle and calm, unlike chaos, though that now feels far away"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures how understood and calm she felt with him and how distant that now feels."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row13",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he destroyed her safety at her most vulnerable moment",
+          "attitude": "deeply resentful and traumatized"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he had an inappropriate relationship with another woman while she was pregnant, which felt like betrayal and chaos"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures betrayal during a vulnerable pregnancy, though the loss of safety is implicit."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row17",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "his infidelity directly forced her to sacrifice another child, killing a part of her",
+          "attitude": "angry and shattered"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he made her go through losing a child again, and she is angry at him for it"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures her blame and anger over losing another child, but omits the infidelity and her sense of devastation."
+    },
+    {
+      "id": "josh_and_molly/003_s03e02_ct78_segment03__row23",
+      "gold": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he was entirely unavailable to hold space for her survival",
+          "attitude": "alienated and desperate"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Molly",
+          "target": "Josh",
+          "viewpoint": "he did not provide the emotional space she needed in the marriage, so she sought it elsewhere"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures his emotional unavailability and why she looked elsewhere, but understates her desperation."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 15612,
+      "attempts": 1,
+      "promptChars": 8738,
+      "inputTokens": 2536,
+      "cachedTokens": 128,
+      "outputTokens": 2892,
+      "reasoningTokens": 2424,
+      "costUsd": 0.004193568,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 13803,
+        "attempts": 1,
+        "promptChars": 5731,
+        "inputTokens": 1550,
+        "cachedTokens": 0,
+        "outputTokens": 476,
+        "reasoningTokens": 0,
+        "costUsd": 0.0086335,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

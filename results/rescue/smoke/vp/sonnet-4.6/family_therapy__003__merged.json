@@ -1,0 +1,181 @@
+{
+  "task": "vp",
+  "sampleId": "family_therapy/003/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/003/merged__row4",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he is isolated and lacks male support figures",
+          "attitude": "sympathetic concern"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel is lonely and isolated, with only Nick as a meaningful male presence beside him"
+        },
+        {
+          "source": "Maria",
+          "target": "Jack",
+          "viewpoint": "Jack (Joel's dad) is useless and unhelpful to Joel"
+        },
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick is the only real support Joel has, positioned as the sole helpful male figure"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Maria's concern about Joel's isolation and limited male support is captured. Jack and Nick are extra targets."
+    },
+    {
+      "id": "family_therapy/003/merged__row10",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "he was full of anger which blocked connection",
+          "attitude": "observational regret"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick genuinely tried to bond with Joel through shared activities like football and cars, showing effort as a stepfather"
+        },
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel was too angry at the time to accept or reciprocate Nick's attempts to connect with him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "The prediction captures Maria's view that Joel's anger blocked connection. Nick's effort is additional context."
+    },
+    {
+      "id": "family_therapy/003/merged__row33",
+      "gold": [
+        {
+          "source": "Joel",
+          "target": "Maria",
+          "viewpoint": "believes she places an inappropriate and heavy burden on him to act as the man of the house",
+          "attitude": "frustrated and overwhelmed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joel",
+          "target": "Joel",
+          "viewpoint": "he feels burdened by heavy masculine expectations — to be 'the man of the family', protect his mother, and work hard like his granddad and uncle"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "The burden of being the man of the house is captured, but the self-view misses Joel's belief that Maria places it on him."
+    },
+    {
+      "id": "family_therapy/003/merged__row69",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel hasn't learned how to communicate properly within the family",
+          "attitude": "sympathetic but troubled"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Nick",
+          "viewpoint": "Nick simply has not learned how to communicate within a family, which explains his difficulties rather than indicating bad intent"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "The description of an unlearned family communication skill matches, but Maria means Joel, not Nick."
+    },
+    {
+      "id": "family_therapy/003/merged__row111",
+      "gold": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "believes he has the capacity to overcome his struggles",
+          "attitude": "supportive and optimistic"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Maria",
+          "target": "Joel",
+          "viewpoint": "Joel is suffering from depression but can recover and work things out with the family's help"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Maria's optimism that Joel can overcome his depression directly matches the gold view."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 16945,
+      "attempts": 1,
+      "promptChars": 9043,
+      "inputTokens": 2500,
+      "outputTokens": 901,
+      "reasoningTokens": 0,
+      "costUsd": 0.021015,
+      "isCostKnown": true,
+      "provider": "Claude Platform on AWS",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-astra",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8523,
+        "attempts": 1,
+        "promptChars": 4794,
+        "inputTokens": 1244,
+        "outputTokens": 445,
+        "reasoningTokens": 0,
+        "costUsd": 0.030234,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

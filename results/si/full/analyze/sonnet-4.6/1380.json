@@ -1,0 +1,64 @@
+{
+  "task": "analyze",
+  "id": 1380,
+  "scenario": "模糊含蓄-模棱两可",
+  "config": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "effort": "none",
+  "prediction": {
+    "动机": "用冷淡收场保护自己，掩盖失落情绪",
+    "原因": "长期被忽视、生日缺席、情感诉求未被回应，积累了委屈",
+    "情绪态度": "失落心寒，带着赌气和无奈，选择冷处理",
+    "社交意图": "情感维护，回应对方情绪避免关系冷却",
+    "沟通策略": "情绪处理，承认忽视对方，表达歉意让对方感到被重视",
+    "回复": "对不起，之前忽略你了"
+  },
+  "metrics": {
+    "动机": 10,
+    "原因": 10,
+    "情绪态度": 10,
+    "社交意图": 5,
+    "沟通策略": 5,
+    "回复": 5
+  },
+  "note": "分析抓住了冷淡收场背后的委屈和自我保护，但修复策略只停在笼统道歉，没接住生日缺席等具体心结，也没给对方留下继续说的空间。",
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 11866,
+      "attempts": 1,
+      "promptChars": 930,
+      "inputTokens": 955,
+      "cachedTokens": 0,
+      "outputTokens": 568,
+      "reasoningTokens": 0,
+      "costUsd": 0.011385,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5266,
+        "attempts": 1,
+        "promptChars": 1300,
+        "inputTokens": 1028,
+        "cachedTokens": 0,
+        "outputTokens": 117,
+        "reasoningTokens": 0,
+        "costUsd": 0.0037385,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

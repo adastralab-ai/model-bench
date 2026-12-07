@@ -1,0 +1,173 @@
+{
+  "task": "vp",
+  "sampleId": "gianni_and_matthew/010_s02e07_ct91_segment05",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row1",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "appreciates his recent efforts to connect",
+          "attitude": "fond and loving"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Gianni is sharing positive feelings with about small joyful moments"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 1,
+        "total": 1
+      },
+      "note": "Captures the positive feeling but mistakes the listener for the target and misses Gianni's appreciation of Matthew's efforts."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row6",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "feels his efforts are a required response to Gianni's demands rather than a natural flow",
+          "attitude": "defensive and conditionally compliant"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni has high expectations and Matthew feels pressure to step up and prove his worth to him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Captures the pressure to step up in response to Gianni's expectations, though 'prove his worth' shifts the emphasis slightly."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row12",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "views Gianni's preferences as rigid, requiring his own generous accommodation",
+          "attitude": "accommodating but slightly martyred"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Matthew is explaining his adaptive coping to, framing himself as more flexible and accommodating"
+        },
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is inflexible and particular about his preferences (e.g., refusing AC), requiring Matthew to accommodate him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Gianni's rigidity and Matthew's accommodation; the extra therapist pairing is unsupported."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row24",
+      "gold": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "wants Gianni to see the personal cost of his compromises",
+          "attitude": "seeking validation"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Matthew",
+          "target": "Gianni",
+          "viewpoint": "Gianni is someone Matthew is making sacrifices and concessions for, and Matthew wants that effort to be acknowledged"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures both the personal cost of Matthew's compromises and his wish for Gianni to acknowledge it."
+    },
+    {
+      "id": "gianni_and_matthew/010_s02e07_ct91_segment05__row39",
+      "gold": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "fears Matthew's lack of drive is secretly about losing attraction to him",
+          "attitude": "anxious and doubting"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Gianni",
+          "target": "Matthew",
+          "viewpoint": "Matthew's lack of sexual initiation makes Gianni feel insecure and doubt his own attractiveness and Matthew's desire for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Gianni's fear that Matthew's lack of initiation reflects diminished attraction."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 14655,
+      "attempts": 1,
+      "promptChars": 7462,
+      "inputTokens": 2211,
+      "cachedTokens": 0,
+      "outputTokens": 891,
+      "reasoningTokens": 0,
+      "costUsd": 0.019998,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7401,
+        "attempts": 1,
+        "promptChars": 4631,
+        "inputTokens": 1251,
+        "cachedTokens": 0,
+        "outputTokens": 496,
+        "reasoningTokens": 0,
+        "costUsd": 0.008086,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

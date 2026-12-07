@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "katherine_and_nick/001_s04e16_ct77_segment06",
+  "scenario": "couple",
+  "model": "deepseek-v4.1-flash",
+  "modelId": "deepseek/deepseek-v4.1-flash-1017",
+  "items": [
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row11",
+      "gold": {
+        "emotion": "feels exasperated by the recurring pattern",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels frustrated and resentful",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Frustration closely matches exasperation, though resentment adds a different shade."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row16",
+      "gold": {
+        "emotion": "feels deep insecurity and lingering shame from her youth",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and inadequate",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Inadequacy captures her insecurity, but the lingering shame is less explicit."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row20",
+      "gold": {
+        "emotion": "feels responsible for his own rigid control over money",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and self-reflective",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Self-reflection fits, but the prediction misses his sense of responsibility for being rigid about money."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row25",
+      "gold": {
+        "emotion": "feels deeply hurt, lonely, and longing for his unconditional love",
+        "intensity": 9
+      },
+      "prediction": {
+        "emotion": "feels hurt and emotionally abandoned",
+        "intensity": 8
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Hurt and emotional abandonment capture the loneliness, but not the longing for unconditional love."
+    },
+    {
+      "id": "katherine_and_nick/001_s04e16_ct77_segment06__row31",
+      "gold": {
+        "emotion": "feels exposed but validated in naming her core need",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels vulnerable and longing for reassurance",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 4
+      },
+      "note": "Vulnerability matches feeling exposed, but wanting reassurance is distinct from feeling validated by naming that need."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 7871,
+      "attempts": 1,
+      "promptChars": 8215,
+      "inputTokens": 2407,
+      "cachedTokens": 128,
+      "outputTokens": 1569,
+      "reasoningTokens": 1185,
+      "costUsd": 0.002567268,
+      "isCostKnown": true,
+      "provider": "DeepSeek",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 6417,
+        "attempts": 1,
+        "promptChars": 4244,
+        "inputTokens": 1149,
+        "cachedTokens": 0,
+        "outputTokens": 376,
+        "reasoningTokens": 0,
+        "costUsd": 0.006631,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

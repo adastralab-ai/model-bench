@@ -1,0 +1,168 @@
+{
+  "task": "vp",
+  "sampleId": "alan_and_evelyn/002_s01e02_ct81_segment01",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row1",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes she fundamentally lacks trust in him",
+          "attitude": "matter-of-fact"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she does not fully trust him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Alan's view that Evelyn does not fully trust him."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row3",
+      "gold": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "believes he did not take their relationship seriously enough",
+          "attitude": "hurt and disappointed"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Evelyn",
+          "target": "Alan",
+          "viewpoint": "he gave her reasons to feel insecure and did not take or value their relationship seriously"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Evelyn's belief that Alan did not take the relationship seriously enough."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row10",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes her suspicions are entirely baseless and unfair",
+          "attitude": "defensive and dismissive of her doubts"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her distrust of him is unfounded and unjust because he never cheated or stepped out on her"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Matches Alan's view that Evelyn's suspicions are baseless and unfair."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row12",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "thinks her suspicion stems from his work environment demographics rather than his actions",
+          "attitude": "analytical but slightly dismissive"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "she became suspicious of him primarily because most of his coworkers were female and there was social interaction among them"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 3,
+        "total": 5
+      },
+      "note": "Identifies the workplace demographics as the main cause but leaves the contrast with Alan's own actions implicit."
+    },
+    {
+      "id": "alan_and_evelyn/002_s01e02_ct81_segment01__row16",
+      "gold": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "believes their recurring cycle of mistrust threatens the entire relationship",
+          "attitude": "resigned and deeply concerned"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Alan",
+          "target": "Evelyn",
+          "viewpoint": "her repeated distrust has damaged the relationship to the point of making him question whether it can continue, since a relationship without trust is meaningless"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Captures Alan's belief that repeated distrust threatens the relationship's future."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 12505,
+      "attempts": 1,
+      "promptChars": 6440,
+      "inputTokens": 1940,
+      "cachedTokens": 0,
+      "outputTokens": 766,
+      "reasoningTokens": 0,
+      "costUsd": 0.01731,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 7628,
+        "attempts": 1,
+        "promptChars": 4477,
+        "inputTokens": 1215,
+        "cachedTokens": 0,
+        "outputTokens": 467,
+        "reasoningTokens": 0,
+        "costUsd": 0.007706,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

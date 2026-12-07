@@ -1,0 +1,74 @@
+{
+  "task": "rpp",
+  "sampleId": "boris_and_jessica/005_s04e14_ct21_segment04",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "005_s04e14_ct21_segment04__row20",
+      "gold": "pursue_withdraw",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 0,
+        "mrr": 0
+      },
+      "note": null
+    },
+    {
+      "id": "005_s04e14_ct21_segment04__row47",
+      "gold": "constructive_alignment",
+      "prediction": [
+        "repair_softening",
+        "constructive_alignment",
+        "mixed_transition"
+      ],
+      "metrics": {
+        "recall1": 0,
+        "recall3": 1,
+        "mrr": 0.5
+      },
+      "note": null
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 4744,
+      "attempts": 1,
+      "promptChars": 8429,
+      "inputTokens": 2301,
+      "cachedTokens": 0,
+      "outputTokens": 164,
+      "reasoningTokens": 0,
+      "costUsd": 0.01101675,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    },
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 5567,
+      "attempts": 1,
+      "promptChars": 17586,
+      "inputTokens": 4858,
+      "cachedTokens": 2206,
+      "outputTokens": 180,
+      "reasoningTokens": 0,
+      "costUsd": 0.0132348,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": null
+}

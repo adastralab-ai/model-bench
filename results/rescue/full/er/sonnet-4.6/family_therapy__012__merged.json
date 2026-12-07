@@ -1,0 +1,128 @@
+{
+  "task": "er",
+  "sampleId": "family_therapy/012/merged",
+  "scenario": "family",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "family_therapy/012/merged__row4",
+      "gold": {
+        "emotion": "feels protective and resolute",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels burdened and resolute but emotionally pained",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Captures resolve but misses the protective motive and adds emotional pain."
+    },
+    {
+      "id": "family_therapy/012/merged__row5",
+      "gold": {
+        "emotion": "feels loyal to his mother and rejects the idea that she hurts him",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and loyal toward mother",
+        "intensity": 7
+      },
+      "metrics": {
+        "emotionScore": 5,
+        "intensityMatch": 4
+      },
+      "note": "Captures loyalty to his mother and his defense of her against the claim."
+    },
+    {
+      "id": "family_therapy/012/merged__row6",
+      "gold": {
+        "emotion": "feels empathy for son's conflict but remains firm",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels conflicted and emotionally strained trying to soften the message",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 5
+      },
+      "note": "Softening the message suggests empathy, but the prediction makes the father sound conflicted rather than firm."
+    },
+    {
+      "id": "family_therapy/012/merged__row7",
+      "gold": {
+        "emotion": "feels unfairly targeted and shifts blame",
+        "intensity": 5
+      },
+      "prediction": {
+        "emotion": "feels hurt and redirecting blame toward sibling",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 4
+      },
+      "note": "Captures hurt and redirected blame, though not the specific feeling of being unfairly targeted."
+    },
+    {
+      "id": "family_therapy/012/merged__row9",
+      "gold": {
+        "emotion": "feels responsible for maintaining peace between sons",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels protective and firm but emotionally heavy",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Protectiveness and firmness are close, but the prediction misses his sense of responsibility for keeping peace between both sons."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 13358,
+      "attempts": 1,
+      "promptChars": 9087,
+      "inputTokens": 2445,
+      "cachedTokens": 0,
+      "outputTokens": 646,
+      "reasoningTokens": 0,
+      "costUsd": 0.017025,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5772,
+        "attempts": 1,
+        "promptChars": 3023,
+        "inputTokens": 807,
+        "cachedTokens": 0,
+        "outputTokens": 328,
+        "reasoningTokens": 0,
+        "costUsd": 0.004894,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

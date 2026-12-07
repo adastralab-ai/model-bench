@@ -1,0 +1,144 @@
+{
+  "task": "vp",
+  "sampleId": "joey_and_rex/007_s04e09_ct25_segment06",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row1",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "the relationship was previously in grave danger",
+          "attitude": "concerned and previously fearful"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Joey is confiding in about the relationship being in a hopeless, crisis-level state in November that risked divorce"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 3,
+        "total": 3
+      },
+      "note": "Captures the past crisis and risk of divorce, but mistakes the therapist, who is listening, for Rex, the target."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row2",
+      "gold": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey's mother was the only real threat to their marriage",
+          "attitude": "defensive and shifting blame"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Rex",
+          "target": "Joey",
+          "viewpoint": "Joey's mother, not their relationship problems, is the real threat to the marriage — Rex dismisses Joey's fear of divorce as overblown"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Correctly identifies Rex's view that Joey's mother, not their relationship problems, was the real threat to the marriage."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row11",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "he is showing significant and positive emotional growth",
+          "attitude": "appreciative, proud, and encouraging"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "Rex opening up and talking about his feelings is unprecedented and represents huge progress for him"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 2,
+        "viewpoint": 4,
+        "total": 6
+      },
+      "note": "Accurately captures Joey seeing Rex's emotional openness as major progress."
+    },
+    {
+      "id": "joey_and_rex/007_s04e09_ct25_segment06__row13",
+      "gold": [
+        {
+          "source": "Joey",
+          "target": "Rex",
+          "viewpoint": "staying together and doing the work was the right choice",
+          "attitude": "committed, positive, and deeply satisfied"
+        }
+      ],
+      "prediction": [
+        {
+          "source": "Joey",
+          "target": "Therapist",
+          "viewpoint": "the therapist is someone Joey is affirming her positive reflection to — reaching the one-year milestone feels like a major, regret-free achievement"
+        }
+      ],
+      "metrics": {
+        "sourceTarget": 0,
+        "viewpoint": 2,
+        "total": 2
+      },
+      "note": "Captures the milestone and lack of regret, but targets the therapist rather than Rex and only implies that staying together was the right choice."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 10800,
+      "attempts": 1,
+      "promptChars": 5019,
+      "inputTokens": 1466,
+      "cachedTokens": 0,
+      "outputTokens": 642,
+      "reasoningTokens": 0,
+      "costUsd": 0.014028,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 8758,
+        "attempts": 1,
+        "promptChars": 3891,
+        "inputTokens": 1066,
+        "cachedTokens": 0,
+        "outputTokens": 478,
+        "reasoningTokens": 67,
+        "costUsd": 0.0074435,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}

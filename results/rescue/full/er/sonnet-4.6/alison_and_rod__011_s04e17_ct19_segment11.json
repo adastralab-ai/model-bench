@@ -1,0 +1,112 @@
+{
+  "task": "er",
+  "sampleId": "alison_and_rod/011_s04e17_ct19_segment11",
+  "scenario": "couple",
+  "model": "sonnet-4.6",
+  "modelId": "anthropic/claude-sonnet-4.6",
+  "items": [
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row7",
+      "gold": {
+        "emotion": "feels attacked at a character level",
+        "intensity": 6
+      },
+      "prediction": {
+        "emotion": "feels defensive and mildly indignant",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 4,
+        "intensityMatch": 5
+      },
+      "note": "Defensiveness and indignation fit feeling personally attacked, though the character judgment is implicit."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row10",
+      "gold": {
+        "emotion": "feels exhausted and sad about their constant arguing",
+        "intensity": 8
+      },
+      "prediction": {
+        "emotion": "feels mildly chastened and quickly agreeable",
+        "intensity": 3
+      },
+      "metrics": {
+        "emotionScore": 1,
+        "intensityMatch": 1
+      },
+      "note": "Chastened agreement misses her sadness and exhaustion about the recurring arguments."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row12",
+      "gold": {
+        "emotion": "feels guilt and frustration over trivial fights in the face of real tragedy",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels exasperated and dismissive of the triviality",
+        "intensity": 5
+      },
+      "metrics": {
+        "emotionScore": 3,
+        "intensityMatch": 3
+      },
+      "note": "Captures frustration at the trivial fight but misses guilt in light of the tragedy."
+    },
+    {
+      "id": "alison_and_rod/011_s04e17_ct19_segment11__row14",
+      "gold": {
+        "emotion": "feels embarrassed and foolish about their conflict priorities",
+        "intensity": 7
+      },
+      "prediction": {
+        "emotion": "feels frustrated and contemptuous of the pettiness",
+        "intensity": 6
+      },
+      "metrics": {
+        "emotionScore": 2,
+        "intensityMatch": 4
+      },
+      "note": "Recognizes the pettiness but substitutes contempt for self-directed embarrassment."
+    }
+  ],
+  "calls": [
+    {
+      "purpose": "predict",
+      "isOk": true,
+      "error": null,
+      "durationMs": 9758,
+      "attempts": 1,
+      "promptChars": 5174,
+      "inputTokens": 1576,
+      "cachedTokens": 0,
+      "outputTokens": 551,
+      "reasoningTokens": 0,
+      "costUsd": 0.012993,
+      "isCostKnown": true,
+      "provider": "Anthropic",
+      "finishReason": "stop"
+    }
+  ],
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "calls": [
+      {
+        "purpose": "judge",
+        "isOk": true,
+        "error": null,
+        "durationMs": 5829,
+        "attempts": 1,
+        "promptChars": 2802,
+        "inputTokens": 784,
+        "cachedTokens": 0,
+        "outputTokens": 301,
+        "reasoningTokens": 0,
+        "costUsd": 0.004578,
+        "isCostKnown": true,
+        "provider": "OpenAI",
+        "finishReason": "stop"
+      }
+    ]
+  }
+}
